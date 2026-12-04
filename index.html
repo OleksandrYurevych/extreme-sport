@@ -17,7 +17,7 @@
 body{position:relative;isolation:isolate;background:#040a12}body::before{content:"";position:fixed;inset:0;z-index:-2;background:url("banner.webp") center center/cover no-repeat;filter:blur(18px);transform:scale(1.06);opacity:.48}body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#040a1244,#040a12aa)}main{width:min(100%,1600px);padding:clamp(8px,1.5vw,22px)}.hero{border-color:#92723b66;box-shadow:0 12px 60px #0008}.hero img{object-fit:contain}.links a{background:#081321e8}footer{color:#e0cfa8}.notice{color:#e2d9c6}
 @media(max-width:520px){.signin{top:46%;transform:none;height:15%;min-height:0}main{padding:8px}}
 </style>
-</head>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Extreme Sport"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Extreme Sport — Light of the Sun"><meta name="twitter:description" content="One world. Many sports. One community."><meta name="twitter:image" content="https://oleksandryurevych.github.io/extreme-sport/banner.webp"><style>#install-sport{margin:12px auto}#install-sport button{font:inherit;font-weight:700;color:#211500;background:linear-gradient(#ffeab0,#d9a73f);border:1px solid #ffe2a0;border-radius:24px;padding:10px 24px;cursor:pointer}#install-sport-help{color:#e2d9c6;font-size:14px}</style></head>
 <body>
 <main>
 <h1 class="sr">Extreme Sport — Light of the Sun</h1>
@@ -30,8 +30,8 @@ body{position:relative;isolation:isolate;background:#040a12}body::before{content
 <a href="https://www.facebook.com/groups/extremesun/" target="_blank" rel="noopener noreferrer">Facebook Community</a>
 <a href="https://oleksandryurevych.github.io/light-of-the-sun/">Light of the Sun</a>
 </nav>
-<footer><a href="https://oleksandryurevych.github.io/light-of-the-sun/privacy.html">Privacy Policy</a><a href="https://oleksandryurevych.github.io/light-of-the-sun/terms.html">Terms of Use</a><span>Version 0.02</span></footer>
+<div id="install-sport" hidden><button type="button" id="install-sport-button">Install App</button><p id="install-sport-help" role="status" hidden></p></div><footer><a href="https://oleksandryurevych.github.io/light-of-the-sun/privacy.html">Privacy Policy</a><a href="https://oleksandryurevych.github.io/light-of-the-sun/terms.html">Terms of Use</a><span>Version 0.03</span></footer>
 </main>
 <script>document.getElementById('signin').addEventListener('click',()=>{document.getElementById('auth-notice').textContent='Sign-in is not available yet. LightPoint authentication will be connected after security testing.';});</script>
-</body>
+<script>(()=>{const box=document.getElementById('install-sport'),button=document.getElementById('install-sport-button'),help=document.getElementById('install-sport-help');let pending;if(!matchMedia('(display-mode: standalone)').matches&&navigator.standalone!==true)box.hidden=false;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pending=e;box.hidden=false});window.addEventListener('appinstalled',()=>{pending=null;box.hidden=true});button.addEventListener('click',async()=>{if(pending){const p=pending;pending=null;try{await p.prompt();if((await p.userChoice).outcome==='accepted')box.hidden=true;return}catch{}}help.hidden=false;help.textContent=/iPhone|iPad|iPod/.test(navigator.userAgent)?'Safari: Share → Add to Home Screen.':'Browser menu: Install app or Add to Home screen.'});if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn);})();</script></body>
 </html>
