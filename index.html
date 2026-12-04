@@ -14,6 +14,8 @@
 <style>
 *{box-sizing:border-box}html{color-scheme:dark}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 30%,#142336,#040a12 75%);color:#f7e1a2;font:16px/1.5 system-ui,sans-serif}main{width:min(100%,1440px);padding:clamp(8px,2vw,28px);text-align:center}.hero{position:relative;overflow:hidden;border:1px solid #92723b;border-radius:14px;box-shadow:0 12px 60px #0009}.hero img{display:block;width:100%;height:auto}.signin{position:absolute;left:30%;top:46%;width:40%;height:15%;border:0;border-radius:12px;background:transparent;cursor:pointer;color:transparent;font-size:1rem}.signin:hover{background:#ffdd7712;box-shadow:0 0 20px #ffcd6260}.signin:focus-visible{outline:3px solid #fff;outline-offset:2px}.notice{margin:12px 0 0;color:#b9c1cf;font-size:.9rem}.links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px 0}.links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 17px;border:1px solid #a87c2e;border-radius:9px;background:#0a1525;color:#f8d880;text-decoration:none;font-weight:600}.links a:hover,.links a:focus-visible{background:#263044;outline:2px solid #f8d880;outline-offset:2px}footer{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;font-size:.8rem;color:#9caaba}footer a{color:inherit} .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:520px){main{padding:8px}.hero{border-radius:8px}.signin{min-height:44px;top:50%;transform:translateY(-10%);height:15%}.notice{font-size:.85rem}.links a{flex:1 1 100%}}
+body{position:relative;isolation:isolate;background:#040a12}body::before{content:"";position:fixed;inset:0;z-index:-2;background:url("banner.webp") center center/cover no-repeat;filter:blur(18px);transform:scale(1.06);opacity:.48}body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#040a1244,#040a12aa)}main{width:min(100%,1600px);padding:clamp(8px,1.5vw,22px)}.hero{border-color:#92723b66;box-shadow:0 12px 60px #0008}.hero img{object-fit:contain}.links a{background:#081321e8}footer{color:#e0cfa8}.notice{color:#e2d9c6}
+@media(max-width:520px){.signin{top:46%;transform:none;height:15%;min-height:0}main{padding:8px}}
 </style>
 </head>
 <body>
@@ -28,7 +30,7 @@
 <a href="https://www.facebook.com/groups/extremesun/" target="_blank" rel="noopener noreferrer">Facebook Community</a>
 <a href="https://oleksandryurevych.github.io/light-of-the-sun/">Light of the Sun</a>
 </nav>
-<footer><a href="https://oleksandryurevych.github.io/light-of-the-sun/privacy.html">Privacy Policy</a><a href="https://oleksandryurevych.github.io/light-of-the-sun/terms.html">Terms of Use</a><span>Version 0.01</span></footer>
+<footer><a href="https://oleksandryurevych.github.io/light-of-the-sun/privacy.html">Privacy Policy</a><a href="https://oleksandryurevych.github.io/light-of-the-sun/terms.html">Terms of Use</a><span>Version 0.02</span></footer>
 </main>
 <script>document.getElementById('signin').addEventListener('click',()=>{document.getElementById('auth-notice').textContent='Sign-in is not available yet. LightPoint authentication will be connected after security testing.';});</script>
 </body>
