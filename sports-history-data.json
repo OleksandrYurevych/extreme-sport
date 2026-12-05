@@ -1,1 +1,504 @@
-{}
+{
+  "Football": {
+    "en": {
+      "date": "1863 (modern rules)",
+      "place": "London, England",
+      "overview": [
+        "Ball games with kicking existed in many societies long before modern football. There is no single documented inventor of every historical form of the game.",
+        "In nineteenth-century Britain, schools and clubs played according to different rules. The creation of the Football Association in London in 1863 established a common framework for association football, distinct from rugby-style games.",
+        "The sport spread through clubs, schools and international competition. Its appeal rests on a simple objective: move the ball into the opposing goal while combining individual technique with team tactics."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Formation of the Football Association"
+        ],
+        [
+          "1970",
+          "Red and yellow cards introduced at the FIFA World Cup"
+        ]
+      ],
+      "rules": [
+        "Two teams aim to score goals; the standard outdoor game has eleven players per side. Outfield players generally cannot deliberately handle the ball."
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1863 (современные правила)",
+      "place": "Лондон, Англия",
+      "overview": [
+        "Игры с ударами ногой по мячу существовали в разных обществах задолго до современного футбола. Единственного изобретателя всех исторических форм игры установить невозможно.",
+        "В Великобритании XIX века школы и клубы использовали различные правила. Создание Футбольной ассоциации в Лондоне в 1863 году заложило основу современного футбола, отличного от регби.",
+        "Распространению спорта способствовали клубы, школы и международные соревнования. Игра объединяет индивидуальную технику, командную тактику и стремление забить мяч в ворота соперника."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Создание Футбольной ассоциации"
+        ],
+        [
+          "1970",
+          "Красные и жёлтые карточки введены на чемпионате мира FIFA"
+        ]
+      ],
+      "rules": [
+        "Две команды стремятся забить голы; в стандартном футболе по одиннадцать игроков. Полевые игроки, как правило, не могут умышленно играть рукой."
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1863 (сучасні правила)",
+      "place": "Лондон, Англія",
+      "overview": [
+        "Ігри з ударами ногою по м’ячу існували в різних суспільствах задовго до сучасного футболу. Єдиного винахідника всіх історичних форм гри встановити неможливо.",
+        "У Великій Британії XIX століття школи та клуби використовували різні правила. Створення Футбольної асоціації в Лондоні 1863 року заклало основу сучасного футболу, відмінного від регбі.",
+        "Поширенню спорту сприяли клуби, школи та міжнародні змагання. Гра поєднує індивідуальну техніку, командну тактику та прагнення забити м’яч у ворота суперника."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Створення Футбольної асоціації"
+        ],
+        [
+          "1970",
+          "Червоні та жовті картки запроваджено на чемпіонаті світу FIFA"
+        ]
+      ],
+      "rules": [
+        "Дві команди прагнуть забити голи; у стандартному футболі по одинадцять гравців. Польові гравці зазвичай не можуть навмисно грати рукою."
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "en": {
+      "date": "1891",
+      "place": "Springfield, Massachusetts, USA",
+      "overview": [
+        "James Naismith developed basketball in 1891 at the institution now known as Springfield College. The task was to devise an indoor activity suitable for winter physical education.",
+        "The early game used elevated baskets and a short set of rules. It emphasized passing and scoring rather than the physical collisions characteristic of some outdoor games.",
+        "As basketball spread, equipment and rules evolved. Organized competitions helped transform a school activity into an international team sport."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith invents basketball"
+        ],
+        [
+          "1892",
+          "Original rules published"
+        ]
+      ],
+      "rules": [
+        "Teams score by shooting the ball through an elevated hoop. The standard full-court format uses five players per team; 3x3 is a separate competitive format."
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1891",
+      "place": "Спрингфилд, Массачусетс, США",
+      "overview": [
+        "Джеймс Нейсмит разработал баскетбол в 1891 году в учебном заведении, ныне известном как Springfield College. Целью было создание игры для зимних занятий физкультурой в помещении.",
+        "В первоначальной игре использовались поднятые корзины и небольшой свод правил. Основное внимание уделялось передачам и попаданиям в корзину.",
+        "По мере распространения баскетбола развивались инвентарь и правила, а организованные соревнования превратили учебную игру в международный командный спорт."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Нейсмит создаёт баскетбол"
+        ],
+        [
+          "1892",
+          "Опубликованы первоначальные правила"
+        ]
+      ],
+      "rules": [
+        "Команды набирают очки попаданиями в кольцо. Стандартный формат — пять игроков с каждой стороны; 3×3 является отдельным соревновательным форматом."
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1891",
+      "place": "Спрингфілд, Массачусетс, США",
+      "overview": [
+        "Джеймс Нейсміт розробив баскетбол 1891 року в закладі, нині відомому як Springfield College. Метою було створення гри для зимових занять фізкультурою в приміщенні.",
+        "У початковій грі використовували підняті кошики та невеликий звід правил. Основна увага приділялася передачам і влучанням у кошик.",
+        "З поширенням баскетболу розвивалися інвентар і правила, а організовані змагання перетворили навчальну гру на міжнародний командний спорт."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Нейсміт створює баскетбол"
+        ],
+        [
+          "1892",
+          "Опубліковано початкові правила"
+        ]
+      ],
+      "rules": [
+        "Команди набирають очки влучаннями в кільце. Стандартний формат — п’ять гравців з кожного боку; 3×3 є окремим змагальним форматом."
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "en": {
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, USA",
+      "overview": [
+        "William G. Morgan created volleyball in 1895 while working in physical education at the YMCA in Holyoke. He sought a game involving less physical contact than basketball.",
+        "Originally called Mintonette, the activity developed into a competitive net game. Its spread across countries eventually encouraged the adoption of common international rules.",
+        "The foundation of the FIVB in 1947 and the inclusion of indoor volleyball in the 1964 Olympic Games marked major milestones in the sport's international development."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan creates the game"
+        ],
+        [
+          "1947",
+          "FIVB founded"
+        ],
+        [
+          "1964",
+          "Olympic debut in Tokyo"
+        ]
+      ],
+      "rules": [
+        "Teams separated by a net try to ground the ball on the opponent's court. Indoor volleyball normally uses six players per side; beach volleyball uses two."
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1895",
+      "place": "Холиок, Массачусетс, США",
+      "overview": [
+        "Уильям Морган создал волейбол в 1895 году, работая преподавателем физкультуры в YMCA города Холиок. Он стремился разработать игру с меньшим физическим контактом, чем в баскетболе.",
+        "Первоначально игра называлась Mintonette. Постепенно она превратилась в соревнование с сеткой, а международное распространение потребовало общих правил.",
+        "Создание FIVB в 1947 году и включение волейбола в Олимпийские игры 1964 года стали важными этапами его развития."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Морган создаёт игру"
+        ],
+        [
+          "1947",
+          "Основана FIVB"
+        ],
+        [
+          "1964",
+          "Олимпийский дебют в Токио"
+        ]
+      ],
+      "rules": [
+        "Команды разделены сеткой и стремятся направить мяч на площадку соперника. В классическом волейболе обычно шесть игроков, в пляжном — два."
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1895",
+      "place": "Голіок, Массачусетс, США",
+      "overview": [
+        "Вільям Морган створив волейбол 1895 року, працюючи викладачем фізкультури в YMCA міста Голіок. Він прагнув розробити гру з меншим фізичним контактом, ніж у баскетболі.",
+        "Спочатку гра називалася Mintonette. Поступово вона перетворилася на змагання із сіткою, а міжнародне поширення потребувало спільних правил.",
+        "Створення FIVB 1947 року та включення волейболу до Олімпійських ігор 1964 року стали важливими етапами розвитку."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Морган створює гру"
+        ],
+        [
+          "1947",
+          "Засновано FIVB"
+        ],
+        [
+          "1964",
+          "Олімпійський дебют у Токіо"
+        ]
+      ],
+      "rules": [
+        "Команди розділені сіткою та прагнуть спрямувати м’яч на майданчик суперника. У класичному волейболі зазвичай шість гравців, у пляжному — два."
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "en": {
+      "date": "688 BCE (ancient Olympic debut)",
+      "place": "Olympia, ancient Greece; earlier roots elsewhere",
+      "overview": [
+        "Fist fighting predates organized modern sport. Its exact first appearance cannot be assigned to one year or inventor.",
+        "Boxing entered the ancient Olympic programme in 688 BCE. Ancient contests differed substantially from contemporary regulated boxing.",
+        "Modern boxing developed systems of rounds, weight categories, gloves and officiating. It appeared in the modern Olympic Games in 1904."
+      ],
+      "timeline": [
+        [
+          "688 BCE",
+          "Ancient Olympic boxing"
+        ],
+        [
+          "1904",
+          "Modern Olympic debut"
+        ]
+      ],
+      "rules": [
+        "Two competitors use permitted punches under a defined ruleset. Referees and medical safeguards are essential; rules vary across competition formats."
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "688 до н. э. (античный олимпийский дебют)",
+      "place": "Олимпия, Древняя Греция; более ранние формы существовали и в других регионах",
+      "overview": [
+        "Кулачные поединки существовали задолго до современного организованного спорта. Их точное происхождение нельзя связать с одним годом или изобретателем.",
+        "Бокс вошёл в программу античных Олимпийских игр в 688 году до н. э. Древние поединки существенно отличались от современных.",
+        "Современный бокс сформировал систему раундов, весовых категорий, перчаток и судейства. В современных Олимпийских играх он появился в 1904 году."
+      ],
+      "timeline": [
+        [
+          "688 BCE",
+          "Бокс на античных Олимпийских играх"
+        ],
+        [
+          "1904",
+          "Современный олимпийский дебют"
+        ]
+      ],
+      "rules": [
+        "Два спортсмена используют разрешённые удары по установленным правилам. Важны судейство и медицинская безопасность; правила зависят от формата соревнований."
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "688 до н. е. (античний олімпійський дебют)",
+      "place": "Олімпія, Стародавня Греція; давніші форми існували й в інших регіонах",
+      "overview": [
+        "Кулачні поєдинки існували задовго до сучасного організованого спорту. Їхнє точне походження неможливо пов’язати з одним роком чи винахідником.",
+        "Бокс увійшов до програми античних Олімпійських ігор 688 року до н. е. Стародавні поєдинки істотно відрізнялися від сучасних.",
+        "Сучасний бокс сформував систему раундів, вагових категорій, рукавичок і суддівства. У сучасних Олімпійських іграх він з’явився 1904 року."
+      ],
+      "timeline": [
+        [
+          "688 BCE",
+          "Бокс на античних Олімпійських іграх"
+        ],
+        [
+          "1904",
+          "Сучасний олімпійський дебют"
+        ]
+      ],
+      "rules": [
+        "Двоє спортсменів використовують дозволені удари за встановленими правилами. Важливі суддівство й медична безпека; правила залежать від формату змагань."
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "en": {
+      "date": "1896 (modern Olympics); 1912 (international federation)",
+      "place": "Athens, Greece; Stockholm, Sweden",
+      "overview": [
+        "Running, jumping and throwing are fundamental human movements with a long history of organized competition. Ancient athletics cannot be attributed to a single inventor.",
+        "Athletics was contested at the inaugural modern Olympic Games in Athens in 1896. The development of standardized measurements and competition rules made results increasingly comparable.",
+        "In 1912 representatives of national federations established the IAAF in Stockholm, the organization now known as World Athletics. International governance supported common rules and the recognition of records."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Athens modern Olympics"
+        ],
+        [
+          "1912",
+          "International federation founded"
+        ]
+      ],
+      "rules": [
+        "Athletics includes track races, jumps, throws, combined events, road running and race walking. Results are assessed by time, distance, height or points depending on the event."
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (современные Олимпийские игры); 1912 (международная федерация)",
+      "place": "Афины, Греция; Стокгольм, Швеция",
+      "overview": [
+        "Бег, прыжки и метания — базовые движения человека с длительной историей соревнований. Древнюю лёгкую атлетику невозможно связать с одним изобретателем.",
+        "Лёгкая атлетика вошла в программу первых современных Олимпийских игр в Афинах в 1896 году. Стандартизация измерений и правил позволила сравнивать результаты.",
+        "В 1912 году представители национальных федераций создали в Стокгольме IAAF, ныне World Athletics. Международное управление способствовало единым правилам и признанию рекордов."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Современные Олимпийские игры в Афинах"
+        ],
+        [
+          "1912",
+          "Основана международная федерация"
+        ]
+      ],
+      "rules": [
+        "Лёгкая атлетика включает бег, прыжки, метания, многоборья, шоссейный бег и спортивную ходьбу. Результаты оцениваются по времени, расстоянию, высоте или очкам."
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (сучасні Олімпійські ігри); 1912 (міжнародна федерація)",
+      "place": "Афіни, Греція; Стокгольм, Швеція",
+      "overview": [
+        "Біг, стрибки й метання — базові рухи людини з тривалою історією змагань. Стародавню легку атлетику неможливо пов’язати з одним винахідником.",
+        "Легка атлетика увійшла до програми перших сучасних Олімпійських ігор в Афінах 1896 року. Стандартизація вимірювань і правил дозволила порівнювати результати.",
+        "1912 року представники національних федерацій створили в Стокгольмі IAAF, нині World Athletics. Міжнародне управління сприяло єдиним правилам і визнанню рекордів."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Сучасні Олімпійські ігри в Афінах"
+        ],
+        [
+          "1912",
+          "Засновано міжнародну федерацію"
+        ]
+      ],
+      "rules": [
+        "Легка атлетика охоплює біг, стрибки, метання, багатоборства, шосейний біг і спортивну ходьбу. Результати оцінюють за часом, відстанню, висотою або балами."
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  }
+}
