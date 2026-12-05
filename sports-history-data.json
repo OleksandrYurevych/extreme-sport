@@ -9882,5 +9882,781 @@
         ]
       ]
     }
+  },
+  "Rugby league": {
+    "en": {
+      "date": "1895",
+      "place": "Huddersfield, England",
+      "overview": [
+        "Northern English rugby clubs formed the Northern Rugby Football Union on 29 August 1895 after disagreements over compensation for players missing work. The new code gradually developed distinct rules and spread internationally."
+      ],
+      "rules": [
+        "Teams of thirteen seek to score tries and goals. Possession is limited by a tackle count."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Northern Union founded"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1895",
+      "place": "Хаддерсфилд, Англия",
+      "overview": [
+        "Клубы северной Англии 29 августа 1895 года создали Северный регбийный союз после разногласий о компенсации игрокам за пропущенную работу. Новое направление постепенно выработало самостоятельные правила и распространилось по миру."
+      ],
+      "rules": [
+        "Команды из тринадцати игроков стремятся занести попытки и забить голы. Владение ограничено количеством захватов."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Создание Северного союза"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1895",
+      "place": "Гаддерсфілд, Англія",
+      "overview": [
+        "Клуби північної Англії 29 серпня 1895 року створили Північний регбійний союз після суперечок щодо компенсації гравцям за пропущену роботу. Новий напрям поступово виробив самостійні правила й поширився світом."
+      ],
+      "rules": [
+        "Команди з тринадцяти гравців прагнуть занести спроби та забити голи. Володіння обмежене кількістю захватів."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Створення Північного союзу"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "en": {
+      "date": "19th century; 1958 (CFL)",
+      "place": "Canada",
+      "overview": [
+        "Canadian football evolved from rugby-style games in Canadian schools and clubs. Regional competitions developed separate conventions. In 1958 the eastern and western founding leagues came together as the Canadian Football League."
+      ],
+      "rules": [
+        "The conventional Canadian game uses twelve players per side and three downs to advance ten yards. Scoring includes touchdowns and field goals."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "CFL formed"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век; 1958 (CFL)",
+      "place": "Канада",
+      "overview": [
+        "Канадский футбол вырос из игр регбийного типа в канадских школах и клубах. Региональные соревнования выработали особые правила. В 1958 году восточная и западная лиги объединились в Канадскую футбольную лигу."
+      ],
+      "rules": [
+        "В традиционном канадском формате по двенадцать игроков и три попытки для продвижения на десять ярдов. Очки начисляют за тачдауны и удары по воротам."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Создание CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття; 1958 (CFL)",
+      "place": "Канада",
+      "overview": [
+        "Канадський футбол виріс із регбійних ігор у канадських школах і клубах. Регіональні змагання виробили особливі правила. 1958 року східна та західна ліги об’єдналися в Канадську футбольну лігу."
+      ],
+      "rules": [
+        "У традиційному канадському форматі по дванадцять гравців і три спроби для просування на десять ярдів. Бали нараховують за тачдауни й удари по воротах."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Створення CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "en": {
+      "date": "1887 (traditional origin)",
+      "place": "Chicago, USA",
+      "overview": [
+        "Softball is traditionally traced to an indoor baseball game organized by George Hancock in Chicago in 1887. Outdoor versions and standardized equipment later developed. Fastpitch softball became an Olympic sport in 1996."
+      ],
+      "rules": [
+        "Teams alternate batting and fielding. Underhand pitching distinguishes softball from baseball; fastpitch and slowpitch use different regulations."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Traditional origin in Chicago"
+        ],
+        [
+          "1996",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1887 (традиционная дата)",
+      "place": "Чикаго, США",
+      "overview": [
+        "Происхождение софтбола традиционно связывают с игрой в бейсбол в помещении, организованной Джорджем Хэнкоком в Чикаго в 1887 году. Позднее появились уличные варианты и единый инвентарь. Софтбол с быстрой подачей стал олимпийским видом спорта в 1996 году."
+      ],
+      "rules": [
+        "Команды поочерёдно отбивают мяч и защищаются. Подача снизу отличает софтбол от бейсбола; быстрая и медленная подачи регулируются разными правилами."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Традиционная дата возникновения в Чикаго"
+        ],
+        [
+          "1996",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1887 (традиційна дата)",
+      "place": "Чикаго, США",
+      "overview": [
+        "Походження софтболу традиційно пов’язують із грою в бейсбол у приміщенні, організованою Джорджем Генкоком у Чикаго 1887 року. Згодом з’явилися варіанти просто неба та єдиний інвентар. Софтбол зі швидкою подачею став олімпійським видом спорту 1996 року."
+      ],
+      "rules": [
+        "Команди почергово відбивають м’яч і захищаються. Подача знизу відрізняє софтбол від бейсболу; швидка й повільна подачі регулюються різними правилами."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Традиційна дата виникнення в Чикаго"
+        ],
+        [
+          "1996",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
+  },
+  "Field hockey": {
+    "en": {
+      "date": "1876 (modern rules)",
+      "place": "United Kingdom",
+      "overview": [
+        "Stick-and-ball games have ancient antecedents. Modern field hockey developed in British clubs, with written rules in 1876. International organization followed with the creation of FIH in 1924."
+      ],
+      "rules": [
+        "Teams use sticks to move a ball and score goals. Standard outdoor hockey uses eleven players per team; indoor hockey is distinct."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Modern rules drafted"
+        ],
+        [
+          "1924",
+          "FIH founded"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1876 (современные правила)",
+      "place": "Великобритания",
+      "overview": [
+        "Игры с клюшкой и мячом имеют древних предшественников. Современный хоккей на траве сформировался в британских клубах, где в 1876 году разработали письменные правила. В 1924 году создана международная федерация FIH."
+      ],
+      "rules": [
+        "Команды перемещают мяч клюшками и забивают голы. В стандартном хоккее на открытом поле по одиннадцать игроков; индорхоккей — отдельный формат."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Разработка современных правил"
+        ],
+        [
+          "1924",
+          "Создание FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1876 (сучасні правила)",
+      "place": "Велика Британія",
+      "overview": [
+        "Ігри з ключкою та м’ячем мають давніх попередників. Сучасний хокей на траві сформувався в британських клубах, де 1876 року розробили письмові правила. 1924 року створено міжнародну федерацію FIH."
+      ],
+      "rules": [
+        "Команди переміщують м’яч ключками та забивають голи. У стандартному хокеї на відкритому полі по одинадцять гравців; індорхокей — окремий формат."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Розробка сучасних правил"
+        ],
+        [
+          "1924",
+          "Створення FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
+  },
+  "Lacrosse": {
+    "en": {
+      "date": "Centuries before European contact; 1860s (codification)",
+      "place": "Indigenous North America; Montreal, Canada",
+      "overview": [
+        "Lacrosse originated among Indigenous peoples of North America, with cultural and ceremonial significance. William George Beers later helped codify a modern competitive version in Canada. The first men's world championship took place in Toronto in 1967."
+      ],
+      "rules": [
+        "Players carry, pass and catch a ball with netted sticks and attempt to score in the opposing goal. Field, box and sixes formats differ."
+      ],
+      "timeline": [
+        [
+          "1860s",
+          "Modern rules developed"
+        ],
+        [
+          "1967",
+          "Men's world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "За столетия до контакта с европейцами; 1860-е (кодификация)",
+      "place": "Коренные народы Северной Америки; Монреаль, Канада",
+      "overview": [
+        "Лакросс возник у коренных народов Северной Америки и имел культурное и обрядовое значение. Уильям Джордж Бирс позднее участвовал в кодификации современного соревновательного варианта в Канаде. Первый мужской чемпионат мира прошёл в Торонто в 1967 году."
+      ],
+      "rules": [
+        "Игроки переносят, передают и ловят мяч клюшками с сеткой и стремятся забить гол. Полевой, крытый формат и Sixes различаются правилами."
+      ],
+      "timeline": [
+        [
+          "1860-е",
+          "Разработка современных правил"
+        ],
+        [
+          "1967",
+          "Мужской чемпионат мира"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "За століття до контакту з європейцями; 1860-ті (кодифікація)",
+      "place": "Корінні народи Північної Америки; Монреаль, Канада",
+      "overview": [
+        "Лакрос виник у корінних народів Північної Америки й мав культурне та обрядове значення. Вільям Джордж Бірс згодом брав участь у кодифікації сучасного змагального варіанта в Канаді. Перший чоловічий чемпіонат світу відбувся в Торонто 1967 року."
+      ],
+      "rules": [
+        "Гравці переносять, передають і ловлять м’яч ключками із сіткою та прагнуть забити гол. Польовий, критий формат і Sixes відрізняються правилами."
+      ],
+      "timeline": [
+        [
+          "1860-ті",
+          "Розробка сучасних правил"
+        ],
+        [
+          "1967",
+          "Чоловічий чемпіонат світу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "en": {
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani developed an indoor football format in Uruguay in 1930. The game spread through South America and later across the world. FIFA organized its first world championship in 1989 in the Netherlands."
+      ],
+      "rules": [
+        "Five players per team compete on a hard court using a low-bounce ball. The format emphasizes close control, quick passing and substitutions."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani develops futsal"
+        ],
+        [
+          "1989",
+          "First FIFA world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1930",
+      "place": "Монтевидео, Уругвай",
+      "overview": [
+        "Хуан Карлос Сериани разработал формат футбола в помещении в Уругвае в 1930 году. Игра распространилась в Южной Америке, а затем по всему миру. В 1989 году FIFA провела первый чемпионат мира в Нидерландах."
+      ],
+      "rules": [
+        "Команды из пяти игроков соревнуются на твёрдой площадке с мячом пониженной прыгучести. Важны контроль мяча, быстрые передачи и замены."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Создание футзала Сериани"
+        ],
+        [
+          "1989",
+          "Первый чемпионат мира FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1930",
+      "place": "Монтевідео, Уругвай",
+      "overview": [
+        "Хуан Карлос Серіані розробив формат футболу в приміщенні в Уругваї 1930 року. Гра поширилася Південною Америкою, а згодом усім світом. 1989 року FIFA провела перший чемпіонат світу в Нідерландах."
+      ],
+      "rules": [
+        "Команди з п’яти гравців змагаються на твердому майданчику з м’ячем зі зниженим відскоком. Важливі контроль м’яча, швидкі передачі та заміни."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Створення футзалу Серіані"
+        ],
+        [
+          "1989",
+          "Перший чемпіонат світу FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "en": {
+      "date": "1992 (modern codification)",
+      "place": "Brazilian beach traditions; international development",
+      "overview": [
+        "Informal beach football existed for decades, with a particularly strong tradition in Brazil. Modern standardized competition developed in the early 1990s. An international tournament in Miami in 1993 increased visibility; the FIFA Beach Soccer World Cup began in 2005."
+      ],
+      "rules": [
+        "Teams of five compete barefoot on sand. Matches consist of three periods; the surface encourages distinctive ball control and aerial play."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "International tournament in Miami"
+        ],
+        [
+          "2005",
+          "First FIFA Beach Soccer World Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1992 (современная кодификация)",
+      "place": "Пляжные традиции Бразилии; международное развитие",
+      "overview": [
+        "Любительский футбол на пляжах существовал десятилетиями, особенно сильные традиции сложились в Бразилии. Современные стандартизированные соревнования развивались в начале 1990-х. Международный турнир в Майами в 1993 году повысил известность игры; чемпионат мира FIFA появился в 2005 году."
+      ],
+      "rules": [
+        "Команды из пяти игроков играют босиком на песке. Матч состоит из трёх периодов; покрытие способствует особой технике контроля мяча и игре в воздухе."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Международный турнир в Майами"
+        ],
+        [
+          "2005",
+          "Первый чемпионат мира FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1992 (сучасна кодифікація)",
+      "place": "Пляжні традиції Бразилії; міжнародний розвиток",
+      "overview": [
+        "Аматорський футбол на пляжах існував десятиліттями, особливо сильні традиції склалися в Бразилії. Сучасні стандартизовані змагання розвивалися на початку 1990-х. Міжнародний турнір у Маямі 1993 року підвищив популярність гри; чемпіонат світу FIFA з’явився 2005 року."
+      ],
+      "rules": [
+        "Команди з п’яти гравців грають босоніж на піску. Матч складається з трьох періодів; покриття сприяє особливій техніці контролю м’яча та грі в повітрі."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Міжнародний турнір у Маямі"
+        ],
+        [
+          "2005",
+          "Перший чемпіонат світу FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
+  },
+  "Beach volleyball": {
+    "en": {
+      "date": "1910s–1930s; 1996 (Olympics)",
+      "place": "Hawaii and California, USA",
+      "overview": [
+        "Beach volleyball emerged from outdoor adaptations of indoor volleyball. Early games on Hawaiian beaches and later two-player competition in California helped shape the discipline. It became a medal sport at the Atlanta Olympics in 1996."
+      ],
+      "rules": [
+        "Two players per team compete on sand across a net. Teams generally have up to three contacts to return the ball, including a block touch in beach volleyball."
+      ],
+      "timeline": [
+        [
+          "1910s–1930s",
+          "Early beach development"
+        ],
+        [
+          "1996",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1910–1930-е; 1996 (Олимпиада)",
+      "place": "Гавайи и Калифорния, США",
+      "overview": [
+        "Пляжный волейбол возник из вариантов классического волейбола на открытом воздухе. Ранние игры на Гавайях и последующие соревнования двоек в Калифорнии помогли сформировать дисциплину. В 1996 году она стала медальным олимпийским видом спорта в Атланте."
+      ],
+      "rules": [
+        "Команды из двух игроков соревнуются на песке через сетку. Обычно команда имеет до трёх касаний для возврата мяча, включая касание на блоке."
+      ],
+      "timeline": [
+        [
+          "1910–1930-е",
+          "Раннее пляжное развитие"
+        ],
+        [
+          "1996",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1910–1930-ті; 1996 (Олімпіада)",
+      "place": "Гаваї та Каліфорнія, США",
+      "overview": [
+        "Пляжний волейбол виник із варіантів класичного волейболу просто неба. Ранні ігри на Гаваях і подальші змагання двійок у Каліфорнії допомогли сформувати дисципліну. 1996 року вона стала медальним олімпійським видом спорту в Атланті."
+      ],
+      "rules": [
+        "Команди з двох гравців змагаються на піску через сітку. Зазвичай команда має до трьох дотиків для повернення м’яча, включно з дотиком на блоці."
+      ],
+      "timeline": [
+        [
+          "1910–1930-ті",
+          "Ранній пляжний розвиток"
+        ],
+        [
+          "1996",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "en": {
+      "date": "1890s",
+      "place": "United Kingdom; American basketball roots",
+      "overview": [
+        "Netball developed from early adaptations of basketball in the 1890s. British physical training colleges helped establish a distinctive game that spread widely through schools and Commonwealth countries. International organization enabled regular championship competition."
+      ],
+      "rules": [
+        "Seven players per team occupy defined court positions. Players pass rather than dribble, and designated shooters attempt goals through a raised ring."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Distinctive early game takes shape"
+        ],
+        [
+          "1963",
+          "First world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1890-е",
+      "place": "Великобритания; американские корни баскетбола",
+      "overview": [
+        "Нетбол развился из ранних адаптаций баскетбола в 1890-х. Британские колледжи физического воспитания помогли сформировать самостоятельную игру, распространившуюся в школах и странах Содружества. Международная организация позволила проводить регулярные чемпионаты."
+      ],
+      "rules": [
+        "Семь игроков каждой команды занимают определённые позиции. Игроки передают мяч вместо ведения, а назначенные атакующие бросают его в высокое кольцо."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Формирование самостоятельной игры"
+        ],
+        [
+          "1963",
+          "Первый чемпионат мира"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1890-ті",
+      "place": "Велика Британія; американське коріння баскетболу",
+      "overview": [
+        "Нетбол розвинувся з ранніх адаптацій баскетболу у 1890-х. Британські коледжі фізичного виховання допомогли сформувати самостійну гру, що поширилася у школах і країнах Співдружності. Міжнародна організація дозволила проводити регулярні чемпіонати."
+      ],
+      "rules": [
+        "Сім гравців кожної команди займають визначені позиції. Гравці передають м’яч замість ведення, а визначені нападники кидають його у високе кільце."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Формування самостійної гри"
+        ],
+        [
+          "1963",
+          "Перший чемпіонат світу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "en": {
+      "date": "1970s; 1986 (IFF)",
+      "place": "Sweden",
+      "overview": [
+        "Modern floorball developed in Sweden during the 1970s using lightweight sticks and a plastic ball. Sweden, Finland and Switzerland established the International Floorball Federation in 1986. World championships followed in the 1990s."
+      ],
+      "rules": [
+        "Teams play indoors with five field players and a goalkeeper on each side. Players use sticks to score with a perforated plastic ball."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Modern game develops"
+        ],
+        [
+          "1986",
+          "IFF founded"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1970-е; 1986 (IFF)",
+      "place": "Швеция",
+      "overview": [
+        "Современный флорбол сформировался в Швеции в 1970-х с использованием лёгких клюшек и пластикового мяча. Швеция, Финляндия и Швейцария создали международную федерацию IFF в 1986 году. В 1990-х появились чемпионаты мира."
+      ],
+      "rules": [
+        "Команды играют в помещении с пятью полевыми игроками и вратарём с каждой стороны. Игроки клюшками направляют перфорированный пластиковый мяч в ворота."
+      ],
+      "timeline": [
+        [
+          "1970-е",
+          "Формирование современной игры"
+        ],
+        [
+          "1986",
+          "Создание IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1970-ті; 1986 (IFF)",
+      "place": "Швеція",
+      "overview": [
+        "Сучасний флорбол сформувався у Швеції в 1970-х із використанням легких ключок і пластикового м’яча. Швеція, Фінляндія та Швейцарія створили міжнародну федерацію IFF 1986 року. У 1990-х з’явилися чемпіонати світу."
+      ],
+      "rules": [
+        "Команди грають у приміщенні з п’ятьма польовими гравцями та воротарем з кожного боку. Гравці ключками спрямовують перфорований пластиковий м’яч у ворота."
+      ],
+      "timeline": [
+        [
+          "1970-ті",
+          "Формування сучасної гри"
+        ],
+        [
+          "1986",
+          "Створення IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
   }
 }
