@@ -500,5 +500,459 @@
         ]
       ]
     }
+  },
+  "Judo": {
+    "en": {
+      "date": "1882",
+      "place": "Tokyo, Japan",
+      "overview": [
+        "Jigoro Kano founded Kodokan judo in 1882, developing an educational system from older Japanese jujutsu traditions.",
+        "Rather than treating combat as an end in itself, Kano emphasized physical development, intellectual education and ethical conduct. Practice combines structured forms (kata) and free practice (randori).",
+        "Judo developed into an international competitive sport and made its Olympic debut in Tokyo in 1964."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Founding of Kodokan"
+        ],
+        [
+          "1964",
+          "Olympic debut"
+        ]
+      ],
+      "rules": [
+        "Competitive judo emphasizes throws and controlled grappling, with victory possible through an ippon. Rules restrict dangerous techniques."
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1882",
+      "place": "Токио, Япония",
+      "overview": [
+        "Дзигоро Кано основал Кодокан дзюдо в 1882 году, развивая образовательную систему на основе японских традиций дзюдзюцу.",
+        "Кано рассматривал занятия как средство физического, интеллектуального и нравственного развития. Обучение сочетает формальные комплексы ката и свободную практику рандори.",
+        "Дзюдо стало международным соревновательным спортом и дебютировало на Олимпийских играх в Токио в 1964 году."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Основание Кодокана"
+        ],
+        [
+          "1964",
+          "Олимпийский дебют"
+        ]
+      ],
+      "rules": [
+        "В спортивном дзюдо используются броски и контролируемая борьба. Иппон приносит победу; опасные приёмы ограничиваются правилами."
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1882",
+      "place": "Токіо, Японія",
+      "overview": [
+        "Дзіґоро Кано заснував Кодокан дзюдо 1882 року, розвиваючи освітню систему на основі японських традицій дзюдзюцу.",
+        "Кано розглядав заняття як засіб фізичного, інтелектуального та морального розвитку. Навчання поєднує формальні комплекси ката та вільну практику рандорі.",
+        "Дзюдо стало міжнародним змагальним спортом і дебютувало на Олімпійських іграх у Токіо 1964 року."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Заснування Кодокану"
+        ],
+        [
+          "1964",
+          "Олімпійський дебют"
+        ]
+      ],
+      "rules": [
+        "У спортивному дзюдо використовують кидки та контрольовану боротьбу. Іппон приносить перемогу; небезпечні прийоми обмежені правилами."
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "en": {
+      "date": "708 BCE (ancient Olympic milestone)",
+      "place": "Olympia, ancient Greece; earlier traditions worldwide",
+      "overview": [
+        "Wrestling is an ancient form of physical competition, with traditions found across many cultures. Its first invention cannot be assigned to a single person or year.",
+        "Wrestling appeared in the ancient Olympic programme in 708 BCE. Modern organized wrestling later developed standardized rules and distinct styles.",
+        "Greco-Roman wrestling featured at Athens 1896, the first modern Olympic Games. Freestyle wrestling subsequently became another major Olympic discipline."
+      ],
+      "timeline": [
+        [
+          "708 BCE",
+          "Ancient Olympic wrestling"
+        ],
+        [
+          "1896",
+          "Greco-Roman wrestling at modern Olympics"
+        ]
+      ],
+      "rules": [
+        "Wrestlers aim to control or pin an opponent, or win by points. Greco-Roman and freestyle differ in permitted grips and use of the legs."
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "708 до н. э. (античный олимпийский этап)",
+      "place": "Олимпия, Древняя Греция; более ранние традиции по всему миру",
+      "overview": [
+        "Борьба — древняя форма физического состязания, известная многим культурам. Установить единственного изобретателя или точный год появления невозможно.",
+        "В 708 году до н. э. борьба вошла в программу античных Олимпийских игр. Позднее сформировались стандартизированные правила и отдельные спортивные стили.",
+        "Греко-римская борьба была представлена на первых современных Олимпийских играх в Афинах в 1896 году. Вольная борьба впоследствии стала другой важнейшей олимпийской дисциплиной."
+      ],
+      "timeline": [
+        [
+          "708 до н. э.",
+          "Борьба на античных Играх"
+        ],
+        [
+          "1896",
+          "Греко-римская борьба на современных Играх"
+        ]
+      ],
+      "rules": [
+        "Борцы стремятся контролировать соперника, победить на туше или по очкам. Вольный и греко-римский стили различаются разрешёнными захватами и использованием ног."
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "708 до н. е. (античний олімпійський етап)",
+      "place": "Олімпія, Стародавня Греція; давніші традиції в усьому світі",
+      "overview": [
+        "Боротьба — давня форма фізичного змагання, відома багатьом культурам. Встановити єдиного винахідника або точний рік появи неможливо.",
+        "708 року до н. е. боротьба увійшла до програми античних Олімпійських ігор. Згодом сформувалися стандартизовані правила та окремі спортивні стилі.",
+        "Греко-римська боротьба була представлена на перших сучасних Олімпійських іграх в Афінах 1896 року. Вільна боротьба згодом стала іншою важливою олімпійською дисципліною."
+      ],
+      "timeline": [
+        [
+          "708 до н. е.",
+          "Боротьба на античних Іграх"
+        ],
+        [
+          "1896",
+          "Греко-римська боротьба на сучасних Іграх"
+        ]
+      ],
+      "rules": [
+        "Борці прагнуть контролювати суперника, перемогти на туше або за балами. Вільний та греко-римський стилі відрізняються дозволеними захватами й використанням ніг."
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "en": {
+      "date": "1837 (organized competition milestone)",
+      "place": "Britain; ancient roots worldwide",
+      "overview": [
+        "Swimming has served survival, transport and recreation since antiquity. No single founding date exists for swimming itself.",
+        "The National Swimming Society was established in Britain in 1837, reflecting the emergence of organized competitive swimming in the nineteenth century.",
+        "Swimming featured at the modern Olympic Games in 1896. International organization and common competition rules developed further during the twentieth century."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Modern Olympic debut"
+        ],
+        [
+          "1908",
+          "International federation founded"
+        ]
+      ],
+      "rules": [
+        "Pool swimming includes freestyle, backstroke, breaststroke, butterfly and medley events. Open-water swimming is a separate competitive format."
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1837 (этап организации соревнований)",
+      "place": "Великобритания; древние истоки по всему миру",
+      "overview": [
+        "Плавание с древности служило способом выживания, передвижения и отдыха. Единой даты его возникновения не существует.",
+        "В 1837 году в Великобритании появилось Национальное общество плавания, что стало важным этапом организации соревнований XIX века.",
+        "Плавание вошло в программу современных Олимпийских игр в 1896 году. В XX веке продолжилось развитие международных организаций и единых правил."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "Национальное общество плавания"
+        ],
+        [
+          "1896",
+          "Олимпийский дебют"
+        ],
+        [
+          "1908",
+          "Создание международной федерации"
+        ]
+      ],
+      "rules": [
+        "В бассейне соревнуются вольным стилем, на спине, брассом, баттерфляем и комплексным плаванием. Плавание на открытой воде — отдельный формат."
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1837 (етап організації змагань)",
+      "place": "Велика Британія; давні витоки в усьому світі",
+      "overview": [
+        "Плавання з давнини слугувало способом виживання, пересування та відпочинку. Єдиної дати його виникнення не існує.",
+        "1837 року у Великій Британії з’явилося Національне товариство плавання, що стало важливим етапом організації змагань XIX століття.",
+        "Плавання увійшло до програми сучасних Олімпійських ігор 1896 року. У XX столітті продовжився розвиток міжнародних організацій та єдиних правил."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "Національне товариство плавання"
+        ],
+        [
+          "1896",
+          "Олімпійський дебют"
+        ],
+        [
+          "1908",
+          "Створення міжнародної федерації"
+        ]
+      ],
+      "rules": [
+        "У басейні змагаються вільним стилем, на спині, брасом, батерфляєм і комплексним плаванням. Плавання на відкритій воді — окремий формат."
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "en": {
+      "date": "1896 (modern Olympic milestone)",
+      "place": "Athens, Greece; earlier strength traditions worldwide",
+      "overview": [
+        "Lifting heavy objects as a test of strength has existed for centuries across cultures. The origin of strength contests is much older than modern barbell sport.",
+        "Weightlifting was included in the first modern Olympic Games at Athens in 1896, when competition formats differed from those used today.",
+        "The development of international governance from 1905 and later standardization of lifts and weight classes transformed weightlifting into a highly regulated sport."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "First modern Olympics"
+        ],
+        [
+          "1905",
+          "International federation origins"
+        ],
+        [
+          "1913",
+          "Early bodyweight categories"
+        ]
+      ],
+      "rules": [
+        "Modern Olympic weightlifting consists of the snatch and clean and jerk. Athletes compete in weight categories, with the total of their best successful lifts determining the result."
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (современный олимпийский этап)",
+      "place": "Афины, Греция; более ранние силовые традиции по всему миру",
+      "overview": [
+        "Подъём тяжестей как испытание силы известен многим культурам на протяжении веков. Силовые состязания появились значительно раньше современного спорта со штангой.",
+        "Тяжёлая атлетика вошла в программу первых современных Олимпийских игр в Афинах в 1896 году. Формат соревнований отличался от нынешнего.",
+        "Развитие международного управления с 1905 года и последующая стандартизация упражнений и весовых категорий сформировали современную дисциплину."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Первые современные Олимпийские игры"
+        ],
+        [
+          "1905",
+          "Истоки международной федерации"
+        ],
+        [
+          "1913",
+          "Ранние весовые категории"
+        ]
+      ],
+      "rules": [
+        "Современная олимпийская тяжёлая атлетика включает рывок и толчок. Результат определяется суммой лучших успешных попыток в весовой категории."
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (сучасний олімпійський етап)",
+      "place": "Афіни, Греція; давніші силові традиції в усьому світі",
+      "overview": [
+        "Піднімання тягарів як випробування сили відоме багатьом культурам протягом століть. Силові змагання виникли значно раніше сучасного спорту зі штангою.",
+        "Важка атлетика увійшла до програми перших сучасних Олімпійських ігор в Афінах 1896 року. Формат змагань відрізнявся від нинішнього.",
+        "Розвиток міжнародного управління з 1905 року та подальша стандартизація вправ і вагових категорій сформували сучасну дисципліну."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Перші сучасні Олімпійські ігри"
+        ],
+        [
+          "1905",
+          "Витоки міжнародної федерації"
+        ],
+        [
+          "1913",
+          "Ранні вагові категорії"
+        ]
+      ],
+      "rules": [
+        "Сучасна олімпійська важка атлетика охоплює ривок і поштовх. Результат визначається сумою найкращих успішних спроб у ваговій категорії."
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "en": {
+      "date": "1870s (modern lawn tennis)",
+      "place": "Great Britain; medieval European antecedents",
+      "overview": [
+        "Modern tennis has roots in earlier European court games, including games in which players struck a ball with the hand or a racket.",
+        "Lawn tennis developed in nineteenth-century Britain, with portable equipment and published rules helping it spread during the 1870s. Wimbledon began in 1877.",
+        "International tournaments and standardized rules helped tennis become a global sport. Its competitive formats include singles, doubles and mixed doubles."
+      ],
+      "timeline": [
+        [
+          "1870s",
+          "Spread of lawn tennis"
+        ],
+        [
+          "1877",
+          "First Wimbledon championship"
+        ]
+      ],
+      "rules": [
+        "Players hit a ball over a net into the opponent's court. The scoring system uses points, games and sets, with surface and format affecting tactics."
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1870-е (современный лаун-теннис)",
+      "place": "Великобритания; средневековые европейские предшественники",
+      "overview": [
+        "Современный теннис имеет корни в более ранних европейских играх на корте, где мяч отбивали рукой или ракеткой.",
+        "Лаун-теннис развивался в Великобритании XIX века. Переносной инвентарь и опубликованные правила способствовали распространению игры в 1870-х годах. Уимблдонский турнир начался в 1877 году.",
+        "Международные турниры и единые правила превратили теннис в глобальный спорт. Существуют одиночные, парные и смешанные соревнования."
+      ],
+      "timeline": [
+        [
+          "1870-е",
+          "Распространение лаун-тенниса"
+        ],
+        [
+          "1877",
+          "Первый Уимблдонский турнир"
+        ]
+      ],
+      "rules": [
+        "Игроки направляют мяч через сетку на сторону соперника. Система счёта включает очки, геймы и сеты; покрытие корта влияет на тактику."
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1870-ті (сучасний лаун-теніс)",
+      "place": "Велика Британія; середньовічні європейські попередники",
+      "overview": [
+        "Сучасний теніс має корені в давніших європейських іграх на корті, де м’яч відбивали рукою або ракеткою.",
+        "Лаун-теніс розвивався у Великій Британії XIX століття. Переносний інвентар та опубліковані правила сприяли поширенню гри в 1870-х роках. Вімблдонський турнір розпочався 1877 року.",
+        "Міжнародні турніри та єдині правила перетворили теніс на глобальний спорт. Існують одиночні, парні та змішані змагання."
+      ],
+      "timeline": [
+        [
+          "1870-ті",
+          "Поширення лаун-тенісу"
+        ],
+        [
+          "1877",
+          "Перший Вімблдонський турнір"
+        ]
+      ],
+      "rules": [
+        "Гравці спрямовують м’яч через сітку на бік суперника. Система рахунку охоплює очки, гейми й сети; покриття корту впливає на тактику."
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
   }
 }
