@@ -6782,5 +6782,633 @@
         ]
       ]
     }
+  },
+  "Sprinting": {
+    "en": {
+      "date": "1896 (modern Olympic milestone)",
+      "place": "Athens, Greece; ancient roots worldwide",
+      "overview": [
+        "Short footraces have existed since antiquity. The 100m and 400m were contested at the first modern Olympics in 1896. Standardized tracks, starting procedures and electronic timing subsequently improved comparability of results."
+      ],
+      "rules": [
+        "Athletes race over short distances, usually 100, 200 or 400 metres outdoors. Finishing time determines the result."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100m and 400m at the modern Olympics"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (современный олимпийский этап)",
+      "place": "Афины, Греция; древние истоки по всему миру",
+      "overview": [
+        "Бег на короткие дистанции известен с древности. Дистанции 100 и 400 метров вошли в программу первых современных Олимпийских игр 1896 года. Стандартизация дорожек, стартовых процедур и электронного хронометража улучшила сопоставимость результатов."
+      ],
+      "rules": [
+        "Спортсмены соревнуются на коротких дистанциях, обычно 100, 200 или 400 метров на открытом воздухе. Результат определяется временем."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 и 400 метров на современных Олимпийских играх"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (сучасний олімпійський етап)",
+      "place": "Афіни, Греція; давні витоки в усьому світі",
+      "overview": [
+        "Біг на короткі дистанції відомий із давнини. Дистанції 100 і 400 метрів увійшли до програми перших сучасних Олімпійських ігор 1896 року. Стандартизація доріжок, стартових процедур та електронного хронометражу покращила зіставність результатів."
+      ],
+      "rules": [
+        "Спортсмени змагаються на коротких дистанціях, зазвичай 100, 200 або 400 метрів просто неба. Результат визначають за часом."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 і 400 метрів на сучасних Олімпійських іграх"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "en": {
+      "date": "1896 (Olympic milestone)",
+      "place": "Athens, Greece; modern racing traditions in Britain and elsewhere",
+      "overview": [
+        "Middle-distance running developed through organized footraces, including British imperial-distance races. The 800m and 1500m were included in the 1896 Olympic programme. The women's 800m entered the Olympic programme in 1928 and returned in 1960."
+      ],
+      "rules": [
+        "Races such as 800m and 1500m combine speed, endurance and tactical positioning. The winner is the first athlete to finish legally."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Men's 800m and 1500m at the Olympics"
+        ],
+        [
+          "1928",
+          "Women's 800m Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (олимпийский этап)",
+      "place": "Афины, Греция; беговые традиции Великобритании и других стран",
+      "overview": [
+        "Бег на средние дистанции развивался благодаря организованным забегам, включая британские соревнования на дистанциях в имперских единицах. Бег на 800 и 1500 метров вошёл в олимпийскую программу в 1896 году. Женская дистанция 800 метров дебютировала в 1928 году и вернулась в 1960 году."
+      ],
+      "rules": [
+        "Дистанции 800 и 1500 метров требуют скорости, выносливости и тактического выбора позиции. Побеждает первый законно финишировавший спортсмен."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Мужские 800 и 1500 метров на Олимпиаде"
+        ],
+        [
+          "1928",
+          "Женский олимпийский дебют на 800 метров"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (олімпійський етап)",
+      "place": "Афіни, Греція; бігові традиції Великої Британії та інших країн",
+      "overview": [
+        "Біг на середні дистанції розвивався завдяки організованим забігам, зокрема британським змаганням на дистанціях в імперських одиницях. Біг на 800 і 1500 метрів увійшов до олімпійської програми 1896 року. Жіноча дистанція 800 метрів дебютувала 1928 року й повернулася 1960 року."
+      ],
+      "rules": [
+        "Дистанції 800 і 1500 метрів потребують швидкості, витривалості й тактичного вибору позиції. Перемагає перший спортсмен, який фінішував за правилами."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Чоловічі 800 і 1500 метрів на Олімпіаді"
+        ],
+        [
+          "1928",
+          "Жіночий олімпійський дебют на 800 метрів"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "en": {
+      "date": "1912 (5000m and 10000m Olympic milestone)",
+      "place": "Stockholm, Sweden; earlier worldwide roots",
+      "overview": [
+        "Long-distance footracing emerged from many traditions of endurance competition. The 5000m and 10000m became Olympic track events in Stockholm in 1912. International championships and standardized tracks supported the development of modern distance racing."
+      ],
+      "rules": [
+        "Athletes maintain pace over extended distances, balancing endurance and tactical changes of speed. Track and road racing are distinct competitive environments."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "5000m and 10000m Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1912 (олимпийский этап 5000 и 10000 м)",
+      "place": "Стокгольм, Швеция; более ранние традиции разных стран",
+      "overview": [
+        "Бег на длинные дистанции вырос из разнообразных традиций состязаний на выносливость. Дистанции 5000 и 10000 метров стали олимпийскими дисциплинами в Стокгольме в 1912 году. Международные чемпионаты и стандартные дорожки способствовали развитию современного дистанционного бега."
+      ],
+      "rules": [
+        "Спортсмены поддерживают темп на длинной дистанции, сочетая выносливость и тактические изменения скорости. Бег на стадионе и шоссе — разные соревновательные форматы."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Олимпийский дебют 5000 и 10000 метров"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1912 (олімпійський етап 5000 і 10000 м)",
+      "place": "Стокгольм, Швеція; давніші традиції різних країн",
+      "overview": [
+        "Біг на довгі дистанції виріс із різноманітних традицій змагань на витривалість. Дистанції 5000 і 10000 метрів стали олімпійськими дисциплінами у Стокгольмі 1912 року. Міжнародні чемпіонати та стандартні доріжки сприяли розвитку сучасного дистанційного бігу."
+      ],
+      "rules": [
+        "Спортсмени підтримують темп на довгій дистанції, поєднуючи витривалість і тактичні зміни швидкості. Біг на стадіоні та шосе — різні змагальні формати."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Олімпійський дебют 5000 і 10000 метрів"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "en": {
+      "date": "1896 (modern marathon)",
+      "place": "Athens, Greece",
+      "overview": [
+        "The modern marathon was inspired by a legend associated with ancient Marathon, rather than an ancient Olympic race. The first modern Olympic marathon took place in 1896. The distance used in London in 1908 became the basis for the standardized 42.195km distance in 1921."
+      ],
+      "rules": [
+        "Marathons are endurance races over 42.195 kilometres on measured courses. Pacing, preparation and appropriate hydration matter. The women's Olympic marathon debuted in 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "First Olympic marathon"
+        ],
+        [
+          "1921",
+          "Distance standardized"
+        ],
+        [
+          "1984",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (современный марафон)",
+      "place": "Афины, Греция",
+      "overview": [
+        "Современный марафон вдохновлён легендой о древнем Марафоне, а не античной олимпийской гонкой. Первый современный олимпийский марафон прошёл в 1896 году. Дистанция лондонских Игр 1908 года легла в основу стандарта 42,195 км, утверждённого в 1921 году."
+      ],
+      "rules": [
+        "Марафон — соревнование на выносливость на измеренной дистанции 42,195 км. Важны распределение темпа, подготовка и достаточное питьё. Женский олимпийский марафон дебютировал в 1984 году."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Первый олимпийский марафон"
+        ],
+        [
+          "1921",
+          "Стандартизация дистанции"
+        ],
+        [
+          "1984",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (сучасний марафон)",
+      "place": "Афіни, Греція",
+      "overview": [
+        "Сучасний марафон натхненний легендою про давній Марафон, а не античними олімпійськими перегонами. Перший сучасний олімпійський марафон відбувся 1896 року. Дистанція лондонських Ігор 1908 року лягла в основу стандарту 42,195 км, затвердженого 1921 року."
+      ],
+      "rules": [
+        "Марафон — змагання на витривалість на виміряній дистанції 42,195 км. Важливі розподіл темпу, підготовка й достатнє пиття. Жіночий олімпійський марафон дебютував 1984 року."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Перший олімпійський марафон"
+        ],
+        [
+          "1921",
+          "Стандартизація дистанції"
+        ],
+        [
+          "1984",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "en": {
+      "date": "19th century (organized pedestrian contests)",
+      "place": "Great Britain; later international development",
+      "overview": [
+        "Competitive walking developed from pedestrianism, popular in nineteenth-century Britain and elsewhere. Race walking entered the modern Olympic programme as separate events in 1908. International rules subsequently distinguished it from running."
+      ],
+      "rules": [
+        "Judges assess whether competitors maintain contact with the ground as visible to the human eye and straighten the advancing leg as prescribed. Penalties apply for violations."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Growth of pedestrianism"
+        ],
+        [
+          "1908",
+          "Separate Olympic walking events"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век (организованные состязания пешеходов)",
+      "place": "Великобритания; последующее международное развитие",
+      "overview": [
+        "Спортивная ходьба выросла из состязаний пешеходов, популярных в XIX веке в Великобритании и других странах. В 1908 году ходьба вошла в современную олимпийскую программу как отдельные дисциплины. Международные правила впоследствии разграничили ходьбу и бег."
+      ],
+      "rules": [
+        "Судьи оценивают отсутствие видимого невооружённым глазом отрыва от земли и выпрямление выносимой вперёд ноги согласно правилам. За нарушения предусмотрены санкции."
+      ],
+      "timeline": [
+        [
+          "XIX век",
+          "Распространение состязаний пешеходов"
+        ],
+        [
+          "1908",
+          "Отдельные олимпийские дисциплины ходьбы"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття (організовані змагання пішоходів)",
+      "place": "Велика Британія; подальший міжнародний розвиток",
+      "overview": [
+        "Спортивна ходьба виросла зі змагань пішоходів, популярних у XIX столітті у Великій Британії та інших країнах. 1908 року ходьба увійшла до сучасної олімпійської програми як окремі дисципліни. Міжнародні правила згодом розмежували ходьбу й біг."
+      ],
+      "rules": [
+        "Судді оцінюють відсутність видимого неозброєним оком відриву від землі та випрямлення винесеної вперед ноги згідно з правилами. За порушення передбачені санкції."
+      ],
+      "timeline": [
+        [
+          "XIX століття",
+          "Поширення змагань пішоходів"
+        ],
+        [
+          "1908",
+          "Окремі олімпійські дисципліни ходьби"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "en": {
+      "date": "1896 (110m Olympic milestone)",
+      "place": "Britain (modern roots); Athens, Greece (Olympics)",
+      "overview": [
+        "Hurdle racing developed in nineteenth-century British athletics. The men's 110m hurdles featured at the first modern Olympic Games in 1896. Standardized obstacle heights, spacing and lane rules later supported international competition."
+      ],
+      "rules": [
+        "Runners cross a sequence of hurdles while racing against opponents. Distances include 100m, 110m and 400m, with specifications varying by event."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Men's 110m hurdles Olympic debut"
+        ],
+        [
+          "1900",
+          "Men's 400m hurdles Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (олимпийский этап 110 м)",
+      "place": "Великобритания (современные истоки); Афины, Греция (Олимпиада)",
+      "overview": [
+        "Барьерный бег развивался в британской лёгкой атлетике XIX века. Мужской бег на 110 метров с барьерами вошёл в программу первых современных Олимпийских игр в 1896 году. Единые высота барьеров, расстояния между ними и правила дорожек способствовали международным соревнованиям."
+      ],
+      "rules": [
+        "Бегуны преодолевают ряд барьеров, соревнуясь с соперниками. Дистанции включают 100, 110 и 400 метров; характеристики зависят от дисциплины."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Мужской олимпийский дебют 110 м с барьерами"
+        ],
+        [
+          "1900",
+          "Мужской олимпийский дебют 400 м с барьерами"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (олімпійський етап 110 м)",
+      "place": "Велика Британія (сучасні витоки); Афіни, Греція (Олімпіада)",
+      "overview": [
+        "Бар’єрний біг розвивався в британській легкій атлетиці XIX століття. Чоловічий біг на 110 метрів із бар’єрами увійшов до програми перших сучасних Олімпійських ігор 1896 року. Єдині висота бар’єрів, відстані між ними й правила доріжок сприяли міжнародним змаганням."
+      ],
+      "rules": [
+        "Бігуни долають ряд бар’єрів, змагаючись із суперниками. Дистанції охоплюють 100, 110 та 400 метрів; характеристики залежать від дисципліни."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Чоловічий олімпійський дебют 110 м із бар’єрами"
+        ],
+        [
+          "1900",
+          "Чоловічий олімпійський дебют 400 м із бар’єрами"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "en": {
+      "date": "1920 (Olympic 3000m milestone)",
+      "place": "Great Britain (roots); Antwerp, Belgium (Olympics)",
+      "overview": [
+        "Steeplechase derives its name from races across countryside between church steeples. The modern track event developed from obstacle races, with the men's 3000m format appearing at the 1920 Olympics. The women's Olympic event debuted in 2008."
+      ],
+      "rules": [
+        "The 3000m event combines endurance running with fixed barriers and water jumps. It differs from ordinary hurdles because the barriers are rigid."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympic 3000m format"
+        ],
+        [
+          "2008",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1920 (олимпийский этап 3000 м)",
+      "place": "Великобритания (истоки); Антверпен, Бельгия (Олимпиада)",
+      "overview": [
+        "Стипль-чез получил название от гонок по сельской местности между церковными шпилями. Современная стадионная дисциплина развилась из бега с препятствиями; мужской формат 3000 метров появился на Олимпиаде 1920 года. Женская дисциплина дебютировала в 2008 году."
+      ],
+      "rules": [
+        "Дистанция 3000 метров сочетает бег на выносливость с неподвижными барьерами и ямой с водой. В отличие от обычного барьерного бега, препятствия жёстко закреплены."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Олимпийский формат 3000 м"
+        ],
+        [
+          "2008",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1920 (олімпійський етап 3000 м)",
+      "place": "Велика Британія (витоки); Антверпен, Бельгія (Олімпіада)",
+      "overview": [
+        "Стипль-чез отримав назву від перегонів сільською місцевістю між церковними шпилями. Сучасна стадіонна дисципліна розвинулася з бігу з перешкодами; чоловічий формат 3000 метрів з’явився на Олімпіаді 1920 року. Жіноча дисципліна дебютувала 2008 року."
+      ],
+      "rules": [
+        "Дистанція 3000 метрів поєднує біг на витривалість із нерухомими бар’єрами та ямою з водою. На відміну від звичайного бар’єрного бігу, перешкоди жорстко закріплені."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Олімпійський формат 3000 м"
+        ],
+        [
+          "2008",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "en": {
+      "date": "19th century (organized modern competition)",
+      "place": "Great Britain",
+      "overview": [
+        "Cross-country running developed from outdoor pursuit games and club races in Britain. International competitions expanded in the twentieth century; the first IAAF world cross-country championships took place in 1973. Courses retain natural terrain as a central feature."
+      ],
+      "rules": [
+        "Runners compete over varied natural surfaces, often in individual and team classifications. Distances and course conditions differ between competitions."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Growth of club races"
+        ],
+        [
+          "1973",
+          "First IAAF world cross-country championships"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век (современные организованные соревнования)",
+      "place": "Великобритания",
+      "overview": [
+        "Бег по пересечённой местности развился из игр с преследованием на открытом воздухе и клубных забегов в Великобритании. В XX веке распространились международные соревнования; первый чемпионат мира IAAF по кроссу состоялся в 1973 году. Природный рельеф остаётся важной особенностью трасс."
+      ],
+      "rules": [
+        "Бегуны соревнуются на различных природных покрытиях, часто в индивидуальном и командном зачётах. Дистанции и условия трассы различаются."
+      ],
+      "timeline": [
+        [
+          "XIX век",
+          "Развитие клубных забегов"
+        ],
+        [
+          "1973",
+          "Первый чемпионат мира IAAF по кроссу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття (сучасні організовані змагання)",
+      "place": "Велика Британія",
+      "overview": [
+        "Біг пересіченою місцевістю розвинувся з ігор із переслідуванням просто неба та клубних забігів у Великій Британії. У XX столітті поширилися міжнародні змагання; перший чемпіонат світу IAAF із кросу відбувся 1973 року. Природний рельєф залишається важливою особливістю трас."
+      ],
+      "rules": [
+        "Бігуни змагаються на різних природних покриттях, часто в індивідуальному й командному заліках. Дистанції та умови траси різняться."
+      ],
+      "timeline": [
+        [
+          "XIX століття",
+          "Розвиток клубних забігів"
+        ],
+        [
+          "1973",
+          "Перший чемпіонат світу IAAF із кросу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
   }
 }
