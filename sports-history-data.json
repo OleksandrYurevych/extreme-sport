@@ -2256,5 +2256,539 @@
         ]
       ]
     }
+  },
+  "Taekwondo": {
+    "en": {
+      "date": "Mid-20th century",
+      "place": "Korea",
+      "overview": [
+        "Modern taekwondo developed in Korean martial arts schools after the Second World War. Different schools contributed to its technical and institutional development; older Korean combat traditions are part of its cultural background.",
+        "The international federation was established in 1973. After demonstration appearances in Seoul and Barcelona, taekwondo became an Olympic medal sport in Sydney in 2000."
+      ],
+      "rules": [
+        "Competitive sparring emphasizes controlled kicks and punches under defined scoring rules. Forms, known as poomsae, are another discipline."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "International federation established"
+        ],
+        [
+          "1988",
+          "Olympic demonstration"
+        ],
+        [
+          "2000",
+          "Olympic medal debut"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Середина XX века",
+      "place": "Корея",
+      "overview": [
+        "Современное тхэквондо сформировалось в корейских школах боевых искусств после Второй мировой войны. Различные школы внесли вклад в развитие техники и организации спорта; более древние корейские традиции составляют его культурную основу.",
+        "Международная федерация создана в 1973 году. После показательных выступлений в Сеуле и Барселоне тхэквондо стало медальным олимпийским видом спорта в Сиднее в 2000 году."
+      ],
+      "rules": [
+        "Спортивный поединок предусматривает контролируемые удары ногами и руками по правилам начисления очков. Отдельная дисциплина — формальные комплексы пхумсэ."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Создание международной федерации"
+        ],
+        [
+          "1988",
+          "Показательный олимпийский турнир"
+        ],
+        [
+          "2000",
+          "Медальный олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Середина XX століття",
+      "place": "Корея",
+      "overview": [
+        "Сучасне тхеквондо сформувалося в корейських школах бойових мистецтв після Другої світової війни. Різні школи зробили внесок у розвиток техніки й організації спорту; давніші корейські традиції становлять його культурну основу.",
+        "Міжнародну федерацію створено 1973 року. Після показових виступів у Сеулі та Барселоні тхеквондо стало медальним олімпійським видом спорту в Сіднеї 2000 року."
+      ],
+      "rules": [
+        "Спортивний поєдинок передбачає контрольовані удари ногами й руками за правилами нарахування балів. Окрема дисципліна — формальні комплекси пхумсе."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Створення міжнародної федерації"
+        ],
+        [
+          "1988",
+          "Показовий олімпійський турнір"
+        ],
+        [
+          "2000",
+          "Медальний олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "en": {
+      "date": "16 November 1938 (official recognition)",
+      "place": "Soviet Union",
+      "overview": [
+        "Sambo emerged from the development of systems of unarmed self-defence and competitive wrestling in the Soviet Union. Its techniques drew on judo and various regional wrestling traditions. The international federation treats 16 November 1938 as its official founding milestone.",
+        "The first world championship took place in Tehran in 1973. An independent international federation was established in 1984, supporting the international development of the discipline."
+      ],
+      "rules": [
+        "Sport sambo uses throws, holds and permitted joint locks. Combat sambo has a different ruleset including striking; protective equipment and officiating are essential."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Official recognition"
+        ],
+        [
+          "1973",
+          "First world championship"
+        ],
+        [
+          "1984",
+          "FIAS established"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "16 ноября 1938 года (официальное признание)",
+      "place": "СССР",
+      "overview": [
+        "Самбо возникло в процессе развития систем самозащиты без оружия и спортивной борьбы в Советском Союзе. Его техника опиралась на дзюдо и различные региональные традиции борьбы. Международная федерация считает 16 ноября 1938 года официальной датой рождения дисциплины.",
+        "Первый чемпионат мира состоялся в Тегеране в 1973 году. В 1984 году создана самостоятельная международная федерация, способствовавшая развитию спорта в разных странах."
+      ],
+      "rules": [
+        "Спортивное самбо включает броски, удержания и разрешённые болевые приёмы. Боевое самбо имеет иной регламент, включающий удары; важны защитное снаряжение и судейство."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Официальное признание"
+        ],
+        [
+          "1973",
+          "Первый чемпионат мира"
+        ],
+        [
+          "1984",
+          "Создание FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "16 листопада 1938 року (офіційне визнання)",
+      "place": "СРСР",
+      "overview": [
+        "Самбо виникло в процесі розвитку систем самозахисту без зброї та спортивної боротьби в Радянському Союзі. Його техніка спиралася на дзюдо й різні регіональні традиції боротьби. Міжнародна федерація вважає 16 листопада 1938 року офіційною датою народження дисципліни.",
+        "Перший чемпіонат світу відбувся в Тегерані 1973 року. У 1984 році створено самостійну міжнародну федерацію, що сприяла розвитку спорту в різних країнах."
+      ],
+      "rules": [
+        "Спортивне самбо охоплює кидки, утримання й дозволені больові прийоми. Бойове самбо має інший регламент, що охоплює удари; важливі захисне спорядження та суддівство."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Офіційне визнання"
+        ],
+        [
+          "1973",
+          "Перший чемпіонат світу"
+        ],
+        [
+          "1984",
+          "Створення FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "en": {
+      "date": "1960s–1970s",
+      "place": "Japan and United States",
+      "overview": [
+        "Modern kickboxing emerged through several traditions of regulated striking competition. Japanese developments drew on karate and Muay Thai, while American full-contact karate developed its own competitive formats. There is no single universal founding date.",
+        "International organizations helped establish categories, competition standards and separate ring and tatami disciplines. Different professional and amateur organizations retain distinct rules."
+      ],
+      "rules": [
+        "Kickboxing combines boxing punches with kicks. Permitted techniques, contact intensity and scoring vary by discipline."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Development of Japanese kickboxing"
+        ],
+        [
+          "1970s",
+          "Expansion of American full-contact competition and international organization"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1960–1970-е годы",
+      "place": "Япония и США",
+      "overview": [
+        "Современный кикбоксинг возник из нескольких традиций регулируемых ударных соревнований. Японское направление опиралось на карате и муай-тай, а американское полноконтактное карате сформировало собственные соревновательные форматы. Единой даты основания нет.",
+        "Международные организации способствовали созданию категорий, стандартов соревнований и отдельных дисциплин ринга и татами. Профессиональные и любительские организации сохраняют различия в правилах."
+      ],
+      "rules": [
+        "Кикбоксинг сочетает боксёрские удары руками и удары ногами. Разрешённые техники, интенсивность контакта и начисление очков зависят от дисциплины."
+      ],
+      "timeline": [
+        [
+          "1960-е",
+          "Развитие японского кикбоксинга"
+        ],
+        [
+          "1970-е",
+          "Распространение американских полноконтактных соревнований и международная организация"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1960–1970-ті роки",
+      "place": "Японія та США",
+      "overview": [
+        "Сучасний кікбоксинг виник із кількох традицій регульованих ударних змагань. Японський напрям спирався на карате й муай-тай, а американське повноконтактне карате сформувало власні змагальні формати. Єдиної дати заснування немає.",
+        "Міжнародні організації сприяли створенню категорій, стандартів змагань та окремих дисциплін рингу й татамі. Професійні й аматорські організації зберігають відмінності у правилах."
+      ],
+      "rules": [
+        "Кікбоксинг поєднує боксерські удари руками й удари ногами. Дозволені техніки, інтенсивність контакту та нарахування балів залежать від дисципліни."
+      ],
+      "timeline": [
+        [
+          "1960-ті",
+          "Розвиток японського кікбоксингу"
+        ],
+        [
+          "1970-ті",
+          "Поширення американських повноконтактних змагань та міжнародна організація"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "en": {
+      "date": "Historical Thai traditions; 1993 (IFMA)",
+      "place": "Thailand",
+      "overview": [
+        "Muay Thai developed from Thai martial traditions, with historical connections to military training, festivals and local contests. A precise year of invention cannot be established. Modern sporting competition evolved through the adoption of rings, timed rounds and equipment standards.",
+        "Stadium competition became an important part of Thai sporting culture during the twentieth century. IFMA was established in 1993 to coordinate international competition and development."
+      ],
+      "rules": [
+        "Muay Thai permits punches, kicks, knees, elbows and regulated clinch work according to the competition category. Rituals such as Wai Kru reflect its cultural heritage."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Development of regulated stadium competition"
+        ],
+        [
+          "1993",
+          "IFMA established"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Исторические тайские традиции; 1993 (IFMA)",
+      "place": "Таиланд",
+      "overview": [
+        "Муай-тай развился из тайских боевых традиций, исторически связанных с военной подготовкой, праздниками и местными состязаниями. Точный год изобретения установить невозможно. Современные соревнования сформировались благодаря введению рингов, ограниченных по времени раундов и стандартов экипировки.",
+        "В XX веке стадионные соревнования стали важной частью спортивной культуры Таиланда. В 1993 году создана IFMA для координации международных соревнований и развития дисциплины."
+      ],
+      "rules": [
+        "Муай-тай предусматривает удары руками, ногами, коленями, локтями и регламентированную работу в клинче в зависимости от категории соревнований. Ритуал вай-кру отражает культурное наследие."
+      ],
+      "timeline": [
+        [
+          "XX век",
+          "Развитие регулируемых стадионных соревнований"
+        ],
+        [
+          "1993",
+          "Создание IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Історичні тайські традиції; 1993 (IFMA)",
+      "place": "Таїланд",
+      "overview": [
+        "Муай-тай розвинувся з тайських бойових традицій, історично пов’язаних із військовою підготовкою, святами та місцевими змаганнями. Точний рік винайдення встановити неможливо. Сучасні змагання сформувалися завдяки запровадженню рингів, обмежених у часі раундів і стандартів екіпірування.",
+        "У XX столітті стадіонні змагання стали важливою частиною спортивної культури Таїланду. 1993 року створено IFMA для координації міжнародних змагань і розвитку дисципліни."
+      ],
+      "rules": [
+        "Муай-тай передбачає удари руками, ногами, колінами, ліктями та регламентовану роботу в клінчі залежно від категорії змагань. Ритуал вай-кру відображає культурну спадщину."
+      ],
+      "timeline": [
+        [
+          "XX століття",
+          "Розвиток регульованих стадіонних змагань"
+        ],
+        [
+          "1993",
+          "Створення IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "en": {
+      "date": "Early 20th century",
+      "place": "Brazil; Japanese martial arts roots",
+      "overview": [
+        "Brazilian jiu-jitsu emerged through the adaptation of Japanese grappling traditions in Brazil. Japanese instructors including Mitsuyo Maeda contributed to its development, alongside other teachers and Brazilian practitioners. Historical research identifies activity before Maeda's arrival, so the sport should not be attributed to a single founder.",
+        "The Gracie family played a significant role in the discipline's popularization. During the twentieth century, schools and tournaments developed a distinct competitive culture, later spreading internationally."
+      ],
+      "rules": [
+        "Competitions emphasize positional control and submissions. Gi and no-gi formats differ in clothing and permitted grips. Rules depend on age, rank and organization."
+      ],
+      "timeline": [
+        [
+          "Early 1900s",
+          "Japanese martial arts taught in Brazil"
+        ],
+        [
+          "1910s–1920s",
+          "Development of Brazilian schools and traditions"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Начало XX века",
+      "place": "Бразилия; японские корни",
+      "overview": [
+        "Бразильское джиу-джитсу возникло благодаря адаптации японских традиций борьбы в Бразилии. В его развитие внесли вклад японские инструкторы, включая Мицуё Маэду, другие преподаватели и бразильские практики. Исторические исследования выявляют занятия ещё до приезда Маэды, поэтому нельзя считать его единственным основателем.",
+        "Семья Грейси сыграла заметную роль в популяризации дисциплины. В XX веке школы и турниры сформировали особую соревновательную культуру, которая впоследствии распространилась по миру."
+      ],
+      "rules": [
+        "В соревнованиях важны позиционный контроль и сдача соперника. Форматы ги и ноу-ги различаются одеждой и разрешёнными захватами. Правила зависят от возраста, квалификации и организации."
+      ],
+      "timeline": [
+        [
+          "Начало XX века",
+          "Преподавание японских боевых искусств в Бразилии"
+        ],
+        [
+          "1910–1920-е",
+          "Развитие бразильских школ и традиций"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Початок XX століття",
+      "place": "Бразилія; японське коріння",
+      "overview": [
+        "Бразильське джиу-джитсу виникло завдяки адаптації японських традицій боротьби в Бразилії. У його розвиток зробили внесок японські інструктори, зокрема Міцуьо Маеда, інші викладачі та бразильські практики. Історичні дослідження виявляють заняття ще до приїзду Маеди, тому не можна вважати його єдиним засновником.",
+        "Родина Грейсі відіграла помітну роль у популяризації дисципліни. У XX столітті школи й турніри сформували особливу змагальну культуру, яка згодом поширилася світом."
+      ],
+      "rules": [
+        "У змаганнях важливі позиційний контроль і здача суперника. Формати гі та ноу-гі відрізняються одягом і дозволеними захватами. Правила залежать від віку, кваліфікації та організації."
+      ],
+      "timeline": [
+        [
+          "Початок XX століття",
+          "Викладання японських бойових мистецтв у Бразилії"
+        ],
+        [
+          "1910–1920-ті",
+          "Розвиток бразильських шкіл і традицій"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "en": {
+      "date": "Ancient origins; 712 and 720 (written records)",
+      "place": "Japan",
+      "overview": [
+        "Sumo is rooted in Japanese religious, ceremonial and physical culture. Early chronicles, including Kojiki and Nihon Shoki, contain legendary contests of strength. These accounts demonstrate cultural importance rather than an exact date of invention.",
+        "Sumo was connected with agricultural rites and court ceremonies. During the Edo period, organized professional groups developed, establishing foundations for the later professional sport."
+      ],
+      "rules": [
+        "A wrestler wins by forcing the opponent outside the ring or making any body part other than the soles of the feet touch the ground, subject to the rules. Professional sumo retains elaborate ceremonies and a ranking system."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Kojiki compiled"
+        ],
+        [
+          "720",
+          "Nihon Shoki compiled"
+        ],
+        [
+          "1603–1868",
+          "Edo-period professional development"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Древние истоки; 712 и 720 годы (письменные свидетельства)",
+      "place": "Япония",
+      "overview": [
+        "Сумо связано с японской религиозной, обрядовой и физической культурой. Ранние хроники «Кодзики» и «Нихон сёки» содержат легендарные состязания в силе. Эти рассказы свидетельствуют о культурном значении, а не о точной дате изобретения.",
+        "Сумо было связано с сельскохозяйственными обрядами и придворными церемониями. В период Эдо возникли организованные профессиональные объединения, заложившие основы дальнейшего развития спорта."
+      ],
+      "rules": [
+        "Борец побеждает, вытеснив соперника за пределы круга или заставив коснуться земли любой частью тела, кроме подошв ног, с учётом правил. Профессиональное сумо сохраняет церемонии и систему рангов."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Составление «Кодзики»"
+        ],
+        [
+          "720",
+          "Составление «Нихон сёки»"
+        ],
+        [
+          "1603–1868",
+          "Профессиональное развитие в период Эдо"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Давні витоки; 712 і 720 роки (письмові свідчення)",
+      "place": "Японія",
+      "overview": [
+        "Сумо пов’язане з японською релігійною, обрядовою та фізичною культурою. Ранні хроніки «Кодзікі» та «Ніхон сьокі» містять легендарні змагання в силі. Ці розповіді свідчать про культурне значення, а не про точну дату винайдення.",
+        "Сумо було пов’язане із сільськогосподарськими обрядами та придворними церемоніями. У період Едо виникли організовані професійні об’єднання, що заклали основи подальшого розвитку спорту."
+      ],
+      "rules": [
+        "Борець перемагає, витіснивши суперника за межі кола або змусивши торкнутися землі будь-якою частиною тіла, крім підошов ніг, відповідно до правил. Професійне сумо зберігає церемонії та систему рангів."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Укладення «Кодзікі»"
+        ],
+        [
+          "720",
+          "Укладення «Ніхон сьокі»"
+        ],
+        [
+          "1603–1868",
+          "Професійний розвиток у період Едо"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
   }
 }
