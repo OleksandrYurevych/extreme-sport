@@ -1294,5 +1294,397 @@
         ]
       ]
     }
+  },
+  "Rugby union": {
+    "en": {
+      "date": "1871 (first international match)",
+      "place": "Britain",
+      "overview": [
+        "Rugby developed from British school football. The story that William Webb Ellis picked up the ball in 1823 is a founding legend, not a securely documented invention. Clubs gradually adopted common rules, making organized competition possible.",
+        "In 1871 Scotland and England played the first international rugby union match. Rugby union developed separately from rugby league following the split of 1895. International competition helped spread the game beyond Britain."
+      ],
+      "rules": [
+        "Teams of fifteen advance the ball by running, kicking and passing backwards. Tries, conversions, penalties and drop goals contribute to the score."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Traditional founding legend"
+        ],
+        [
+          "1871",
+          "First international match"
+        ],
+        [
+          "1895",
+          "Split between union and league"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1871 (первый международный матч)",
+      "place": "Великобритания",
+      "overview": [
+        "Регби развилось из британских школьных игр с мячом. Рассказ о том, что Уильям Уэбб Эллис взял мяч в руки в 1823 году, является легендой, а не достоверно установленной датой изобретения. Клубы постепенно приняли общие правила.",
+        "В 1871 году Шотландия и Англия сыграли первый международный матч по регби-юнион. После раскола 1895 года регби-юнион и регбилиг развивались отдельно. Международные соревнования способствовали распространению игры."
+      ],
+      "rules": [
+        "Команды из пятнадцати игроков продвигают мяч бегом, ударами ногой и передачами назад. Очки начисляются за попытки, реализации, штрафные и дроп-голы."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Традиционная легенда"
+        ],
+        [
+          "1871",
+          "Первый международный матч"
+        ],
+        [
+          "1895",
+          "Разделение регби-юнион и регбилиг"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1871 (перший міжнародний матч)",
+      "place": "Велика Британія",
+      "overview": [
+        "Регбі розвинулося з британських шкільних ігор із м’ячем. Розповідь про те, що Вільям Вебб Елліс узяв м’яч у руки 1823 року, є легендою, а не достовірно встановленою датою винайдення. Клуби поступово прийняли спільні правила.",
+        "1871 року Шотландія та Англія зіграли перший міжнародний матч із регбі-юніон. Після розколу 1895 року регбі-юніон і регбіліг розвивалися окремо. Міжнародні змагання сприяли поширенню гри."
+      ],
+      "rules": [
+        "Команди з п’ятнадцяти гравців просувають м’яч бігом, ударами ногою та передачами назад. Бали нараховують за спроби, реалізації, штрафні та дроп-голи."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Традиційна легенда"
+        ],
+        [
+          "1871",
+          "Перший міжнародний матч"
+        ],
+        [
+          "1895",
+          "Розділення регбі-юніон і регбіліг"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "en": {
+      "date": "1845 (Knickerbocker rules)",
+      "place": "New York, USA",
+      "overview": [
+        "Baseball emerged from earlier bat-and-ball games. No single inventor can be established. The New York Knickerbocker club adopted written rules in September 1845, an important milestone in the development of the modern game.",
+        "Records of games in 1845 show why the famous 1846 contest should not be described as the first baseball game ever played. Clubs, professional leagues and standardized rules subsequently shaped the sport."
+      ],
+      "rules": [
+        "Two teams alternate batting and fielding. Batters attempt to reach bases and score runs; fielding teams seek outs. A standard professional game has nine innings."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Knickerbocker rules adopted"
+        ],
+        [
+          "1846",
+          "Documented game at Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1845 (правила Knickerbocker)",
+      "place": "Нью-Йорк, США",
+      "overview": [
+        "Бейсбол возник из более ранних игр с битой и мячом. Единственного изобретателя установить невозможно. В сентябре 1845 года нью-йоркский клуб Knickerbocker принял письменные правила, ставшие важным этапом развития современной игры.",
+        "Документы о матчах 1845 года показывают, почему знаменитую встречу 1846 года нельзя считать первым бейсбольным матчем вообще. Впоследствии клубы, профессиональные лиги и единые правила сформировали современный спорт."
+      ],
+      "rules": [
+        "Две команды поочерёдно атакуют и защищаются. Игроки с битой стремятся пройти базы и заработать очки, защитники — вывести соперников из игры. Стандартный профессиональный матч состоит из девяти иннингов."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Принятие правил Knickerbocker"
+        ],
+        [
+          "1846",
+          "Документированный матч на Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1845 (правила Knickerbocker)",
+      "place": "Нью-Йорк, США",
+      "overview": [
+        "Бейсбол виник із давніших ігор із битою та м’ячем. Єдиного винахідника встановити неможливо. У вересні 1845 року нью-йоркський клуб Knickerbocker прийняв письмові правила, що стали важливим етапом розвитку сучасної гри.",
+        "Документи про матчі 1845 року показують, чому відому зустріч 1846 року не можна вважати першим бейсбольним матчем узагалі. Згодом клуби, професійні ліги та єдині правила сформували сучасний спорт."
+      ],
+      "rules": [
+        "Дві команди почергово атакують і захищаються. Гравці з битою прагнуть пройти бази й заробити очки, захисники — вивести суперників із гри. Стандартний професійний матч складається з дев’яти інінгів."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Прийняття правил Knickerbocker"
+        ],
+        [
+          "1846",
+          "Документований матч на Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "en": {
+      "date": "1744 (early written laws)",
+      "place": "England",
+      "overview": [
+        "Cricket originated in England before its first formal laws were written. The code of 1744 and subsequent revisions established a basis for consistent competition.",
+        "The game spread internationally through travel, trade and colonial expansion. In 1844 the United States and Canada played an international match, and the England–Australia contests of 1877 are recognized as the first Test matches."
+      ],
+      "rules": [
+        "Teams of eleven alternate batting and fielding. Runs are scored by running between wickets or hitting boundaries. Test, one-day and Twenty20 cricket differ in duration and format."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Early laws written"
+        ],
+        [
+          "1844",
+          "USA–Canada international"
+        ],
+        [
+          "1877",
+          "First recognized Test matches"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1744 (ранние письменные правила)",
+      "place": "Англия",
+      "overview": [
+        "Крикет возник в Англии ещё до появления первых официальных правил. Свод 1744 года и последующие поправки создали основу единых соревнований.",
+        "Игра распространялась по миру благодаря путешествиям, торговле и колониальной экспансии. В 1844 году США и Канада провели международный матч, а встречи Англии и Австралии 1877 года признаны первыми тестовыми матчами."
+      ],
+      "rules": [
+        "Команды из одиннадцати игроков поочерёдно отбивают мяч и защищаются. Очки набирают перебежками между калитками или ударами за границу поля. Тестовый крикет, однодневные матчи и Twenty20 различаются продолжительностью и форматом."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Запись ранних правил"
+        ],
+        [
+          "1844",
+          "Международный матч США — Канада"
+        ],
+        [
+          "1877",
+          "Первые признанные тестовые матчи"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1744 (ранні письмові правила)",
+      "place": "Англія",
+      "overview": [
+        "Крикет виник в Англії ще до появи перших офіційних правил. Звід 1744 року та подальші поправки створили основу єдиних змагань.",
+        "Гра поширювалася світом завдяки подорожам, торгівлі та колоніальній експансії. 1844 року США та Канада провели міжнародний матч, а зустрічі Англії й Австралії 1877 року визнано першими тестовими матчами."
+      ],
+      "rules": [
+        "Команди з одинадцяти гравців почергово відбивають м’яч і захищаються. Очки набирають перебіжками між хвіртками або ударами за межі поля. Тестовий крикет, одноденні матчі та Twenty20 різняться тривалістю й форматом."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Запис ранніх правил"
+        ],
+        [
+          "1844",
+          "Міжнародний матч США — Канада"
+        ],
+        [
+          "1877",
+          "Перші визнані тестові матчі"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "en": {
+      "date": "1875 (organized indoor match)",
+      "place": "Montreal, Canada",
+      "overview": [
+        "Ice hockey evolved from earlier stick-and-ball games played on ice. Its development cannot be attributed to a single invention. An organized indoor match took place at Montreal's Victoria Skating Rink on 3 March 1875.",
+        "Rules and clubs developed in Canada in the late nineteenth century. The international federation was founded in 1908, providing an institutional basis for international hockey competition."
+      ],
+      "rules": [
+        "Teams use sticks to direct a puck into the opposing goal. Standard play uses five skaters and a goalkeeper per side, with substitutions, penalties and three periods."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Organized Montreal match"
+        ],
+        [
+          "1908",
+          "International federation founded"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1875 (организованный матч в помещении)",
+      "place": "Монреаль, Канада",
+      "overview": [
+        "Хоккей с шайбой развился из более ранних игр с клюшкой и мячом на льду. Его возникновение нельзя связать с единственным изобретением. 3 марта 1875 года на монреальском катке Victoria состоялся организованный матч в помещении.",
+        "В конце XIX века в Канаде развивались правила и клубы. В 1908 году основана международная федерация, создавшая организационную основу международных соревнований."
+      ],
+      "rules": [
+        "Команды клюшками направляют шайбу в ворота соперника. В стандартном формате на льду пять полевых игроков и вратарь с каждой стороны; предусмотрены замены, удаления и три периода."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Организованный матч в Монреале"
+        ],
+        [
+          "1908",
+          "Создание международной федерации"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1875 (організований матч у приміщенні)",
+      "place": "Монреаль, Канада",
+      "overview": [
+        "Хокей із шайбою розвинувся з давніших ігор із ключкою та м’ячем на льоду. Його виникнення не можна пов’язати з одним винаходом. 3 березня 1875 року на монреальській ковзанці Victoria відбувся організований матч у приміщенні.",
+        "Наприкінці XIX століття в Канаді розвивалися правила та клуби. 1908 року засновано міжнародну федерацію, що створила організаційну основу міжнародних змагань."
+      ],
+      "rules": [
+        "Команди ключками спрямовують шайбу у ворота суперника. У стандартному форматі на льоду п’ять польових гравців і воротар із кожного боку; передбачено заміни, вилучення й три періоди."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Організований матч у Монреалі"
+        ],
+        [
+          "1908",
+          "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
   }
 }
