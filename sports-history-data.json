@@ -954,5 +954,345 @@
         ]
       ]
     }
+  },
+  "Calisthenics": {
+    "en": {
+      "date": "Early 19th century (documented educational movement)",
+      "place": "Britain and Europe; older exercise traditions worldwide",
+      "overview": [
+        "Bodyweight exercise has no single inventor. In nineteenth-century Britain, calisthenics became a recognizable approach to physical education, including instruction by Marian Mason. Earlier traditions of exercise should not be confused with the founding of a modern competitive discipline."
+      ],
+      "rules": [
+        "Today the term covers exercises using body weight, including push-ups, pull-ups and controlled holds. Competitive street workout is a related but distinct development."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Calisthenics develops as a system of physical education."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Начало XIX века (документированная система обучения)",
+      "place": "Великобритания и Европа; более древние традиции по всему миру",
+      "overview": [
+        "У упражнений с собственным весом нет единственного изобретателя. В XIX веке в Великобритании калистеника стала самостоятельным направлением физического воспитания, в том числе благодаря преподавателям вроде Мариан Мейсон. Древние упражнения не следует считать датой основания современного соревновательного спорта."
+      ],
+      "rules": [
+        "Сегодня калистеника включает отжимания, подтягивания и статические удержания. Соревновательный воркаут — родственное, но отдельное направление."
+      ],
+      "timeline": [
+        [
+          "XIX век",
+          "Развитие калистеники как системы физического воспитания."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Початок XIX століття (документована система навчання)",
+      "place": "Велика Британія та Європа; давніші традиції в усьому світі",
+      "overview": [
+        "Вправи з власною вагою не мають єдиного винахідника. У XIX столітті у Великій Британії калістеніка стала окремим напрямом фізичного виховання, зокрема завдяки викладачам на кшталт Маріан Мейсон. Давні вправи не слід вважати датою заснування сучасного змагального спорту."
+      ],
+      "rules": [
+        "Сьогодні калістеніка охоплює віджимання, підтягування та статичні утримання. Змагальний воркаут — споріднений, але окремий напрям."
+      ],
+      "timeline": [
+        [
+          "XIX століття",
+          "Розвиток калістеніки як системи фізичного виховання."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "en": {
+      "date": "Bronze Age (early artistic evidence); 1999 (FIG championship milestone)",
+      "place": "Ancient cultures; Ghent, Belgium (1999)",
+      "overview": [
+        "Acrobatic movement has deep roots in performance and physical culture. Bronze Age images depict feats such as bull-leaping, but they do not establish a single birthplace of acrobatics. Circus performance, partner balancing and tumbling later developed into different traditions."
+      ],
+      "rules": [
+        "Competitive acrobatic gymnastics uses pairs and groups performing balance, dynamic and combined routines to music. Judges evaluate execution, difficulty and artistry. In 1999 Ghent hosted the first world championships of the FIG era."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "First acrobatics world championships under FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Бронзовый век (ранние изображения); 1999 (этап FIG)",
+      "place": "Древние культуры; Гент, Бельгия (1999)",
+      "overview": [
+        "Акробатика имеет глубокие корни в сценическом искусстве и физической культуре. Изображения бронзового века показывают акробатические действия, включая прыжки через быка, но не устанавливают единственное место происхождения. Позднее развивались цирковые выступления, парное балансирование и прыжковые упражнения."
+      ],
+      "rules": [
+        "В спортивной акробатике пары и группы исполняют балансовые, динамические и комбинированные композиции под музыку. Судьи оценивают исполнение, сложность и артистизм. В 1999 году Гент принял первый чемпионат мира эпохи FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Первый чемпионат мира по акробатике под эгидой FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Бронзова доба (ранні зображення); 1999 (етап FIG)",
+      "place": "Давні культури; Гент, Бельгія (1999)",
+      "overview": [
+        "Акробатика має глибоке коріння у сценічному мистецтві та фізичній культурі. Зображення бронзової доби показують акробатичні дії, зокрема стрибки через бика, але не встановлюють єдиного місця походження. Згодом розвивалися циркові виступи, парне балансування та стрибкові вправи."
+      ],
+      "rules": [
+        "У спортивній акробатиці пари та групи виконують балансові, динамічні й комбіновані композиції під музику. Судді оцінюють виконання, складність та артистизм. 1999 року Гент прийняв перший чемпіонат світу епохи FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Перший чемпіонат світу з акробатики під егідою FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "en": {
+      "date": "1881 (federation milestone); 1896 (Olympics)",
+      "place": "Europe; Athens, Greece (1896)",
+      "overview": [
+        "Modern gymnastics grew from European physical education traditions, with older antecedents in many cultures. An international federation was established in 1881, and artistic gymnastics was included in the first modern Olympics in 1896. Over time, apparatus and judging systems became standardized."
+      ],
+      "rules": [
+        "Athletes perform routines on apparatus, combining strength, balance, flexibility and precision. Men's and women's programmes differ in apparatus; difficulty and execution are scored."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Artistic gymnastics at the first modern Olympics."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1881 (создание федерации); 1896 (Олимпиада)",
+      "place": "Европа; Афины, Греция (1896)",
+      "overview": [
+        "Современная гимнастика выросла из европейских традиций физического воспитания, имея более древних предшественников в разных культурах. В 1881 году создана международная федерация, а в 1896 году спортивная гимнастика вошла в программу первых современных Олимпийских игр. Постепенно стандартизировались снаряды и судейство."
+      ],
+      "rules": [
+        "Спортсмены выполняют упражнения на снарядах, сочетая силу, равновесие, гибкость и точность. Мужская и женская программы различаются набором снарядов; оцениваются сложность и исполнение."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Спортивная гимнастика на первых современных Олимпийских играх."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1881 (створення федерації); 1896 (Олімпіада)",
+      "place": "Європа; Афіни, Греція (1896)",
+      "overview": [
+        "Сучасна гімнастика виросла з європейських традицій фізичного виховання, маючи давніших попередників у різних культурах. 1881 року створено міжнародну федерацію, а 1896 року спортивна гімнастика увійшла до програми перших сучасних Олімпійських ігор. Поступово стандартизувалися снаряди та суддівство."
+      ],
+      "rules": [
+        "Спортсмени виконують вправи на снарядах, поєднуючи силу, рівновагу, гнучкість і точність. Чоловіча й жіноча програми відрізняються набором снарядів; оцінюють складність і виконання."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Спортивна гімнастика на перших сучасних Олімпійських іграх."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "en": {
+      "date": "Early 20th century (modern dissemination)",
+      "place": "Okinawa and mainland Japan",
+      "overview": [
+        "Karate evolved from Okinawan martial traditions, including the practice known as Te. Its precise beginnings cannot be assigned to one year. Gichin Funakoshi helped introduce the discipline to mainland Japan, and organized instruction later spread internationally."
+      ],
+      "rules": [
+        "Sport karate includes kata, in which standardized sequences are evaluated, and kumite, controlled competitive sparring. Rules and scoring depend on the organization."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA begins sending instructors abroad."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Начало XX века (распространение современного карате)",
+      "place": "Окинава и материковая Япония",
+      "overview": [
+        "Карате развилось из окинавских боевых традиций, включая практику, известную как тэ. Точную дату его возникновения установить нельзя. Гитин Фунакоси способствовал распространению дисциплины в материковой Японии, а организованное обучение позднее стало международным."
+      ],
+      "rules": [
+        "Спортивное карате включает ката — оценку установленных комплексов движений — и кумите, контролируемый соревновательный поединок. Правила и подсчёт очков зависят от организации."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA начинает направлять инструкторов за рубеж."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Початок XX століття (поширення сучасного карате)",
+      "place": "Окінава та материкова Японія",
+      "overview": [
+        "Карате розвинулося з окінавських бойових традицій, зокрема практики, відомої як те. Точну дату його виникнення встановити неможливо. Ґітін Фунакосі сприяв поширенню дисципліни в материковій Японії, а організоване навчання згодом стало міжнародним."
+      ],
+      "rules": [
+        "Спортивне карате охоплює ката — оцінювання встановлених комплексів рухів — і куміте, контрольований змагальний поєдинок. Правила та підрахунок балів залежать від організації."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA починає направляти інструкторів за кордон."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "en": {
+      "date": "1993 (UFC launch, modern popularization)",
+      "place": "United States; earlier mixed combat traditions worldwide",
+      "overview": [
+        "Mixed martial arts combines techniques from multiple combat disciplines. Earlier contests existed in different countries, so 1993 is not the invention of mixed combat itself. The launch of UFC in 1993 brought the modern format to wider international attention. Regulatory changes in the following decade helped standardize the sport."
+      ],
+      "rules": [
+        "MMA combines striking and grappling within a defined competition ruleset. Weight divisions, referees and medical safeguards distinguish regulated competition from uncontrolled fighting."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Launch of UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1993 (запуск UFC, современная популяризация)",
+      "place": "США; более ранние смешанные боевые традиции по всему миру",
+      "overview": [
+        "ММА объединяет техники различных единоборств. Более ранние смешанные поединки существовали в разных странах, поэтому 1993 год не является датой изобретения смешанного боя. Запуск UFC в 1993 году привлёк широкое внимание к современному формату. Регулирование в следующем десятилетии способствовало стандартизации спорта."
+      ],
+      "rules": [
+        "ММА сочетает ударную технику и борьбу в рамках установленных правил. Весовые категории, судейство и медицинские меры безопасности отличают регулируемые соревнования от неконтролируемых поединков."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Запуск UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1993 (запуск UFC, сучасна популяризація)",
+      "place": "США; давніші змішані бойові традиції в усьому світі",
+      "overview": [
+        "ММА поєднує техніки різних єдиноборств. Раніші змішані поєдинки існували в різних країнах, тому 1993 рік не є датою винайдення змішаного бою. Запуск UFC 1993 року привернув широку увагу до сучасного формату. Регулювання в наступному десятилітті сприяло стандартизації спорту."
+      ],
+      "rules": [
+        "ММА поєднує ударну техніку та боротьбу в межах установлених правил. Вагові категорії, суддівство та медичні заходи безпеки відрізняють регульовані змагання від неконтрольованих поєдинків."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Запуск UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
   }
 }
