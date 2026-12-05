@@ -4650,5 +4650,757 @@
         ]
       ]
     }
+  },
+  "Skateboarding": {
+    "en": {
+      "date": "1950s",
+      "place": "California, USA",
+      "overview": [
+        "Skateboarding grew out of experiments with wheeled boards and the surf culture of California. Surfers wanted to reproduce the sensation of riding waves on land. No single inventor is firmly established. Commercial boards, improved wheels and dedicated parks helped the activity develop into a global sport."
+      ],
+      "rules": [
+        "Street and park competitions reward controlled tricks, difficulty and execution. Skateboarding made its Olympic debut at Tokyo 2020, held in 2021."
+      ],
+      "timeline": [
+        [
+          "1950s",
+          "Early commercial development"
+        ],
+        [
+          "2021",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1950-е",
+      "place": "Калифорния, США",
+      "overview": [
+        "Скейтбординг вырос из экспериментов с досками на колёсах и калифорнийской культуры сёрфинга. Сёрферы стремились воспроизвести ощущения от катания на волнах на суше. Единственный изобретатель достоверно не установлен. Серийные доски, улучшенные колёса и специальные парки помогли направлению стать международным спортом."
+      ],
+      "rules": [
+        "В дисциплинах стрит и парк оцениваются контролируемые трюки, сложность и исполнение. Олимпийский дебют состоялся на Играх Токио-2020, проведённых в 2021 году."
+      ],
+      "timeline": [
+        [
+          "1950-е",
+          "Раннее коммерческое развитие"
+        ],
+        [
+          "2021",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1950-ті",
+      "place": "Каліфорнія, США",
+      "overview": [
+        "Скейтбординг виріс з експериментів із дошками на колесах і каліфорнійської культури серфінгу. Серфери прагнули відтворити відчуття катання на хвилях на суші. Єдиного винахідника достовірно не встановлено. Серійні дошки, вдосконалені колеса та спеціальні парки допомогли напряму стати міжнародним спортом."
+      ],
+      "rules": [
+        "У дисциплінах стріт і парк оцінюють контрольовані трюки, складність та виконання. Олімпійський дебют відбувся на Іграх Токіо-2020, проведених 2021 року."
+      ],
+      "timeline": [
+        [
+          "1950-ті",
+          "Ранній комерційний розвиток"
+        ],
+        [
+          "2021",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "en": {
+      "date": "1786 (historic ascent)",
+      "place": "Mont Blanc, Alps",
+      "overview": [
+        "People climbed mountains for practical and cultural purposes long before recreational mountaineering. Jacques Balmat and Michel-Gabriel Paccard reached the summit of Mont Blanc in 1786, a milestone in Alpine exploration. The nineteenth century saw the establishment of clubs, including the Alpine Club in 1857, which helped popularize the pursuit."
+      ],
+      "rules": [
+        "Mountaineering combines travel through mountainous terrain, navigation and climbing. It is not governed by one universal competition format. Weather, altitude and terrain create serious hazards requiring training and professional judgment."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "First recorded ascent of Mont Blanc"
+        ],
+        [
+          "1857",
+          "Alpine Club founded"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1786 (историческое восхождение)",
+      "place": "Монблан, Альпы",
+      "overview": [
+        "Люди поднимались в горы по практическим и культурным причинам задолго до появления любительского альпинизма. Жак Бальма и Мишель-Габриэль Паккар достигли вершины Монблана в 1786 году, обозначив важный этап исследования Альп. В XIX веке появились клубы, включая Alpine Club в 1857 году, способствовавшие популяризации восхождений."
+      ],
+      "rules": [
+        "Альпинизм объединяет передвижение по горной местности, ориентирование и лазание. Единого универсального соревновательного формата нет. Погода, высота и рельеф создают серьёзные риски, требующие подготовки и профессиональной оценки."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Первое документированное восхождение на Монблан"
+        ],
+        [
+          "1857",
+          "Основание Alpine Club"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1786 (історичне сходження)",
+      "place": "Монблан, Альпи",
+      "overview": [
+        "Люди піднімалися в гори з практичних і культурних причин задовго до появи аматорського альпінізму. Жак Бальма та Мішель-Габріель Паккар досягли вершини Монблану 1786 року, позначивши важливий етап дослідження Альп. У XIX столітті з’явилися клуби, зокрема Alpine Club 1857 року, які сприяли популяризації сходжень."
+      ],
+      "rules": [
+        "Альпінізм поєднує пересування гірською місцевістю, орієнтування та лазіння. Єдиного універсального змагального формату немає. Погода, висота й рельєф створюють серйозні ризики, що потребують підготовки та професійної оцінки."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Перше документоване сходження на Монблан"
+        ],
+        [
+          "1857",
+          "Заснування Alpine Club"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "en": {
+      "date": "1985 (competition milestone)",
+      "place": "Bardonecchia, Italy",
+      "overview": [
+        "Sport climbing developed from rock climbing, with an increasing emphasis on athletic performance and standardized routes. The SportRoccia event in 1985 marked a turning point in international competition. Artificial walls subsequently enabled more consistent events independent of natural terrain."
+      ],
+      "rules": [
+        "Lead climbing measures progress along a route; speed climbing compares time; bouldering evaluates completion of short problems. Each discipline uses its own scoring and safety standards."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "SportRoccia competition"
+        ],
+        [
+          "2021",
+          "Olympic debut at Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1985 (соревновательный этап)",
+      "place": "Бардонеккья, Италия",
+      "overview": [
+        "Спортивное скалолазание развилось из лазания по скалам с растущим акцентом на спортивное мастерство и стандартизированные маршруты. Соревнования SportRoccia 1985 года стали поворотным этапом международного развития. Искусственные стены впоследствии позволили проводить соревнования независимо от природного рельефа."
+      ],
+      "rules": [
+        "В лазании на трудность оценивают продвижение по маршруту, в лазании на скорость — время, в боулдеринге — прохождение коротких трасс. Каждая дисциплина имеет свои правила и стандарты безопасности."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Соревнования SportRoccia"
+        ],
+        [
+          "2021",
+          "Олимпийский дебют на Играх Токио-2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1985 (змагальний етап)",
+      "place": "Бардонекк'я, Італія",
+      "overview": [
+        "Спортивне скелелазіння розвинулося з лазіння скелями зі зростанням уваги до спортивної майстерності та стандартизованих маршрутів. Змагання SportRoccia 1985 року стали переломним етапом міжнародного розвитку. Штучні стіни згодом дозволили проводити змагання незалежно від природного рельєфу."
+      ],
+      "rules": [
+        "У лазінні на трудність оцінюють просування маршрутом, у лазінні на швидкість — час, у болдерингу — проходження коротких трас. Кожна дисципліна має власні правила та стандарти безпеки."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Змагання SportRoccia"
+        ],
+        [
+          "2021",
+          "Олімпійський дебют на Іграх Токіо-2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "en": {
+      "date": "1998 (formal competition recognition)",
+      "place": "International climbing community; earlier roots in Europe and USA",
+      "overview": [
+        "Bouldering began as climbing short rock problems, both as training and as a pursuit in its own right. Its exact origins cannot be assigned to one person. International competition recognized bouldering as a separate discipline in 1998, followed by World Cup events in 1999."
+      ],
+      "rules": [
+        "Athletes attempt short, challenging routes called problems. Competition scoring considers completed problems, intermediate holds and attempts according to the format. Mats and appropriate supervision reduce but do not eliminate injury risks."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Formal competition recognition"
+        ],
+        [
+          "1999",
+          "First bouldering World Cup events"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1998 (официальное признание дисциплины)",
+      "place": "Международное сообщество скалолазов; ранние традиции Европы и США",
+      "overview": [
+        "Боулдеринг возник как прохождение коротких сложных скальных маршрутов — и в качестве тренировки, и как самостоятельное занятие. Его происхождение нельзя приписать одному человеку. В 1998 году боулдеринг признали отдельной соревновательной дисциплиной, а в 1999 году прошли этапы Кубка мира."
+      ],
+      "rules": [
+        "Спортсмены проходят короткие сложные трассы. Судейство учитывает завершённые трассы, промежуточные зацепы и попытки согласно регламенту. Маты и надлежащая страховка уменьшают, но не устраняют риск травмы."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Официальное признание дисциплины"
+        ],
+        [
+          "1999",
+          "Первые этапы Кубка мира"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1998 (офіційне визнання дисципліни)",
+      "place": "Міжнародна спільнота скелелазів; ранні традиції Європи та США",
+      "overview": [
+        "Болдеринг виник як проходження коротких складних скельних маршрутів — і як тренування, і як самостійне заняття. Його походження не можна приписати одній людині. 1998 року болдеринг визнали окремою змагальною дисципліною, а 1999 року відбулися етапи Кубка світу."
+      ],
+      "rules": [
+        "Спортсмени проходять короткі складні траси. Суддівство враховує завершені траси, проміжні зачепи та спроби відповідно до регламенту. Мати й належне страхування зменшують, але не усувають ризик травми."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Офіційне визнання дисципліни"
+        ],
+        [
+          "1999",
+          "Перші етапи Кубка світу"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "en": {
+      "date": "1797 (documented parachute milestone)",
+      "place": "Paris, France",
+      "overview": [
+        "André-Jacques Garnerin completed a historic parachute descent from a balloon on 22 October 1797. This was a milestone in parachuting, not the beginning of modern competitive skydiving. During the twentieth century aviation and parachute technology enabled organized recreational and sporting disciplines."
+      ],
+      "rules": [
+        "Competition disciplines include accuracy landing, formation skydiving and artistic events. The activity involves serious risks and requires certified instruction, appropriate equipment and compliance with aviation regulations."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Garnerin's documented descent"
+        ],
+        [
+          "20th century",
+          "Development of organized parachute sport"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1797 (документированный этап парашютизма)",
+      "place": "Париж, Франция",
+      "overview": [
+        "Андре-Жак Гарнерен совершил исторический спуск с парашютом с воздушного шара 22 октября 1797 года. Это важный этап парашютизма, но не дата возникновения современного спортивного направления. В XX веке авиация и парашютные технологии позволили развивать организованные любительские и спортивные дисциплины."
+      ],
+      "rules": [
+        "Соревнования включают точность приземления, групповую акробатику и артистические дисциплины. Занятие сопряжено с серьёзными рисками и требует квалифицированного обучения, подходящего оборудования и соблюдения авиационных норм."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Документированный спуск Гарнерена"
+        ],
+        [
+          "XX век",
+          "Развитие организованного парашютного спорта"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1797 (документований етап парашутизму)",
+      "place": "Париж, Франція",
+      "overview": [
+        "Андре-Жак Гарнерен здійснив історичний спуск із парашутом з повітряної кулі 22 жовтня 1797 року. Це важливий етап парашутизму, але не дата виникнення сучасного спортивного напряму. У XX столітті авіація та парашутні технології дозволили розвивати організовані аматорські й спортивні дисципліни."
+      ],
+      "rules": [
+        "Змагання охоплюють точність приземлення, групову акробатику й артистичні дисципліни. Заняття пов’язане із серйозними ризиками й потребує кваліфікованого навчання, відповідного обладнання та дотримання авіаційних норм."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Документований спуск Гарнерена"
+        ],
+        [
+          "XX століття",
+          "Розвиток організованого парашутного спорту"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "en": {
+      "date": "1970s (modern development)",
+      "place": "Europe, especially France; international technological roots",
+      "overview": [
+        "Paragliding evolved from parachute technology and experiments in personal free flight. In the 1970s and later decades, improved inflatable wings allowed the activity to develop independently from conventional parachuting. Clubs and international organizations encouraged training and competition."
+      ],
+      "rules": [
+        "Pilots fly lightweight flexible wings without an engine. Competitive formats include cross-country flight and accuracy events. Weather assessment, qualified training and regulated airspace use are essential."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Rapid development of modern free flight"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1970-е (современное развитие)",
+      "place": "Европа, особенно Франция; международные технологические истоки",
+      "overview": [
+        "Парапланеризм вырос из парашютных технологий и экспериментов со свободным полётом. В 1970-х и последующие десятилетия усовершенствованные наполняемые воздухом крылья позволили направлению развиваться независимо от обычного парашютизма. Клубы и международные организации способствовали обучению и соревнованиям."
+      ],
+      "rules": [
+        "Пилоты летают на лёгком гибком крыле без двигателя. Соревновательные форматы включают маршрутные полёты и точность приземления. Необходимы оценка погоды, квалифицированное обучение и соблюдение правил воздушного пространства."
+      ],
+      "timeline": [
+        [
+          "1970-е",
+          "Быстрое развитие современного свободного полёта"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1970-ті (сучасний розвиток)",
+      "place": "Європа, особливо Франція; міжнародні технологічні витоки",
+      "overview": [
+        "Парапланеризм виріс із парашутних технологій та експериментів із вільним польотом. У 1970-х і наступні десятиліття вдосконалені крила, що наповнюються повітрям, дозволили напряму розвиватися незалежно від звичайного парашутизму. Клуби й міжнародні організації сприяли навчанню та змаганням."
+      ],
+      "rules": [
+        "Пілоти літають на легкому гнучкому крилі без двигуна. Змагальні формати охоплюють маршрутні польоти й точність приземлення. Необхідні оцінка погоди, кваліфіковане навчання та дотримання правил повітряного простору."
+      ],
+      "timeline": [
+        [
+          "1970-ті",
+          "Швидкий розвиток сучасного вільного польоту"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "en": {
+      "date": "1960s–1970s",
+      "place": "Australia, USA and other development centres",
+      "overview": [
+        "Hang gliding has roots in early aviation experiments. During the mid-twentieth century, new flexible-wing designs made lightweight personal gliders more practical. John Dickenson was among the important pioneers. The activity spread internationally during the 1970s."
+      ],
+      "rules": [
+        "Hang gliders are unpowered aircraft typically controlled by pilot weight shift. Competitions may involve distance and cross-country tasks. Flight requires specialized training and appropriate environmental conditions."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Development of modern hang gliders"
+        ],
+        [
+          "1970s",
+          "International expansion"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1960–1970-е",
+      "place": "Австралия, США и другие центры развития",
+      "overview": [
+        "Дельтапланеризм имеет корни в ранних авиационных экспериментах. В середине XX века новые конструкции гибкого крыла сделали лёгкие индивидуальные планеры более практичными. Одним из значимых пионеров был Джон Дикенсон. В 1970-х направление распространилось по миру."
+      ],
+      "rules": [
+        "Дельтапланы — безмоторные летательные аппараты, обычно управляемые перемещением веса пилота. Соревнования могут включать дальность и маршрутные задания. Полёты требуют специализированной подготовки и подходящих условий."
+      ],
+      "timeline": [
+        [
+          "1960-е",
+          "Разработка современных дельтапланов"
+        ],
+        [
+          "1970-е",
+          "Международное распространение"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1960–1970-ті",
+      "place": "Австралія, США та інші центри розвитку",
+      "overview": [
+        "Дельтапланеризм має коріння в ранніх авіаційних експериментах. У середині XX століття нові конструкції гнучкого крила зробили легкі індивідуальні планери практичнішими. Одним із важливих піонерів був Джон Дікенсон. У 1970-х напрям поширився світом."
+      ],
+      "rules": [
+        "Дельтаплани — безмоторні літальні апарати, якими зазвичай керують переміщенням ваги пілота. Змагання можуть охоплювати дальність і маршрутні завдання. Польоти потребують спеціалізованої підготовки та відповідних умов."
+      ],
+      "timeline": [
+        [
+          "1960-ті",
+          "Розробка сучасних дельтапланів"
+        ],
+        [
+          "1970-ті",
+          "Міжнародне поширення"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "en": {
+      "date": "1978 (modern popularization)",
+      "place": "California, USA",
+      "overview": [
+        "BASE jumping developed from parachute descents from fixed objects rather than aircraft. Earlier examples preceded the modern movement. Carl Boenish's films documenting jumps in California in 1978 helped give the activity wider visibility and contributed to the emergence of its identity."
+      ],
+      "rules": [
+        "The name refers to buildings, antennas, spans and earth formations. Unlike mainstream parachute sport, the activity involves particularly severe risks and legal restrictions. This historical overview is not a practical guide."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish documents the emerging discipline"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1978 (современная популяризация)",
+      "place": "Калифорния, США",
+      "overview": [
+        "BASE jumping развился из парашютных прыжков с неподвижных объектов, а не с летательных аппаратов. Отдельные случаи существовали до современного движения. Фильмы Карла Бениша, документировавшие прыжки в Калифорнии в 1978 году, способствовали известности и формированию идентичности направления."
+      ],
+      "rules": [
+        "Название обозначает здания, антенны, мостовые пролёты и природные возвышенности. В отличие от массового парашютного спорта, это направление связано с особенно серьёзными рисками и правовыми ограничениями. Исторический обзор не является практическим руководством."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Бениш документирует зарождающееся направление"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1978 (сучасна популяризація)",
+      "place": "Каліфорнія, США",
+      "overview": [
+        "BASE jumping розвинувся з парашутних стрибків із нерухомих об’єктів, а не з літальних апаратів. Окремі випадки існували до сучасного руху. Фільми Карла Беніша, що документували стрибки в Каліфорнії 1978 року, сприяли популярності та формуванню ідентичності напряму."
+      ],
+      "rules": [
+        "Назва позначає будівлі, антени, мостові прольоти та природні височини. На відміну від масового парашутного спорту, цей напрям пов’язаний з особливо серйозними ризиками й правовими обмеженнями. Історичний огляд не є практичним посібником."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Беніш документує новий напрям"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "en": {
+      "date": "Mid-to-late 20th century (modern development)",
+      "place": "United States, South America and other regions",
+      "overview": [
+        "Sliding down sandy slopes has uncertain historical origins. Claims of ancient sandboarding are not firmly established. Modern board riding on dunes developed in several regions during the twentieth century, including the American Southwest, and later gained popularity in South America and elsewhere."
+      ],
+      "rules": [
+        "Riders descend sandy slopes on specially designed boards. Organized events may evaluate speed or maneuvers according to local rules. Heat, terrain and falls are important hazards."
+      ],
+      "timeline": [
+        [
+          "1960s–1970s",
+          "Growing modern recreational practice"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Середина — конец XX века (современное развитие)",
+      "place": "США, Южная Америка и другие регионы",
+      "overview": [
+        "Исторические истоки скольжения по песчаным склонам неизвестны. Утверждения о древнем сэндбординге достоверно не подтверждены. Современное катание на досках по дюнам развивалось в нескольких регионах XX века, включая юго-запад США, и позднее стало популярным в Южной Америке и других местах."
+      ],
+      "rules": [
+        "Спортсмены спускаются по песчаным склонам на специальных досках. Организованные соревнования могут оценивать скорость или манёвры по местным правилам. Жара, рельеф и падения представляют существенные риски."
+      ],
+      "timeline": [
+        [
+          "1960–1970-е",
+          "Распространение современного любительского катания"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Середина — кінець XX століття (сучасний розвиток)",
+      "place": "США, Південна Америка та інші регіони",
+      "overview": [
+        "Історичні витоки ковзання піщаними схилами невідомі. Твердження про давній сендбординг достовірно не підтверджені. Сучасне катання на дошках дюнами розвивалося в кількох регіонах XX століття, зокрема на південному заході США, і згодом стало популярним у Південній Америці та інших місцях."
+      ],
+      "rules": [
+        "Спортсмени спускаються піщаними схилами на спеціальних дошках. Організовані змагання можуть оцінювати швидкість або маневри за місцевими правилами. Спека, рельєф і падіння становлять істотні ризики."
+      ],
+      "timeline": [
+        [
+          "1960–1970-ті",
+          "Поширення сучасного аматорського катання"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
+  },
+  "Slacklining": {
+    "en": {
+      "date": "Early 1980s",
+      "place": "Yosemite, California, USA",
+      "overview": [
+        "Slacklining emerged from climbing communities in Yosemite as a distinct practice on flexible webbing. Unlike traditional tightrope walking, the elastic line moves under the athlete. Recreational use expanded into parks, educational settings and specialist competitive formats."
+      ],
+      "rules": [
+        "Disciplines include balancing and tricklining, with distance or judged performance depending on the format. Highlining is a distinct, high-risk variant requiring specialist expertise and safety systems."
+      ],
+      "timeline": [
+        [
+          "Early 1980s",
+          "Emergence of independent slacklining practice"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Начало 1980-х",
+      "place": "Йосемити, Калифорния, США",
+      "overview": [
+        "Слэклайн возник в сообществах скалолазов Йосемити как самостоятельная практика на гибкой стропе. В отличие от традиционного хождения по натянутому канату, эластичная стропа движется под спортсменом. Любительское направление распространилось в парках, образовательных учреждениях и специализированных соревнованиях."
+      ],
+      "rules": [
+        "Дисциплины включают балансирование и триклайн; оцениваются дистанция или исполнение в зависимости от формата. Хайлайн — отдельный вариант повышенного риска, требующий специализированной подготовки и систем безопасности."
+      ],
+      "timeline": [
+        [
+          "Начало 1980-х",
+          "Возникновение самостоятельной практики слэклайна"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Початок 1980-х",
+      "place": "Йосеміті, Каліфорнія, США",
+      "overview": [
+        "Слеклайн виник у спільнотах скелелазів Йосеміті як самостійна практика на гнучкій стропі. На відміну від традиційного ходіння натягнутим канатом, еластична стропа рухається під спортсменом. Аматорський напрям поширився в парках, освітніх закладах і спеціалізованих змаганнях."
+      ],
+      "rules": [
+        "Дисципліни охоплюють балансування й триклайн; оцінюють дистанцію або виконання залежно від формату. Хайлайн — окремий варіант підвищеного ризику, що потребує спеціалізованої підготовки й систем безпеки."
+      ],
+      "timeline": [
+        [
+          "Початок 1980-х",
+          "Виникнення самостійної практики слеклайну"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
   }
 }
