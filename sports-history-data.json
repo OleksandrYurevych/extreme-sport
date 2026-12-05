@@ -7410,5 +7410,829 @@
         ]
       ]
     }
+  },
+  "Long jump": {
+    "en": {
+      "date": "1896 (modern Olympic milestone)",
+      "place": "Ancient Greece; Athens, Greece (1896)",
+      "overview": [
+        "Jumping for distance was part of the ancient Greek pentathlon, where athletes used hand-held weights. Modern long jumping developed different techniques and entered the men's Olympic programme in 1896. Women's Olympic competition began in 1948."
+      ],
+      "rules": [
+        "Athletes take off before the foul line and land in a sand pit. The distance from the take-off line to the nearest landing mark determines the result."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Men's Olympic debut"
+        ],
+        [
+          "1948",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (современный олимпийский этап)",
+      "place": "Древняя Греция; Афины, Греция (1896)",
+      "overview": [
+        "Прыжки в длину входили в древнегреческое пятиборье, причём спортсмены использовали ручные отягощения. Современная дисциплина развивалась с другими техниками и вошла в мужскую олимпийскую программу в 1896 году. Женские соревнования появились в 1948 году."
+      ],
+      "rules": [
+        "Спортсмены отталкиваются до линии заступа и приземляются в яму с песком. Результат определяется расстоянием от линии отталкивания до ближайшего следа приземления."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Мужской олимпийский дебют"
+        ],
+        [
+          "1948",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (сучасний олімпійський етап)",
+      "place": "Стародавня Греція; Афіни, Греція (1896)",
+      "overview": [
+        "Стрибки в довжину входили до давньогрецького п’ятиборства, причому спортсмени використовували ручні обтяження. Сучасна дисципліна розвивалася з іншими техніками й увійшла до чоловічої олімпійської програми 1896 року. Жіночі змагання з’явилися 1948 року."
+      ],
+      "rules": [
+        "Спортсмени відштовхуються до лінії заступу та приземляються в яму з піском. Результат визначають за відстанню від лінії відштовхування до найближчого сліду приземлення."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Чоловічий олімпійський дебют"
+        ],
+        [
+          "1948",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "en": {
+      "date": "Early 19th century; 1896 (Olympics)",
+      "place": "Scotland; Athens, Greece (1896)",
+      "overview": [
+        "High-jump contests were popular in Scotland in the early nineteenth century. The men's event entered the modern Olympics in 1896 and the women's event in 1928. The Fosbury flop gained worldwide attention at the 1968 Olympics and transformed technique."
+      ],
+      "rules": [
+        "Athletes take off from one foot to clear a horizontal bar. Three consecutive failures eliminate a competitor; the greatest valid height is the primary result."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Men's Olympic debut"
+        ],
+        [
+          "1928",
+          "Women's Olympic debut"
+        ],
+        [
+          "1968",
+          "Fosbury flop gains international prominence"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Начало XIX века; 1896 (Олимпиада)",
+      "place": "Шотландия; Афины, Греция (1896)",
+      "overview": [
+        "Соревнования по прыжкам в высоту были популярны в Шотландии в начале XIX века. Мужская дисциплина вошла в современную олимпийскую программу в 1896 году, женская — в 1928 году. На Олимпиаде 1968 года техника фосбери-флоп получила мировую известность и изменила подход к прыжкам."
+      ],
+      "rules": [
+        "Спортсмены отталкиваются одной ногой и преодолевают горизонтальную планку. Три последовательные неудачные попытки приводят к выбыванию; основной результат — максимальная взятая высота."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Мужской олимпийский дебют"
+        ],
+        [
+          "1928",
+          "Женский олимпийский дебют"
+        ],
+        [
+          "1968",
+          "Международная популяризация фосбери-флопа"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Початок XIX століття; 1896 (Олімпіада)",
+      "place": "Шотландія; Афіни, Греція (1896)",
+      "overview": [
+        "Змагання зі стрибків у висоту були популярними в Шотландії на початку XIX століття. Чоловіча дисципліна увійшла до сучасної олімпійської програми 1896 року, жіноча — 1928 року. На Олімпіаді 1968 року техніка фосбері-флоп здобула світову популярність і змінила підхід до стрибків."
+      ],
+      "rules": [
+        "Спортсмени відштовхуються однією ногою та долають горизонтальну планку. Три послідовні невдалі спроби призводять до вибування; основний результат — максимальна подолана висота."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Чоловічий олімпійський дебют"
+        ],
+        [
+          "1928",
+          "Жіночий олімпійський дебют"
+        ],
+        [
+          "1968",
+          "Міжнародна популяризація фосбері-флопу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "en": {
+      "date": "1896 (Olympic debut)",
+      "place": "Athens, Greece; earlier European jumping traditions",
+      "overview": [
+        "The triple jump has roots in traditional jumping contests. At the 1896 Olympics the sequence differed from the modern event. The hop, step and jump sequence was standardized in 1908. Women's triple jump became an Olympic event in 1996."
+      ],
+      "rules": [
+        "Athletes complete a hop, a step and a jump in succession before landing in sand. The best valid distance determines the result."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympic debut"
+        ],
+        [
+          "1908",
+          "Modern sequence standardized"
+        ],
+        [
+          "1996",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (олимпийский дебют)",
+      "place": "Афины, Греция; более ранние европейские традиции прыжков",
+      "overview": [
+        "Тройной прыжок имеет корни в традиционных состязаниях по прыжкам. На Олимпиаде 1896 года последовательность движений отличалась от современной. Схема «скачок, шаг, прыжок» была стандартизирована в 1908 году. Женский тройной прыжок стал олимпийской дисциплиной в 1996 году."
+      ],
+      "rules": [
+        "Спортсмены последовательно выполняют скачок, шаг и прыжок с приземлением в песок. Результат определяется лучшей действительной попыткой."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Олимпийский дебют"
+        ],
+        [
+          "1908",
+          "Стандартизация современной последовательности"
+        ],
+        [
+          "1996",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (олімпійський дебют)",
+      "place": "Афіни, Греція; давніші європейські традиції стрибків",
+      "overview": [
+        "Потрійний стрибок має корені в традиційних змаганнях зі стрибків. На Олімпіаді 1896 року послідовність рухів відрізнялася від сучасної. Схему «скок, крок, стрибок» стандартизували 1908 року. Жіночий потрійний стрибок став олімпійською дисципліною 1996 року."
+      ],
+      "rules": [
+        "Спортсмени послідовно виконують скок, крок і стрибок із приземленням у пісок. Результат визначає найкраща дійсна спроба."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Олімпійський дебют"
+        ],
+        [
+          "1908",
+          "Стандартизація сучасної послідовності"
+        ],
+        [
+          "1996",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "en": {
+      "date": "1896 (modern Olympic milestone)",
+      "place": "Europe and North America; Athens, Greece (1896)",
+      "overview": [
+        "Poles were historically used to cross natural obstacles. Competitive vaulting for height developed into a modern athletics event and appeared at the 1896 Olympics. The transition from rigid poles to flexible composite poles transformed the sport. Women's Olympic pole vault began in 2000."
+      ],
+      "rules": [
+        "Athletes use a specialized pole to clear a horizontal bar and land on a protective mat. The greatest valid height is the primary result. Specialist coaching and facilities are essential."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Men's Olympic debut"
+        ],
+        [
+          "2000",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (современный олимпийский этап)",
+      "place": "Европа и Северная Америка; Афины, Греция (1896)",
+      "overview": [
+        "Шесты исторически использовали для преодоления естественных препятствий. Соревновательные прыжки на высоту превратились в современную легкоатлетическую дисциплину и вошли в программу Игр 1896 года. Переход от жёстких шестов к гибким композитным изменил спорт. Женские олимпийские соревнования начались в 2000 году."
+      ],
+      "rules": [
+        "Спортсмены используют специальный шест для преодоления планки и приземляются на защитный мат. Основной результат — максимальная взятая высота. Необходимы специализированная подготовка и оборудование."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Мужской олимпийский дебют"
+        ],
+        [
+          "2000",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (сучасний олімпійський етап)",
+      "place": "Європа та Північна Америка; Афіни, Греція (1896)",
+      "overview": [
+        "Жердини історично використовували для подолання природних перешкод. Змагальні стрибки на висоту перетворилися на сучасну легкоатлетичну дисципліну й увійшли до програми Ігор 1896 року. Перехід від жорстких жердин до гнучких композитних змінив спорт. Жіночі олімпійські змагання почалися 2000 року."
+      ],
+      "rules": [
+        "Спортсмени використовують спеціальну жердину для подолання планки та приземляються на захисний мат. Основний результат — максимальна подолана висота. Необхідні спеціалізована підготовка й обладнання."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Чоловічий олімпійський дебют"
+        ],
+        [
+          "2000",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "en": {
+      "date": "19th century (modern development); 1896 (Olympics)",
+      "place": "Scotland; Athens, Greece (1896)",
+      "overview": [
+        "Stone-putting contests have ancient antecedents. Modern shot put developed in part from Scottish Highland Games, where competitors put heavy objects from behind a line. Men's shot put appeared at the 1896 Olympics, and women's shot put in 1948."
+      ],
+      "rules": [
+        "Athletes propel a heavy spherical implement from the shoulder within a marked circle. The longest valid distance wins. Implements and circle rules are standardized by category."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Men's Olympic debut"
+        ],
+        [
+          "1948",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век (современное развитие); 1896 (Олимпиада)",
+      "place": "Шотландия; Афины, Греция (1896)",
+      "overview": [
+        "Состязания по толканию камней имеют древние предшественники. Современное толкание ядра отчасти выросло из шотландских Горских игр, где участники толкали тяжёлые предметы из-за линии. Мужская дисциплина появилась на Олимпиаде 1896 года, женская — в 1948 году."
+      ],
+      "rules": [
+        "Спортсмены толкают тяжёлый шар от плеча из размеченного круга. Побеждает участник с наибольшим действительным результатом. Параметры снаряда и правила круга стандартизированы по категориям."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Мужской олимпийский дебют"
+        ],
+        [
+          "1948",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття (сучасний розвиток); 1896 (Олімпіада)",
+      "place": "Шотландія; Афіни, Греція (1896)",
+      "overview": [
+        "Змагання зі штовхання каменів мають давніх попередників. Сучасне штовхання ядра частково виросло зі шотландських Гірських ігор, де учасники штовхали важкі предмети з-за лінії. Чоловіча дисципліна з’явилася на Олімпіаді 1896 року, жіноча — 1948 року."
+      ],
+      "rules": [
+        "Спортсмени штовхають важку кулю від плеча з розміченого кола. Перемагає учасник із найбільшим дійсним результатом. Параметри снаряда та правила кола стандартизовано за категоріями."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Чоловічий олімпійський дебют"
+        ],
+        [
+          "1948",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
+  },
+  "Discus throw": {
+    "en": {
+      "date": "Ancient Greece; 1896 (modern Olympic milestone)",
+      "place": "Ancient Greece; Athens, Greece (1896)",
+      "overview": [
+        "Discus throwing was included in the ancient Greek pentathlon. The discipline was revived in the first modern Olympics in 1896, although modern equipment and techniques differ from ancient practice. Women's discus was among the first women's Olympic athletics events in 1928."
+      ],
+      "rules": [
+        "Athletes throw a circular implement from a marked circle into a defined sector. The longest legal throw determines the result. Competition takes place in a protected throwing area."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern men's Olympic debut"
+        ],
+        [
+          "1928",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Древняя Греция; 1896 (современный олимпийский этап)",
+      "place": "Древняя Греция; Афины, Греция (1896)",
+      "overview": [
+        "Метание диска входило в древнегреческое пятиборье. Дисциплина была возрождена на первых современных Олимпийских играх 1896 года, хотя современные снаряды и техника отличаются от античных. Женское метание диска вошло в число первых женских олимпийских легкоатлетических дисциплин в 1928 году."
+      ],
+      "rules": [
+        "Спортсмены метают круглый снаряд из размеченного круга в установленный сектор. Результат определяет самый дальний действительный бросок. Соревнования проходят в защищённой зоне метания."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Современный мужской олимпийский дебют"
+        ],
+        [
+          "1928",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Стародавня Греція; 1896 (сучасний олімпійський етап)",
+      "place": "Стародавня Греція; Афіни, Греція (1896)",
+      "overview": [
+        "Метання диска входило до давньогрецького п’ятиборства. Дисципліну відродили на перших сучасних Олімпійських іграх 1896 року, хоча сучасні снаряди й техніка відрізняються від античних. Жіноче метання диска увійшло до перших жіночих олімпійських легкоатлетичних дисциплін 1928 року."
+      ],
+      "rules": [
+        "Спортсмени метають круглий снаряд із розміченого кола у визначений сектор. Результат визначає найдальший дійсний кидок. Змагання проходять у захищеній зоні метання."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Сучасний чоловічий олімпійський дебют"
+        ],
+        [
+          "1928",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "en": {
+      "date": "1908 (modern Olympic debut)",
+      "place": "Ancient Greece (historical roots); London, UK (1908)",
+      "overview": [
+        "Javelin throwing has roots in hunting and ancient athletic contests, including the Greek pentathlon. The modern men's Olympic event was introduced in 1908; women's competition followed in 1932. Later equipment redesigns changed flight characteristics and competition records."
+      ],
+      "rules": [
+        "Athletes throw a standardized sporting javelin from a runway into a marked sector. The longest valid throw wins. Strict safety procedures govern the competition area."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Men's Olympic debut"
+        ],
+        [
+          "1932",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1908 (современный олимпийский дебют)",
+      "place": "Древняя Греция (истоки); Лондон, Великобритания (1908)",
+      "overview": [
+        "Метание копья имеет корни в охоте и древних спортивных состязаниях, включая греческое пятиборье. Современная мужская олимпийская дисциплина появилась в 1908 году, женская — в 1932 году. Позднейшие изменения конструкции снаряда изменили характеристики полёта и историю рекордов."
+      ],
+      "rules": [
+        "Спортсмены метают стандартизированное спортивное копьё с дорожки разбега в размеченный сектор. Побеждает самый дальний действительный бросок. В зоне соревнований действуют строгие требования безопасности."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Мужской олимпийский дебют"
+        ],
+        [
+          "1932",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1908 (сучасний олімпійський дебют)",
+      "place": "Стародавня Греція (витоки); Лондон, Велика Британія (1908)",
+      "overview": [
+        "Метання списа має корені в полюванні та давніх спортивних змаганнях, зокрема грецькому п’ятиборстві. Сучасна чоловіча олімпійська дисципліна з’явилася 1908 року, жіноча — 1932 року. Подальші зміни конструкції снаряда змінили характеристики польоту та історію рекордів."
+      ],
+      "rules": [
+        "Спортсмени метають стандартизований спортивний спис із доріжки розбігу в розмічений сектор. Перемагає найдальший дійсний кидок. У зоні змагань діють суворі вимоги безпеки."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Чоловічий олімпійський дебют"
+        ],
+        [
+          "1932",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "en": {
+      "date": "1900 (Olympic debut)",
+      "place": "British Isles (traditional roots); Paris, France (1900)",
+      "overview": [
+        "Hammer throwing developed from traditional strength contests in the British Isles. Legendary accounts of much older throwing contests should not be treated as confirmed founding dates. The modern men's event entered the Olympics in 1900; the women's event followed in 2000."
+      ],
+      "rules": [
+        "The sporting implement consists of a metal ball, wire and handle. Athletes compete for distance inside a regulated throwing circle and safety cage."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Men's Olympic debut"
+        ],
+        [
+          "2000",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1900 (олимпийский дебют)",
+      "place": "Британские острова (традиционные истоки); Париж, Франция (1900)",
+      "overview": [
+        "Метание молота выросло из традиционных силовых состязаний Британских островов. Легенды о гораздо более древних состязаниях нельзя считать подтверждённой датой основания. Современная мужская дисциплина вошла в олимпийскую программу в 1900 году, женская — в 2000 году."
+      ],
+      "rules": [
+        "Спортивный снаряд состоит из металлического шара, троса и рукоятки. Спортсмены соревнуются на дальность в регламентированном круге с защитным ограждением."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Мужской олимпийский дебют"
+        ],
+        [
+          "2000",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1900 (олімпійський дебют)",
+      "place": "Британські острови (традиційні витоки); Париж, Франція (1900)",
+      "overview": [
+        "Метання молота виросло з традиційних силових змагань Британських островів. Легенди про значно давніші змагання не можна вважати підтвердженою датою заснування. Сучасна чоловіча дисципліна увійшла до олімпійської програми 1900 року, жіноча — 2000 року."
+      ],
+      "rules": [
+        "Спортивний снаряд складається з металевої кулі, троса й руків’я. Спортсмени змагаються на дальність у регламентованому колі із захисною огорожею."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Чоловічий олімпійський дебют"
+        ],
+        [
+          "2000",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "en": {
+      "date": "1911 (modern format); 1912 (Olympic debut)",
+      "place": "Europe; Stockholm, Sweden (1912)",
+      "overview": [
+        "Combined athletic contests have ancient antecedents, notably the Greek pentathlon. The modern ten-event format was contested in 1911 and entered the Olympics in Stockholm in 1912, where Jim Thorpe won. Scoring tables evolved to compare performances across different events."
+      ],
+      "rules": [
+        "The outdoor decathlon comprises ten running, jumping and throwing events over two days. Performances are converted into points, and the highest total wins."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Modern format contested"
+        ],
+        [
+          "1912",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1911 (современный формат); 1912 (олимпийский дебют)",
+      "place": "Европа; Стокгольм, Швеция (1912)",
+      "overview": [
+        "Легкоатлетические многоборья имеют древних предшественников, в частности греческое пятиборье. Современный формат из десяти дисциплин был проведён в 1911 году и вошёл в олимпийскую программу в Стокгольме в 1912 году, где победил Джим Торп. Таблицы очков развивались для сопоставления результатов разных дисциплин."
+      ],
+      "rules": [
+        "Десятиборье на открытом воздухе включает десять беговых, прыжковых и метательных дисциплин за два дня. Результаты переводятся в очки; побеждает набравший наибольшую сумму."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Соревнования в современном формате"
+        ],
+        [
+          "1912",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1911 (сучасний формат); 1912 (олімпійський дебют)",
+      "place": "Європа; Стокгольм, Швеція (1912)",
+      "overview": [
+        "Легкоатлетичні багатоборства мають давніх попередників, зокрема грецьке п’ятиборство. Сучасний формат із десяти дисциплін провели 1911 року, і він увійшов до олімпійської програми у Стокгольмі 1912 року, де переміг Джим Торп. Таблиці балів розвивалися для зіставлення результатів різних дисциплін."
+      ],
+      "rules": [
+        "Десятиборство просто неба охоплює десять бігових, стрибкових і метальних дисциплін за два дні. Результати переводять у бали; перемагає той, хто набрав найбільшу суму."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Змагання в сучасному форматі"
+        ],
+        [
+          "1912",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
+  },
+  "Heptathlon": {
+    "en": {
+      "date": "1981 (first ratified women's world record); 1984 (Olympics)",
+      "place": "International athletics; Los Angeles, USA (1984)",
+      "overview": [
+        "Women's outdoor heptathlon developed from the earlier pentathlon. The first IAAF-ratified women's heptathlon world record was established in 1981. The event replaced the women's Olympic pentathlon at Los Angeles in 1984. Men's indoor heptathlon is a distinct seven-event format."
+      ],
+      "rules": [
+        "Women's outdoor heptathlon combines hurdles, high jump, shot put, 200m, long jump, javelin and 800m over two days. Results are converted into points and added together."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "First ratified women's world record"
+        ],
+        [
+          "1984",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1981 (первый ратифицированный женский мировой рекорд); 1984 (Олимпиада)",
+      "place": "Международная лёгкая атлетика; Лос-Анджелес, США (1984)",
+      "overview": [
+        "Женское семиборье на открытом воздухе выросло из более раннего пятиборья. Первый ратифицированный IAAF мировой рекорд в женском семиборье установлен в 1981 году. Дисциплина заменила женское олимпийское пятиборье в Лос-Анджелесе в 1984 году. Мужское семиборье в помещении — отдельный формат."
+      ],
+      "rules": [
+        "Женское семиборье включает барьерный бег, прыжки в высоту, толкание ядра, бег на 200 м, прыжки в длину, метание копья и бег на 800 м за два дня. Результаты переводятся в очки и суммируются."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Первый ратифицированный женский мировой рекорд"
+        ],
+        [
+          "1984",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1981 (перший ратифікований жіночий світовий рекорд); 1984 (Олімпіада)",
+      "place": "Міжнародна легка атлетика; Лос-Анджелес, США (1984)",
+      "overview": [
+        "Жіноче семиборство просто неба виросло з давнішого п’ятиборства. Перший ратифікований IAAF світовий рекорд у жіночому семиборстві встановлено 1981 року. Дисципліна замінила жіноче олімпійське п’ятиборство в Лос-Анджелесі 1984 року. Чоловіче семиборство в приміщенні — окремий формат."
+      ],
+      "rules": [
+        "Жіноче семиборство охоплює бар’єрний біг, стрибки у висоту, штовхання ядра, біг на 200 м, стрибки в довжину, метання списа та біг на 800 м за два дні. Результати переводять у бали й підсумовують."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Перший ратифікований жіночий світовий рекорд"
+        ],
+        [
+          "1984",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
   }
 }
