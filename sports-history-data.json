@@ -9094,5 +9094,793 @@
         ]
       ]
     }
+  },
+  "Archery": {
+    "en": {
+      "date": "1900 (Olympic debut); 1931 (federation)",
+      "place": "Worldwide ancient roots; Paris, France (1900)",
+      "overview": [
+        "Archery has ancient roots in hunting and cultural traditions across many regions. Organized target competition developed into modern sport. Archery appeared at the Paris Olympics in 1900; the international federation was established in 1931 and archery returned permanently to the Olympic programme in 1972."
+      ],
+      "rules": [
+        "Sporting archery evaluates accuracy against targets under regulated conditions. Target, field and other formats have different scoring systems. Qualified supervision and designated sporting facilities are essential."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympic debut"
+        ],
+        [
+          "1931",
+          "International federation established"
+        ],
+        [
+          "1972",
+          "Permanent Olympic return"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1900 (олимпийский дебют); 1931 (федерация)",
+      "place": "Древние традиции разных стран; Париж, Франция (1900)",
+      "overview": [
+        "Стрельба из лука имеет древние корни в охоте и культурных традициях разных регионов. Организованные соревнования по мишеням превратились в современный спорт. Дисциплина появилась на Олимпиаде в Париже в 1900 году; международная федерация создана в 1931 году, а в 1972 году стрельба из лука окончательно вернулась в олимпийскую программу."
+      ],
+      "rules": [
+        "В спортивной стрельбе из лука оценивается точность попаданий в мишени в регламентированных условиях. Стрельба по мишеням, полевые и другие дисциплины имеют разные системы подсчёта очков. Необходимы квалифицированный контроль и специализированные площадки."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Олимпийский дебют"
+        ],
+        [
+          "1931",
+          "Создание международной федерации"
+        ],
+        [
+          "1972",
+          "Окончательное возвращение в олимпийскую программу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1900 (олімпійський дебют); 1931 (федерація)",
+      "place": "Давні традиції різних країн; Париж, Франція (1900)",
+      "overview": [
+        "Стрільба з лука має давнє коріння в полюванні та культурних традиціях різних регіонів. Організовані змагання за мішенями перетворилися на сучасний спорт. Дисципліна з’явилася на Олімпіаді в Парижі 1900 року; міжнародну федерацію створено 1931 року, а 1972 року стрільба з лука остаточно повернулася до олімпійської програми."
+      ],
+      "rules": [
+        "У спортивній стрільбі з лука оцінюють точність влучань у мішені в регламентованих умовах. Стрільба за мішенями, польові та інші дисципліни мають різні системи підрахунку балів. Необхідні кваліфікований контроль і спеціалізовані майданчики."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Олімпійський дебют"
+        ],
+        [
+          "1931",
+          "Створення міжнародної федерації"
+        ],
+        [
+          "1972",
+          "Остаточне повернення до олімпійської програми"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "en": {
+      "date": "1896 (Olympic milestone); 1907 (federation)",
+      "place": "Europe; Zurich, Switzerland (1907)",
+      "overview": [
+        "Organized target shooting developed through national clubs and competitions before the modern Olympics. Shooting featured at the Athens Games in 1896. In 1907 delegates meeting in Zurich established the international federation now known as ISSF, supporting common regulations and international championships."
+      ],
+      "rules": [
+        "Sport shooting is a precision competition conducted at authorized facilities under strict supervision and safety rules. Olympic disciplines include rifle, pistol and shotgun events with distinct scoring systems."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern Olympic debut"
+        ],
+        [
+          "1907",
+          "International federation founded"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (олимпийский этап); 1907 (федерация)",
+      "place": "Европа; Цюрих, Швейцария (1907)",
+      "overview": [
+        "Организованная стрельба по мишеням развивалась через национальные клубы и соревнования ещё до современных Олимпийских игр. Стрельба вошла в программу Афинских игр 1896 года. В 1907 году делегаты в Цюрихе создали международную федерацию, ныне известную как ISSF, для согласования регламентов и проведения международных чемпионатов."
+      ],
+      "rules": [
+        "Спортивная стрельба — состязание на точность, проводимое на разрешённых объектах под строгим контролем и с соблюдением требований безопасности. Олимпийские дисциплины включают соревнования с винтовкой, пистолетом и стендовую стрельбу с различными системами подсчёта очков."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Современный олимпийский дебют"
+        ],
+        [
+          "1907",
+          "Создание международной федерации"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (олімпійський етап); 1907 (федерація)",
+      "place": "Європа; Цюрих, Швейцарія (1907)",
+      "overview": [
+        "Організована стрільба за мішенями розвивалася через національні клуби та змагання ще до сучасних Олімпійських ігор. Стрільба увійшла до програми Афінських ігор 1896 року. У 1907 році делегати в Цюриху створили міжнародну федерацію, нині відому як ISSF, для узгодження регламентів і проведення міжнародних чемпіонатів."
+      ],
+      "rules": [
+        "Спортивна стрільба — змагання на точність, яке проводять на дозволених об’єктах під суворим контролем і з дотриманням вимог безпеки. Олімпійські дисципліни охоплюють змагання з гвинтівкою, пістолетом і стендову стрільбу з різними системами підрахунку балів."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Сучасний олімпійський дебют"
+        ],
+        [
+          "1907",
+          "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "en": {
+      "date": "1925 (National Darts Association)",
+      "place": "England",
+      "overview": [
+        "Modern darts grew out of British recreational target games. Pub and brewery leagues expanded in the early twentieth century, creating demand for consistent rules. The National Darts Association was established in 1925, and later national tournaments helped the game become an organized spectator sport."
+      ],
+      "rules": [
+        "Players throw darts at a numbered board. In the common 501 format, players reduce a starting score to exactly zero, normally finishing with a double. Different formats have their own rules."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "National Darts Association established"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1925 (Национальная ассоциация дартса)",
+      "place": "Англия",
+      "overview": [
+        "Современный дартс вырос из британских развлекательных игр с мишенями. В начале XX века распространялись клубные лиги при пабах и пивоварнях, что создало потребность в единых правилах. В 1925 году учреждена Национальная ассоциация дартса, а последующие национальные турниры помогли игре стать организованным зрелищным спортом."
+      ],
+      "rules": [
+        "Игроки бросают дротики в размеченную мишень. В распространённом формате 501 необходимо уменьшить начальный счёт ровно до нуля, обычно завершив игру попаданием в сектор удвоения. Другие форматы имеют собственные правила."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Создание Национальной ассоциации дартса"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1925 (Національна асоціація дартсу)",
+      "place": "Англія",
+      "overview": [
+        "Сучасний дартс виріс із британських розважальних ігор із мішенями. На початку XX століття поширювалися клубні ліги при пабах і броварнях, що створило потребу в єдиних правилах. 1925 року засновано Національну асоціацію дартсу, а подальші національні турніри допомогли грі стати організованим видовищним спортом."
+      ],
+      "rules": [
+        "Гравці кидають дротики в розмічену мішень. У поширеному форматі 501 потрібно зменшити початковий рахунок рівно до нуля, зазвичай завершивши гру влучанням у сектор подвоєння. Інші формати мають власні правила."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Створення Національної асоціації дартсу"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "en": {
+      "date": "1923 (international federation milestone)",
+      "place": "Europe; earlier origins disputed",
+      "overview": [
+        "Billiards is a family of cue sports that evolved over centuries in Europe. Modern carom billiards and pocket games developed different tables and scoring systems. The international amateur billiards federation UIFAB was established in 1923; UMB, its successor in carom billiards, was founded in 1959."
+      ],
+      "rules": [
+        "In carom disciplines players score through prescribed contacts between balls on a pocketless table. Three-cushion billiards is one major format. Pocket billiards and snooker have distinct rules."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "UIFAB established"
+        ],
+        [
+          "1959",
+          "UMB founded"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1923 (международный организационный этап)",
+      "place": "Европа; более раннее происхождение спорно",
+      "overview": [
+        "Бильярд — семейство игр с кием, развивавшихся в Европе на протяжении столетий. Современный карамболь и игры с лузами сформировали разные типы столов и системы подсчёта очков. Международная любительская федерация UIFAB создана в 1923 году; её преемница в карамболе UMB основана в 1959 году."
+      ],
+      "rules": [
+        "В карамбольных дисциплинах очки начисляются за предусмотренные правилами контакты шаров на столе без луз. Трёхбортный карамболь — один из основных форматов. Игры с лузами и снукер имеют отдельные правила."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Создание UIFAB"
+        ],
+        [
+          "1959",
+          "Основание UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1923 (міжнародний організаційний етап)",
+      "place": "Європа; давніше походження спірне",
+      "overview": [
+        "Більярд — сімейство ігор із києм, що розвивалися в Європі протягом століть. Сучасний карамболь та ігри з лузами сформували різні типи столів і системи підрахунку балів. Міжнародну аматорську федерацію UIFAB створено 1923 року; її наступницю в карамболі UMB засновано 1959 року."
+      ],
+      "rules": [
+        "У карамбольних дисциплінах бали нараховують за передбачені правилами контакти куль на столі без луз. Трибортний карамболь — один з основних форматів. Ігри з лузами та снукер мають окремі правила."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Створення UIFAB"
+        ],
+        [
+          "1959",
+          "Заснування UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "en": {
+      "date": "1875 (traditional date of origin)",
+      "place": "Jabalpur, India",
+      "overview": [
+        "Snooker is generally traced to British military officers in Jabalpur, India, around 1875, who experimented with existing cue games and additional coloured balls. The game spread to Britain and developed into a professional competition. Joe Davis became a central figure in the early professional championships."
+      ],
+      "rules": [
+        "Players use a cue ball to pot reds and colours in the prescribed order. Each ball has an assigned point value. The higher score wins a frame, and matches consist of a defined number of frames."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Traditionally dated origin in India"
+        ],
+        [
+          "1927",
+          "Joe Davis wins early professional championship"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1875 (традиционная дата возникновения)",
+      "place": "Джабалпур, Индия",
+      "overview": [
+        "Происхождение снукера обычно связывают с британскими офицерами в индийском Джабалпуре около 1875 года, экспериментировавшими с существующими играми на бильярдном столе и дополнительными цветными шарами. Игра распространилась в Великобритании и стала профессиональным спортом. Джо Дэвис сыграл важную роль в становлении ранних профессиональных чемпионатов."
+      ],
+      "rules": [
+        "Игроки с помощью битка забивают красные и цветные шары в установленной последовательности. Каждый шар имеет свою стоимость в очках. Фрейм выигрывает игрок с большим счётом, а матч состоит из установленного количества фреймов."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Традиционная дата возникновения в Индии"
+        ],
+        [
+          "1927",
+          "Победа Джо Дэвиса на раннем профессиональном чемпионате"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1875 (традиційна дата виникнення)",
+      "place": "Джабалпур, Індія",
+      "overview": [
+        "Походження снукеру зазвичай пов’язують із британськими офіцерами в індійському Джабалпурі близько 1875 року, які експериментували з наявними іграми на більярдному столі й додатковими кольоровими кулями. Гра поширилася у Великій Британії та стала професійним спортом. Джо Девіс відіграв важливу роль у становленні ранніх професійних чемпіонатів."
+      ],
+      "rules": [
+        "Гравці за допомогою битка забивають червоні й кольорові кулі у визначеній послідовності. Кожна куля має свою вартість у балах. Фрейм виграє гравець із більшим рахунком, а матч складається з визначеної кількості фреймів."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Традиційна дата виникнення в Індії"
+        ],
+        [
+          "1927",
+          "Перемога Джо Девіса на ранньому професійному чемпіонаті"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "en": {
+      "date": "19th century (modern American development)",
+      "place": "United States; European cue-sport roots",
+      "overview": [
+        "American pocket billiards developed through several nineteenth-century games, including fifteen-ball pool. Equipment improvements and competitive standards supported its expansion. Modern eight-ball and nine-ball emerged as distinct formats during the early twentieth century; nine-ball is commonly dated to around 1920."
+      ],
+      "rules": [
+        "Players use a cue to direct the cue ball into object balls and pot them in pockets. Eight-ball and nine-ball have different target sequences and winning conditions."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Development of American pocket billiards"
+        ],
+        [
+          "Around 1920",
+          "Emergence of nine-ball"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век (современное американское развитие)",
+      "place": "США; европейские корни бильярда",
+      "overview": [
+        "Американский карманный бильярд развивался через несколько игр XIX века, включая пул с пятнадцатью шарами. Совершенствование оборудования и соревновательных стандартов способствовало его распространению. Современные восьмёрка и девятка сформировались как отдельные форматы в начале XX века; возникновение девятки обычно относят примерно к 1920 году."
+      ],
+      "rules": [
+        "Игроки направляют биток кием в прицельные шары и забивают их в лузы. Восьмёрка и девятка различаются последовательностью игры и условиями победы."
+      ],
+      "timeline": [
+        [
+          "XIX век",
+          "Развитие американского карманного бильярда"
+        ],
+        [
+          "Около 1920",
+          "Возникновение девятки"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття (сучасний американський розвиток)",
+      "place": "США; європейське коріння більярду",
+      "overview": [
+        "Американський кишеньковий більярд розвивався через кілька ігор XIX століття, зокрема пул із п’ятнадцятьма кулями. Удосконалення обладнання та змагальних стандартів сприяло його поширенню. Сучасні вісімка й дев’ятка сформувалися як окремі формати на початку XX століття; виникнення дев’ятки зазвичай відносять приблизно до 1920 року."
+      ],
+      "rules": [
+        "Гравці спрямовують биток києм у прицільні кулі та забивають їх у лузи. Вісімка й дев’ятка відрізняються послідовністю гри та умовами перемоги."
+      ],
+      "timeline": [
+        [
+          "XIX століття",
+          "Розвиток американського кишенькового більярду"
+        ],
+        [
+          "Близько 1920",
+          "Виникнення дев’ятки"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "en": {
+      "date": "1895 (tenpin organizational milestone)",
+      "place": "New York, USA; older European bowling traditions",
+      "overview": [
+        "Games involving rolling balls toward pins or targets existed long before modern bowling. Tenpin bowling developed in the United States from earlier traditions. The American Bowling Congress was organized in New York in 1895, promoting standardized rules and equipment."
+      ],
+      "rules": [
+        "In tenpin bowling a player rolls a ball down a lane to knock down ten pins. A game consists of ten frames; strikes and spares earn bonuses. Other bowling variants use different equipment and scoring."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "American Bowling Congress organized"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1895 (организационный этап боулинга с десятью кеглями)",
+      "place": "Нью-Йорк, США; более ранние европейские традиции",
+      "overview": [
+        "Игры с катанием шаров к кеглям или мишеням существовали задолго до современного боулинга. Боулинг с десятью кеглями развивался в США на основе более ранних традиций. В 1895 году в Нью-Йорке создан American Bowling Congress, способствовавший стандартизации правил и оборудования."
+      ],
+      "rules": [
+        "В боулинге с десятью кеглями игрок катит шар по дорожке, стремясь сбить кегли. Игра состоит из десяти фреймов; страйки и спэры дают дополнительные очки. Другие разновидности имеют отличающиеся оборудование и правила."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Создание American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1895 (організаційний етап боулінгу з десятьма кеглями)",
+      "place": "Нью-Йорк, США; давніші європейські традиції",
+      "overview": [
+        "Ігри з котінням куль до кеглів або мішеней існували задовго до сучасного боулінгу. Боулінг із десятьма кеглями розвивався у США на основі давніших традицій. 1895 року в Нью-Йорку створено American Bowling Congress, який сприяв стандартизації правил та обладнання."
+      ],
+      "rules": [
+        "У боулінгу з десятьма кеглями гравець котить кулю доріжкою, прагнучи збити кеглі. Гра складається з десяти фреймів; страйки та спери дають додаткові бали. Інші різновиди мають відмінні обладнання й правила."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Створення American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "en": {
+      "date": "1947 (Italian league milestone)",
+      "place": "Italy; older ball-game traditions",
+      "overview": [
+        "Bocce belongs to a broad family of traditional ball games developed around the Mediterranean and elsewhere. The modern Italian game spread internationally through communities and migration. In 1947 teams around Rivoli, near Turin, formed an Italian league, marking an important stage of formal organization."
+      ],
+      "rules": [
+        "Players roll or throw balls toward a smaller target ball called the pallino. Points depend on proximity to the target at the end of a round. Different bocce disciplines use specific court and throwing regulations."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "First Italian league formed around Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1947 (этап создания итальянской лиги)",
+      "place": "Италия; более древние традиции игр с шарами",
+      "overview": [
+        "Бочче относится к широкому семейству традиционных игр с шарами, развивавшихся в Средиземноморье и других регионах. Современная итальянская игра распространилась по миру благодаря сообществам и миграции. В 1947 году команды из окрестностей Риволи близ Турина сформировали итальянскую лигу, что стало важным этапом официальной организации."
+      ],
+      "rules": [
+        "Игроки катят или бросают шары к меньшему целевому шару — паллино. Очки зависят от близости шаров к цели в конце раунда. Разновидности бочче имеют отдельные требования к площадке и броскам."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Создание первой итальянской лиги в районе Риволи"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1947 (етап створення італійської ліги)",
+      "place": "Італія; давніші традиції ігор із кулями",
+      "overview": [
+        "Бочче належить до широкого сімейства традиційних ігор із кулями, що розвивалися в Середземномор’ї та інших регіонах. Сучасна італійська гра поширилася світом завдяки спільнотам і міграції. 1947 року команди з околиць Ріволі поблизу Турина сформували італійську лігу, що стало важливим етапом офіційної організації."
+      ],
+      "rules": [
+        "Гравці котять або кидають кулі до меншої цільової кулі — паліно. Бали залежать від близькості куль до цілі наприкінці раунду. Різновиди бочче мають окремі вимоги до майданчика та кидків."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Створення першої італійської ліги в районі Ріволі"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "en": {
+      "date": "1907–1910 (traditional origin and first contest)",
+      "place": "La Ciotat, Provence, France",
+      "overview": [
+        "Pétanque developed from Provençal ball games in the early twentieth century. The traditional account dates its emergence to 1907; the French cultural heritage inventory identifies a first competition at La Ciotat in 1910. A national federation was established in 1945."
+      ],
+      "rules": [
+        "Players throw metal balls from a marked circle toward a small wooden target ball. Teams score for balls closer to the target than the opponent's nearest ball. Accuracy and tactical placement are central."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Traditional origin date"
+        ],
+        [
+          "1910",
+          "First competition recorded in the heritage inventory"
+        ],
+        [
+          "1945",
+          "National federation created"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1907–1910 (традиционная дата возникновения и первый конкурс)",
+      "place": "Ла-Сьота, Прованс, Франция",
+      "overview": [
+        "Петанк развился из провансальских игр с шарами в начале XX века. Традиционная версия относит его появление к 1907 году; французский реестр культурного наследия указывает на первый конкурс в Ла-Сьота в 1910 году. Национальная федерация создана в 1945 году."
+      ],
+      "rules": [
+        "Игроки бросают металлические шары из размеченного круга к маленькому деревянному шару-цели. Команды получают очки за шары, расположенные ближе к цели, чем ближайший шар соперника. Основное значение имеют точность и тактическое размещение."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Традиционная дата возникновения"
+        ],
+        [
+          "1910",
+          "Первый конкурс по данным реестра наследия"
+        ],
+        [
+          "1945",
+          "Создание национальной федерации"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1907–1910 (традиційна дата виникнення й перший конкурс)",
+      "place": "Ла-Сьйота, Прованс, Франція",
+      "overview": [
+        "Петанк розвинувся з провансальських ігор із кулями на початку XX століття. Традиційна версія відносить його появу до 1907 року; французький реєстр культурної спадщини вказує на перший конкурс у Ла-Сьйота 1910 року. Національну федерацію створено 1945 року."
+      ],
+      "rules": [
+        "Гравці кидають металеві кулі з розміченого кола до маленької дерев’яної кулі-цілі. Команди отримують бали за кулі, розташовані ближче до цілі, ніж найближча куля суперника. Основне значення мають точність і тактичне розміщення."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Традиційна дата виникнення"
+        ],
+        [
+          "1910",
+          "Перший конкурс за даними реєстру спадщини"
+        ],
+        [
+          "1945",
+          "Створення національної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
+  },
+  "Croquet": {
+    "en": {
+      "date": "1856 (registered rules)",
+      "place": "Ireland and England",
+      "overview": [
+        "The precise origin of modern croquet remains disputed. It spread from Ireland to England during the nineteenth century, and Isaac Spratt registered a written description of the game in London in 1856. The All England Croquet Club was formed at Wimbledon in 1868."
+      ],
+      "rules": [
+        "Players strike balls with mallets through hoops on a lawn. Association croquet and golf croquet use different turn structures and tactical rules. Scoring depends on completing the prescribed objectives."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt registers written rules"
+        ],
+        [
+          "1868",
+          "All England Croquet Club established"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1856 (зарегистрированные правила)",
+      "place": "Ирландия и Англия",
+      "overview": [
+        "Точное происхождение современного крокета остаётся предметом дискуссий. В XIX веке игра распространилась из Ирландии в Англию, а в 1856 году Исаак Спратт зарегистрировал в Лондоне письменное описание правил. В 1868 году в Уимблдоне создан All England Croquet Club."
+      ],
+      "rules": [
+        "Игроки ударами молотков проводят шары через воротца на газоне. Классический крокет и гольф-крокет различаются порядком ходов и тактическими правилами. Результат определяется выполнением установленных задач."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Регистрация письменных правил Спратта"
+        ],
+        [
+          "1868",
+          "Создание All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1856 (зареєстровані правила)",
+      "place": "Ірландія та Англія",
+      "overview": [
+        "Точне походження сучасного крокету залишається предметом дискусій. У XIX столітті гра поширилася з Ірландії до Англії, а 1856 року Ісаак Спратт зареєстрував у Лондоні письмовий опис правил. 1868 року у Вімблдоні створено All England Croquet Club."
+      ],
+      "rules": [
+        "Гравці ударами молотків проводять кулі через ворітця на газоні. Класичний крокет і гольф-крокет відрізняються порядком ходів і тактичними правилами. Результат визначається виконанням установлених завдань."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Реєстрація письмових правил Спратта"
+        ],
+        [
+          "1868",
+          "Створення All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
   }
 }
