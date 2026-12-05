@@ -13794,5 +13794,733 @@
         ]
       ]
     }
+  },
+  "Inline skating": {
+    "en": {
+      "date": "1980s (modern popularization)",
+      "place": "Minnesota, USA; earlier European designs",
+      "overview": [
+        "Inline skates existed before the twentieth century, but modern designs gained popularity through improvements by the Olson brothers in the 1980s. Recreational skating developed alongside racing and artistic disciplines."
+      ],
+      "rules": [
+        "Skaters use boots with wheels arranged in a single line. Speed, artistic and aggressive skating have distinct competition rules."
+      ],
+      "timeline": [
+        [
+          "1980s",
+          "Modern inline skate development"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1980-е (современная популяризация)",
+      "place": "Миннесота, США; более ранние европейские конструкции",
+      "overview": [
+        "Однорядные ролики существовали до XX века, но современные модели получили популярность благодаря усовершенствованиям братьев Олсон в 1980-х. Любительское катание развивалось наряду с гонками и артистическими дисциплинами."
+      ],
+      "rules": [
+        "Спортсмены используют ботинки с колёсами в один ряд. Скоростное, артистическое и агрессивное катание имеют разные правила."
+      ],
+      "timeline": [
+        [
+          "1980-е",
+          "Развитие современных однорядных роликов"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1980-ті (сучасна популяризація)",
+      "place": "Міннесота, США; давніші європейські конструкції",
+      "overview": [
+        "Однорядні ролики існували до XX століття, але сучасні моделі набули популярності завдяки вдосконаленням братів Олсон у 1980-х. Аматорське катання розвивалося поряд із перегонами й артистичними дисциплінами."
+      ],
+      "rules": [
+        "Спортсмени використовують черевики з колесами в один ряд. Швидкісне, артистичне й агресивне катання мають різні правила."
+      ],
+      "timeline": [
+        [
+          "1980-ті",
+          "Розвиток сучасних однорядних роликів"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "en": {
+      "date": "1935",
+      "place": "Chicago, USA",
+      "overview": [
+        "Roller derby began as a commercial endurance skating spectacle promoted by Leo Seltzer in 1935. It evolved into a contact team sport. A grassroots revival in the early twenty-first century popularized flat-track competition."
+      ],
+      "rules": [
+        "Teams skate around an oval track. Designated scoring skaters earn points by legally passing opponents, while blockers support their teammates within contact rules."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Early Chicago event"
+        ],
+        [
+          "2005",
+          "WFTDA adopts its current name"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1935",
+      "place": "Чикаго, США",
+      "overview": [
+        "Роллер-дерби возникло в 1935 году как зрелищное соревнование на выносливость, организованное Лео Зельцером. Оно превратилось в контактный командный спорт. Возрождение в начале XXI века популяризировало соревнования на плоском треке."
+      ],
+      "rules": [
+        "Команды движутся по овальному треку. Назначенные атакующие набирают очки за разрешённые обгоны соперников, а блокирующие помогают команде в рамках правил контакта."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Ранние соревнования в Чикаго"
+        ],
+        [
+          "2005",
+          "WFTDA получает современное название"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1935",
+      "place": "Чикаго, США",
+      "overview": [
+        "Ролер-дербі виникло 1935 року як видовищне змагання на витривалість, організоване Лео Зельцером. Воно перетворилося на контактний командний спорт. Відродження на початку XXI століття популяризувало змагання на плоскому треку."
+      ],
+      "rules": [
+        "Команди рухаються овальним треком. Призначені атакувальні гравці набирають бали за дозволені обгони суперників, а блокувальники допомагають команді в межах правил контакту."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Ранні змагання в Чикаго"
+        ],
+        [
+          "2005",
+          "WFTDA отримує сучасну назву"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "en": {
+      "date": "1970s (organized recreational development)",
+      "place": "Spain and France",
+      "overview": [
+        "Canyon exploration has older roots in geography and mountaineering. In the 1970s mountain guides and caving instructors began organizing recreational canyoning in the Sierra de Guara and southern French Alps."
+      ],
+      "rules": [
+        "Participants travel through natural gorges using hiking, swimming and controlled rope techniques. There is no universal competitive format. Professional guidance and assessment of water and weather hazards are essential."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Organized recreational canyoning develops"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1970-е (организованное любительское развитие)",
+      "place": "Испания и Франция",
+      "overview": [
+        "Исследование каньонов имеет более ранние корни в географии и альпинизме. В 1970-х горные гиды и инструкторы спелеологии начали организовывать любительские спуски в Сьерра-де-Гуара и южных Французских Альпах."
+      ],
+      "rules": [
+        "Участники проходят природные ущелья пешком, вплавь и с применением контролируемых верёвочных техник. Единого соревновательного формата нет. Необходимы профессиональное сопровождение и оценка водных и погодных рисков."
+      ],
+      "timeline": [
+        [
+          "1970-е",
+          "Развитие организованного каньонинга"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1970-ті (організований аматорський розвиток)",
+      "place": "Іспанія та Франція",
+      "overview": [
+        "Дослідження каньйонів має давніше коріння в географії та альпінізмі. У 1970-х гірські гіди та інструктори спелеології почали організовувати аматорські спуски в Сьєрра-де-Гуара й південних Французьких Альпах."
+      ],
+      "rules": [
+        "Учасники проходять природні ущелини пішки, уплав і з використанням контрольованих мотузкових технік. Єдиного змагального формату немає. Необхідні професійний супровід та оцінка водних і погодних ризиків."
+      ],
+      "timeline": [
+        [
+          "1970-ті",
+          "Розвиток організованого каньйонінгу"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "en": {
+      "date": "1912 (Olympic debut)",
+      "place": "European riding traditions; Stockholm, Sweden",
+      "overview": [
+        "Dressage developed from classical horsemanship and cavalry training. It entered the Olympic programme in 1912. The FEI was established in 1921 to organize international equestrian sport."
+      ],
+      "rules": [
+        "Horse and rider perform prescribed movements. Judges assess accuracy, balance and harmony; horse welfare is fundamental."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympic debut"
+        ],
+        [
+          "1921",
+          "FEI established"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1912 (олимпийский дебют)",
+      "place": "Европейские традиции верховой езды; Стокгольм, Швеция",
+      "overview": [
+        "Выездка развилась из классического искусства верховой езды и кавалерийской подготовки. Она вошла в олимпийскую программу в 1912 году. В 1921 году создана FEI для организации международного конного спорта."
+      ],
+      "rules": [
+        "Лошадь и всадник выполняют установленные движения. Судьи оценивают точность, равновесие и гармонию; благополучие лошади имеет первостепенное значение."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Олимпийский дебют"
+        ],
+        [
+          "1921",
+          "Создание FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1912 (олімпійський дебют)",
+      "place": "Європейські традиції верхової їзди; Стокгольм, Швеція",
+      "overview": [
+        "Виїздка розвинулася з класичного мистецтва верхової їзди й кавалерійської підготовки. Вона увійшла до олімпійської програми 1912 року. 1921 року створено FEI для організації міжнародного кінного спорту."
+      ],
+      "rules": [
+        "Кінь і вершник виконують установлені рухи. Судді оцінюють точність, рівновагу й гармонію; добробут коня має першочергове значення."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Олімпійський дебют"
+        ],
+        [
+          "1921",
+          "Створення FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "en": {
+      "date": "1900 (early Olympic jumping events)",
+      "place": "Europe; Paris, France",
+      "overview": [
+        "Show jumping grew from equestrian obstacle contests. Jumping events appeared at the Paris Olympics in 1900, and the discipline became a regular Olympic event from 1912. The first FEI jumping world championship took place in Paris in 1953."
+      ],
+      "rules": [
+        "Horse and rider negotiate a course of obstacles. Penalties and time determine results under the applicable format."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Early Olympic jumping events"
+        ],
+        [
+          "1953",
+          "First FEI jumping world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1900 (ранние олимпийские соревнования)",
+      "place": "Европа; Париж, Франция",
+      "overview": [
+        "Конкур вырос из конных состязаний с препятствиями. Прыжковые соревнования прошли на Олимпиаде в Париже в 1900 году, а с 1912 года дисциплина регулярно входит в олимпийскую программу. Первый чемпионат мира FEI по конкуру состоялся в Париже в 1953 году."
+      ],
+      "rules": [
+        "Лошадь и всадник преодолевают маршрут с препятствиями. Результат определяют штрафы и время согласно регламенту."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Ранние олимпийские прыжковые соревнования"
+        ],
+        [
+          "1953",
+          "Первый чемпионат мира FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1900 (ранні олімпійські змагання)",
+      "place": "Європа; Париж, Франція",
+      "overview": [
+        "Конкур виріс із кінних змагань із перешкодами. Стрибкові змагання відбулися на Олімпіаді в Парижі 1900 року, а з 1912 року дисципліна регулярно входить до олімпійської програми. Перший чемпіонат світу FEI з конкуру відбувся в Парижі 1953 року."
+      ],
+      "rules": [
+        "Кінь і вершник долають маршрут із перешкодами. Результат визначають штрафи й час відповідно до регламенту."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Ранні олімпійські стрибкові змагання"
+        ],
+        [
+          "1953",
+          "Перший чемпіонат світу FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "en": {
+      "date": "1912",
+      "place": "Stockholm, Sweden",
+      "overview": [
+        "Eventing emerged from military tests of the versatility and endurance of horses and riders. Its Olympic debut occurred in 1912. The modern competition developed into three complementary phases."
+      ],
+      "rules": [
+        "Dressage, cross-country and show jumping test different skills. Penalties are combined across phases, with veterinary checks and welfare rules protecting horses."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1912",
+      "place": "Стокгольм, Швеция",
+      "overview": [
+        "Конное троеборье выросло из военных испытаний универсальности и выносливости лошадей и всадников. Олимпийский дебют состоялся в 1912 году. Современные соревнования сформировались из трёх взаимодополняющих этапов."
+      ],
+      "rules": [
+        "Выездка, кросс и конкур проверяют разные навыки. Штрафы суммируются по этапам, а ветеринарные проверки и правила благополучия защищают лошадей."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1912",
+      "place": "Стокгольм, Швеція",
+      "overview": [
+        "Кінне триборство виросло з військових випробувань універсальності й витривалості коней та вершників. Олімпійський дебют відбувся 1912 року. Сучасні змагання сформувалися з трьох взаємодоповнювальних етапів."
+      ],
+      "rules": [
+        "Виїздка, крос і конкур перевіряють різні навички. Штрафи підсумовують за етапами, а ветеринарні перевірки й правила добробуту захищають коней."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "en": {
+      "date": "Ancient origins; exact date uncertain",
+      "place": "Asia; later international development",
+      "overview": [
+        "Polo grew from ancient mounted ball games in Asia. Its exact origin is uncertain. Modern club polo spread through India and Britain during the nineteenth century and subsequently developed internationally."
+      ],
+      "rules": [
+        "In outdoor polo, two teams of four riders use mallets to direct a ball into the opposing goal. Matches are divided into periods called chukkas."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Modern club polo expands"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Древние истоки; точная дата неизвестна",
+      "place": "Азия; последующее международное развитие",
+      "overview": [
+        "Конное поло выросло из древних азиатских игр с мячом верхом на лошади. Точное происхождение неизвестно. Современное клубное поло распространилось через Индию и Великобританию в XIX веке, а затем стало международным спортом."
+      ],
+      "rules": [
+        "В поло на открытом поле две команды по четыре всадника направляют мяч молотками в ворота соперника. Матчи делятся на периоды — чаккеры."
+      ],
+      "timeline": [
+        [
+          "XIX век",
+          "Распространение современного клубного поло"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Давні витоки; точна дата невідома",
+      "place": "Азія; подальший міжнародний розвиток",
+      "overview": [
+        "Кінне поло виросло з давніх азійських ігор із м’ячем верхи на коні. Точне походження невідоме. Сучасне клубне поло поширилося через Індію та Велику Британію у XIX столітті, а згодом стало міжнародним спортом."
+      ],
+      "rules": [
+        "У поло на відкритому полі дві команди по чотири вершники спрямовують м’яч молотками у ворота суперника. Матчі поділяють на періоди — чакери."
+      ],
+      "timeline": [
+        [
+          "XIX століття",
+          "Поширення сучасного клубного поло"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "en": {
+      "date": "Ancient origins; 18th century (British development)",
+      "place": "Worldwide ancient traditions; Great Britain",
+      "overview": [
+        "Horse racing has ancient antecedents in many societies. Organized racing became an important part of British sporting culture during the eighteenth century, with increasingly formal rules and race meetings."
+      ],
+      "rules": [
+        "Horses compete over a prescribed distance, with the finishing order determining the result. Flat and obstacle racing have separate regulations. Veterinary oversight and animal welfare are essential."
+      ],
+      "timeline": [
+        [
+          "18th century",
+          "Expansion of organized British racing"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Древние истоки; XVIII век (британское развитие)",
+      "place": "Древние традиции разных стран; Великобритания",
+      "overview": [
+        "Скачки имеют древних предшественников во многих обществах. Организованные скачки стали важной частью британской спортивной культуры XVIII века, с постепенным оформлением правил и регулярных соревнований."
+      ],
+      "rules": [
+        "Лошади соревнуются на установленной дистанции, а результат определяется порядком финиша. Гладкие скачки и скачки с препятствиями имеют отдельные регламенты. Необходимы ветеринарный контроль и соблюдение благополучия животных."
+      ],
+      "timeline": [
+        [
+          "XVIII век",
+          "Распространение организованных британских скачек"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Давні витоки; XVIII століття (британський розвиток)",
+      "place": "Давні традиції різних країн; Велика Британія",
+      "overview": [
+        "Кінні перегони мають давніх попередників у багатьох суспільствах. Організовані перегони стали важливою частиною британської спортивної культури XVIII століття, з поступовим оформленням правил і регулярних змагань."
+      ],
+      "rules": [
+        "Коні змагаються на визначеній дистанції, а результат визначає порядок фінішу. Гладкі перегони й перегони з перешкодами мають окремі регламенти. Необхідні ветеринарний контроль і дотримання добробуту тварин."
+      ],
+      "timeline": [
+        [
+          "XVIII століття",
+          "Поширення організованих британських перегонів"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "en": {
+      "date": "1920 (Olympic milestone); 1983 (FEI recognition)",
+      "place": "Europe; Antwerp, Belgium (1920)",
+      "overview": [
+        "Equestrian vaulting developed from gymnastic exercises on horseback and riding traditions. A related vaulting competition appeared at the 1920 Antwerp Olympics. FEI recognized modern vaulting in 1983."
+      ],
+      "rules": [
+        "Individuals or teams perform gymnastic routines on a horse moving in a circle under the control of a lunger. Judging considers execution, artistic performance and the horse's movement."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympic vaulting competition"
+        ],
+        [
+          "1983",
+          "FEI discipline recognition"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1920 (олимпийский этап); 1983 (признание FEI)",
+      "place": "Европа; Антверпен, Бельгия (1920)",
+      "overview": [
+        "Конная вольтижировка развилась из гимнастических упражнений на лошади и традиций верховой езды. Родственные соревнования прошли на Олимпиаде в Антверпене в 1920 году. В 1983 году FEI признала современную вольтижировку."
+      ],
+      "rules": [
+        "Отдельные спортсмены или команды выполняют гимнастические композиции на лошади, движущейся по кругу под управлением кордового. Оценка учитывает исполнение, артистизм и движение лошади."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Олимпийские соревнования"
+        ],
+        [
+          "1983",
+          "Признание дисциплины FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1920 (олімпійський етап); 1983 (визнання FEI)",
+      "place": "Європа; Антверпен, Бельгія (1920)",
+      "overview": [
+        "Кінна вольтижировка розвинулася з гімнастичних вправ на коні й традицій верхової їзди. Споріднені змагання відбулися на Олімпіаді в Антверпені 1920 року. 1983 року FEI визнала сучасну вольтижировку."
+      ],
+      "rules": [
+        "Окремі спортсмени або команди виконують гімнастичні композиції на коні, що рухається колом під керуванням кордового. Оцінка враховує виконання, артистизм і рух коня."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Олімпійські змагання"
+        ],
+        [
+          "1983",
+          "Визнання дисципліни FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "en": {
+      "date": "1982 (FEI recognition)",
+      "place": "International development",
+      "overview": [
+        "Long-distance horse riding has roots in transport and military travel. Modern endurance competitions developed as regulated tests of stamina. The FEI recognized endurance in 1982."
+      ],
+      "rules": [
+        "Horse and rider cover a defined long-distance course. Veterinary inspections assess the horse's fitness to continue. Finishing time matters only alongside compliance with welfare and competition rules."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "FEI discipline recognition"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1982 (признание FEI)",
+      "place": "Международное развитие",
+      "overview": [
+        "Верховая езда на дальние расстояния имеет корни в транспорте и военных переходах. Современные конные пробеги сформировались как регламентированные испытания выносливости. В 1982 году FEI признала дисциплину."
+      ],
+      "rules": [
+        "Лошадь и всадник проходят установленную длинную дистанцию. Ветеринарные проверки определяют готовность лошади продолжать движение. Время финиша учитывается только при соблюдении правил соревнований и благополучия животных."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Признание дисциплины FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1982 (визнання FEI)",
+      "place": "Міжнародний розвиток",
+      "overview": [
+        "Верхова їзда на далекі відстані має коріння в транспорті та військових переходах. Сучасні кінні пробіги сформувалися як регламентовані випробування витривалості. 1982 року FEI визнала дисципліну."
+      ],
+      "rules": [
+        "Кінь і вершник проходять визначену довгу дистанцію. Ветеринарні перевірки визначають готовність коня продовжувати рух. Час фінішу враховують лише за дотримання правил змагань і добробуту тварин."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Визнання дисципліни FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
   }
 }
