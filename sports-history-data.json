@@ -1686,5 +1686,575 @@
         ]
       ]
     }
+  },
+  "Handball": {
+    "en": {
+      "date": "Early 20th century; 1936 Olympic debut",
+      "place": "Northern and Central Europe",
+      "overview": [
+        "Modern handball developed from European ball games and physical education traditions. Both outdoor and indoor formats emerged; no single date captures the entire development.",
+        "Field handball appeared at Berlin in 1936. The international federation was founded in 1946. Indoor men's handball entered the Olympic programme in Munich in 1972, followed by women's handball in 1976."
+      ],
+      "rules": [
+        "Indoor teams have seven players including the goalkeeper. Players pass, dribble and shoot at the opposing goal."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Field handball at the Olympics"
+        ],
+        [
+          "1946",
+          "IHF founded"
+        ],
+        [
+          "1972",
+          "Men's indoor Olympic debut"
+        ],
+        [
+          "1976",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Начало XX века; олимпийский дебют в 1936 году",
+      "place": "Северная и Центральная Европа",
+      "overview": [
+        "Современный гандбол вырос из европейских игр с мячом и традиций физического воспитания. Существовали полевой и зальный форматы; единой даты возникновения нет.",
+        "Полевой гандбол представлен в Берлине в 1936 году. В 1946 году создана международная федерация. Мужской зальный гандбол вошёл в программу Игр 1972 года в Мюнхене, женский — в 1976 году."
+      ],
+      "rules": [
+        "В зальном гандболе семь игроков в команде, включая вратаря. Игроки передают и ведут мяч, бросают его в ворота."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Полевой гандбол на Олимпиаде"
+        ],
+        [
+          "1946",
+          "Создание IHF"
+        ],
+        [
+          "1972",
+          "Дебют мужского зального гандбола"
+        ],
+        [
+          "1976",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Початок XX століття; олімпійський дебют 1936 року",
+      "place": "Північна та Центральна Європа",
+      "overview": [
+        "Сучасний гандбол виріс із європейських ігор із м’ячем і традицій фізичного виховання. Існували польовий та зальний формати; єдиної дати виникнення немає.",
+        "Польовий гандбол представлено в Берліні 1936 року. У 1946 році створено міжнародну федерацію. Чоловічий зальний гандбол увійшов до програми Ігор 1972 року в Мюнхені, жіночий — 1976 року."
+      ],
+      "rules": [
+        "У зальному гандболі сім гравців у команді, включно з воротарем. Гравці передають і ведуть м’яч, кидають його у ворота."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Польовий гандбол на Олімпіаді"
+        ],
+        [
+          "1946",
+          "Створення IHF"
+        ],
+        [
+          "1972",
+          "Дебют чоловічого зального гандболу"
+        ],
+        [
+          "1976",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "en": {
+      "date": "1880s (modern rules)",
+      "place": "United States",
+      "overview": [
+        "American football developed from association football and rugby traditions in American colleges. The Rutgers–Princeton contest of 1869 was closer to soccer than today's gridiron game.",
+        "Walter Camp helped reshape rugby-style play during the 1880s, introducing a distinct system of possession and downs. Professional competition subsequently developed from athletic clubs."
+      ],
+      "rules": [
+        "Teams advance the ball through running and passing, seeking touchdowns or field goals. A series of downs limits opportunities to advance."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Rutgers–Princeton college contest"
+        ],
+        [
+          "1880s",
+          "Camp's rules reforms"
+        ],
+        [
+          "1892",
+          "Early documented professional payment"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1880-е (современные правила)",
+      "place": "США",
+      "overview": [
+        "Американский футбол развился из футбольных и регбийных традиций американских колледжей. Встреча Ратгерса и Принстона 1869 года была ближе к обычному футболу, чем к современной игре.",
+        "Уолтер Кэмп в 1880-х помог преобразовать регбийный формат, сформировав особую систему владения мячом и попыток. Профессиональные соревнования позднее выросли из спортивных клубов."
+      ],
+      "rules": [
+        "Команды продвигают мяч бегом и передачами, стремясь заработать тачдаун или филд-гол. Число попыток продвижения ограничено."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Матч Ратгерса и Принстона"
+        ],
+        [
+          "1880-е",
+          "Реформы Кэмпа"
+        ],
+        [
+          "1892",
+          "Ранняя документированная оплата игроку"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1880-ті (сучасні правила)",
+      "place": "США",
+      "overview": [
+        "Американський футбол розвинувся з футбольних і регбійних традицій американських коледжів. Зустріч Ратгерса та Принстона 1869 року була ближчою до звичайного футболу, ніж до сучасної гри.",
+        "Волтер Кемп у 1880-х допоміг перетворити регбійний формат, сформувавши особливу систему володіння м’ячем і спроб. Професійні змагання згодом виросли зі спортивних клубів."
+      ],
+      "rules": [
+        "Команди просувають м’яч бігом і передачами, прагнучи заробити тачдаун або філд-гол. Кількість спроб просування обмежена."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Матч Ратгерса та Принстона"
+        ],
+        [
+          "1880-ті",
+          "Реформи Кемпа"
+        ],
+        [
+          "1892",
+          "Рання документована оплата гравцеві"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "en": {
+      "date": "Late 19th century; 1926 federation milestone",
+      "place": "England; Berlin and London (1926)",
+      "overview": [
+        "Table tennis evolved as an indoor adaptation of racket games after lawn tennis gained popularity in the late nineteenth century. Early equipment varied considerably.",
+        "International organization in 1926 established common competition structures and the first world championships in London. Table tennis entered the Olympics in 1988."
+      ],
+      "rules": [
+        "Singles and doubles players strike a light ball across a net on a table. Spin, placement and reaction speed shape tactics."
+      ],
+      "timeline": [
+        [
+          "1880s",
+          "Lawn tennis popularity stimulates indoor variants"
+        ],
+        [
+          "1926",
+          "ITTF and first world championships"
+        ],
+        [
+          "1988",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Конец XIX века; создание федерации в 1926 году",
+      "place": "Англия; Берлин и Лондон (1926)",
+      "overview": [
+        "Настольный теннис возник как комнатная разновидность ракеточных игр после распространения лаун-тенниса в конце XIX века. Ранний инвентарь сильно различался.",
+        "Международная организация в 1926 году заложила основу общих соревнований и первого чемпионата мира в Лондоне. В 1988 году настольный теннис вошёл в олимпийскую программу."
+      ],
+      "rules": [
+        "В одиночных и парных матчах игроки перебивают лёгкий мяч через сетку на столе. Тактика зависит от вращения, направления и скорости реакции."
+      ],
+      "timeline": [
+        [
+          "1880-е",
+          "Распространение комнатных вариантов"
+        ],
+        [
+          "1926",
+          "ITTF и первый чемпионат мира"
+        ],
+        [
+          "1988",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Кінець XIX століття; створення федерації 1926 року",
+      "place": "Англія; Берлін і Лондон (1926)",
+      "overview": [
+        "Настільний теніс виник як кімнатний різновид ракеткових ігор після поширення лаун-тенісу наприкінці XIX століття. Ранній інвентар суттєво відрізнявся.",
+        "Міжнародна організація 1926 року заклала основу спільних змагань і першого чемпіонату світу в Лондоні. 1988 року настільний теніс увійшов до олімпійської програми."
+      ],
+      "rules": [
+        "В одиночних і парних матчах гравці перебивають легкий м’яч через сітку на столі. Тактика залежить від обертання, напрямку та швидкості реакції."
+      ],
+      "timeline": [
+        [
+          "1880-ті",
+          "Поширення кімнатних варіантів"
+        ],
+        [
+          "1926",
+          "ITTF і перший чемпіонат світу"
+        ],
+        [
+          "1988",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "en": {
+      "date": "19th century; 1934 federation milestone",
+      "place": "British India and Britain",
+      "overview": [
+        "Earlier shuttlecock games existed in several cultures. Modern badminton developed through nineteenth-century play in British India and Britain, rather than a single securely established invention date.",
+        "The international federation was founded in London on 5 July 1934. Badminton became a medal sport at the 1992 Olympics, and the federation adopted the BWF name in 2006."
+      ],
+      "rules": [
+        "Players use rackets to hit a shuttlecock over a net. Singles and doubles require agility, precise placement and rapid changes of direction."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Modern game develops"
+        ],
+        [
+          "1934",
+          "International federation founded"
+        ],
+        [
+          "1992",
+          "Olympic medal debut"
+        ],
+        [
+          "2006",
+          "BWF name adopted"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век; создание федерации в 1934 году",
+      "place": "Британская Индия и Великобритания",
+      "overview": [
+        "Игры с воланом существовали в разных культурах. Современный бадминтон развивался в XIX веке в Британской Индии и Великобритании; единой достоверной даты изобретения нет.",
+        "Международная федерация создана в Лондоне 5 июля 1934 года. В 1992 году бадминтон стал медальным олимпийским видом спорта, а в 2006 году федерация получила название BWF."
+      ],
+      "rules": [
+        "Игроки ракетками перебивают волан через сетку. Одиночные и парные матчи требуют ловкости, точности и быстрых перемещений."
+      ],
+      "timeline": [
+        [
+          "XIX век",
+          "Формирование современной игры"
+        ],
+        [
+          "1934",
+          "Создание международной федерации"
+        ],
+        [
+          "1992",
+          "Олимпийский медальный дебют"
+        ],
+        [
+          "2006",
+          "Название BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття; створення федерації 1934 року",
+      "place": "Британська Індія та Велика Британія",
+      "overview": [
+        "Ігри з воланом існували в різних культурах. Сучасний бадмінтон розвивався у XIX столітті в Британській Індії та Великій Британії; єдиної достовірної дати винайдення немає.",
+        "Міжнародну федерацію створено в Лондоні 5 липня 1934 року. 1992 року бадмінтон став медальним олімпійським видом спорту, а 2006 року федерація отримала назву BWF."
+      ],
+      "rules": [
+        "Гравці ракетками перебивають волан через сітку. Одиночні та парні матчі потребують спритності, точності й швидких переміщень."
+      ],
+      "timeline": [
+        [
+          "XIX століття",
+          "Формування сучасної гри"
+        ],
+        [
+          "1934",
+          "Створення міжнародної федерації"
+        ],
+        [
+          "1992",
+          "Олімпійський медальний дебют"
+        ],
+        [
+          "2006",
+          "Назва BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "en": {
+      "date": "1457 (documentary evidence); 1744 (written rules)",
+      "place": "Scotland",
+      "overview": [
+        "The exact invention of golf is uncertain. A Scottish parliamentary act of 1457 banning golf and football demonstrates that golf was already known at the time.",
+        "Written rules for competition appeared in Edinburgh in 1744. Clubs and courses later developed shared conventions, including the familiar eighteen-hole round."
+      ],
+      "rules": [
+        "Players aim to complete a course in as few strokes as possible. Stroke play and match play are distinct scoring formats."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Scottish parliamentary record"
+        ],
+        [
+          "1744",
+          "Written competition rules"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1457 (документальное свидетельство); 1744 (письменные правила)",
+      "place": "Шотландия",
+      "overview": [
+        "Точное происхождение гольфа неизвестно. Шотландский парламентский акт 1457 года, запрещавший гольф и футбол, показывает, что игра уже была известна.",
+        "В 1744 году в Эдинбурге появились письменные правила соревнований. Впоследствии клубы и поля выработали общие стандарты, включая привычный раунд из восемнадцати лунок."
+      ],
+      "rules": [
+        "Игроки стремятся пройти поле за минимальное число ударов. Игра на счёт ударов и матчевый формат различаются системой определения победителя."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Парламентское свидетельство"
+        ],
+        [
+          "1744",
+          "Письменные правила соревнований"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1457 (документальне свідчення); 1744 (письмові правила)",
+      "place": "Шотландія",
+      "overview": [
+        "Точне походження гольфу невідоме. Шотландський парламентський акт 1457 року, що забороняв гольф і футбол, показує, що гра вже була відома.",
+        "1744 року в Единбурзі з’явилися письмові правила змагань. Згодом клуби й поля виробили спільні стандарти, зокрема звичний раунд із вісімнадцяти лунок."
+      ],
+      "rules": [
+        "Гравці прагнуть пройти поле за мінімальну кількість ударів. Гра на рахунок ударів і матчевий формат відрізняються системою визначення переможця."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Парламентське свідчення"
+        ],
+        [
+          "1744",
+          "Письмові правила змагань"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "en": {
+      "date": "1896 (modern Olympic milestone)",
+      "place": "Europe; Athens, Greece (Olympics)",
+      "overview": [
+        "Modern sport fencing grew from historical swordsmanship and European teaching traditions. The transition from practical combat to regulated competition involved changes in equipment and scoring.",
+        "Fencing featured in the inaugural modern Olympics of 1896. The establishment of the international federation in 1913 helped coordinate rules and international competitions."
+      ],
+      "rules": [
+        "Competitive fencing has three weapons: foil, épée and sabre. Their valid target areas and scoring conventions differ; protective equipment is essential."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern Olympic debut"
+        ],
+        [
+          "1913",
+          "FIE founded"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (современный олимпийский этап)",
+      "place": "Европа; Афины, Греция (Олимпиада)",
+      "overview": [
+        "Современное спортивное фехтование выросло из исторического искусства владения клинком и европейских школ обучения. Переход к регулируемым соревнованиям сопровождался изменениями экипировки и судейства.",
+        "Фехтование вошло в программу первых современных Олимпийских игр 1896 года. Создание международной федерации в 1913 году способствовало согласованию правил и организации соревнований."
+      ],
+      "rules": [
+        "Спортивное фехтование включает рапиру, шпагу и саблю. Различаются зоны поражения и правила начисления очков; защитная экипировка обязательна."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Современный олимпийский дебют"
+        ],
+        [
+          "1913",
+          "Создание FIE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (сучасний олімпійський етап)",
+      "place": "Європа; Афіни, Греція (Олімпіада)",
+      "overview": [
+        "Сучасне спортивне фехтування виросло з історичного мистецтва володіння клинком і європейських шкіл навчання. Перехід до регульованих змагань супроводжувався змінами екіпірування та суддівства.",
+        "Фехтування увійшло до програми перших сучасних Олімпійських ігор 1896 року. Створення міжнародної федерації 1913 року сприяло узгодженню правил та організації змагань."
+      ],
+      "rules": [
+        "Спортивне фехтування охоплює рапіру, шпагу й шаблю. Відрізняються зони ураження та правила нарахування балів; захисне екіпірування обов’язкове."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Сучасний олімпійський дебют"
+        ],
+        [
+          "1913",
+          "Створення FIE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
   }
 }
