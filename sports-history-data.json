@@ -12962,5 +12962,837 @@
         ]
       ]
     }
+  },
+  "Racquetball": {
+    "en": {
+      "date": "1950",
+      "place": "Greenwich, USA",
+      "overview": [
+        "Joe Sobek developed a short strung racket in 1950 to create a new indoor court game. International organization followed in 1979."
+      ],
+      "rules": [
+        "Players alternate striking a ball against the front wall before its second floor bounce."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Racket developed"
+        ],
+        [
+          "1979",
+          "International federation founded"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1950",
+      "place": "Гринвич, США",
+      "overview": [
+        "В 1950 году Джо Собек разработал короткую ракетку со струнами для новой игры в закрытом корте. Международная федерация создана в 1979 году."
+      ],
+      "rules": [
+        "Игроки поочерёдно направляют мяч в переднюю стену до второго отскока от пола."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Разработка ракетки"
+        ],
+        [
+          "1979",
+          "Создание международной федерации"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1950",
+      "place": "Гринвіч, США",
+      "overview": [
+        "1950 року Джо Собек розробив коротку ракетку зі струнами для нової гри в закритому корті. Міжнародну федерацію створено 1979 року."
+      ],
+      "rules": [
+        "Гравці почергово спрямовують м’яч у передню стіну до другого відскоку від підлоги."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Розробка ракетки"
+        ],
+        [
+          "1979",
+          "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "en": {
+      "date": "Medieval period; modern organization in the 19th century",
+      "place": "British Isles",
+      "overview": [
+        "Lawn bowls developed from traditional European ball games. British clubs helped preserve and standardize the modern lawn game during the nineteenth century."
+      ],
+      "rules": [
+        "Players roll biased bowls toward a small target ball called the jack. Points reward proximity to the jack."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Modern club organization"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Средневековье; современная организация в XIX веке",
+      "place": "Британские острова",
+      "overview": [
+        "Лаун-боулз вырос из традиционных европейских игр с шарами. Британские клубы способствовали сохранению и стандартизации современной игры на газоне в XIX веке."
+      ],
+      "rules": [
+        "Игроки катят асимметричные шары к небольшому шару-цели. Очки начисляются за близость к цели."
+      ],
+      "timeline": [
+        [
+          "XIX век",
+          "Современная клубная организация"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Середньовіччя; сучасна організація в XIX столітті",
+      "place": "Британські острови",
+      "overview": [
+        "Лаун-боулз виріс із традиційних європейських ігор із кулями. Британські клуби сприяли збереженню та стандартизації сучасної гри на газоні в XIX столітті."
+      ],
+      "rules": [
+        "Гравці котять асиметричні кулі до невеликої кулі-цілі. Бали нараховують за близькість до цілі."
+      ],
+      "timeline": [
+        [
+          "XIX століття",
+          "Сучасна клубна організація"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "en": {
+      "date": "19th century; 1924 (Olympics)",
+      "place": "Norway; Chamonix, France (1924)",
+      "overview": [
+        "Ski jumping developed in Norway from traditional skiing and organized jumping contests. It entered the first Olympic Winter Games in 1924. Equipment, hill design and judging evolved throughout the twentieth century."
+      ],
+      "rules": [
+        "Results combine jump distance and style, with compensation rules in relevant competitions. Athletes compete on specialized hills."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympic debut"
+        ],
+        [
+          "2014",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век; 1924 (Олимпиада)",
+      "place": "Норвегия; Шамони, Франция (1924)",
+      "overview": [
+        "Прыжки с трамплина развились в Норвегии из лыжных традиций и организованных состязаний. Дисциплина вошла в программу первых зимних Олимпийских игр 1924 года. Экипировка, конструкция трамплинов и судейство менялись в XX веке."
+      ],
+      "rules": [
+        "Результат сочетает дальность прыжка и оценку стиля с предусмотренными регламентом компенсациями. Соревнования проходят на специальных трамплинах."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Олимпийский дебют"
+        ],
+        [
+          "2014",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття; 1924 (Олімпіада)",
+      "place": "Норвегія; Шамоні, Франція (1924)",
+      "overview": [
+        "Стрибки з трампліна розвинулися в Норвегії з лижних традицій та організованих змагань. Дисципліна увійшла до програми перших зимових Олімпійських ігор 1924 року. Спорядження, конструкція трамплінів і суддівство змінювалися у XX столітті."
+      ],
+      "rules": [
+        "Результат поєднує дальність стрибка й оцінку стилю з передбаченими регламентом компенсаціями. Змагання проходять на спеціальних трамплінах."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Олімпійський дебют"
+        ],
+        [
+          "2014",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "en": {
+      "date": "1924 (Olympic debut)",
+      "place": "Norway; Chamonix, France",
+      "overview": [
+        "Nordic combined emerged from Scandinavian skiing competitions testing both jumping and endurance. It was included in the first Winter Olympics in 1924. Modern formats combine the results of two distinct disciplines."
+      ],
+      "rules": [
+        "Athletes compete in ski jumping and cross-country skiing. In pursuit formats jumping scores influence starting order and time gaps."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1924 (олимпийский дебют)",
+      "place": "Норвегия; Шамони, Франция",
+      "overview": [
+        "Лыжное двоеборье выросло из скандинавских состязаний, проверявших мастерство прыжков и выносливость. Оно вошло в программу первых зимних Олимпийских игр 1924 года. Современные форматы объединяют результаты двух дисциплин."
+      ],
+      "rules": [
+        "Спортсмены соревнуются в прыжках с трамплина и лыжной гонке. В форматах преследования оценки прыжков влияют на порядок и интервалы старта."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1924 (олімпійський дебют)",
+      "place": "Норвегія; Шамоні, Франція",
+      "overview": [
+        "Лижне двоборство виросло зі скандинавських змагань, які перевіряли майстерність стрибків і витривалість. Воно увійшло до програми перших зимових Олімпійських ігор 1924 року. Сучасні формати об’єднують результати двох дисциплін."
+      ],
+      "rules": [
+        "Спортсмени змагаються у стрибках із трампліна та лижних перегонах. У форматах переслідування оцінки стрибків впливають на порядок та інтервали старту."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "en": {
+      "date": "1960s–1970s; 1992 (Olympic medal debut)",
+      "place": "North America; Albertville, France (1992)",
+      "overview": [
+        "Freestyle skiing grew from expressive skiing and acrobatic competitions in North America and Europe. Moguls became an Olympic medal event in 1992 and aerials followed in 1994. Later formats expanded the sport."
+      ],
+      "rules": [
+        "Moguls, aerials, ski cross and freeski events use different combinations of timing, judged performance and race position."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Moguls Olympic medal debut"
+        ],
+        [
+          "1994",
+          "Aerials Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1960–1970-е; 1992 (олимпийский медальный дебют)",
+      "place": "Северная Америка; Альбервиль, Франция (1992)",
+      "overview": [
+        "Лыжный фристайл вырос из выразительного катания и акробатических соревнований Северной Америки и Европы. Могул стал олимпийской медальной дисциплиной в 1992 году, лыжная акробатика — в 1994 году. Позднее появились новые форматы."
+      ],
+      "rules": [
+        "Могул, акробатика, ски-кросс и фриски используют разные сочетания времени, судейских оценок и позиции на финише."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Медальный дебют могула"
+        ],
+        [
+          "1994",
+          "Олимпийский дебют акробатики"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1960–1970-ті; 1992 (олімпійський медальний дебют)",
+      "place": "Північна Америка; Альбервіль, Франція (1992)",
+      "overview": [
+        "Лижний фристайл виріс із виразного катання й акробатичних змагань Північної Америки та Європи. Могул став олімпійською медальною дисципліною 1992 року, лижна акробатика — 1994 року. Згодом з’явилися нові формати."
+      ],
+      "rules": [
+        "Могул, акробатика, скі-крос і фріскі використовують різні поєднання часу, суддівських оцінок і позиції на фініші."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Медальний дебют могулу"
+        ],
+        [
+          "1994",
+          "Олімпійський дебют акробатики"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "en": {
+      "date": "1992 (Olympic medal debut)",
+      "place": "North America; Albertville, France",
+      "overview": [
+        "Short track developed through indoor mass-start skating races, especially in North America. International competition grew during the twentieth century. It became an Olympic medal sport in 1992."
+      ],
+      "rules": [
+        "Skaters race together on a compact oval ice track. Individual races and relays require speed, positioning and compliance with contact rules."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympic medal debut"
+        ],
+        [
+          "2022",
+          "Mixed relay Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1992 (олимпийский медальный дебют)",
+      "place": "Северная Америка; Альбервиль, Франция",
+      "overview": [
+        "Шорт-трек развился из гонок с общим стартом на крытых катках, особенно в Северной Америке. Международные соревнования развивались в XX веке. В 1992 году дисциплина стала олимпийским медальным видом спорта."
+      ],
+      "rules": [
+        "Конькобежцы одновременно соревнуются на компактной овальной ледовой дорожке. Индивидуальные гонки и эстафеты требуют скорости, выбора позиции и соблюдения правил контакта."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Олимпийский медальный дебют"
+        ],
+        [
+          "2022",
+          "Дебют смешанной эстафеты"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1992 (олімпійський медальний дебют)",
+      "place": "Північна Америка; Альбервіль, Франція",
+      "overview": [
+        "Шорт-трек розвинувся з перегонів із загальним стартом на критих ковзанках, особливо в Північній Америці. Міжнародні змагання розвивалися у XX столітті. 1992 року дисципліна стала олімпійським медальним видом спорту."
+      ],
+      "rules": [
+        "Ковзанярі одночасно змагаються на компактній овальній льодовій доріжці. Індивідуальні перегони й естафети потребують швидкості, вибору позиції та дотримання правил контакту."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Олімпійський медальний дебют"
+        ],
+        [
+          "2022",
+          "Дебют змішаної естафети"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "en": {
+      "date": "1928 (Olympic debut)",
+      "place": "St. Moritz, Switzerland",
+      "overview": [
+        "Skeleton developed from recreational sled racing in the Swiss Alps. It appeared at the 1928 and 1948 Winter Olympics in St. Moritz and returned to the programme in 2002."
+      ],
+      "rules": [
+        "Athletes descend a refrigerated track lying face down, head first, on a specialized sled. Combined run times determine results."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Olympic debut"
+        ],
+        [
+          "2002",
+          "Olympic return"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1928 (олимпийский дебют)",
+      "place": "Санкт-Мориц, Швейцария",
+      "overview": [
+        "Скелетон вырос из любительских гонок на санях в Швейцарских Альпах. Он появился на зимних Олимпийских играх 1928 и 1948 годов в Санкт-Морице и вернулся в программу в 2002 году."
+      ],
+      "rules": [
+        "Спортсмены спускаются по охлаждаемой трассе лёжа лицом вниз и головой вперёд на специальных санях. Результат определяется суммарным временем заездов."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Олимпийский дебют"
+        ],
+        [
+          "2002",
+          "Возвращение в программу"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1928 (олімпійський дебют)",
+      "place": "Санкт-Моріц, Швейцарія",
+      "overview": [
+        "Скелетон виріс з аматорських перегонів на санях у Швейцарських Альпах. Він з’явився на зимових Олімпійських іграх 1928 і 1948 років у Санкт-Моріці та повернувся до програми 2002 року."
+      ],
+      "rules": [
+        "Спортсмени спускаються охолоджуваною трасою лежачи обличчям униз і головою вперед на спеціальних санях. Результат визначає сумарний час заїздів."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Олімпійський дебют"
+        ],
+        [
+          "2002",
+          "Повернення до програми"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "en": {
+      "date": "19th century; 1964 (Olympic debut)",
+      "place": "Alpine Europe; Innsbruck, Austria",
+      "overview": [
+        "Luge developed from traditional sledding and organized Alpine races. The international federation FIL was founded in 1957, and luge entered the Winter Olympics in 1964."
+      ],
+      "rules": [
+        "Athletes descend a specially designed track feet first on a sled. Results depend on elapsed time across prescribed runs."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "FIL founded"
+        ],
+        [
+          "1964",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век; 1964 (олимпийский дебют)",
+      "place": "Альпийская Европа; Инсбрук, Австрия",
+      "overview": [
+        "Санный спорт развился из традиционного катания на санях и организованных альпийских гонок. Международная федерация FIL создана в 1957 году, а в 1964 году дисциплина вошла в олимпийскую программу."
+      ],
+      "rules": [
+        "Спортсмены спускаются по специально спроектированной трассе ногами вперёд на санях. Результат зависит от времени установленных заездов."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Создание FIL"
+        ],
+        [
+          "1964",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття; 1964 (олімпійський дебют)",
+      "place": "Альпійська Європа; Інсбрук, Австрія",
+      "overview": [
+        "Санний спорт розвинувся з традиційного катання на санях та організованих альпійських перегонів. Міжнародну федерацію FIL створено 1957 року, а 1964 року дисципліна увійшла до олімпійської програми."
+      ],
+      "rules": [
+        "Спортсмени спускаються спеціально спроєктованою трасою ногами вперед на санях. Результат залежить від часу визначених заїздів."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Створення FIL"
+        ],
+        [
+          "1964",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "en": {
+      "date": "20th century (organized racing)",
+      "place": "European Alps",
+      "overview": [
+        "Ski mountaineering developed from practical winter mountain travel and Alpine touring. Organized endurance races and international governance helped establish competitive formats."
+      ],
+      "rules": [
+        "Athletes ascend and descend mountain courses on specialized skis, with some sections on foot. Racing formats differ; avalanche and mountain safety are essential."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Organized racing develops"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XX век (организованные гонки)",
+      "place": "Европейские Альпы",
+      "overview": [
+        "Ски-альпинизм вырос из практического зимнего передвижения в горах и альпийского туризма. Организованные гонки на выносливость и международное управление способствовали становлению соревновательных форматов."
+      ],
+      "rules": [
+        "Спортсмены поднимаются и спускаются по горным трассам на специальных лыжах, отдельные участки проходят пешком. Форматы различаются; обязательна горная и лавинная безопасность."
+      ],
+      "timeline": [
+        [
+          "XX век",
+          "Развитие организованных гонок"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XX століття (організовані перегони)",
+      "place": "Європейські Альпи",
+      "overview": [
+        "Скі-альпінізм виріс із практичного зимового пересування в горах та альпійського туризму. Організовані перегони на витривалість і міжнародне управління сприяли становленню змагальних форматів."
+      ],
+      "rules": [
+        "Спортсмени піднімаються та спускаються гірськими трасами на спеціальних лижах, окремі ділянки проходять пішки. Формати різняться; обов’язкова гірська й лавинна безпека."
+      ],
+      "timeline": [
+        [
+          "XX століття",
+          "Розвиток організованих перегонів"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "en": {
+      "date": "20th century",
+      "place": "Alpine regions; international development",
+      "overview": [
+        "Ice climbing developed from mountaineering on glaciers and frozen waterfalls. Specialized equipment and artificial competition structures helped establish sporting formats. The UIAA organizes international ice climbing competitions."
+      ],
+      "rules": [
+        "Lead events assess progress along a route, while speed events compare completion times. Specialist training and controlled safety systems are essential."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Competitive discipline develops"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XX век",
+      "place": "Альпийские регионы; международное развитие",
+      "overview": [
+        "Ледолазание выросло из альпинистских восхождений по ледникам и замёрзшим водопадам. Специальное оборудование и искусственные сооружения способствовали становлению спортивных форматов. UIAA организует международные соревнования по ледолазанию."
+      ],
+      "rules": [
+        "В дисциплине на трудность оценивают продвижение по маршруту, в скоростной — время прохождения. Необходимы специальная подготовка и контролируемые системы страховки."
+      ],
+      "timeline": [
+        [
+          "XX век",
+          "Развитие соревновательной дисциплины"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XX століття",
+      "place": "Альпійські регіони; міжнародний розвиток",
+      "overview": [
+        "Льодолазіння виросло з альпіністських сходжень льодовиками й замерзлими водоспадами. Спеціальне обладнання та штучні споруди сприяли становленню спортивних форматів. UIAA організовує міжнародні змагання з льодолазіння."
+      ],
+      "rules": [
+        "У дисципліні на трудність оцінюють просування маршрутом, у швидкісній — час проходження. Необхідні спеціальна підготовка та контрольовані системи страхування."
+      ],
+      "timeline": [
+        [
+          "XX століття",
+          "Розвиток змагальної дисципліни"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "en": {
+      "date": "1891 (English codification)",
+      "place": "England; Northern Europe",
+      "overview": [
+        "Bandy developed from earlier stick-and-ball games played on ice. English rules were codified in 1891, while the sport became especially established in Nordic countries. The international federation was founded in 1955."
+      ],
+      "rules": [
+        "Teams of eleven skate on a large ice field and use sticks to move a ball into the opposing goal."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "English rules codified"
+        ],
+        [
+          "1955",
+          "International federation founded"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1891 (английская кодификация)",
+      "place": "Англия; Северная Европа",
+      "overview": [
+        "Хоккей с мячом вырос из более ранних игр с клюшкой и мячом на льду. Английские правила кодифицированы в 1891 году, а особое распространение спорт получил в североевропейских странах. Международная федерация создана в 1955 году."
+      ],
+      "rules": [
+        "Команды из одиннадцати игроков передвигаются на коньках по большому ледовому полю и клюшками направляют мяч в ворота соперника."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Кодификация английских правил"
+        ],
+        [
+          "1955",
+          "Создание международной федерации"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1891 (англійська кодифікація)",
+      "place": "Англія; Північна Європа",
+      "overview": [
+        "Хокей із м’ячем виріс із давніших ігор із ключкою та м’ячем на льоду. Англійські правила кодифіковано 1891 року, а особливого поширення спорт набув у північноєвропейських країнах. Міжнародну федерацію створено 1955 року."
+      ],
+      "rules": [
+        "Команди з одинадцяти гравців пересуваються на ковзанах великим льодовим полем і ключками спрямовують м’яч у ворота суперника."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Кодифікація англійських правил"
+        ],
+        [
+          "1955",
+          "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
   }
 }
