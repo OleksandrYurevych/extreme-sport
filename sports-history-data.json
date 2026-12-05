@@ -12222,5 +12222,745 @@
         ]
       ]
     }
+  },
+  "Sailing": {
+    "en": {
+      "date": "1900",
+      "place": "Paris, France (Olympic debut)",
+      "overview": [
+        "Sailing evolved from practical navigation and recreational yacht racing. Olympic competition began in 1900, and an international governing body was established in Paris in 1907. Boat designs and competition classes have evolved considerably."
+      ],
+      "rules": [
+        "Crews use wind power to navigate a marked course. Fleet racing and match racing use different scoring formats; weather and tactical decisions are central."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympic debut"
+        ],
+        [
+          "1907",
+          "International governing body established"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1900",
+      "place": "Париж, Франция (олимпийский дебют)",
+      "overview": [
+        "Парусный спорт вырос из практического мореплавания и любительских яхтенных гонок. Олимпийские соревнования начались в 1900 году, а международная федерация создана в Париже в 1907 году. Конструкции судов и соревновательные классы значительно изменились."
+      ],
+      "rules": [
+        "Экипажи используют силу ветра для прохождения размеченной дистанции. Гонки флота и матчевые гонки имеют разные системы подсчёта очков; важны погода и тактика."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Олимпийский дебют"
+        ],
+        [
+          "1907",
+          "Создание международной федерации"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1900",
+      "place": "Париж, Франція (олімпійський дебют)",
+      "overview": [
+        "Вітрильний спорт виріс із практичного мореплавства й аматорських яхтових перегонів. Олімпійські змагання почалися 1900 року, а міжнародну федерацію створено в Парижі 1907 року. Конструкції суден і змагальні класи значно змінилися."
+      ],
+      "rules": [
+        "Екіпажі використовують силу вітру для проходження розміченої дистанції. Перегони флоту й матчеві перегони мають різні системи підрахунку балів; важливі погода й тактика."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Олімпійський дебют"
+        ],
+        [
+          "1907",
+          "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "en": {
+      "date": "2012 (world championship milestone)",
+      "place": "Hawaii and international development",
+      "overview": [
+        "Standing on a board and paddling has precedents in several cultures. Modern SUP became widely associated with Hawaiian surf culture and developed into racing and wave-riding disciplines. ISA organized its first world championship in 2012."
+      ],
+      "rules": [
+        "Athletes stand on a board and use a paddle. Racing rewards finishing speed, while SUP surfing evaluates wave riding. Flotation equipment and appropriate conditions are important."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "First ISA world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "2012 (этап чемпионата мира)",
+      "place": "Гавайи и международное развитие",
+      "overview": [
+        "Передвижение стоя на доске с веслом имеет предшественников в разных культурах. Современный SUP тесно связан с гавайской культурой сёрфинга и развился в гонки и катание на волнах. В 2012 году ISA организовала первый чемпионат мира."
+      ],
+      "rules": [
+        "Спортсмены стоят на доске и используют весло. В гонках важна скорость, а в SUP-сёрфинге оценивается катание на волнах. Важны спасательное оборудование и подходящие условия."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Первый чемпионат мира ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "2012 (етап чемпіонату світу)",
+      "place": "Гаваї та міжнародний розвиток",
+      "overview": [
+        "Пересування стоячи на дошці з веслом має попередників у різних культурах. Сучасний SUP тісно пов’язаний із гавайською культурою серфінгу й розвинувся в перегони та катання на хвилях. 2012 року ISA організувала перший чемпіонат світу."
+      ],
+      "rules": [
+        "Спортсмени стоять на дошці й використовують весло. У перегонах важлива швидкість, а в SUP-серфінгу оцінюють катання на хвилях. Важливі рятувальне обладнання та відповідні умови."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Перший чемпіонат світу ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "en": {
+      "date": "1922",
+      "place": "Lake Pepin, Minnesota, USA",
+      "overview": [
+        "Ralph Samuelson pioneered modern water skiing in Minnesota in 1922. Exhibitions helped popularize the activity during the following decades, and organized competitions developed alongside recreational motor boating."
+      ],
+      "rules": [
+        "A boat tows an athlete on specialized skis. Traditional tournament disciplines include slalom, tricks and jumping, with different scoring rules. Designated waters and trained supervision are essential."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson demonstrates water skiing"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1922",
+      "place": "Озеро Пепин, Миннесота, США",
+      "overview": [
+        "Ральф Самуэльсон стал пионером современных водных лыж в Миннесоте в 1922 году. Показательные выступления популяризировали занятие в последующие десятилетия, а организованные соревнования развивались вместе с моторным водным туризмом."
+      ],
+      "rules": [
+        "Катер буксирует спортсмена на специальных лыжах. Традиционные дисциплины включают слалом, фигурное катание и прыжки с разными правилами оценки. Необходимы выделенные акватории и подготовленный персонал."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Демонстрация водных лыж Самуэльсоном"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1922",
+      "place": "Озеро Пепін, Міннесота, США",
+      "overview": [
+        "Ральф Самуельсон став піонером сучасних водних лиж у Міннесоті 1922 року. Показові виступи популяризували заняття в наступні десятиліття, а організовані змагання розвивалися разом із моторним водним туризмом."
+      ],
+      "rules": [
+        "Катер буксирує спортсмена на спеціальних лижах. Традиційні дисципліни охоплюють слалом, фігурне катання та стрибки з різними правилами оцінювання. Необхідні виділені акваторії та підготовлений персонал."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Демонстрація водних лиж Самуельсоном"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "en": {
+      "date": "1985 (development milestone)",
+      "place": "California, USA",
+      "overview": [
+        "Wakeboarding combined influences from surfing and water skiing. Tony Finn developed the Skurfer in 1985, an important step in the evolution of modern boards. Subsequent equipment changes and competitions established the discipline."
+      ],
+      "rules": [
+        "Athletes ride a board while towed by a boat or cable system. Judged events evaluate controlled tricks and execution. Safety equipment and supervised venues are important."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Skurfer developed"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1985 (этап развития)",
+      "place": "Калифорния, США",
+      "overview": [
+        "Вейкбординг объединил влияние сёрфинга и водных лыж. В 1985 году Тони Финн разработал Skurfer, ставший важным этапом эволюции современных досок. Дальнейшее совершенствование оборудования и соревнования утвердили дисциплину."
+      ],
+      "rules": [
+        "Спортсмены катаются на доске за катером или с помощью тросовой системы. Судьи оценивают контролируемые трюки и исполнение. Важны защитное оборудование и контролируемые площадки."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Разработка Skurfer"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1985 (етап розвитку)",
+      "place": "Каліфорнія, США",
+      "overview": [
+        "Вейкбординг об’єднав вплив серфінгу та водних лиж. 1985 року Тоні Фінн розробив Skurfer, що став важливим етапом еволюції сучасних дощок. Подальше вдосконалення обладнання та змагання утвердили дисципліну."
+      ],
+      "rules": [
+        "Спортсмени катаються на дошці за катером або за допомогою тросової системи. Судді оцінюють контрольовані трюки й виконання. Важливі захисне обладнання та контрольовані майданчики."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Розробка Skurfer"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "en": {
+      "date": "1967 (European championship milestone)",
+      "place": "Angera, Italy",
+      "overview": [
+        "Finswimming developed alongside underwater sports and improvements in swimming fins. A European underwater activities championship in 1967 included finswimming. Separate European finswimming championships followed in 1969."
+      ],
+      "rules": [
+        "Athletes race using fins or a monofin in pool and open-water formats. Rules differ by discipline. Underwater events require trained safety supervision."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "European underwater activities championship"
+        ],
+        [
+          "1969",
+          "Separate European finswimming championship"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1967 (этап чемпионата Европы)",
+      "place": "Анджера, Италия",
+      "overview": [
+        "Плавание в ластах развивалось вместе с подводным спортом и совершенствованием ласт. Европейский чемпионат по подводному спорту 1967 года включал плавание в ластах. В 1969 году прошёл отдельный чемпионат Европы по этой дисциплине."
+      ],
+      "rules": [
+        "Спортсмены соревнуются в ластах или моноласте в бассейне и на открытой воде. Правила зависят от дисциплины. Подводные соревнования требуют подготовленной страховки."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Европейский чемпионат по подводному спорту"
+        ],
+        [
+          "1969",
+          "Отдельный чемпионат Европы по плаванию в ластах"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1967 (етап чемпіонату Європи)",
+      "place": "Анджера, Італія",
+      "overview": [
+        "Плавання в ластах розвивалося разом із підводним спортом і вдосконаленням ласт. Європейський чемпіонат із підводного спорту 1967 року охоплював плавання в ластах. 1969 року відбувся окремий чемпіонат Європи з цієї дисципліни."
+      ],
+      "rules": [
+        "Спортсмени змагаються в ластах або моноласті в басейні та на відкритій воді. Правила залежать від дисципліни. Підводні змагання потребують підготовленого страхування."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Європейський чемпіонат із підводного спорту"
+        ],
+        [
+          "1969",
+          "Окремий чемпіонат Європи з плавання в ластах"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "en": {
+      "date": "Ancient Chinese traditions; 1991 (IDBF)",
+      "place": "China; Hong Kong (international federation)",
+      "overview": [
+        "Dragon boat racing has longstanding Chinese festival traditions, associated with the commemoration of Qu Yuan. Modern international competitions developed in the twentieth century. The IDBF was founded in Hong Kong in 1991."
+      ],
+      "rules": [
+        "Crews paddle long boats in coordinated rhythm, with a drummer and steersperson. Race distances and crew sizes depend on the class."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "IDBF founded"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Древние китайские традиции; 1991 (IDBF)",
+      "place": "Китай; Гонконг (международная федерация)",
+      "overview": [
+        "Гонки на лодках-драконах имеют давние китайские праздничные традиции, связанные с почитанием памяти Цюй Юаня. Современные международные соревнования развивались в XX веке. В 1991 году в Гонконге создана IDBF."
+      ],
+      "rules": [
+        "Экипажи синхронно гребут в длинных лодках с барабанщиком и рулевым. Дистанции и численность экипажа зависят от класса."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Создание IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Давні китайські традиції; 1991 (IDBF)",
+      "place": "Китай; Гонконг (міжнародна федерація)",
+      "overview": [
+        "Перегони на човнах-драконах мають давні китайські святкові традиції, пов’язані з ушануванням пам’яті Цюй Юаня. Сучасні міжнародні змагання розвивалися у XX столітті. 1991 року в Гонконзі створено IDBF."
+      ],
+      "rules": [
+        "Екіпажі синхронно веслують у довгих човнах із барабанщиком і стерновим. Дистанції та чисельність екіпажу залежать від класу."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Створення IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "en": {
+      "date": "Late 1980s (international competition milestone)",
+      "place": "International development",
+      "overview": [
+        "Raft travel predates recreational whitewater sport. Modern inflatable boats expanded recreational river travel, and international rafting events emerged in the late 1980s. Formal guide training standards were approved by the IRF congress in 1998."
+      ],
+      "rules": [
+        "Crews paddle inflatable rafts on rivers. Competitive formats include sprint, slalom and downriver racing. Qualified guides, suitable equipment and safety planning are essential."
+      ],
+      "timeline": [
+        [
+          "Late 1980s",
+          "Early international events"
+        ],
+        [
+          "1998",
+          "IRF guide training system approved"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Конец 1980-х (этап международных соревнований)",
+      "place": "Международное развитие",
+      "overview": [
+        "Передвижение на плотах существовало задолго до спортивных сплавов. Современные надувные суда расширили возможности речного туризма, а в конце 1980-х появились международные соревнования по рафтингу. В 1998 году конгресс IRF утвердил систему подготовки инструкторов."
+      ],
+      "rules": [
+        "Экипажи гребут на надувных плотах по рекам. Соревновательные форматы включают спринт, слалом и гонки по течению. Необходимы квалифицированные инструкторы, подходящее оборудование и планирование безопасности."
+      ],
+      "timeline": [
+        [
+          "Конец 1980-х",
+          "Ранние международные соревнования"
+        ],
+        [
+          "1998",
+          "Утверждение системы подготовки инструкторов IRF"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Кінець 1980-х (етап міжнародних змагань)",
+      "place": "Міжнародний розвиток",
+      "overview": [
+        "Пересування на плотах існувало задовго до спортивних сплавів. Сучасні надувні судна розширили можливості річкового туризму, а наприкінці 1980-х з’явилися міжнародні змагання з рафтингу. 1998 року конгрес IRF затвердив систему підготовки інструкторів."
+      ],
+      "rules": [
+        "Екіпажі веслують на надувних плотах річками. Змагальні формати охоплюють спринт, слалом і перегони за течією. Необхідні кваліфіковані інструктори, відповідне обладнання та планування безпеки."
+      ],
+      "timeline": [
+        [
+          "Кінець 1980-х",
+          "Ранні міжнародні змагання"
+        ],
+        [
+          "1998",
+          "Затвердження системи підготовки інструкторів IRF"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "en": {
+      "date": "Around 1830",
+      "place": "Harrow School, England",
+      "overview": [
+        "Squash developed from the older game of rackets at Harrow School. A softer ball produced different rebounds and encouraged a distinctive style of play. In 1967 an international federation was formed to govern the sport."
+      ],
+      "rules": [
+        "Players alternate hitting a ball against the front wall within court boundaries. The ball may contact other walls and must be returned before its second floor bounce. Games use rally scoring under modern rules."
+      ],
+      "timeline": [
+        [
+          "Around 1830",
+          "Early development at Harrow"
+        ],
+        [
+          "1967",
+          "International federation established"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Около 1830",
+      "place": "Школа Харроу, Англия",
+      "overview": [
+        "Сквош развился из более ранней игры rackets в школе Харроу. Более мягкий мяч давал иной отскок и способствовал появлению самостоятельного стиля игры. В 1967 году создана международная федерация."
+      ],
+      "rules": [
+        "Игроки поочерёдно ударяют мяч в переднюю стену в пределах разметки. Мяч может касаться других стен; его нужно отбить до второго отскока от пола. Современные правила предусматривают начисление очка за каждый розыгрыш."
+      ],
+      "timeline": [
+        [
+          "Около 1830",
+          "Раннее развитие в Харроу"
+        ],
+        [
+          "1967",
+          "Создание международной федерации"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Близько 1830",
+      "place": "Школа Гарроу, Англія",
+      "overview": [
+        "Сквош розвинувся з давнішої гри rackets у школі Гарроу. М’якший м’яч давав інший відскок і сприяв появі самостійного стилю гри. 1967 року створено міжнародну федерацію."
+      ],
+      "rules": [
+        "Гравці почергово вдаряють м’яч у передню стіну в межах розмітки. М’яч може торкатися інших стін; його потрібно відбити до другого відскоку від підлоги. Сучасні правила передбачають нарахування бала за кожен розіграш."
+      ],
+      "timeline": [
+        [
+          "Близько 1830",
+          "Ранній розвиток у Гарроу"
+        ],
+        [
+          "1967",
+          "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "en": {
+      "date": "1969",
+      "place": "Acapulco, Mexico",
+      "overview": [
+        "Enrique Corcuera built an enclosed court in Acapulco in 1969, marking the beginning of modern padel. The game spread to Spain and other countries. A professional world tour was established in 2005."
+      ],
+      "rules": [
+        "Padel is usually played in doubles with solid rackets on an enclosed court. Walls form part of play under specific rules, and scoring is based on tennis."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera creates modern court"
+        ],
+        [
+          "2005",
+          "Padel Pro Tour established"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1969",
+      "place": "Акапулько, Мексика",
+      "overview": [
+        "Энрике Коркуэра построил закрытый стенами корт в Акапулько в 1969 году, положив начало современному паделу. Игра распространилась в Испании и других странах. В 2005 году создан профессиональный мировой тур."
+      ],
+      "rules": [
+        "В падел обычно играют парами со сплошными ракетками на огороженном корте. Стены являются частью игры согласно правилам, а подсчёт очков основан на теннисе."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Коркуэра создаёт современный корт"
+        ],
+        [
+          "2005",
+          "Создание Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1969",
+      "place": "Акапулько, Мексика",
+      "overview": [
+        "Енріке Коркуера побудував огороджений стінами корт в Акапулько 1969 року, започаткувавши сучасний падел. Гра поширилася в Іспанії та інших країнах. 2005 року створено професійний світовий тур."
+      ],
+      "rules": [
+        "У падел зазвичай грають парами із суцільними ракетками на огородженому корті. Стіни є частиною гри згідно з правилами, а підрахунок балів ґрунтується на тенісі."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Коркуера створює сучасний корт"
+        ],
+        [
+          "2005",
+          "Створення Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "en": {
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, USA",
+      "overview": [
+        "Joel Pritchard, Bill Bell and Barney McCallum developed pickleball in 1965 as a family recreational game. Combining elements of several racket sports, it later acquired standardized rules and organized tournaments."
+      ],
+      "rules": [
+        "Singles or doubles players use solid paddles and a perforated ball on a small court. The two-bounce rule and a non-volley zone near the net distinguish the game."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Game created on Bainbridge Island"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1965",
+      "place": "Остров Бейнбридж, Вашингтон, США",
+      "overview": [
+        "Джоэл Притчард, Билл Белл и Барни Маккаллум разработали пиклбол в 1965 году как семейную развлекательную игру. Объединив элементы нескольких видов спорта с ракеткой, игра позднее получила единые правила и организованные турниры."
+      ],
+      "rules": [
+        "В одиночном или парном формате игроки используют сплошные ракетки и перфорированный мяч на небольшом корте. Правило двух отскоков и зона запрета ударов с лёта у сетки отличают игру."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Создание игры на острове Бейнбридж"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1965",
+      "place": "Острів Бейнбрідж, Вашингтон, США",
+      "overview": [
+        "Джоел Прітчард, Білл Белл і Барні Маккаллум розробили піклбол 1965 року як сімейну розважальну гру. Поєднавши елементи кількох видів спорту з ракеткою, гра згодом отримала єдині правила й організовані турніри."
+      ],
+      "rules": [
+        "В одиночному або парному форматі гравці використовують суцільні ракетки й перфорований м’яч на невеликому корті. Правило двох відскоків і зона заборони ударів з льоту біля сітки відрізняють гру."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Створення гри на острові Бейнбрідж"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
   }
 }
