@@ -5402,5 +5402,733 @@
         ]
       ]
     }
+  },
+  "Formula racing": {
+    "en": {
+      "date": "1950",
+      "place": "Silverstone, United Kingdom (first F1 championship round)",
+      "overview": [
+        "Formula racing evolved from early Grand Prix competition and uses technical regulations defining eligible cars. The FIA launched its Formula One world championship in 1950. Other formulas subsequently provided different levels of competition and routes for developing drivers."
+      ],
+      "rules": [
+        "Drivers race purpose-built single-seaters on regulated circuits. Results depend on finishing position, with technical and sporting regulations governing each series."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "First Formula One world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1950",
+      "place": "Сильверстоун, Великобритания (первый этап чемпионата F1)",
+      "overview": [
+        "Формульные гонки выросли из ранних соревнований Гран-при. Технические формулы определяют требования к автомобилям. В 1950 году FIA учредила чемпионат мира Формулы-1. Другие формулы впоследствии сформировали различные уровни соревнований и пути подготовки гонщиков."
+      ],
+      "rules": [
+        "Пилоты соревнуются на специально построенных одноместных автомобилях на регламентированных трассах. Результат зависит от позиции на финише, а каждая серия имеет технические и спортивные правила."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Первый чемпионат мира Формулы-1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1950",
+      "place": "Сільверстоун, Велика Британія (перший етап чемпіонату F1)",
+      "overview": [
+        "Формульні перегони виросли з ранніх змагань Гран-прі. Технічні формули визначають вимоги до автомобілів. 1950 року FIA започаткувала чемпіонат світу Формули-1. Інші формули згодом сформували різні рівні змагань і шляхи підготовки гонщиків."
+      ],
+      "rules": [
+        "Пілоти змагаються на спеціально створених одномісних автомобілях на регламентованих трасах. Результат залежить від позиції на фініші, а кожна серія має технічні та спортивні правила."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Перший чемпіонат світу Формули-1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "en": {
+      "date": "1911 (Monte Carlo milestone)",
+      "place": "Monaco and Europe",
+      "overview": [
+        "Early rallies combined navigation and travel between checkpoints. The inaugural Monte Carlo Rally in 1911 became a landmark in the discipline. Timed special stages introduced in later decades shifted competition toward speed on controlled roads, and international championships developed."
+      ],
+      "rules": [
+        "Driver and co-driver work together across timed stages. The lowest aggregate time, including penalties, normally determines the winner. Competitive driving belongs on authorized courses."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "First Monte Carlo Rally"
+        ],
+        [
+          "1953",
+          "Early FIA international rally championship"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1911 (этап Монте-Карло)",
+      "place": "Монако и Европа",
+      "overview": [
+        "Ранние ралли сочетали навигацию и передвижение между контрольными пунктами. Первое ралли Монте-Карло 1911 года стало важным событием. Введение скоростных спецучастков в последующие десятилетия изменило характер соревнований, а затем появились международные чемпионаты."
+      ],
+      "rules": [
+        "Пилот и штурман совместно проходят участки на время. Победителя обычно определяет минимальное суммарное время с учётом штрафов. Спортивное вождение проводится на разрешённых трассах."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Первое ралли Монте-Карло"
+        ],
+        [
+          "1953",
+          "Ранний международный чемпионат FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1911 (етап Монте-Карло)",
+      "place": "Монако та Європа",
+      "overview": [
+        "Ранні ралі поєднували навігацію та пересування між контрольними пунктами. Перше ралі Монте-Карло 1911 року стало важливою подією. Запровадження швидкісних спецділянок у наступні десятиліття змінило характер змагань, а згодом з'явилися міжнародні чемпіонати."
+      ],
+      "rules": [
+        "Пілот і штурман спільно проходять ділянки на час. Переможця зазвичай визначає найменший сумарний час зі штрафами. Спортивне водіння проводиться на дозволених трасах."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Перше ралі Монте-Карло"
+        ],
+        [
+          "1953",
+          "Ранній міжнародний чемпіонат FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "en": {
+      "date": "1950s",
+      "place": "United States",
+      "overview": [
+        "Modern karting developed from compact motorized vehicles built by enthusiasts in the United States during the 1950s. Specialized circuits and organized classes subsequently made karting an accessible form of competitive motorsport. It became an important training environment for many circuit racers."
+      ],
+      "rules": [
+        "Drivers compete in lightweight open vehicles on dedicated circuits. Classes differ by age, engine and technical specifications; races are conducted under sporting and safety regulations."
+      ],
+      "timeline": [
+        [
+          "1950s",
+          "Development of modern karts"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1950-е",
+      "place": "США",
+      "overview": [
+        "Современный картинг развился из компактных моторных машин, которые энтузиасты создавали в США в 1950-х годах. Специальные трассы и организованные классы сделали картинг доступной формой автоспорта. Он стал важной школой подготовки многих кольцевых гонщиков."
+      ],
+      "rules": [
+        "Пилоты соревнуются на лёгких открытых машинах на специальных трассах. Классы различаются по возрасту, двигателю и техническим характеристикам; действуют спортивные правила и требования безопасности."
+      ],
+      "timeline": [
+        [
+          "1950-е",
+          "Развитие современных картов"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1950-ті",
+      "place": "США",
+      "overview": [
+        "Сучасний картинг розвинувся з компактних моторних машин, які ентузіасти створювали у США в 1950-х роках. Спеціальні траси й організовані класи зробили картинг доступною формою автоспорту. Він став важливою школою підготовки багатьох кільцевих гонщиків."
+      ],
+      "rules": [
+        "Пілоти змагаються на легких відкритих машинах на спеціальних трасах. Класи різняться за віком, двигуном і технічними характеристиками; діють спортивні правила та вимоги безпеки."
+      ],
+      "timeline": [
+        [
+          "1950-ті",
+          "Розвиток сучасних картів"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "en": {
+      "date": "1970s (Japanese roots); 2017 (FIA milestone)",
+      "place": "Japan",
+      "overview": [
+        "Drifting grew from Japanese car culture and developed into judged competition. Professional events moved the practice into controlled venues, and international series expanded its audience. In 2017 the FIA introduced unified regulations and its first Intercontinental Drifting Cup in Tokyo."
+      ],
+      "rules": [
+        "Judges assess controlled sideways driving by criteria such as line, angle and execution. Solo and tandem competitions use defined rules; the activity must not be performed on public roads."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Japanese roots"
+        ],
+        [
+          "2017",
+          "First FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1970-е (японские истоки); 2017 (этап FIA)",
+      "place": "Япония",
+      "overview": [
+        "Дрифтинг вырос из японской автомобильной культуры и превратился в соревнования с судейскими оценками. Профессиональные турниры перенесли практику на контролируемые площадки, а международные серии расширили аудиторию. В 2017 году FIA ввела единые правила и провела первый Межконтинентальный кубок в Токио."
+      ],
+      "rules": [
+        "Судьи оценивают управляемое движение автомобиля боком по таким критериям, как траектория, угол и исполнение. Одиночные и парные заезды регулируются правилами; на дорогах общего пользования заниматься этим нельзя."
+      ],
+      "timeline": [
+        [
+          "1970-е",
+          "Японские истоки"
+        ],
+        [
+          "2017",
+          "Первый Межконтинентальный кубок FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1970-ті (японські витоки); 2017 (етап FIA)",
+      "place": "Японія",
+      "overview": [
+        "Дрифтинг виріс із японської автомобільної культури та перетворився на змагання із суддівськими оцінками. Професійні турніри перенесли практику на контрольовані майданчики, а міжнародні серії розширили аудиторію. 2017 року FIA запровадила єдині правила й провела перший Міжконтинентальний кубок у Токіо."
+      ],
+      "rules": [
+        "Судді оцінюють керований рух автомобіля боком за такими критеріями, як траєкторія, кут і виконання. Одиночні й парні заїзди регулюються правилами; на дорогах загального користування це неприпустимо."
+      ],
+      "timeline": [
+        [
+          "1970-ті",
+          "Японські витоки"
+        ],
+        [
+          "2017",
+          "Перший Міжконтинентальний кубок FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "en": {
+      "date": "1957 (world championship)",
+      "place": "Europe",
+      "overview": [
+        "Motocross developed from early off-road motorcycle competitions. International team events helped spread the discipline after the Second World War. The European 500cc championship gained world championship status in 1957, followed by the 250cc category in 1962."
+      ],
+      "rules": [
+        "Riders compete on closed off-road circuits containing uneven terrain and obstacles. Results depend on race finishes and championship points. Protective equipment and regulated venues are essential."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "500cc world championship"
+        ],
+        [
+          "1962",
+          "250cc world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1957 (чемпионат мира)",
+      "place": "Европа",
+      "overview": [
+        "Мотокросс вырос из ранних внедорожных мотоциклетных соревнований. Международные командные турниры способствовали распространению дисциплины после Второй мировой войны. В 1957 году европейский чемпионат класса 500 куб. см получил мировой статус, а в 1962 году за ним последовал класс 250 куб. см."
+      ],
+      "rules": [
+        "Гонщики соревнуются на закрытых грунтовых трассах с неровностями и препятствиями. Результаты зависят от финишей и чемпионатных очков. Необходимы защитная экипировка и регламентированные площадки."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Чемпионат мира 500 куб. см"
+        ],
+        [
+          "1962",
+          "Чемпионат мира 250 куб. см"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1957 (чемпіонат світу)",
+      "place": "Європа",
+      "overview": [
+        "Мотокрос виріс із ранніх позашляхових мотоциклетних змагань. Міжнародні командні турніри сприяли поширенню дисципліни після Другої світової війни. 1957 року європейський чемпіонат класу 500 куб. см отримав світовий статус, а 1962 року за ним пішов клас 250 куб. см."
+      ],
+      "rules": [
+        "Гонщики змагаються на закритих ґрунтових трасах із нерівностями та перешкодами. Результати залежать від фінішів і чемпіонатних балів. Необхідні захисне спорядження й регламентовані майданчики."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Чемпіонат світу 500 куб. см"
+        ],
+        [
+          "1962",
+          "Чемпіонат світу 250 куб. см"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "en": {
+      "date": "1949 (Grand Prix world championship)",
+      "place": "Europe",
+      "overview": [
+        "Road racing emerged alongside early motorcycle engineering. Organized events evolved into international Grand Prix competition, and the FIM launched its world championship in 1949. Technical classes and dedicated circuits subsequently shaped modern motorcycle racing."
+      ],
+      "rules": [
+        "Riders compete over a defined number of laps or a race distance. Technical categories, qualifying and safety rules govern competition. Modern Grand Prix racing and production-based championships are distinct formats."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Road Racing World Championship Grand Prix launched"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1949 (чемпионат мира Гран-при)",
+      "place": "Европа",
+      "overview": [
+        "Шоссейные мотогонки возникли вместе с ранним развитием мотоциклов. Организованные турниры превратились в международные соревнования Гран-при, а в 1949 году FIM запустила чемпионат мира. Технические классы и специализированные автодромы сформировали современный мотоспорт."
+      ],
+      "rules": [
+        "Гонщики соревнуются на заданном количестве кругов или дистанции. Соревнования регулируются техническими категориями, квалификацией и правилами безопасности. Современные Гран-при и чемпионаты серийных мотоциклов — разные форматы."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Запуск чемпионата мира Гран-при"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1949 (чемпіонат світу Гран-прі)",
+      "place": "Європа",
+      "overview": [
+        "Шосейні мотоперегони виникли разом із раннім розвитком мотоциклів. Організовані турніри перетворилися на міжнародні змагання Гран-прі, а 1949 року FIM започаткувала чемпіонат світу. Технічні класи та спеціалізовані автодроми сформували сучасний мотоспорт."
+      ],
+      "rules": [
+        "Гонщики змагаються на визначеній кількості кіл або дистанції. Змагання регулюють технічні категорії, кваліфікація та правила безпеки. Сучасні Гран-прі й чемпіонати серійних мотоциклів — різні формати."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Запуск чемпіонату світу Гран-прі"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "en": {
+      "date": "1936 (first world final)",
+      "place": "Wembley, London, United Kingdom; earlier international roots",
+      "overview": [
+        "Motorcycle speedway grew from dirt-track racing in several countries during the early twentieth century. Organized stadium competition spread widely, and Wembley hosted the first official world final in 1936. International championships developed around specialized machines and short oval races."
+      ],
+      "rules": [
+        "Riders compete in short heats on oval loose-surface tracks. Points are awarded according to finishing order, with championship formats combining multiple heats."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "First official world final at Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1936 (первый мировой финал)",
+      "place": "Уэмбли, Лондон, Великобритания; более ранние международные истоки",
+      "overview": [
+        "Мотоциклетный спидвей развился из гонок по грунтовым трекам в нескольких странах в начале XX века. Стадионные соревнования широко распространились, а в 1936 году Уэмбли принял первый официальный мировой финал. Международные чемпионаты развивались на специализированных мотоциклах в коротких овальных гонках."
+      ],
+      "rules": [
+        "Гонщики соревнуются в коротких заездах на овальных трассах с рыхлым покрытием. Очки начисляются по порядку финиша, а чемпионаты объединяют несколько заездов."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Первый официальный мировой финал на Уэмбли"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1936 (перший світовий фінал)",
+      "place": "Вемблі, Лондон, Велика Британія; давніші міжнародні витоки",
+      "overview": [
+        "Мотоциклетний спідвей розвинувся з перегонів ґрунтовими треками в кількох країнах на початку XX століття. Стадіонні змагання широко поширилися, а 1936 року Вемблі прийняв перший офіційний світовий фінал. Міжнародні чемпіонати розвивалися на спеціалізованих мотоциклах у коротких овальних перегонах."
+      ],
+      "rules": [
+        "Гонщики змагаються в коротких заїздах на овальних трасах із сипким покриттям. Бали нараховують за порядком фінішу, а чемпіонати об'єднують кілька заїздів."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Перший офіційний світовий фінал на Вемблі"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "en": {
+      "date": "1951 (NHRA founded)",
+      "place": "United States",
+      "overview": [
+        "Drag racing developed from American acceleration contests and hot-rod culture. Wally Parks established the NHRA in 1951 to organize regulated competition and promote safety standards. Dedicated drag strips and technical classes helped turn informal contests into a recognized sport."
+      ],
+      "rules": [
+        "Vehicles compete in straight-line acceleration over a specified distance. Timing systems record performance and determine results under category-specific rules. Racing must take place on authorized drag strips."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "NHRA founded"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1951 (создание NHRA)",
+      "place": "США",
+      "overview": [
+        "Дрэг-рейсинг вырос из американских соревнований на ускорение и культуры хот-родов. Уолли Паркс основал NHRA в 1951 году для организации регулируемых соревнований и внедрения стандартов безопасности. Специальные трассы и технические классы превратили неформальные состязания в признанный спорт."
+      ],
+      "rules": [
+        "Автомобили соревнуются в ускорении по прямой на установленной дистанции. Системы хронометража фиксируют результаты по правилам соответствующего класса. Гонки должны проходить на разрешённых трассах."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Создание NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1951 (створення NHRA)",
+      "place": "США",
+      "overview": [
+        "Дрег-рейсинг виріс з американських змагань на прискорення та культури хот-родів. Воллі Паркс заснував NHRA 1951 року для організації регульованих змагань і запровадження стандартів безпеки. Спеціальні траси й технічні класи перетворили неформальні змагання на визнаний спорт."
+      ],
+      "rules": [
+        "Автомобілі змагаються у прискоренні по прямій на визначеній дистанції. Системи хронометражу фіксують результати за правилами відповідного класу. Перегони мають відбуватися на дозволених трасах."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Створення NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "en": {
+      "date": "1923 (Le Mans milestone)",
+      "place": "Le Mans, France",
+      "overview": [
+        "Endurance racing tests sustained performance and mechanical reliability rather than speed alone. The inaugural 24 Hours of Le Mans took place on 26–27 May 1923. Over time the event and related championships encouraged developments in vehicle durability, efficiency and team strategy."
+      ],
+      "rules": [
+        "Teams aim to complete the greatest distance within a specified time, subject to class rules. Driver changes, pit stops, reliability and race management influence results."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "First 24 Hours of Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1923 (этап Ле-Мана)",
+      "place": "Ле-Ман, Франция",
+      "overview": [
+        "Гонки на выносливость проверяют длительную работоспособность и надёжность техники, а не только скорость. Первые «24 часа Ле-Мана» прошли 26–27 мая 1923 года. Со временем этот турнир и родственные чемпионаты способствовали развитию долговечности машин, эффективности и командной стратегии."
+      ],
+      "rules": [
+        "Команды стремятся преодолеть максимальную дистанцию за установленное время согласно правилам класса. На результат влияют смены пилотов, пит-стопы, надёжность и управление гонкой."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Первые 24 часа Ле-Мана"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1923 (етап Ле-Мана)",
+      "place": "Ле-Ман, Франція",
+      "overview": [
+        "Перегони на витривалість перевіряють тривалу працездатність і надійність техніки, а не лише швидкість. Перші «24 години Ле-Мана» відбулися 26–27 травня 1923 року. Згодом цей турнір і споріднені чемпіонати сприяли розвитку довговічності машин, ефективності та командної стратегії."
+      ],
+      "rules": [
+        "Команди прагнуть подолати максимальну дистанцію за визначений час відповідно до правил класу. На результат впливають зміни пілотів, піт-стопи, надійність і керування перегонами."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Перші 24 години Ле-Мана"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "en": {
+      "date": "1964 (international challenge); 1975 (world championship)",
+      "place": "Europe, notably Britain",
+      "overview": [
+        "Motorcycle trials developed from early tests of machine reliability and rider control over difficult terrain. An international challenge was established in 1964 and later became a European championship. World championship status followed in 1975."
+      ],
+      "rules": [
+        "Riders negotiate marked obstacle sections with emphasis on balance and control rather than speed. Penalty points are assigned for errors, such as touching the ground with a foot, under the applicable rules."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "International challenge established"
+        ],
+        [
+          "1975",
+          "FIM world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1964 (международный турнир); 1975 (чемпионат мира)",
+      "place": "Европа, особенно Великобритания",
+      "overview": [
+        "Мототриал вырос из ранних испытаний надёжности мотоциклов и мастерства управления на сложном рельефе. В 1964 году учреждён международный турнир, позднее ставший чемпионатом Европы. В 1975 году соревнования получили статус чемпионата мира."
+      ],
+      "rules": [
+        "Гонщики проходят размеченные участки с препятствиями, где важны равновесие и контроль, а не скорость. За ошибки, например касание земли ногой, начисляются штрафные очки согласно регламенту."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Создание международного турнира"
+        ],
+        [
+          "1975",
+          "Чемпионат мира FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1964 (міжнародний турнір); 1975 (чемпіонат світу)",
+      "place": "Європа, особливо Велика Британія",
+      "overview": [
+        "Мототріал виріс із ранніх випробувань надійності мотоциклів і майстерності керування на складному рельєфі. 1964 року засновано міжнародний турнір, який згодом став чемпіонатом Європи. 1975 року змагання отримали статус чемпіонату світу."
+      ],
+      "rules": [
+        "Гонщики проходять розмічені ділянки з перешкодами, де важливі рівновага та контроль, а не швидкість. За помилки, наприклад торкання землі ногою, нараховують штрафні бали відповідно до регламенту."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Створення міжнародного турніру"
+        ],
+        [
+          "1975",
+          "Чемпіонат світу FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
   }
 }
