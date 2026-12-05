@@ -2790,5 +2790,549 @@
         ]
       ]
     }
+  },
+  "Bodybuilding": {
+    "en": {
+      "date": "1901 (modern contest)",
+      "place": "London, United Kingdom",
+      "overview": [
+        "Physical culture in the nineteenth century helped establish bodybuilding as a discipline focused on muscular development and presentation. Eugen Sandow organized a major modern physique contest at the Royal Albert Hall on 14 September 1901. Later competitions and specialist organizations expanded the sport internationally."
+      ],
+      "rules": [
+        "Unlike weightlifting, physique competitions assess muscular development, proportion, symmetry and presentation rather than the weight lifted. Judging criteria vary by division."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition in London"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1901 (современный конкурс)",
+      "place": "Лондон, Великобритания",
+      "overview": [
+        "Физическая культура XIX века способствовала становлению бодибилдинга как дисциплины, ориентированной на развитие мускулатуры и её демонстрацию. Евгений Сандов организовал крупный современный конкурс телосложения в Альберт-холле 14 сентября 1901 года. Позднее соревнования и специализированные организации распространили спорт по миру."
+      ],
+      "rules": [
+        "В отличие от тяжёлой атлетики, оцениваются развитие мускулатуры, пропорции, симметрия и презентация, а не поднятый вес. Критерии зависят от категории."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition в Лондоне"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1901 (сучасний конкурс)",
+      "place": "Лондон, Велика Британія",
+      "overview": [
+        "Фізична культура XIX століття сприяла становленню бодибілдингу як дисципліни, орієнтованої на розвиток мускулатури та її демонстрацію. Євген Сандов організував великий сучасний конкурс статури в Альберт-холі 14 вересня 1901 року. Згодом змагання та спеціалізовані організації поширили спорт світом."
+      ],
+      "rules": [
+        "На відміну від важкої атлетики, оцінюють розвиток мускулатури, пропорції, симетрію та презентацію, а не підняту вагу. Критерії залежать від категорії."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition у Лондоні"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  },
+  "Powerlifting": {
+    "en": {
+      "date": "1971–1973 (international milestones)",
+      "place": "United States",
+      "overview": [
+        "Powerlifting grew out of strength contests involving lifts distinct from Olympic weightlifting. An international championship was held in York, Pennsylvania, in 1971. The IPF was founded in 1972; its first official world championship took place in 1973 in Harrisburg."
+      ],
+      "rules": [
+        "The three competitive lifts are squat, bench press and deadlift. The total of the best successful attempt in each lift determines the result within the applicable category."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "International Powerlifting Federation founded"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1971–1973 (международные этапы)",
+      "place": "США",
+      "overview": [
+        "Пауэрлифтинг вырос из силовых соревнований, упражнения которых отличались от олимпийской тяжёлой атлетики. В 1971 году в Йорке, штат Пенсильвания, состоялся международный чемпионат. IPF основана в 1972 году; её первый официальный чемпионат мира прошёл в Харрисберге в 1973 году."
+      ],
+      "rules": [
+        "Три соревновательных упражнения — приседание, жим лёжа и становая тяга. Результат определяется суммой лучших успешных попыток в каждом упражнении в соответствующей категории."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Создание международной федерации IPF"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1971–1973 (міжнародні етапи)",
+      "place": "США",
+      "overview": [
+        "Пауерліфтинг виріс із силових змагань, вправи яких відрізнялися від олімпійської важкої атлетики. У 1971 році в Йорку, штат Пенсильванія, відбувся міжнародний чемпіонат. IPF засновано 1972 року; її перший офіційний чемпіонат світу пройшов у Гаррісберзі 1973 року."
+      ],
+      "rules": [
+        "Три змагальні вправи — присідання, жим лежачи та станова тяга. Результат визначають за сумою найкращих успішних спроб у кожній вправі у відповідній категорії."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Створення міжнародної федерації IPF"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "en": {
+      "date": "1977 (World's Strongest Man debut)",
+      "place": "United States; older strength traditions worldwide",
+      "overview": [
+        "Traditional feats of strength long predate organized strongman competitions. The World's Strongest Man contest began in 1977, with Bruce Wilhelm winning its inaugural edition. The format brought varied strength tasks together in one televised competition and helped popularize the modern sport."
+      ],
+      "rules": [
+        "Events may involve carrying, pulling, pressing or loading heavy implements. Results depend on time, distance, repetitions or weight, with points combined across events."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "First World's Strongest Man contest"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1977 (дебют World's Strongest Man)",
+      "place": "США; древние силовые традиции разных стран",
+      "overview": [
+        "Традиционные испытания силы существовали задолго до организованных соревнований стронгменов. Турнир World's Strongest Man появился в 1977 году, а его первым победителем стал Брюс Вильгельм. Формат объединил разнообразные силовые задания в одном телевизионном соревновании и способствовал популяризации спорта."
+      ],
+      "rules": [
+        "Участники переносят, тянут, поднимают и загружают тяжёлые предметы. Результаты оцениваются по времени, расстоянию, повторениям или весу; очки суммируются."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Первый турнир World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1977 (дебют World's Strongest Man)",
+      "place": "США; давні силові традиції різних країн",
+      "overview": [
+        "Традиційні випробування сили існували задовго до організованих змагань стронгменів. Турнір World's Strongest Man з’явився 1977 року, а його першим переможцем став Брюс Вільгельм. Формат об’єднав різноманітні силові завдання в одному телевізійному змаганні та сприяв популяризації спорту."
+      ],
+      "rules": [
+        "Учасники переносять, тягнуть, піднімають і завантажують важкі предмети. Результати оцінюють за часом, відстанню, повтореннями або вагою; бали підсумовують."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Перший турнір World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "en": {
+      "date": "1970s (documented international championships)",
+      "place": "Multiple countries; modern organized competition in North America and elsewhere",
+      "overview": [
+        "Arm wrestling is a widespread traditional strength contest without an established single inventor. Tournament records from the 1970s document the growth of organized international championships. Specialist federations subsequently developed standardized tables, refereeing and categories."
+      ],
+      "rules": [
+        "Opponents grip hands across a table and try to pin the other's hand within the rules. Competitions distinguish right and left arms and use weight or age categories."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Documented WAWF world tournaments"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1970-е (документированные международные чемпионаты)",
+      "place": "Разные страны; организованные соревнования в Северной Америке и других регионах",
+      "overview": [
+        "Армрестлинг — распространённое традиционное силовое состязание без установленного единственного изобретателя. Архивы турниров 1970-х подтверждают развитие организованных международных чемпионатов. Специализированные федерации впоследствии стандартизировали столы, судейство и категории."
+      ],
+      "rules": [
+        "Соперники сцепляют руки за столом и стремятся прижать руку противника согласно правилам. Соревнования разделяются на правую и левую руку, весовые или возрастные категории."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Документированные мировые турниры WAWF"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1970-ті (документовані міжнародні чемпіонати)",
+      "place": "Різні країни; організовані змагання в Північній Америці та інших регіонах",
+      "overview": [
+        "Армрестлінг — поширене традиційне силове змагання без установленого єдиного винахідника. Архіви турнірів 1970-х підтверджують розвиток організованих міжнародних чемпіонатів. Спеціалізовані федерації згодом стандартизували столи, суддівство й категорії."
+      ],
+      "rules": [
+        "Суперники зчіплюють руки за столом і прагнуть притиснути руку опонента відповідно до правил. Змагання розділяють на праву й ліву руку, вагові або вікові категорії."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Документовані світові турніри WAWF"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "en": {
+      "date": "1948 (organized competition milestone)",
+      "place": "Moscow, Soviet Union",
+      "overview": [
+        "Kettlebell lifting developed from older strength and physical culture traditions. A documented Soviet competition in Moscow in 1948 marked an important stage in its organized development. Later standardization introduced timed sets and weight categories, and international competitions developed."
+      ],
+      "rules": [
+        "Classic disciplines include jerk, snatch and long cycle. Athletes perform repeated lifts within a time limit; rules vary by federation and event."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Organized kettlebell competition in Moscow"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1948 (этап организации соревнований)",
+      "place": "Москва, СССР",
+      "overview": [
+        "Гиревой спорт вырос из более ранних традиций силовой и физической культуры. Документированные соревнования в Москве в 1948 году стали важным этапом его организации. Позднее появились стандартизированные временные регламенты, весовые категории и международные соревнования."
+      ],
+      "rules": [
+        "Классические дисциплины включают толчок, рывок и длинный цикл. Спортсмены выполняют повторные подъёмы за установленное время; правила зависят от федерации и дисциплины."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Организованные соревнования в Москве"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1948 (етап організації змагань)",
+      "place": "Москва, СРСР",
+      "overview": [
+        "Гирьовий спорт виріс із давніших традицій силової та фізичної культури. Документовані змагання в Москві 1948 року стали важливим етапом його організації. Згодом з’явилися стандартизовані часові регламенти, вагові категорії та міжнародні змагання."
+      ],
+      "rules": [
+        "Класичні дисципліни охоплюють поштовх, ривок і довгий цикл. Спортсмени виконують повторні підйоми за встановлений час; правила залежать від федерації та дисципліни."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Організовані змагання в Москві"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "en": {
+      "date": "2011 (first world championship milestone)",
+      "place": "Riga, Latvia; movement developed internationally",
+      "overview": [
+        "Street workout developed through outdoor bodyweight training communities using public bars and other apparatus. It has no universally agreed founding date. In 2011 an international championship and an agreement among participants from nine countries marked the formation of an organized international movement."
+      ],
+      "rules": [
+        "Competitive formats include freestyle routines and strength-based events. Judging may consider technical difficulty, execution, combinations and repetitions according to the event rules."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "First WSWCF world championship and international agreement"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "2011 (этап первого чемпионата мира)",
+      "place": "Рига, Латвия; международное развитие движения",
+      "overview": [
+        "Воркаут развивался в сообществах уличных тренировок с собственным весом на турниках и других снарядах. Единой общепринятой даты основания нет. В 2011 году международный чемпионат и соглашение участников из девяти стран стали этапом организации мирового движения."
+      ],
+      "rules": [
+        "Соревнования включают фристайл и силовые дисциплины. Судейство может учитывать сложность, исполнение, комбинации и повторения согласно регламенту."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Первый чемпионат мира WSWCF и международное соглашение"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "2011 (етап першого чемпіонату світу)",
+      "place": "Рига, Латвія; міжнародний розвиток руху",
+      "overview": [
+        "Воркаут розвивався у спільнотах вуличних тренувань із власною вагою на турніках та інших снарядах. Єдиної загальноприйнятої дати заснування немає. 2011 року міжнародний чемпіонат та угода учасників із дев’яти країн стали етапом організації світового руху."
+      ],
+      "rules": [
+        "Змагання охоплюють фристайл і силові дисципліни. Суддівство може враховувати складність, виконання, комбінації та повторення відповідно до регламенту."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Перший чемпіонат світу WSWCF і міжнародна угода"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "en": {
+      "date": "2007 (CrossFit Games milestone)",
+      "place": "California, United States; broader training roots",
+      "overview": [
+        "Functional training is a broad approach rather than a sport with one inventor. Competitive functional fitness gained visibility during the 2000s, notably through the first CrossFit Games in 2007. This format combined varied tests of physical capacity rather than specializing in a single movement."
+      ],
+      "rules": [
+        "Events may combine lifting, gymnastics and endurance tasks. Athletes are ranked by time, repetitions, load or other defined measurements; rules differ across organizers."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "First CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "2007 (этап CrossFit Games)",
+      "place": "Калифорния, США; более широкие тренировочные истоки",
+      "overview": [
+        "Функциональные тренировки — широкое направление, а не спорт с единственным изобретателем. Соревновательный функциональный фитнес получил известность в 2000-х, в частности благодаря первым CrossFit Games в 2007 году. Формат объединил разнообразные испытания физических возможностей."
+      ],
+      "rules": [
+        "Задания могут сочетать подъём тяжестей, гимнастику и работу на выносливость. Результаты оцениваются по времени, повторениям, весу и другим заданным показателям; правила организаторов различаются."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Первые CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "2007 (етап CrossFit Games)",
+      "place": "Каліфорнія, США; ширші тренувальні витоки",
+      "overview": [
+        "Функціональні тренування — широкий напрям, а не спорт із єдиним винахідником. Змагальний функціональний фітнес набув популярності у 2000-х, зокрема завдяки першим CrossFit Games 2007 року. Формат об’єднав різноманітні випробування фізичних можливостей."
+      ],
+      "rules": [
+        "Завдання можуть поєднувати піднімання тягарів, гімнастику та роботу на витривалість. Результати оцінюють за часом, повтореннями, вагою та іншими заданими показниками; правила організаторів різняться."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Перші CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "en": {
+      "date": "1990s",
+      "place": "Lisses and Évry, France",
+      "overview": [
+        "Modern parkour developed in the Paris suburbs during the 1990s through groups of practitioners exploring efficient movement across obstacles. David Belle and members of the Yamakasi collective contributed to related movement traditions. Films and media later brought the practice to international audiences."
+      ],
+      "rules": [
+        "Parkour involves running, jumping, vaulting and climbing over obstacles. Competitive formats may assess speed or freestyle performance, while many practitioners pursue noncompetitive movement training."
+      ],
+      "timeline": [
+        [
+          "1990s",
+          "Development in Lisses and Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1990-е годы",
+      "place": "Лисс и Эври, Франция",
+      "overview": [
+        "Современный паркур сформировался в пригородах Парижа в 1990-х благодаря группам практикующих, исследовавших эффективное преодоление препятствий. Давид Белль и участники коллектива Yamakasi внесли вклад в родственные двигательные направления. Кино и медиа позднее познакомили с практикой международную аудиторию."
+      ],
+      "rules": [
+        "Паркур включает бег, прыжки, опорные прыжки и лазание при преодолении препятствий. Соревнования могут оценивать скорость или фристайл, однако многие занимаются без соревновательных целей."
+      ],
+      "timeline": [
+        [
+          "1990-е",
+          "Развитие в Лиссе и Эври"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1990-ті роки",
+      "place": "Лісс та Еврі, Франція",
+      "overview": [
+        "Сучасний паркур сформувався в передмістях Парижа у 1990-х завдяки групам практиків, які досліджували ефективне подолання перешкод. Давід Белль та учасники колективу Yamakasi зробили внесок у споріднені рухові напрями. Кіно й медіа згодом познайомили з практикою міжнародну аудиторію."
+      ],
+      "rules": [
+        "Паркур охоплює біг, стрибки, опорні стрибки й лазіння під час подолання перешкод. Змагання можуть оцінювати швидкість або фристайл, однак багато людей займаються без змагальних цілей."
+      ],
+      "timeline": [
+        [
+          "1990-ті",
+          "Розвиток у Ліссі та Еврі"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
   }
 }
