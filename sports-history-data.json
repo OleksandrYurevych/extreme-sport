@@ -10658,5 +10658,805 @@
         ]
       ]
     }
+  },
+  "Sepak takraw": {
+    "en": {
+      "date": "1965 (regional competition milestone)",
+      "place": "Southeast Asia",
+      "overview": [
+        "Traditional games involving kicking woven balls developed across Southeast Asia. Modern net-based versions became organized in Thailand and Malaya in the 1930s. Regional rules and the Asian federation helped establish sepak takraw as a medal event at the 1965 SEAP Games."
+      ],
+      "rules": [
+        "Teams return a ball over a net using permitted body parts other than hands and arms. The regu format normally uses three players per side."
+      ],
+      "timeline": [
+        [
+          "1930s",
+          "Organized modern variants emerge"
+        ],
+        [
+          "1965",
+          "SEAP Games and Asian federation"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1965 (этап региональных соревнований)",
+      "place": "Юго-Восточная Азия",
+      "overview": [
+        "Традиционные игры с ударами ногами по плетёному мячу развивались в Юго-Восточной Азии. Современные варианты с сеткой получили организованную форму в Таиланде и Малайе в 1930-х. Региональные правила и азиатская федерация способствовали включению сепактакрау в медальную программу Игр Юго-Восточной Азии 1965 года."
+      ],
+      "rules": [
+        "Команды перебивают мяч через сетку разрешёнными частями тела, кроме кистей и рук. В формате регу обычно по три игрока."
+      ],
+      "timeline": [
+        [
+          "1930-е",
+          "Организация современных вариантов"
+        ],
+        [
+          "1965",
+          "Региональные Игры и азиатская федерация"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1965 (етап регіональних змагань)",
+      "place": "Південно-Східна Азія",
+      "overview": [
+        "Традиційні ігри з ударами ногами по плетеному м’ячу розвивалися в Південно-Східній Азії. Сучасні варіанти із сіткою набули організованої форми в Таїланді та Малаї у 1930-х. Регіональні правила й азійська федерація сприяли включенню сепактакрау до медальної програми Ігор Південно-Східної Азії 1965 року."
+      ],
+      "rules": [
+        "Команди перебивають м’яч через сітку дозволеними частинами тіла, крім кистей і рук. У форматі регу зазвичай по три гравці."
+      ],
+      "timeline": [
+        [
+          "1930-ті",
+          "Організація сучасних варіантів"
+        ],
+        [
+          "1965",
+          "Регіональні Ігри й азійська федерація"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "en": {
+      "date": "20th century (modern organization); 1990 (Asian Games)",
+      "place": "South Asia, especially India",
+      "overview": [
+        "Kabaddi grew from traditional South Asian team contests. National organizations and written rules helped develop modern competition. The sport entered the Asian Games in 1990, and international organization expanded with the first World Cup in Mumbai in 2004."
+      ],
+      "rules": [
+        "In the standard format a raider enters the opposing half to tag defenders and return safely under the rules. Defenders attempt to stop the raider. Teams alternate raids and accumulate points."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Asian Games medal event"
+        ],
+        [
+          "2004",
+          "World Cup and international federation milestone"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XX век (современная организация); 1990 (Азиатские игры)",
+      "place": "Южная Азия, особенно Индия",
+      "overview": [
+        "Кабадди выросло из традиционных южноазиатских командных состязаний. Национальные организации и письменные правила способствовали современным соревнованиям. Спорт вошёл в программу Азиатских игр в 1990 году, а первый Кубок мира в Мумбаи в 2004 году стал международным организационным этапом."
+      ],
+      "rules": [
+        "В стандартном формате атакующий входит на половину соперника, чтобы коснуться защитников и вернуться по правилам. Защитники стараются остановить его. Команды чередуют атаки и набирают очки."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Медальная дисциплина Азиатских игр"
+        ],
+        [
+          "2004",
+          "Кубок мира и международная федерация"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XX століття (сучасна організація); 1990 (Азійські ігри)",
+      "place": "Південна Азія, особливо Індія",
+      "overview": [
+        "Кабадді виросло з традиційних південноазійських командних змагань. Національні організації та письмові правила сприяли сучасним змаганням. Спорт увійшов до програми Азійських ігор 1990 року, а перший Кубок світу в Мумбаї 2004 року став міжнародним організаційним етапом."
+      ],
+      "rules": [
+        "У стандартному форматі нападник входить на половину суперника, щоб торкнутися захисників і повернутися за правилами. Захисники намагаються зупинити його. Команди чергують атаки й набирають бали."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Медальна дисципліна Азійських ігор"
+        ],
+        [
+          "2004",
+          "Кубок світу та міжнародна федерація"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "en": {
+      "date": "1859 (written rules)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Early matches in Melbourne in 1858 preceded the first official rules written in May 1859. The game evolved into a distinct Australian football code through clubs and regional leagues. Later national competition brought together teams from across the country."
+      ],
+      "rules": [
+        "Players move an oval ball by kicking or handballing. A clean catch from a qualifying kick may earn a mark. Goals and behinds carry different point values."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Early recorded matches"
+        ],
+        [
+          "1859",
+          "First official rules"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1859 (письменные правила)",
+      "place": "Мельбурн, Австралия",
+      "overview": [
+        "Ранние матчи в Мельбурне в 1858 году предшествовали первым официальным правилам, записанным в мае 1859 года. Через клубы и региональные лиги игра превратилась в самостоятельный австралийский вид футбола. Позднее национальные соревнования объединили команды разных регионов страны."
+      ],
+      "rules": [
+        "Игроки перемещают овальный мяч ударами ногой или специальной передачей рукой. Чистая ловля мяча после соответствующего удара может дать право на свободный удар — mark. Голы и попадания между боковыми стойками оцениваются по-разному."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Ранние документированные матчи"
+        ],
+        [
+          "1859",
+          "Первые официальные правила"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1859 (письмові правила)",
+      "place": "Мельбурн, Австралія",
+      "overview": [
+        "Ранні матчі в Мельбурні 1858 року передували першим офіційним правилам, записаним у травні 1859 року. Через клуби й регіональні ліги гра перетворилася на самостійний австралійський вид футболу. Згодом національні змагання об’єднали команди різних регіонів країни."
+      ],
+      "rules": [
+        "Гравці переміщують овальний м’яч ударами ногою або спеціальною передачею рукою. Чисте ловіння м’яча після відповідного удару може дати право на вільний удар — mark. Голи та влучання між бічними стійками оцінюють по-різному."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Ранні документовані матчі"
+        ],
+        [
+          "1859",
+          "Перші офіційні правила"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "en": {
+      "date": "1884–1885 (modern codification)",
+      "place": "Ireland",
+      "overview": [
+        "Irish traditional football games preceded the modern code. The foundation of the Gaelic Athletic Association in Thurles in 1884 supported the preservation and organization of national pastimes. Written rules developed during the following winter and helped establish common club competitions."
+      ],
+      "rules": [
+        "Teams move a round ball using permitted kicks, carries and hand passes. Scores may be made over the crossbar or into the goal, according to the competition rules."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA founded"
+        ],
+        [
+          "1885",
+          "Early codification"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1884–1885 (современная кодификация)",
+      "place": "Ирландия",
+      "overview": [
+        "Ирландские традиционные игры в футбол предшествовали современному формату. Создание Гэльской спортивной ассоциации в Тёрлсе в 1884 году способствовало сохранению и организации национальных игр. Письменные правила, разработанные следующей зимой, помогли установить единые клубные соревнования."
+      ],
+      "rules": [
+        "Команды перемещают круглый мяч разрешёнными ударами ногой, переносом и передачами рукой. Очки начисляются за попадания над перекладиной или в ворота согласно регламенту."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Создание GAA"
+        ],
+        [
+          "1885",
+          "Ранняя кодификация"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1884–1885 (сучасна кодифікація)",
+      "place": "Ірландія",
+      "overview": [
+        "Ірландські традиційні футбольні ігри передували сучасному формату. Створення Гельської спортивної асоціації в Терлсі 1884 року сприяло збереженню та організації національних ігор. Письмові правила, розроблені наступної зими, допомогли встановити єдині клубні змагання."
+      ],
+      "rules": [
+        "Команди переміщують круглий м’яч дозволеними ударами ногою, перенесенням і передачами рукою. Бали нараховують за влучання над поперечиною або у ворота відповідно до регламенту."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Створення GAA"
+        ],
+        [
+          "1885",
+          "Рання кодифікація"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "en": {
+      "date": "Ancient Irish roots; 1884 (modern organization)",
+      "place": "Ireland",
+      "overview": [
+        "Hurling has deep roots in Irish culture, with historical records documenting different local forms. During the nineteenth century efforts to revive the game led to club organization. The foundation of the GAA in 1884 and subsequent formal rules helped transform regional traditions into the modern national sport."
+      ],
+      "rules": [
+        "Players use a wooden hurley to strike a small ball called a sliotar. Scores are made into the goal or above the crossbar; protective helmets are required in organized play."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA established"
+        ],
+        [
+          "1885",
+          "Early formal rules"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Древние ирландские истоки; 1884 (современная организация)",
+      "place": "Ирландия",
+      "overview": [
+        "Хёрлинг имеет глубокие корни в ирландской культуре, а исторические документы свидетельствуют о разных местных вариантах. В XIX веке попытки возродить игру привели к созданию клубов. Основание GAA в 1884 году и последующие официальные правила помогли превратить региональные традиции в современный национальный спорт."
+      ],
+      "rules": [
+        "Игроки используют деревянную клюшку hurley для ударов по небольшому мячу sliotar. Очки начисляются за попадания в ворота или над перекладиной; в организованных соревнованиях обязательны защитные шлемы."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Создание GAA"
+        ],
+        [
+          "1885",
+          "Ранние официальные правила"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Давні ірландські витоки; 1884 (сучасна організація)",
+      "place": "Ірландія",
+      "overview": [
+        "Герлінг має глибоке коріння в ірландській культурі, а історичні документи свідчать про різні місцеві варіанти. У XIX столітті спроби відродити гру привели до створення клубів. Заснування GAA 1884 року та подальші офіційні правила допомогли перетворити регіональні традиції на сучасний національний спорт."
+      ],
+      "rules": [
+        "Гравці використовують дерев’яну ключку hurley для ударів по невеликому м’ячу sliotar. Бали нараховують за влучання у ворота або над поперечиною; в організованих змаганнях обов’язкові захисні шоломи."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Створення GAA"
+        ],
+        [
+          "1885",
+          "Ранні офіційні правила"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Ultimate": {
+    "en": {
+      "date": "1968 (first known game)",
+      "place": "Maplewood, New Jersey, USA",
+      "overview": [
+        "Students at Columbia High School developed a team game using a flying disc in the late 1960s. The first known match took place in 1968. College teams and later international championships expanded participation, with an emphasis on player responsibility and fair play."
+      ],
+      "rules": [
+        "Teams score by catching the disc in the opposing end zone. A player holding the disc cannot run with it. The Spirit of the Game emphasizes fair play and self-officiation."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "First known game"
+        ],
+        [
+          "1986",
+          "WFDF-sponsored national-team world championships"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1968 (первая известная игра)",
+      "place": "Мейплвуд, Нью-Джерси, США",
+      "overview": [
+        "Учащиеся школы Columbia High School разработали командную игру с летающим диском в конце 1960-х. Первый известный матч состоялся в 1968 году. Студенческие команды и последующие международные чемпионаты расширили участие, сохраняя акцент на ответственности игроков и честной игре."
+      ],
+      "rules": [
+        "Команды получают очки, ловя диск в зачётной зоне соперника. Игрок с диском не может бежать с ним. Принцип Spirit of the Game подчёркивает честную игру и самостоятельное судейство."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Первая известная игра"
+        ],
+        [
+          "1986",
+          "Чемпионат мира национальных сборных под эгидой WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1968 (перша відома гра)",
+      "place": "Мейплвуд, Нью-Джерсі, США",
+      "overview": [
+        "Учні школи Columbia High School розробили командну гру з літаючим диском наприкінці 1960-х. Перший відомий матч відбувся 1968 року. Студентські команди та подальші міжнародні чемпіонати розширили участь, зберігаючи увагу до відповідальності гравців і чесної гри."
+      ],
+      "rules": [
+        "Команди отримують бали, ловлячи диск у заліковій зоні суперника. Гравець із диском не може бігти з ним. Принцип Spirit of the Game підкреслює чесну гру та самостійне суддівство."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Перша відома гра"
+        ],
+        [
+          "1986",
+          "Чемпіонат світу національних збірних під егідою WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "en": {
+      "date": "19th century; 1896 (Olympic debut)",
+      "place": "Continental Europe; Athens, Greece (1896)",
+      "overview": [
+        "Despite its name, the modern Greco-Roman style emerged from European wrestling traditions rather than directly reproducing ancient competition. It appeared at the first modern Olympics in 1896 and returned permanently to the programme in 1908."
+      ],
+      "rules": [
+        "Wrestlers seek a fall or a points victory. Holds below the waist and active use of the legs against the opponent are prohibited in this style."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern Olympic debut"
+        ],
+        [
+          "1908",
+          "Permanent Olympic return"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век; 1896 (олимпийский дебют)",
+      "place": "Континентальная Европа; Афины, Греция (1896)",
+      "overview": [
+        "Несмотря на название, современная греко-римская борьба сформировалась из европейских традиций, а не является точным воспроизведением античных соревнований. Она появилась на первых современных Олимпийских играх в 1896 году и окончательно вернулась в программу в 1908 году."
+      ],
+      "rules": [
+        "Борцы стремятся победить на туше или по очкам. Захваты ниже пояса и активное использование ног против соперника запрещены."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Современный олимпийский дебют"
+        ],
+        [
+          "1908",
+          "Окончательное возвращение в олимпийскую программу"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття; 1896 (олімпійський дебют)",
+      "place": "Континентальна Європа; Афіни, Греція (1896)",
+      "overview": [
+        "Попри назву, сучасна греко-римська боротьба сформувалася з європейських традицій, а не є точним відтворенням античних змагань. Вона з’явилася на перших сучасних Олімпійських іграх 1896 року й остаточно повернулася до програми 1908 року."
+      ],
+      "rules": [
+        "Борці прагнуть перемогти на туше або за балами. Захвати нижче пояса й активне використання ніг проти суперника заборонені."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Сучасний олімпійський дебют"
+        ],
+        [
+          "1908",
+          "Остаточне повернення до олімпійської програми"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "en": {
+      "date": "1904 (Olympic debut)",
+      "place": "Britain and North America; St. Louis, USA (1904)",
+      "overview": [
+        "Modern freestyle wrestling developed from several grappling traditions, notably catch wrestling in Britain and North America. It appeared at the St. Louis Olympics in 1904. International rules subsequently distinguished freestyle from Greco-Roman wrestling; women's freestyle joined the Olympics in 2004."
+      ],
+      "rules": [
+        "Wrestlers score through controlled takedowns, exposure and other permitted actions, or win by a fall. Unlike Greco-Roman wrestling, freestyle permits attacks involving the legs under its rules."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Men's Olympic debut"
+        ],
+        [
+          "2004",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1904 (олимпийский дебют)",
+      "place": "Великобритания и Северная Америка; Сент-Луис, США (1904)",
+      "overview": [
+        "Современная вольная борьба развилась из нескольких традиций борьбы, в частности catch wrestling в Великобритании и Северной Америке. Она появилась на Олимпиаде в Сент-Луисе в 1904 году. Международные правила впоследствии разграничили вольную и греко-римскую борьбу; женская вольная борьба вошла в олимпийскую программу в 2004 году."
+      ],
+      "rules": [
+        "Борцы набирают очки за контролируемые переводы, опасные положения и другие разрешённые действия либо побеждают на туше. В отличие от греко-римской борьбы, правила допускают действия с использованием ног."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Мужской олимпийский дебют"
+        ],
+        [
+          "2004",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1904 (олімпійський дебют)",
+      "place": "Велика Британія та Північна Америка; Сент-Луїс, США (1904)",
+      "overview": [
+        "Сучасна вільна боротьба розвинулася з кількох традицій боротьби, зокрема catch wrestling у Великій Британії та Північній Америці. Вона з’явилася на Олімпіаді в Сент-Луїсі 1904 року. Міжнародні правила згодом розмежували вільну та греко-римську боротьбу; жіноча вільна боротьба увійшла до олімпійської програми 2004 року."
+      ],
+      "rules": [
+        "Борці набирають бали за контрольовані переведення, небезпечні положення та інші дозволені дії або перемагають на туше. На відміну від греко-римської боротьби, правила дозволяють дії з використанням ніг."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Чоловічий олімпійський дебют"
+        ],
+        [
+          "2004",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "en": {
+      "date": "1952 (postwar federation); 1970 (international federation)",
+      "place": "Japan",
+      "overview": [
+        "Kendo evolved from Japanese swordsmanship schools. Training with bamboo swords and protective armour developed over centuries. The All Japan Kendo Federation was founded in 1952, supporting postwar revival, and the international federation and first world championships followed in 1970."
+      ],
+      "rules": [
+        "Practitioners compete with bamboo swords and protective armour, seeking valid strikes under strict sporting rules. Etiquette, discipline and controlled practice are central to the tradition."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "All Japan Kendo Federation founded"
+        ],
+        [
+          "1970",
+          "FIK and first world championships"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1952 (послевоенная федерация); 1970 (международная федерация)",
+      "place": "Япония",
+      "overview": [
+        "Кэндо выросло из японских школ владения мечом. Тренировки с бамбуковыми мечами и защитными доспехами развивались столетиями. Всеяпонская федерация кэндо основана в 1952 году и способствовала послевоенному возрождению; в 1970 году появились международная федерация и первый чемпионат мира."
+      ],
+      "rules": [
+        "Участники соревнуются с бамбуковыми мечами и в защитных доспехах, стремясь выполнить засчитываемые действия по строгим спортивным правилам. Этикет, дисциплина и контролируемая практика занимают центральное место."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Создание Всеяпонской федерации"
+        ],
+        [
+          "1970",
+          "FIK и первый чемпионат мира"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1952 (післявоєнна федерація); 1970 (міжнародна федерація)",
+      "place": "Японія",
+      "overview": [
+        "Кендо виросло з японських шкіл володіння мечем. Тренування з бамбуковими мечами й захисними обладунками розвивалися століттями. Всеяпонську федерацію кендо засновано 1952 року, що сприяло післявоєнному відродженню; 1970 року з’явилися міжнародна федерація та перший чемпіонат світу."
+      ],
+      "rules": [
+        "Учасники змагаються з бамбуковими мечами й у захисних обладунках, прагнучи виконати дії, що зараховуються за суворими спортивними правилами. Етикет, дисципліна й контрольована практика посідають центральне місце."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Створення Всеяпонської федерації"
+        ],
+        [
+          "1970",
+          "FIK і перший чемпіонат світу"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "en": {
+      "date": "Ancient Chinese roots; 1990 (international federation)",
+      "place": "China",
+      "overview": [
+        "Wushu encompasses diverse Chinese martial arts with long histories of physical training, cultural practice and performance. During the twentieth century standardized competitive forms developed. An international invitational tournament took place in Xi'an in 1985, and IWUF was founded in 1990."
+      ],
+      "rules": [
+        "Modern sport wushu includes taolu, judged routines, and sanda, regulated combat competition. Technical requirements, scoring and safety regulations differ between these disciplines."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "International invitational tournament in Xi'an"
+        ],
+        [
+          "1990",
+          "IWUF founded"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Древние китайские истоки; 1990 (международная федерация)",
+      "place": "Китай",
+      "overview": [
+        "Ушу объединяет разнообразные китайские боевые искусства с длительной историей физической подготовки, культурных практик и выступлений. В XX веке сформировались стандартизированные соревновательные формы. В 1985 году в Сиане состоялся международный турнир по приглашению, а в 1990 году создана IWUF."
+      ],
+      "rules": [
+        "Современное спортивное ушу включает таолу — оцениваемые судьями комплексы — и саньда, регламентированные поединки. Технические требования, судейство и правила безопасности различаются."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Международный турнир в Сиане"
+        ],
+        [
+          "1990",
+          "Создание IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Давні китайські витоки; 1990 (міжнародна федерація)",
+      "place": "Китай",
+      "overview": [
+        "Ушу об’єднує різноманітні китайські бойові мистецтва з тривалою історією фізичної підготовки, культурних практик і виступів. У XX столітті сформувалися стандартизовані змагальні форми. 1985 року в Сіані відбувся міжнародний турнір за запрошеннями, а 1990 року створено IWUF."
+      ],
+      "rules": [
+        "Сучасне спортивне ушу охоплює таолу — оцінювані суддями комплекси — і саньда, регламентовані поєдинки. Технічні вимоги, суддівство та правила безпеки різняться."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Міжнародний турнір у Сіані"
+        ],
+        [
+          "1990",
+          "Створення IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
   }
 }
