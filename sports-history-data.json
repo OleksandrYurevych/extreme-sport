@@ -11458,5 +11458,769 @@
         ]
       ]
     }
+  },
+  "Savate": {
+    "en": {
+      "date": "19th century",
+      "place": "France",
+      "overview": [
+        "French boxing evolved from popular French combat traditions and nineteenth-century boxing schools. International organization followed with the creation of a federation in 1985."
+      ],
+      "rules": [
+        "Sporting bouts use regulated punches and kicks, protective equipment and weight categories. Assaut emphasizes controlled contact; combat permits stronger contact under rules."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "International federation founded"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XIX век",
+      "place": "Франция",
+      "overview": [
+        "Французский бокс вырос из народных боевых традиций и школ бокса XIX века. В 1985 году создана международная федерация."
+      ],
+      "rules": [
+        "Поединки включают регламентированные удары руками и ногами, защитную экипировку и весовые категории. В ассо оценивается контролируемый контакт, в комба допускается более сильный контакт по правилам."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Создание международной федерации"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XIX століття",
+      "place": "Франція",
+      "overview": [
+        "Французький бокс виріс із народних бойових традицій і шкіл боксу XIX століття. 1985 року створено міжнародну федерацію."
+      ],
+      "rules": [
+        "Поєдинки охоплюють регламентовані удари руками й ногами, захисне спорядження та вагові категорії. В асо оцінюють контрольований контакт, у комба допускається сильніший контакт за правилами."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "en": {
+      "date": "Colonial era; 2014 (UNESCO recognition)",
+      "place": "Brazil",
+      "overview": [
+        "Capoeira developed among Afro-Brazilian communities, combining martial expression, music, movement and cultural identity. Its exact origin date is uncertain. UNESCO inscribed the capoeira circle in 2014."
+      ],
+      "rules": [
+        "Participants interact in a circle called a roda, accompanied by music and singing. Styles and competitive formats differ; cultural practice is not limited to sport."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Capoeira circle inscribed by UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Колониальная эпоха; 2014 (признание ЮНЕСКО)",
+      "place": "Бразилия",
+      "overview": [
+        "Капоэйра развивалась в афробразильских сообществах, объединяя боевое искусство, музыку, движение и культурную идентичность. Точная дата возникновения неизвестна. В 2014 году ЮНЕСКО включила круг капоэйры в список наследия."
+      ],
+      "rules": [
+        "Участники взаимодействуют в кругу — рода — под музыку и пение. Стили и соревновательные форматы различаются; культурная практика не ограничивается спортом."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Включение круга капоэйры в список ЮНЕСКО"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Колоніальна доба; 2014 (визнання ЮНЕСКО)",
+      "place": "Бразилія",
+      "overview": [
+        "Капоейра розвивалася в афробразильських спільнотах, поєднуючи бойове мистецтво, музику, рух і культурну ідентичність. Точна дата виникнення невідома. 2014 року ЮНЕСКО внесла коло капоейри до списку спадщини."
+      ],
+      "rules": [
+        "Учасники взаємодіють у колі — рода — під музику та спів. Стилі й змагальні формати різняться; культурна практика не обмежується спортом."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Внесення кола капоейри до списку ЮНЕСКО"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "en": {
+      "date": "648 BCE",
+      "place": "Olympia, ancient Greece",
+      "overview": [
+        "Ancient pankration combined wrestling and boxing and entered the Olympic festival in 648 BCE. Modern sporting revivals are distinct from the ancient contest and use contemporary safety regulations."
+      ],
+      "rules": [
+        "Modern formats combine regulated striking and grappling. Rules vary by governing organization; ancient practices are not modern safety standards."
+      ],
+      "timeline": [
+        [
+          "648 BCE",
+          "Ancient Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "648 год до н. э.",
+      "place": "Олимпия, Древняя Греция",
+      "overview": [
+        "Античный панкратион сочетал борьбу и кулачный бой и вошёл в программу Олимпийских игр в 648 году до н. э. Современные спортивные версии отличаются от античных состязаний и используют современные требования безопасности."
+      ],
+      "rules": [
+        "Современные форматы сочетают регламентированную ударную технику и борьбу. Правила зависят от организации; античные практики не являются современными стандартами безопасности."
+      ],
+      "timeline": [
+        [
+          "648 до н. э.",
+          "Античный олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "648 рік до н. е.",
+      "place": "Олімпія, Стародавня Греція",
+      "overview": [
+        "Античний панкратіон поєднував боротьбу й кулачний бій та увійшов до програми Олімпійських ігор 648 року до н. е. Сучасні спортивні версії відрізняються від античних змагань і використовують сучасні вимоги безпеки."
+      ],
+      "rules": [
+        "Сучасні формати поєднують регламентовану ударну техніку й боротьбу. Правила залежать від організації; античні практики не є сучасними стандартами безпеки."
+      ],
+      "timeline": [
+        [
+          "648 до н. е.",
+          "Античний олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
+  },
+  "Aikido": {
+    "en": {
+      "date": "20th century",
+      "place": "Japan",
+      "overview": [
+        "Morihei Ueshiba developed aikido from Japanese martial traditions and his philosophy of harmony. The Kobukan dojo opened in 1931. The art later spread internationally through schools and associations."
+      ],
+      "rules": [
+        "Many schools emphasize cooperative practice, balance, controlled movement and etiquette rather than competition. Some styles have competitive formats."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Kobukan dojo established"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XX век",
+      "place": "Япония",
+      "overview": [
+        "Морихэй Уэсиба разработал айкидо на основе японских боевых традиций и философии гармонии. В 1931 году открыт додзё Кобукан. Впоследствии искусство распространилось по миру через школы и ассоциации."
+      ],
+      "rules": [
+        "Многие школы уделяют внимание совместной практике, равновесию, контролируемому движению и этикету, а не соревнованиям. Некоторые стили имеют соревновательные форматы."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Открытие додзё Кобукан"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XX століття",
+      "place": "Японія",
+      "overview": [
+        "Моріхей Уесіба розробив айкідо на основі японських бойових традицій і філософії гармонії. 1931 року відкрито додзьо Кобукан. Згодом мистецтво поширилося світом через школи й асоціації."
+      ],
+      "rules": [
+        "Багато шкіл приділяють увагу спільній практиці, рівновазі, контрольованому руху й етикету, а не змаганням. Деякі стилі мають змагальні формати."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Відкриття додзьо Кобукан"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "en": {
+      "date": "Mid-20th century",
+      "place": "Central Europe and Israel",
+      "overview": [
+        "Imi Lichtenfeld played a central role in developing Krav Maga, drawing on his background in physical training and self-defence. The system developed in Israel and later expanded into civilian instruction."
+      ],
+      "rules": [
+        "Krav Maga is primarily a self-defence system rather than a standardized competitive sport. Schools vary in curriculum; supervised training emphasizes safety and avoidance of unnecessary conflict."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Expansion into civilian instruction"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Середина XX века",
+      "place": "Центральная Европа и Израиль",
+      "overview": [
+        "Ими Лихтенфельд сыграл центральную роль в развитии крав-мага, опираясь на опыт физической подготовки и самозащиты. Система развивалась в Израиле, позднее распространилась в гражданском обучении."
+      ],
+      "rules": [
+        "Крав-мага прежде всего система самозащиты, а не стандартизированный соревновательный спорт. Программы школ различаются; контролируемое обучение уделяет внимание безопасности и избеганию ненужных конфликтов."
+      ],
+      "timeline": [
+        [
+          "1960-е",
+          "Распространение гражданского обучения"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Середина XX століття",
+      "place": "Центральна Європа та Ізраїль",
+      "overview": [
+        "Імі Ліхтенфельд відіграв центральну роль у розвитку крав-мага, спираючись на досвід фізичної підготовки й самозахисту. Система розвивалася в Ізраїлі, згодом поширилася в цивільному навчанні."
+      ],
+      "rules": [
+        "Крав-мага насамперед система самозахисту, а не стандартизований змагальний спорт. Програми шкіл різняться; контрольоване навчання приділяє увагу безпеці й уникненню зайвих конфліктів."
+      ],
+      "timeline": [
+        [
+          "1960-ті",
+          "Поширення цивільного навчання"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "en": {
+      "date": "1898 (early organized milestone)",
+      "place": "Minnesota, USA",
+      "overview": [
+        "Organized cheerleading developed around American university sports. The University of Minnesota is associated with an important early event in 1898. Competitive routines later developed into an independent sport; the ICU was established in 2004."
+      ],
+      "rules": [
+        "Teams perform coordinated routines including jumps, dance, tumbling and regulated group elements. Judging and safety requirements vary by division."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Minnesota milestone"
+        ],
+        [
+          "2004",
+          "ICU founded"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1898 (ранний организационный этап)",
+      "place": "Миннесота, США",
+      "overview": [
+        "Организованный черлидинг развивался вокруг американского университетского спорта. С Университетом Миннесоты связано важное раннее событие 1898 года. Позднее соревновательные программы стали самостоятельным спортом; в 2004 году создан ICU."
+      ],
+      "rules": [
+        "Команды выполняют согласованные композиции с прыжками, танцем, акробатикой и регламентированными групповыми элементами. Судейство и требования безопасности зависят от дивизиона."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Исторический этап в Миннесоте"
+        ],
+        [
+          "2004",
+          "Создание ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1898 (ранній організаційний етап)",
+      "place": "Міннесота, США",
+      "overview": [
+        "Організований черлідинг розвивався навколо американського університетського спорту. З Університетом Міннесоти пов’язана важлива рання подія 1898 року. Згодом змагальні програми стали самостійним спортом; 2004 року створено ICU."
+      ],
+      "rules": [
+        "Команди виконують узгоджені композиції зі стрибками, танцем, акробатикою та регламентованими груповими елементами. Суддівство й вимоги безпеки залежать від дивізіону."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Історичний етап у Міннесоті"
+        ],
+        [
+          "2004",
+          "Створення ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "en": {
+      "date": "1991 (world championship milestone)",
+      "place": "International development",
+      "overview": [
+        "Swimming races in rivers, lakes and seas have a long history. Open water swimming joined the world aquatics championships in 1991. The Olympic 10km marathon swim debuted in Beijing in 2008."
+      ],
+      "rules": [
+        "Swimmers complete marked courses in natural waters. Navigation, endurance and conditions influence performance; organized rescue support is essential."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "World championships"
+        ],
+        [
+          "2008",
+          "Olympic marathon swimming debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1991 (этап чемпионата мира)",
+      "place": "Международное развитие",
+      "overview": [
+        "Заплывы в реках, озёрах и морях имеют длительную историю. Плавание на открытой воде включено в чемпионат мира в 1991 году. Олимпийский марафонский заплыв на 10 км дебютировал в Пекине в 2008 году."
+      ],
+      "rules": [
+        "Пловцы проходят размеченные маршруты в природных водоёмах. На результат влияют навигация, выносливость и условия; необходима организованная спасательная поддержка."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Чемпионат мира"
+        ],
+        [
+          "2008",
+          "Олимпийский дебют марафонского плавания"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1991 (етап чемпіонату світу)",
+      "place": "Міжнародний розвиток",
+      "overview": [
+        "Запливи в річках, озерах і морях мають тривалу історію. Плавання на відкритій воді включено до чемпіонату світу 1991 року. Олімпійський марафонський заплив на 10 км дебютував у Пекіні 2008 року."
+      ],
+      "rules": [
+        "Плавці проходять розмічені маршрути в природних водоймах. На результат впливають навігація, витривалість та умови; необхідна організована рятувальна підтримка."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Чемпіонат світу"
+        ],
+        [
+          "2008",
+          "Олімпійський дебют марафонського плавання"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "en": {
+      "date": "1936 (Olympic medal debut)",
+      "place": "Europe; Berlin, Germany (1936)",
+      "overview": [
+        "Competitive flatwater paddling developed from older canoe and kayak traditions. International organization began in 1924, Olympic medal competition followed in 1936, and the first world championships took place in Sweden in 1938."
+      ],
+      "rules": [
+        "Athletes race in designated lanes on flat water. Kayak paddles have two blades, while sprint canoe paddles have one; boat classes and distances vary."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "International federation established"
+        ],
+        [
+          "1936",
+          "Olympic medal debut"
+        ],
+        [
+          "1938",
+          "First world championships"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1936 (олимпийский медальный дебют)",
+      "place": "Европа; Берлин, Германия (1936)",
+      "overview": [
+        "Соревновательная гребля на гладкой воде выросла из более ранних традиций байдарок и каноэ. Международная организация возникла в 1924 году, олимпийские медальные соревнования — в 1936 году, первый чемпионат мира прошёл в Швеции в 1938 году."
+      ],
+      "rules": [
+        "Спортсмены соревнуются на выделенных дорожках на гладкой воде. Весло байдарки имеет две лопасти, весло каноэ — одну; классы лодок и дистанции различаются."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Создание международной федерации"
+        ],
+        [
+          "1936",
+          "Олимпийский медальный дебют"
+        ],
+        [
+          "1938",
+          "Первый чемпионат мира"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1936 (олімпійський медальний дебют)",
+      "place": "Європа; Берлін, Німеччина (1936)",
+      "overview": [
+        "Змагальне веслування на гладкій воді виросло з давніших традицій байдарок і каное. Міжнародна організація виникла 1924 року, олімпійські медальні змагання — 1936 року, перший чемпіонат світу відбувся у Швеції 1938 року."
+      ],
+      "rules": [
+        "Спортсмени змагаються на виділених доріжках на гладкій воді. Весло байдарки має дві лопаті, весло каное — одну; класи човнів і дистанції різняться."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Створення міжнародної федерації"
+        ],
+        [
+          "1936",
+          "Олімпійський медальний дебют"
+        ],
+        [
+          "1938",
+          "Перший чемпіонат світу"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "en": {
+      "date": "1933",
+      "place": "Switzerland",
+      "overview": [
+        "Canoe slalom emerged in Switzerland as a summer counterpart to ski slalom and developed into a whitewater discipline. World championships began in 1949. It appeared at the 1972 Olympics and returned permanently in 1992."
+      ],
+      "rules": [
+        "Paddlers navigate a sequence of gates on a moving-water course. Time and penalties determine results. Dedicated facilities and trained safety personnel are important."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Early competition"
+        ],
+        [
+          "1949",
+          "World championships"
+        ],
+        [
+          "1972",
+          "Olympic debut"
+        ],
+        [
+          "1992",
+          "Permanent Olympic return"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1933",
+      "place": "Швейцария",
+      "overview": [
+        "Гребной слалом возник в Швейцарии как летний аналог лыжного слалома и развился в дисциплину на бурной воде. Чемпионаты мира начались в 1949 году. Спорт дебютировал на Олимпиаде 1972 года и окончательно вернулся в 1992 году."
+      ],
+      "rules": [
+        "Гребцы проходят последовательность ворот на трассе с течением. Результат определяют время и штрафы. Важны специализированные площадки и подготовленный персонал безопасности."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Ранние соревнования"
+        ],
+        [
+          "1949",
+          "Чемпионат мира"
+        ],
+        [
+          "1972",
+          "Олимпийский дебют"
+        ],
+        [
+          "1992",
+          "Окончательное возвращение"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1933",
+      "place": "Швейцарія",
+      "overview": [
+        "Веслувальний слалом виник у Швейцарії як літній аналог лижного слалому й розвинувся в дисципліну на бурхливій воді. Чемпіонати світу почалися 1949 року. Спорт дебютував на Олімпіаді 1972 року й остаточно повернувся 1992 року."
+      ],
+      "rules": [
+        "Веслувальники проходять послідовність воріт на трасі з течією. Результат визначають час і штрафи. Важливі спеціалізовані майданчики й підготовлений персонал безпеки."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Ранні змагання"
+        ],
+        [
+          "1949",
+          "Чемпіонат світу"
+        ],
+        [
+          "1972",
+          "Олімпійський дебют"
+        ],
+        [
+          "1992",
+          "Остаточне повернення"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
+  },
+  "Kayaking": {
+    "en": {
+      "date": "Traditional Arctic origins; 1866 (club milestone)",
+      "place": "Arctic regions; London, UK (1866)",
+      "overview": [
+        "Kayaks have deep roots among Indigenous Arctic peoples, including Inuit communities. Nineteenth-century recreational paddling in Europe helped establish clubs; the Royal Canoe Club was founded in London in 1866. Modern kayaking includes touring, sea kayaking and competitive disciplines."
+      ],
+      "rules": [
+        "A kayak is propelled with a double-bladed paddle. Recreational and competitive formats vary substantially; training, flotation equipment and suitable conditions are important."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Royal Canoe Club founded"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Традиционные арктические истоки; 1866 (клубный этап)",
+      "place": "Арктические регионы; Лондон, Великобритания (1866)",
+      "overview": [
+        "Каяки имеют глубокие корни у коренных народов Арктики, включая инуитов. Любительская гребля в Европе XIX века способствовала созданию клубов; в 1866 году в Лондоне основан Royal Canoe Club. Современный каякинг включает туризм, морскую греблю и спортивные дисциплины."
+      ],
+      "rules": [
+        "Каяк приводится в движение двухлопастным веслом. Любительские и спортивные форматы существенно различаются; важны обучение, спасательные жилеты и подходящие условия."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Создание Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Традиційні арктичні витоки; 1866 (клубний етап)",
+      "place": "Арктичні регіони; Лондон, Велика Британія (1866)",
+      "overview": [
+        "Каяки мають глибоке коріння у корінних народів Арктики, зокрема інуїтів. Аматорське веслування в Європі XIX століття сприяло створенню клубів; 1866 року в Лондоні засновано Royal Canoe Club. Сучасний каякінг охоплює туризм, морське веслування й спортивні дисципліни."
+      ],
+      "rules": [
+        "Каяк приводиться в рух дволопатевим веслом. Аматорські й спортивні формати істотно різняться; важливі навчання, рятувальні жилети та відповідні умови."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Створення Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
   }
 }
