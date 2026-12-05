@@ -3334,5 +3334,681 @@
         ]
       ]
     }
+  },
+  "Figure skating": {
+    "en": {
+      "date": "1882",
+      "place": "Vienna, Austria",
+      "overview": [
+        "Ice skating developed from travel and recreation into artistic performance. The international competition in Vienna in 1882 and the founding of ISU in 1892 helped establish common standards. Figure skating appeared at the Summer Olympics in 1908, before the first Winter Games in 1924."
+      ],
+      "rules": [
+        "Singles, pairs and ice dance feature distinct technical elements and judging criteria. Skaters combine edge control, steps and choreographed movement."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "ISU founded"
+        ],
+        [
+          "1908",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1882",
+      "place": "Вена, Австрия",
+      "overview": [
+        "Катание на коньках превратилось из способа передвижения и отдыха в искусство исполнения фигур. Международные соревнования в Вене в 1882 году и создание ISU в 1892 году способствовали единым стандартам. В 1908 году фигурное катание дебютировало на летней Олимпиаде, до первых зимних Игр 1924 года."
+      ],
+      "rules": [
+        "Одиночное, парное катание и танцы на льду имеют различные технические элементы и критерии судейства. Спортсмены сочетают контроль рёбер коньков, шаги и хореографию."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Создание ISU"
+        ],
+        [
+          "1908",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1882",
+      "place": "Відень, Австрія",
+      "overview": [
+        "Катання на ковзанах перетворилося зі способу пересування й відпочинку на мистецтво виконання фігур. Міжнародні змагання у Відні 1882 року та створення ISU 1892 року сприяли єдиним стандартам. У 1908 році фігурне катання дебютувало на літній Олімпіаді, до перших зимових Ігор 1924 року."
+      ],
+      "rules": [
+        "Одиночне, парне катання й танці на льоду мають різні технічні елементи та критерії суддівства. Спортсмени поєднують контроль ребер ковзанів, кроки та хореографію."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Створення ISU"
+        ],
+        [
+          "1908",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "en": {
+      "date": "1893 (official world championship)",
+      "place": "Amsterdam, Netherlands; older northern European traditions",
+      "overview": [
+        "Skating on frozen waterways served practical needs for centuries. Dutch traditions of long-distance skating illustrate the transition toward organized racing. After international governance began in 1892, Amsterdam hosted the official ISU world championships in 1893."
+      ],
+      "rules": [
+        "Long-track athletes race against the clock on an oval, usually 400 metres long. Distance events test pacing, technique and endurance; mass start uses a different competitive format."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Official ISU world championship"
+        ],
+        [
+          "1924",
+          "Winter Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1893 (официальный чемпионат мира)",
+      "place": "Амстердам, Нидерланды; более ранние североевропейские традиции",
+      "overview": [
+        "Катание по замёрзшим водоёмам веками служило практическим нуждам. Нидерландские традиции дальних переходов на коньках показывают переход к организованным гонкам. После создания международной федерации в 1892 году Амстердам принял официальный чемпионат мира ISU в 1893 году."
+      ],
+      "rules": [
+        "На длинной дорожке спортсмены соревнуются на время, обычно на 400-метровом овале. Дистанции требуют распределения сил, техники и выносливости; масс-старт имеет отдельный формат."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Официальный чемпионат мира ISU"
+        ],
+        [
+          "1924",
+          "Зимний олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1893 (офіційний чемпіонат світу)",
+      "place": "Амстердам, Нідерланди; давніші північноєвропейські традиції",
+      "overview": [
+        "Катання замерзлими водоймами століттями слугувало практичним потребам. Нідерландські традиції далеких переходів на ковзанах показують перехід до організованих перегонів. Після створення міжнародної федерації 1892 року Амстердам прийняв офіційний чемпіонат світу ISU 1893 року."
+      ],
+      "rules": [
+        "На довгій доріжці спортсмени змагаються на час, зазвичай на 400-метровому овалі. Дистанції потребують розподілу сил, техніки й витривалості; масстарт має окремий формат."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Офіційний чемпіонат світу ISU"
+        ],
+        [
+          "1924",
+          "Зимовий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "en": {
+      "date": "1960 (modern Olympic debut)",
+      "place": "Scandinavia (roots); Squaw Valley, USA (Olympic debut)",
+      "overview": [
+        "Biathlon grew from skiing traditions associated with hunting and military travel in northern Europe. Military patrol at the 1924 Winter Olympics was a predecessor of modern competition. The modern individual Olympic event debuted in 1960; women's Olympic events followed in 1992."
+      ],
+      "rules": [
+        "Athletes combine cross-country skiing and target shooting. Misses incur time or distance penalties depending on the event. Formats include individual, sprint, pursuit, mass start and relay."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Military patrol at Chamonix"
+        ],
+        [
+          "1960",
+          "Modern Olympic debut"
+        ],
+        [
+          "1992",
+          "Women's Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1960 (современный олимпийский дебют)",
+      "place": "Скандинавия (истоки); Скво-Вэлли, США (олимпийский дебют)",
+      "overview": [
+        "Биатлон вырос из североевропейских лыжных традиций, связанных с охотой и военными переходами. Соревнования военных патрулей на зимних Играх 1924 года стали предшественником современного спорта. Индивидуальная олимпийская гонка дебютировала в 1960 году, женские соревнования — в 1992 году."
+      ],
+      "rules": [
+        "Спортсмены сочетают лыжную гонку и стрельбу по мишеням. За промахи предусмотрены штрафное время или дистанция. Форматы включают индивидуальную гонку, спринт, преследование, масс-старт и эстафету."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Военные патрули в Шамони"
+        ],
+        [
+          "1960",
+          "Современный олимпийский дебют"
+        ],
+        [
+          "1992",
+          "Женский олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1960 (сучасний олімпійський дебют)",
+      "place": "Скандинавія (витоки); Скво-Веллі, США (олімпійський дебют)",
+      "overview": [
+        "Біатлон виріс із північноєвропейських лижних традицій, пов’язаних із полюванням та військовими переходами. Змагання військових патрулів на зимових Іграх 1924 року стали попередником сучасного спорту. Індивідуальна олімпійська гонка дебютувала 1960 року, жіночі змагання — 1992 року."
+      ],
+      "rules": [
+        "Спортсмени поєднують лижні перегони та стрільбу по мішенях. За промахи передбачено штрафний час або дистанцію. Формати охоплюють індивідуальну гонку, спринт, переслідування, масстарт та естафету."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Військові патрулі в Шамоні"
+        ],
+        [
+          "1960",
+          "Сучасний олімпійський дебют"
+        ],
+        [
+          "1992",
+          "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "en": {
+      "date": "Early 19th century (organized races)",
+      "place": "Scandinavia",
+      "overview": [
+        "Skis have been used for transport for millennia. Scandinavian racing traditions developed into organized competitions by the early nineteenth century. The establishment of FIS in Chamonix in 1924 supported international standardization, and cross-country skiing featured at those inaugural Winter Games."
+      ],
+      "rules": [
+        "Athletes travel over varied snowy terrain using classical or freestyle technique. Races include sprints, distance events and relays, with different start formats."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "First Winter Olympics and founding of FIS"
+        ],
+        [
+          "1952",
+          "Women's Olympic events"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Начало XIX века (организованные гонки)",
+      "place": "Скандинавия",
+      "overview": [
+        "Лыжи использовались для передвижения тысячелетиями. Скандинавские традиции гонок к началу XIX века превратились в организованные соревнования. Создание FIS в Шамони в 1924 году способствовало международной стандартизации, а лыжные гонки вошли в программу первых зимних Игр."
+      ],
+      "rules": [
+        "Спортсмены преодолевают снежную пересечённую местность классическим или свободным стилем. Соревнования включают спринты, дистанционные гонки и эстафеты с различными форматами старта."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Первые зимние Игры и создание FIS"
+        ],
+        [
+          "1952",
+          "Женские олимпийские соревнования"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Початок XIX століття (організовані перегони)",
+      "place": "Скандинавія",
+      "overview": [
+        "Лижі використовували для пересування тисячоліттями. Скандинавські традиції перегонів на початку XIX століття перетворилися на організовані змагання. Створення FIS у Шамоні 1924 року сприяло міжнародній стандартизації, а лижні перегони увійшли до програми перших зимових Ігор."
+      ],
+      "rules": [
+        "Спортсмени долають засніжену пересічену місцевість класичним або вільним стилем. Змагання охоплюють спринти, дистанційні перегони та естафети з різними форматами старту."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Перші зимові Ігри та створення FIS"
+        ],
+        [
+          "1952",
+          "Жіночі олімпійські змагання"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "en": {
+      "date": "1911 (early documented downhill race)",
+      "place": "Montana, Switzerland",
+      "overview": [
+        "Alpine racing developed from recreational skiing in mountain regions. A documented downhill race took place in Montana in 1911, and a slalom competition followed in Mürren in 1922. Alpine skiing entered the Olympics in 1936 as a combined event."
+      ],
+      "rules": [
+        "Skiers descend marked courses against the clock. Downhill and super-G emphasize speed; slalom and giant slalom emphasize controlled turns through gates."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Downhill race in Montana"
+        ],
+        [
+          "1922",
+          "Slalom in Mürren"
+        ],
+        [
+          "1936",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1911 (ранняя документированная гонка)",
+      "place": "Монтана, Швейцария",
+      "overview": [
+        "Горнолыжные гонки выросли из любительского катания в горных районах. В 1911 году в Монтане состоялась документированная гонка скоростного спуска, а в 1922 году в Мюррене — слалом. В 1936 году горнолыжный спорт дебютировал на Олимпиаде в формате комбинации."
+      ],
+      "rules": [
+        "Лыжники проходят размеченную трассу на время. Скоростной спуск и супергигант требуют скорости; слалом и гигантский слалом — точного прохождения ворот."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Скоростной спуск в Монтане"
+        ],
+        [
+          "1922",
+          "Слалом в Мюррене"
+        ],
+        [
+          "1936",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1911 (ранні документовані перегони)",
+      "place": "Монтана, Швейцарія",
+      "overview": [
+        "Гірськолижні перегони виросли з аматорського катання в гірських районах. У 1911 році в Монтані відбулися документовані перегони швидкісного спуску, а 1922 року в Мюррені — слалом. 1936 року гірськолижний спорт дебютував на Олімпіаді у форматі комбінації."
+      ],
+      "rules": [
+        "Лижники проходять розмічену трасу на час. Швидкісний спуск і супергігант потребують швидкості; слалом і гігантський слалом — точного проходження воріт."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Швидкісний спуск у Монтані"
+        ],
+        [
+          "1922",
+          "Слалом у Мюррені"
+        ],
+        [
+          "1936",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "en": {
+      "date": "1965 (Snurfer prototype)",
+      "place": "Michigan, USA",
+      "overview": [
+        "Snowboarding evolved from experiments with sideways riding on snow. Sherman Poppen's 1965 Snurfer prototype was an important milestone, not the only predecessor of the modern snowboard. Later equipment and organized competitions expanded the discipline, which joined the Winter Olympics in 1998 in Nagano."
+      ],
+      "rules": [
+        "Riders use one board to descend snow-covered terrain. Competitive formats include timed races, snowboard cross and judged freestyle events such as halfpipe and slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Snurfer prototype"
+        ],
+        [
+          "1998",
+          "Olympic debut in Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1965 (прототип Snurfer)",
+      "place": "Мичиган, США",
+      "overview": [
+        "Сноубординг развился из экспериментов с боковой стойкой при спуске по снегу. Прототип Snurfer Шермана Поппена 1965 года стал важным этапом, но не единственным предшественником современной доски. Развитие оборудования и соревнований привело к включению дисциплины в зимние Игры 1998 года в Нагано."
+      ],
+      "rules": [
+        "Спортсмены спускаются по снегу на одной доске. Соревнования включают гонки на время, сноуборд-кросс и оцениваемые судьями фристайл-дисциплины, например хафпайп и слоупстайл."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Прототип Snurfer"
+        ],
+        [
+          "1998",
+          "Олимпийский дебют в Нагано"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1965 (прототип Snurfer)",
+      "place": "Мічиган, США",
+      "overview": [
+        "Сноубординг розвинувся з експериментів із боковою стійкою під час спуску снігом. Прототип Snurfer Шермана Поппена 1965 року став важливим етапом, але не єдиним попередником сучасної дошки. Розвиток обладнання та змагань привів до включення дисципліни до зимових Ігор 1998 року в Нагано."
+      ],
+      "rules": [
+        "Спортсмени спускаються снігом на одній дошці. Змагання охоплюють перегони на час, сноуборд-крос і оцінювані суддями фристайл-дисципліни, наприклад хафпайп і слоупстайл."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Прототип Snurfer"
+        ],
+        [
+          "1998",
+          "Олімпійський дебют у Нагано"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "en": {
+      "date": "1897 (first club)",
+      "place": "St. Moritz, Switzerland",
+      "overview": [
+        "Bobsleigh developed from recreational sledding in the Swiss Alps. Winter visitors helped establish organized races and specialized steerable sleds. The St. Moritz Bobsleigh Club was founded in 1897, and the sport featured at the inaugural Winter Olympics in 1924."
+      ],
+      "rules": [
+        "Crews descend a purpose-built ice track in a steerable sled. Start acceleration, steering and smooth lines influence elapsed time. Competition formats include two-person and four-person sleds and monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "St. Moritz club founded"
+        ],
+        [
+          "1924",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1897 (первый клуб)",
+      "place": "Санкт-Мориц, Швейцария",
+      "overview": [
+        "Бобслей вырос из любительского катания на санях в Швейцарских Альпах. Зимние отдыхающие способствовали созданию организованных гонок и специальных управляемых саней. Клуб Санкт-Морица основан в 1897 году, а спорт вошёл в программу первых зимних Игр 1924 года."
+      ],
+      "rules": [
+        "Экипажи спускаются по специальной ледовой трассе на управляемых санях. На время влияют стартовый разгон, управление и плавность траектории. Форматы включают двойки, четвёрки и монобоб."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Основание клуба Санкт-Морица"
+        ],
+        [
+          "1924",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1897 (перший клуб)",
+      "place": "Санкт-Моріц, Швейцарія",
+      "overview": [
+        "Бобслей виріс з аматорського катання на санях у Швейцарських Альпах. Зимові відпочивальники сприяли створенню організованих перегонів та спеціальних керованих саней. Клуб Санкт-Моріца засновано 1897 року, а спорт увійшов до програми перших зимових Ігор 1924 року."
+      ],
+      "rules": [
+        "Екіпажі спускаються спеціальною льодовою трасою на керованих санях. На час впливають стартове прискорення, керування та плавність траєкторії. Формати охоплюють двійки, четвірки й монобоб."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Заснування клубу Санкт-Моріца"
+        ],
+        [
+          "1924",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "en": {
+      "date": "1838 (formal adoption of rules)",
+      "place": "Edinburgh, Scotland; older Scottish traditions",
+      "overview": [
+        "Curling developed on frozen Scottish waterways before artificial ice became available. Scottish clubs organized the game and settlers carried it to other countries. The Grand Caledonian Curling Club, established in Edinburgh in 1838, formally adopted rules that supported consistent competition."
+      ],
+      "rules": [
+        "Teams slide stones toward a circular target called the house. Sweeping can influence the stone's travel. Teams score according to the position of their stones relative to the opponent's closest stone at the end of each end."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Grand Caledonian Curling Club founded"
+        ],
+        [
+          "1924",
+          "Olympic competition"
+        ],
+        [
+          "1998",
+          "Return as a medal sport"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1838 (официальное утверждение правил)",
+      "place": "Эдинбург, Шотландия; более ранние шотландские традиции",
+      "overview": [
+        "Кёрлинг развивался на замёрзших шотландских водоёмах до появления искусственного льда. Шотландские клубы организовали игру, а переселенцы распространили её в других странах. Основанный в Эдинбурге в 1838 году Grand Caledonian Curling Club официально утвердил правила единых соревнований."
+      ],
+      "rules": [
+        "Команды направляют камни к круглой мишени — дому. Работа щётками влияет на движение камня. Очки начисляются по расположению камней относительно ближайшего камня соперника после завершения энда."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Основание Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Олимпийские соревнования"
+        ],
+        [
+          "1998",
+          "Возвращение в медальную программу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1838 (офіційне затвердження правил)",
+      "place": "Единбург, Шотландія; давніші шотландські традиції",
+      "overview": [
+        "Керлінг розвивався на замерзлих шотландських водоймах до появи штучного льоду. Шотландські клуби організували гру, а переселенці поширили її в інших країнах. Заснований в Единбурзі 1838 року Grand Caledonian Curling Club офіційно затвердив правила єдиних змагань."
+      ],
+      "rules": [
+        "Команди спрямовують камені до круглої мішені — дому. Робота щітками впливає на рух каменя. Бали нараховують за розташуванням каменів відносно найближчого каменя суперника після завершення енду."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Заснування Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Олімпійські змагання"
+        ],
+        [
+          "1998",
+          "Повернення до медальної програми"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
   }
 }
