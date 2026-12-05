@@ -14522,5 +14522,757 @@
         ]
       ]
     }
+  },
+  "Chess": {
+    "en": {
+      "date": "1924 (FIDE founded)",
+      "place": "India and Asia (early roots); Paris, France (1924)",
+      "overview": [
+        "Chess evolved from earlier Asian board games and acquired much of its modern form in Europe by the late fifteenth century. The international federation FIDE was founded in Paris in 1924."
+      ],
+      "rules": [
+        "Two players move pieces according to distinct rules on a board of 64 squares. The objective is checkmate; games can also end in a draw."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "FIDE founded"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1924 (создание FIDE)",
+      "place": "Индия и Азия (ранние истоки); Париж, Франция (1924)",
+      "overview": [
+        "Шахматы выросли из более ранних азиатских настольных игр и приобрели значительную часть современных правил в Европе к концу XV века. Международная федерация FIDE основана в Париже в 1924 году."
+      ],
+      "rules": [
+        "Два игрока перемещают фигуры по отдельным правилам на доске из 64 клеток. Цель — мат королю соперника; партия также может закончиться вничью."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Создание FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1924 (створення FIDE)",
+      "place": "Індія та Азія (ранні витоки); Париж, Франція (1924)",
+      "overview": [
+        "Шахи виросли з давніших азійських настільних ігор і набули значної частини сучасних правил у Європі до кінця XV століття. Міжнародну федерацію FIDE засновано в Парижі 1924 року."
+      ],
+      "rules": [
+        "Двоє гравців переміщують фігури за окремими правилами на дошці з 64 клітин. Мета — мат королю суперника; партія також може завершитися внічию."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Створення FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "en": {
+      "date": "Ancient origins; 1982 (IGF)",
+      "place": "China; later Japan, Korea and worldwide",
+      "overview": [
+        "Go originated in ancient China and developed distinctive traditions across East Asia. Its precise invention date is unknown. The International Go Federation was formed in Tokyo in 1982."
+      ],
+      "rules": [
+        "Players alternate placing black and white stones on a grid, usually 19 by 19. The objective is to control territory and capture opposing stones according to the applicable scoring rules."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "IGF formed in Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Древние истоки; 1982 (IGF)",
+      "place": "Китай; позднее Япония, Корея и другие страны",
+      "overview": [
+        "Го возникло в древнем Китае и сформировало особые традиции в Восточной Азии. Точная дата изобретения неизвестна. Международная федерация го создана в Токио в 1982 году."
+      ],
+      "rules": [
+        "Игроки поочерёдно размещают чёрные и белые камни на сетке, обычно 19 на 19. Цель — контроль территории и захват камней соперника согласно применяемым правилам подсчёта."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Создание IGF в Токио"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Давні витоки; 1982 (IGF)",
+      "place": "Китай; згодом Японія, Корея та інші країни",
+      "overview": [
+        "Го виникло в стародавньому Китаї та сформувало особливі традиції у Східній Азії. Точна дата винайдення невідома. Міжнародну федерацію го створено в Токіо 1982 року."
+      ],
+      "rules": [
+        "Гравці почергово розміщують чорні й білі камені на сітці, зазвичай 19 на 19. Мета — контроль території та захоплення каменів суперника відповідно до правил підрахунку."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Створення IGF у Токіо"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "en": {
+      "date": "1972 (early documented tournament)",
+      "place": "Stanford University, California, USA",
+      "overview": [
+        "An early documented video game tournament took place at Stanford on 19 October 1972, featuring Spacewar! Arcade contests, networked computers and online multiplayer games later supported professional leagues and international competition."
+      ],
+      "rules": [
+        "Individuals or teams compete in video games under title-specific rules. Fair play, anti-cheat controls, tournament formats and player wellbeing are important."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Spacewar tournament at Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1972 (ранний документированный турнир)",
+      "place": "Стэнфордский университет, Калифорния, США",
+      "overview": [
+        "Ранний документированный турнир по видеоиграм состоялся в Стэнфорде 19 октября 1972 года по игре Spacewar! Соревнования на автоматах, компьютерные сети и многопользовательские онлайн-игры позднее способствовали созданию профессиональных лиг и международных турниров."
+      ],
+      "rules": [
+        "Игроки или команды соревнуются в видеоиграх по правилам конкретной игры. Важны честная игра, античит-контроль, турнирные форматы и здоровье участников."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Турнир Spacewar в Стэнфорде"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1972 (ранній документований турнір)",
+      "place": "Стенфордський університет, Каліфорнія, США",
+      "overview": [
+        "Ранній документований турнір із відеоігор відбувся у Стенфорді 19 жовтня 1972 року з гри Spacewar! Змагання на автоматах, комп’ютерні мережі й багатокористувацькі онлайн-ігри згодом сприяли створенню професійних ліг і міжнародних турнірів."
+      ],
+      "rules": [
+        "Гравці або команди змагаються у відеоіграх за правилами конкретної гри. Важливі чесна гра, античит-контроль, турнірні формати та здоров’я учасників."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Турнір Spacewar у Стенфорді"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "en": {
+      "date": "1970s",
+      "place": "Bronx, New York, USA",
+      "overview": [
+        "Breaking developed in the Bronx as part of hip-hop culture, shaped by music, dance communities and creative battles. Organized international competitions followed. It made its Olympic debut at Paris 2024."
+      ],
+      "rules": [
+        "Dancers compete in battles, improvising to music and demonstrating technique, originality, musicality and execution. Judging systems vary by event."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Breaking emerges"
+        ],
+        [
+          "2024",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1970-е",
+      "place": "Бронкс, Нью-Йорк, США",
+      "overview": [
+        "Брейкинг сформировался в Бронксе как часть культуры хип-хопа под влиянием музыки, танцевальных сообществ и творческих батлов. Позднее появились международные соревнования. Олимпийский дебют состоялся в Париже в 2024 году."
+      ],
+      "rules": [
+        "Танцоры соревнуются в батлах, импровизируя под музыку и демонстрируя технику, оригинальность, музыкальность и исполнение. Системы судейства различаются."
+      ],
+      "timeline": [
+        [
+          "1970-е",
+          "Возникновение брейкинга"
+        ],
+        [
+          "2024",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1970-ті",
+      "place": "Бронкс, Нью-Йорк, США",
+      "overview": [
+        "Брейкінг сформувався в Бронксі як частина культури хіп-хопу під впливом музики, танцювальних спільнот і творчих батлів. Згодом з’явилися міжнародні змагання. Олімпійський дебют відбувся в Парижі 2024 року."
+      ],
+      "rules": [
+        "Танцівники змагаються в батлах, імпровізуючи під музику й демонструючи техніку, оригінальність, музикальність і виконання. Системи суддівства різняться."
+      ],
+      "timeline": [
+        [
+          "1970-ті",
+          "Виникнення брейкінгу"
+        ],
+        [
+          "2024",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "en": {
+      "date": "20th century",
+      "place": "Europe; international development",
+      "overview": [
+        "Competitive ballroom dancing developed through dance schools, clubs and international events during the twentieth century. International organizations consolidated rules and judging, eventually developing into the World DanceSport Federation."
+      ],
+      "rules": [
+        "Couples or groups perform dances to music. Standard and Latin disciplines have distinctive styles; judges assess timing, technique, coordination and presentation."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Early televised competition in Germany"
+        ],
+        [
+          "2012",
+          "WDSF name adopted"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XX век",
+      "place": "Европа; международное развитие",
+      "overview": [
+        "Спортивные бальные танцы развивались через танцевальные школы, клубы и международные турниры в XX веке. Международные организации унифицировали правила и судейство, впоследствии сформировав Всемирную федерацию танцевального спорта."
+      ],
+      "rules": [
+        "Пары или группы исполняют танцы под музыку. Европейская и латиноамериканская программы имеют особые стили; судьи оценивают ритм, технику, координацию и презентацию."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Ранняя телетрансляция соревнований в Германии"
+        ],
+        [
+          "2012",
+          "Принятие названия WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XX століття",
+      "place": "Європа; міжнародний розвиток",
+      "overview": [
+        "Спортивні бальні танці розвивалися через танцювальні школи, клуби та міжнародні турніри у XX столітті. Міжнародні організації уніфікували правила й суддівство, згодом сформувавши Всесвітню федерацію танцювального спорту."
+      ],
+      "rules": [
+        "Пари або групи виконують танці під музику. Європейська та латиноамериканська програми мають особливі стилі; судді оцінюють ритм, техніку, координацію й презентацію."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Рання телетрансляція змагань у Німеччині"
+        ],
+        [
+          "2012",
+          "Прийняття назви WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "en": {
+      "date": "1960 (first world championship)",
+      "place": "Bratislava, Czechoslovakia (1960)",
+      "overview": [
+        "Aerobatics developed from early aviation demonstrations and organized precision flying. The FAI established its first world aerobatic championship in Bratislava in 1960. Powered and glider aerobatics developed separate competitive categories."
+      ],
+      "rules": [
+        "Pilots perform prescribed or freely composed sequences of aerial figures in regulated airspace. Judges evaluate precision and execution. Professional training and aviation safety requirements are essential."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "First FAI world championship"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1960 (первый чемпионат мира)",
+      "place": "Братислава, Чехословакия (1960)",
+      "overview": [
+        "Высший пилотаж вырос из ранних авиационных демонстраций и организованных соревнований на точность полёта. FAI провела первый чемпионат мира в Братиславе в 1960 году. Самолётный и планерный пилотаж сформировали отдельные категории."
+      ],
+      "rules": [
+        "Пилоты выполняют заданные или произвольные комплексы фигур в регламентированном воздушном пространстве. Судьи оценивают точность и исполнение. Необходимы профессиональная подготовка и соблюдение авиационной безопасности."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Первый чемпионат мира FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1960 (перший чемпіонат світу)",
+      "place": "Братислава, Чехословаччина (1960)",
+      "overview": [
+        "Вищий пілотаж виріс із ранніх авіаційних демонстрацій та організованих змагань на точність польоту. FAI провела перший чемпіонат світу в Братиславі 1960 року. Літаковий і планерний пілотаж сформували окремі категорії."
+      ],
+      "rules": [
+        "Пілоти виконують задані або довільні комплекси фігур у регламентованому повітряному просторі. Судді оцінюють точність і виконання. Необхідні професійна підготовка та дотримання авіаційної безпеки."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Перший чемпіонат світу FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "en": {
+      "date": "1909 (early international milestone)",
+      "place": "Reims, France",
+      "overview": [
+        "Air racing emerged soon after powered aviation. The major aviation meeting near Reims in 1909 included speed competitions. Later events encouraged improvements in aircraft performance and specialized racing designs."
+      ],
+      "rules": [
+        "Aircraft compete over designated courses or against the clock under event-specific rules. Aviation licensing, controlled airspace and safety oversight are fundamental."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Reims aviation meeting"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1909 (ранний международный этап)",
+      "place": "Реймс, Франция",
+      "overview": [
+        "Воздушные гонки появились вскоре после возникновения моторной авиации. Крупный авиационный слёт близ Реймса в 1909 году включал скоростные соревнования. Позднейшие турниры стимулировали улучшение характеристик самолётов и специальных гоночных конструкций."
+      ],
+      "rules": [
+        "Летательные аппараты соревнуются на заданных маршрутах или на время согласно регламенту. Основополагающими являются лицензирование, контролируемое воздушное пространство и надзор за безопасностью."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Авиационный слёт в Реймсе"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1909 (ранній міжнародний етап)",
+      "place": "Реймс, Франція",
+      "overview": [
+        "Повітряні перегони з’явилися невдовзі після виникнення моторної авіації. Великий авіаційний зліт поблизу Реймса 1909 року охоплював швидкісні змагання. Подальші турніри стимулювали покращення характеристик літаків і спеціальних гоночних конструкцій."
+      ],
+      "rules": [
+        "Літальні апарати змагаються на визначених маршрутах або на час згідно з регламентом. Основоположними є ліцензування, контрольований повітряний простір і нагляд за безпекою."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Авіаційний зліт у Реймсі"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "en": {
+      "date": "1976 (PDGA founded)",
+      "place": "United States",
+      "overview": [
+        "Disc golf developed from recreational flying-disc target games. Organized tournaments emerged in the 1970s, alongside specialized targets and courses. The Professional Disc Golf Association was established in 1976."
+      ],
+      "rules": [
+        "Players throw discs toward designated baskets, aiming to complete each hole in as few throws as possible. The lowest total score usually wins."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "PDGA founded"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1976 (создание PDGA)",
+      "place": "США",
+      "overview": [
+        "Диск-гольф вырос из любительских игр с летающим диском на точность. Организованные турниры появились в 1970-х наряду со специальными мишенями и площадками. Профессиональная ассоциация диск-гольфа создана в 1976 году."
+      ],
+      "rules": [
+        "Игроки бросают диски к специальным корзинам, стремясь пройти каждую лунку за минимальное количество бросков. Обычно побеждает участник с наименьшим суммарным результатом."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Создание PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1976 (створення PDGA)",
+      "place": "США",
+      "overview": [
+        "Диск-гольф виріс з аматорських ігор із літаючим диском на точність. Організовані турніри з’явилися у 1970-х поряд зі спеціальними мішенями та майданчиками. Професійну асоціацію диск-гольфу створено 1976 року."
+      ],
+      "rules": [
+        "Гравці кидають диски до спеціальних кошиків, прагнучи пройти кожну лунку за мінімальну кількість кидків. Зазвичай перемагає учасник із найменшим сумарним результатом."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Створення PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "en": {
+      "date": "1900 (Olympic debut)",
+      "place": "Worldwide traditional origins; Paris, France (1900)",
+      "overview": [
+        "Tug of war has longstanding traditions across many cultures. It featured in the Olympic programme from 1900 through 1920. The Tug of War International Federation was founded in London in 1960."
+      ],
+      "rules": [
+        "Teams pull opposite ends of a rope to move a marked section beyond a specified line. Competitions use weight categories, defined team sizes and safety regulations."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympic debut"
+        ],
+        [
+          "1920",
+          "Final Olympic appearance"
+        ],
+        [
+          "1960",
+          "TWIF founded"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1900 (олимпийский дебют)",
+      "place": "Традиции разных стран; Париж, Франция (1900)",
+      "overview": [
+        "Перетягивание каната имеет давние традиции во многих культурах. Оно входило в олимпийскую программу с 1900 по 1920 год. Международная федерация TWIF основана в Лондоне в 1960 году."
+      ],
+      "rules": [
+        "Команды тянут противоположные концы каната, стремясь переместить отметку за установленную линию. Соревнования предусматривают весовые категории, численность команд и требования безопасности."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Олимпийский дебют"
+        ],
+        [
+          "1920",
+          "Последнее олимпийское выступление"
+        ],
+        [
+          "1960",
+          "Создание TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1900 (олімпійський дебют)",
+      "place": "Традиції різних країн; Париж, Франція (1900)",
+      "overview": [
+        "Перетягування каната має давні традиції в багатьох культурах. Воно входило до олімпійської програми з 1900 до 1920 року. Міжнародну федерацію TWIF засновано в Лондоні 1960 року."
+      ],
+      "rules": [
+        "Команди тягнуть протилежні кінці каната, прагнучи перемістити позначку за визначену лінію. Змагання передбачають вагові категорії, чисельність команд і вимоги безпеки."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Олімпійський дебют"
+        ],
+        [
+          "1920",
+          "Останній олімпійський виступ"
+        ],
+        [
+          "1960",
+          "Створення TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "en": {
+      "date": "1964 (first world championships)",
+      "place": "London, United Kingdom (1964)",
+      "overview": [
+        "Trampolining is another name for trampoline gymnastics, not an independent sport from the catalogue entry Trampoline. The first world championships were held in London in 1964. International governance was integrated into FIG in 1998, followed by Olympic competition in 2000."
+      ],
+      "rules": [
+        "Athletes perform controlled aerial routines on a trampoline. The broader competitive family includes individual and synchronized trampoline, double mini-trampoline and tumbling. Specialist supervision is essential."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "First world championships"
+        ],
+        [
+          "1998",
+          "Integration into FIG"
+        ],
+        [
+          "2000",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1964 (первый чемпионат мира)",
+      "place": "Лондон, Великобритания (1964)",
+      "overview": [
+        "Батутный спорт — другое название прыжков на батуте, а не независимый вид спорта от позиции Trampoline в каталоге. Первый чемпионат мира состоялся в Лондоне в 1964 году. В 1998 году международное управление вошло в FIG, а в 2000 году состоялся олимпийский дебют."
+      ],
+      "rules": [
+        "Спортсмены выполняют контролируемые воздушные композиции на батуте. Более широкая группа дисциплин включает индивидуальные и синхронные прыжки, двойной минитрамп и акробатическую дорожку. Необходим специализированный контроль."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Первый чемпионат мира"
+        ],
+        [
+          "1998",
+          "Объединение с FIG"
+        ],
+        [
+          "2000",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1964 (перший чемпіонат світу)",
+      "place": "Лондон, Велика Британія (1964)",
+      "overview": [
+        "Батутний спорт — інша назва стрибків на батуті, а не незалежний вид спорту від позиції Trampoline у каталозі. Перший чемпіонат світу відбувся в Лондоні 1964 року. 1998 року міжнародне управління увійшло до FIG, а 2000 року відбувся олімпійський дебют."
+      ],
+      "rules": [
+        "Спортсмени виконують контрольовані повітряні композиції на батуті. Ширша група дисциплін охоплює індивідуальні та синхронні стрибки, подвійний мінітрамп і акробатичну доріжку. Необхідний спеціалізований контроль."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Перший чемпіонат світу"
+        ],
+        [
+          "1998",
+          "Об’єднання з FIG"
+        ],
+        [
+          "2000",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
