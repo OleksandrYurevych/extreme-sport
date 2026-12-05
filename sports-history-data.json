@@ -8234,5 +8234,865 @@
         ]
       ]
     }
+  },
+  "Triathlon": {
+    "en": {
+      "date": "1974 (modern competition milestone)",
+      "place": "San Diego, California, USA",
+      "overview": [
+        "Earlier multisport endurance contests existed in several countries. The San Diego event of 1974 became an important milestone in modern triathlon. International organization followed in 1989, and triathlon entered the Olympic programme in Sydney in 2000."
+      ],
+      "rules": [
+        "Athletes complete swimming, cycling and running in succession. Transitions form part of the race time. Sprint, standard and longer-distance events have different regulations."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "San Diego competition"
+        ],
+        [
+          "1989",
+          "International federation founded"
+        ],
+        [
+          "2000",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1974 (этап современных соревнований)",
+      "place": "Сан-Диего, Калифорния, США",
+      "overview": [
+        "Многоборья на выносливость существовали в разных странах и ранее. Соревнования в Сан-Диего в 1974 году стали важным этапом современного триатлона. В 1989 году создана международная федерация, а в 2000 году триатлон дебютировал на Олимпиаде в Сиднее."
+      ],
+      "rules": [
+        "Спортсмены последовательно проходят плавание, велогонку и бег. Время переходов между дисциплинами входит в результат. Спринтерские, стандартные и длинные дистанции имеют разные регламенты."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Соревнования в Сан-Диего"
+        ],
+        [
+          "1989",
+          "Создание международной федерации"
+        ],
+        [
+          "2000",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1974 (етап сучасних змагань)",
+      "place": "Сан-Дієго, Каліфорнія, США",
+      "overview": [
+        "Багатоборства на витривалість існували в різних країнах і раніше. Змагання в Сан-Дієго 1974 року стали важливим етапом сучасного триатлону. 1989 року створено міжнародну федерацію, а 2000 року триатлон дебютував на Олімпіаді в Сіднеї."
+      ],
+      "rules": [
+        "Спортсмени послідовно проходять плавання, велоперегони та біг. Час переходів між дисциплінами входить до результату. Спринтерські, стандартні й довгі дистанції мають різні регламенти."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Змагання в Сан-Дієго"
+        ],
+        [
+          "1989",
+          "Створення міжнародної федерації"
+        ],
+        [
+          "2000",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "en": {
+      "date": "1990 (first world championship)",
+      "place": "Cathedral City, California, USA",
+      "overview": [
+        "Duathlon developed as a multisport format combining running and cycling without a swimming leg. The first world championship in 1990 was an important institutional milestone, and the standard championship distance was established in 1994."
+      ],
+      "rules": [
+        "Athletes run, cycle and run again. The standard format is 10km running, 40km cycling and 5km running; shorter and off-road formats also exist."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "First world championship"
+        ],
+        [
+          "1994",
+          "Standard championship distance established"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1990 (первый чемпионат мира)",
+      "place": "Катидрал-Сити, Калифорния, США",
+      "overview": [
+        "Дуатлон развился как многоборье, сочетающее бег и велосипедную гонку без этапа плавания. Первый чемпионат мира 1990 года стал важным организационным этапом, а в 1994 году была установлена стандартная дистанция чемпионата."
+      ],
+      "rules": [
+        "Спортсмены проходят бег, велогонку и повторный бег. Стандартный формат — 10 км бега, 40 км велогонки и 5 км бега; существуют также короткие и внедорожные форматы."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Первый чемпионат мира"
+        ],
+        [
+          "1994",
+          "Установление стандартной дистанции"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1990 (перший чемпіонат світу)",
+      "place": "Катідрал-Сіті, Каліфорнія, США",
+      "overview": [
+        "Дуатлон розвинувся як багатоборство, що поєднує біг і велоперегони без етапу плавання. Перший чемпіонат світу 1990 року став важливим організаційним етапом, а 1994 року встановлено стандартну дистанцію чемпіонату."
+      ],
+      "rules": [
+        "Спортсмени проходять біг, велоперегони та повторний біг. Стандартний формат — 10 км бігу, 40 км велоперегонів і 5 км бігу; існують також короткі й позашляхові формати."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Перший чемпіонат світу"
+        ],
+        [
+          "1994",
+          "Встановлення стандартної дистанції"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "en": {
+      "date": "1912",
+      "place": "Stockholm, Sweden",
+      "overview": [
+        "Pierre de Coubertin promoted a modern version of the ancient concept of testing an athlete across multiple disciplines. The 1912 Olympic event comprised fencing, shooting, swimming, riding and running. After the Paris 2024 Games, obstacle racing replaced riding; the revised format entered senior UIPM competition in 2025."
+      ],
+      "rules": [
+        "The current format combines fencing, obstacle racing, swimming, running and laser shooting, with the last two combined in Laser Run. Results across disciplines determine the overall outcome."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympic debut"
+        ],
+        [
+          "2024",
+          "Last Olympic edition with riding"
+        ],
+        [
+          "2025",
+          "Senior competition adopts obstacle racing"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1912",
+      "place": "Стокгольм, Швеция",
+      "overview": [
+        "Пьер де Кубертен предложил современное воплощение античной идеи испытания спортсмена в нескольких дисциплинах. Олимпийская программа 1912 года включала фехтование, стрельбу, плавание, верховую езду и бег. После Игр в Париже в 2024 году верховую езду заменила полоса препятствий; в 2025 году новый формат введён во взрослые соревнования UIPM."
+      ],
+      "rules": [
+        "Современный формат объединяет фехтование, полосу препятствий, плавание, бег и лазерную стрельбу. Последние две дисциплины объединены в Laser Run. Общий результат определяется выступлением во всех дисциплинах."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Олимпийский дебют"
+        ],
+        [
+          "2024",
+          "Последние Олимпийские игры с верховой ездой"
+        ],
+        [
+          "2025",
+          "Полоса препятствий во взрослых соревнованиях"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1912",
+      "place": "Стокгольм, Швеція",
+      "overview": [
+        "П’єр де Кубертен запропонував сучасне втілення античної ідеї випробування спортсмена в кількох дисциплінах. Олімпійська програма 1912 року охоплювала фехтування, стрільбу, плавання, верхову їзду й біг. Після Ігор у Парижі 2024 року верхову їзду замінила смуга перешкод; 2025 року новий формат запроваджено в дорослих змаганнях UIPM."
+      ],
+      "rules": [
+        "Сучасний формат об’єднує фехтування, смугу перешкод, плавання, біг і лазерну стрільбу. Останні дві дисципліни об’єднані в Laser Run. Загальний результат визначає виступ у всіх дисциплінах."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Олімпійський дебют"
+        ],
+        [
+          "2024",
+          "Останні Олімпійські ігри з верховою їздою"
+        ],
+        [
+          "2025",
+          "Смуга перешкод у дорослих змаганнях"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "en": {
+      "date": "2007 (first world championship); earlier traditions",
+      "place": "International development",
+      "overview": [
+        "Running on natural trails long predates modern sport. The discipline developed through mountain and endurance races; the IAU organized its first trail world championships in 2007. ITRA was founded in 2013, and trail running received formal recognition within the IAAF in 2015."
+      ],
+      "rules": [
+        "Athletes run on predominantly natural terrain, often with substantial elevation changes. Distances, terrain, support and mandatory equipment vary according to race rules."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "First trail world championships"
+        ],
+        [
+          "2013",
+          "ITRA founded"
+        ],
+        [
+          "2015",
+          "Recognition by IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "2007 (первый чемпионат мира); более ранние традиции",
+      "place": "Международное развитие",
+      "overview": [
+        "Бег по природным тропам существовал задолго до современного спорта. Дисциплина развивалась благодаря горным гонкам и соревнованиям на выносливость; в 2007 году IAU провела первый чемпионат мира по трейлраннингу. В 2013 году создана ITRA, а в 2015 году дисциплина официально признана IAAF."
+      ],
+      "rules": [
+        "Спортсмены бегут преимущественно по природному рельефу, часто со значительными перепадами высот. Дистанции, условия поддержки и обязательная экипировка зависят от регламента."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Первый чемпионат мира"
+        ],
+        [
+          "2013",
+          "Создание ITRA"
+        ],
+        [
+          "2015",
+          "Признание IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "2007 (перший чемпіонат світу); давніші традиції",
+      "place": "Міжнародний розвиток",
+      "overview": [
+        "Біг природними стежками існував задовго до сучасного спорту. Дисципліна розвивалася завдяки гірським перегонам і змаганням на витривалість; 2007 року IAU провела перший чемпіонат світу з трейлранінгу. 2013 року створено ITRA, а 2015 року дисципліну офіційно визнала IAAF."
+      ],
+      "rules": [
+        "Спортсмени біжать переважно природним рельєфом, часто зі значними перепадами висот. Дистанції, умови підтримки й обов’язкове спорядження залежать від регламенту."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Перший чемпіонат світу"
+        ],
+        [
+          "2013",
+          "Створення ITRA"
+        ],
+        [
+          "2015",
+          "Визнання IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "en": {
+      "date": "1980s–1990s (modern competitive formats)",
+      "place": "International development; no single birthplace",
+      "overview": [
+        "Obstacle contests draw on military physical training, outdoor games and endurance racing. Shorter adventure races in the 1980s and 1990s helped establish courses featuring constructed obstacles. Commercial race series later broadened participation, and international bodies developed competition formats."
+      ],
+      "rules": [
+        "Competitors run and negotiate obstacles that test balance, grip, coordination and endurance. Distances, penalties and scoring vary by race. Supervised facilities and suitable preparation are important for safety."
+      ],
+      "timeline": [
+        [
+          "1980s–1990s",
+          "Development of modern obstacle race formats"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1980–1990-е (современные соревновательные форматы)",
+      "place": "Международное развитие; единого места происхождения нет",
+      "overview": [
+        "Гонки с препятствиями связаны с военной физической подготовкой, играми на открытом воздухе и соревнованиями на выносливость. Короткие приключенческие гонки 1980–1990-х способствовали развитию трасс с искусственными препятствиями. Коммерческие серии позднее расширили число участников, а международные организации разработали соревновательные форматы."
+      ],
+      "rules": [
+        "Участники бегут и преодолевают препятствия, проверяющие равновесие, хват, координацию и выносливость. Дистанции, штрафы и правила различаются. Для безопасности важны контролируемые площадки и соответствующая подготовка."
+      ],
+      "timeline": [
+        [
+          "1980–1990-е",
+          "Развитие современных форматов гонок с препятствиями"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1980–1990-ті (сучасні змагальні формати)",
+      "place": "Міжнародний розвиток; єдиного місця походження немає",
+      "overview": [
+        "Перегони з перешкодами пов’язані з військовою фізичною підготовкою, іграми просто неба та змаганнями на витривалість. Короткі пригодницькі перегони 1980–1990-х сприяли розвитку трас зі штучними перешкодами. Комерційні серії згодом розширили участь, а міжнародні організації розробили змагальні формати."
+      ],
+      "rules": [
+        "Учасники біжать і долають перешкоди, що перевіряють рівновагу, хват, координацію та витривалість. Дистанції, штрафи й правила різняться. Для безпеки важливі контрольовані майданчики та відповідна підготовка."
+      ],
+      "timeline": [
+        [
+          "1980–1990-ті",
+          "Розвиток сучасних форматів перегонів із перешкодами"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "en": {
+      "date": "1893–1897 (early documented public competitions)",
+      "place": "Austria and Norway",
+      "overview": [
+        "Navigation using maps has older practical and military roots. Research published by the IOF identifies a documented public bicycle navigation race in Vienna in 1893, preceding a known public foot-orienteering event in Oslo in 1897. The IOF was founded in Copenhagen in 1961."
+      ],
+      "rules": [
+        "Athletes navigate between control points using a map and, where permitted, a compass. Speed and route choice matter in most race formats; other formats emphasize navigation accuracy."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Documented bicycle navigation race in Vienna"
+        ],
+        [
+          "1897",
+          "Public foot-orienteering competition in Oslo"
+        ],
+        [
+          "1961",
+          "IOF founded"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1893–1897 (ранние документированные открытые соревнования)",
+      "place": "Австрия и Норвегия",
+      "overview": [
+        "Навигация по картам имеет более ранние практические и военные истоки. Исследование, опубликованное IOF, выявило документированную открытую велосипедную гонку с ориентированием в Вене в 1893 году, предшествовавшую известному открытому соревнованию по беговому ориентированию в Осло в 1897 году. IOF основана в Копенгагене в 1961 году."
+      ],
+      "rules": [
+        "Спортсмены перемещаются между контрольными пунктами с помощью карты и, когда разрешено, компаса. В большинстве гонок важны скорость и выбор маршрута; другие форматы акцентируют точность ориентирования."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Документированная велосипедная гонка с ориентированием в Вене"
+        ],
+        [
+          "1897",
+          "Открытые соревнования в Осло"
+        ],
+        [
+          "1961",
+          "Создание IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1893–1897 (ранні документовані відкриті змагання)",
+      "place": "Австрія та Норвегія",
+      "overview": [
+        "Навігація за картами має давніші практичні й військові витоки. Дослідження, опубліковане IOF, виявило документовані відкриті велосипедні перегони з орієнтуванням у Відні 1893 року, які передували відомим відкритим змаганням із бігового орієнтування в Осло 1897 року. IOF засновано в Копенгагені 1961 року."
+      ],
+      "rules": [
+        "Спортсмени переміщуються між контрольними пунктами за допомогою карти та, коли дозволено, компаса. У більшості перегонів важливі швидкість і вибір маршруту; інші формати акцентують точність орієнтування."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Документовані велосипедні перегони з орієнтуванням у Відні"
+        ],
+        [
+          "1897",
+          "Відкриті змагання в Осло"
+        ],
+        [
+          "1961",
+          "Створення IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  },
+  "Adventure racing": {
+    "en": {
+      "date": "1989 (modern expedition-race milestone)",
+      "place": "New Zealand; wider international roots",
+      "overview": [
+        "Adventure racing emerged from endurance expeditions, navigation contests and multisport events. Earlier wilderness races existed, but the Raid Gauloises launched in New Zealand in 1989 helped establish the modern expedition-racing format. International race series subsequently developed."
+      ],
+      "rules": [
+        "Teams or individuals cover courses combining navigation and multiple activities, often trekking, mountain biking and paddling. Teamwork, endurance and safe decision-making are important; each event has specific rules."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Raid Gauloises launched"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1989 (этап современных экспедиционных гонок)",
+      "place": "Новая Зеландия; более широкие международные истоки",
+      "overview": [
+        "Приключенческие гонки возникли из экспедиций на выносливость, навигационных состязаний и многоборий. Более ранние гонки в дикой природе уже существовали, однако Raid Gauloises, стартовавшая в Новой Зеландии в 1989 году, помогла сформировать современный экспедиционный формат. Впоследствии появились международные серии."
+      ],
+      "rules": [
+        "Команды или отдельные участники проходят трассы с навигацией и несколькими видами активности, часто пешими переходами, горным велосипедом и греблей. Важны командная работа, выносливость и безопасные решения; правила зависят от соревнования."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Запуск Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1989 (етап сучасних експедиційних перегонів)",
+      "place": "Нова Зеландія; ширші міжнародні витоки",
+      "overview": [
+        "Пригодницькі перегони виникли з експедицій на витривалість, навігаційних змагань і багатоборств. Давніші перегони в дикій природі вже існували, однак Raid Gauloises, що стартувала в Новій Зеландії 1989 року, допомогла сформувати сучасний експедиційний формат. Згодом з’явилися міжнародні серії."
+      ],
+      "rules": [
+        "Команди або окремі учасники проходять траси з навігацією та кількома видами активності, часто пішими переходами, гірським велосипедом і веслуванням. Важливі командна робота, витривалість і безпечні рішення; правила залежать від змагання."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Запуск Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
+  },
+  "Rhythmic gymnastics": {
+    "en": {
+      "date": "1963 (first world championship)",
+      "place": "Europe; Budapest, Hungary (1963)",
+      "overview": [
+        "Rhythmic gymnastics developed from European movement education, dance and expressive gymnastics traditions. The first world championships took place in Budapest in 1963, when the discipline became part of FIG. Individual rhythmic gymnastics entered the Olympics in 1984, followed by group competition in 1996."
+      ],
+      "rules": [
+        "Gymnasts combine choreographed movement with apparatus such as hoop, ball, clubs and ribbon. Judges assess difficulty, artistry and execution under the applicable code."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "First world championship"
+        ],
+        [
+          "1984",
+          "Individual Olympic debut"
+        ],
+        [
+          "1996",
+          "Group Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1963 (первый чемпионат мира)",
+      "place": "Европа; Будапешт, Венгрия (1963)",
+      "overview": [
+        "Художественная гимнастика выросла из европейских традиций двигательного образования, танца и выразительной гимнастики. Первый чемпионат мира состоялся в Будапеште в 1963 году, когда дисциплина вошла в FIG. Индивидуальные олимпийские соревнования появились в 1984 году, групповые — в 1996 году."
+      ],
+      "rules": [
+        "Гимнастки сочетают хореографические движения с работой с обручем, мячом, булавами и лентой. Судьи оценивают сложность, артистизм и исполнение согласно действующим правилам."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Первый чемпионат мира"
+        ],
+        [
+          "1984",
+          "Индивидуальный олимпийский дебют"
+        ],
+        [
+          "1996",
+          "Дебют групповых упражнений"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1963 (перший чемпіонат світу)",
+      "place": "Європа; Будапешт, Угорщина (1963)",
+      "overview": [
+        "Художня гімнастика виросла з європейських традицій рухової освіти, танцю й виразної гімнастики. Перший чемпіонат світу відбувся в Будапешті 1963 року, коли дисципліна увійшла до FIG. Індивідуальні олімпійські змагання з’явилися 1984 року, групові — 1996 року."
+      ],
+      "rules": [
+        "Гімнастки поєднують хореографічні рухи з роботою з обручем, м’ячем, булавами та стрічкою. Судді оцінюють складність, артистизм і виконання згідно з чинними правилами."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Перший чемпіонат світу"
+        ],
+        [
+          "1984",
+          "Індивідуальний олімпійський дебют"
+        ],
+        [
+          "1996",
+          "Дебют групових вправ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "en": {
+      "date": "20th century; 2000 (Olympic debut)",
+      "place": "United States (modern apparatus development); Sydney, Australia (2000)",
+      "overview": [
+        "Modern trampoline gymnastics developed through improvements in rebound apparatus and organized acrobatic training during the twentieth century. International competition established the trampoline as a distinct gymnastics discipline. Its individual event made its Olympic debut in Sydney in 2000."
+      ],
+      "rules": [
+        "Athletes perform sequences of controlled aerial elements on a trampoline. Scoring considers difficulty, execution and other event-specific measurements. Synchronized trampoline is a separate competitive format."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Development of competitive trampoline"
+        ],
+        [
+          "2000",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XX век; 2000 (олимпийский дебют)",
+      "place": "США (развитие современного снаряда); Сидней, Австралия (2000)",
+      "overview": [
+        "Современные прыжки на батуте развивались благодаря совершенствованию упругих снарядов и организованной акробатической подготовке в XX веке. Международные соревнования утвердили батут как самостоятельную гимнастическую дисциплину. Индивидуальные прыжки дебютировали на Олимпиаде в Сиднее в 2000 году."
+      ],
+      "rules": [
+        "Спортсмены выполняют серии контролируемых воздушных элементов на батуте. Оценка учитывает сложность, исполнение и другие показатели по регламенту. Синхронные прыжки — отдельный соревновательный формат."
+      ],
+      "timeline": [
+        [
+          "XX век",
+          "Развитие спортивных прыжков на батуте"
+        ],
+        [
+          "2000",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XX століття; 2000 (олімпійський дебют)",
+      "place": "США (розвиток сучасного снаряда); Сідней, Австралія (2000)",
+      "overview": [
+        "Сучасні стрибки на батуті розвивалися завдяки вдосконаленню пружних снарядів і організованій акробатичній підготовці у XX столітті. Міжнародні змагання утвердили батут як самостійну гімнастичну дисципліну. Індивідуальні стрибки дебютували на Олімпіаді в Сіднеї 2000 року."
+      ],
+      "rules": [
+        "Спортсмени виконують серії контрольованих повітряних елементів на батуті. Оцінка враховує складність, виконання та інші показники за регламентом. Синхронні стрибки — окремий змагальний формат."
+      ],
+      "timeline": [
+        [
+          "XX століття",
+          "Розвиток спортивних стрибків на батуті"
+        ],
+        [
+          "2000",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "en": {
+      "date": "1995 (first FIG world championship)",
+      "place": "International development; Paris, France (1995)",
+      "overview": [
+        "Aerobic gymnastics grew from exercise-to-music practices and competitive aerobics. FIG organized its first world championships in 1995 and formally recognized the discipline in 1996. This development established a structured international judging and competition system."
+      ],
+      "rules": [
+        "Athletes perform continuous high-intensity movement sequences to music, integrating difficulty elements, coordination and artistic presentation. Individual and group formats are assessed according to the relevant code."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "First FIG world championship"
+        ],
+        [
+          "1996",
+          "Official FIG discipline recognition"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1995 (первый чемпионат мира FIG)",
+      "place": "Международное развитие; Париж, Франция (1995)",
+      "overview": [
+        "Спортивная аэробика выросла из упражнений под музыку и соревнований по аэробике. FIG организовала первый чемпионат мира в 1995 году и официально признала дисциплину в 1996 году. Это сформировало структурированную международную систему судейства и соревнований."
+      ],
+      "rules": [
+        "Спортсмены выполняют непрерывные интенсивные двигательные композиции под музыку, сочетая элементы сложности, координацию и артистизм. Индивидуальные и групповые форматы оцениваются согласно соответствующим правилам."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Первый чемпионат мира FIG"
+        ],
+        [
+          "1996",
+          "Официальное признание дисциплины FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1995 (перший чемпіонат світу FIG)",
+      "place": "Міжнародний розвиток; Париж, Франція (1995)",
+      "overview": [
+        "Спортивна аеробіка виросла з вправ під музику та змагань з аеробіки. FIG організувала перший чемпіонат світу 1995 року й офіційно визнала дисципліну 1996 року. Це сформувало структуровану міжнародну систему суддівства та змагань."
+      ],
+      "rules": [
+        "Спортсмени виконують безперервні інтенсивні рухові композиції під музику, поєднуючи елементи складності, координацію й артистизм. Індивідуальні та групові формати оцінюють згідно з відповідними правилами."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Перший чемпіонат світу FIG"
+        ],
+        [
+          "1996",
+          "Офіційне визнання дисципліни FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
   }
 }
