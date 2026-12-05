@@ -6130,5 +6130,657 @@
         ]
       ]
     }
+  },
+  "Road cycling": {
+    "en": {
+      "date": "1896 (Olympic milestone)",
+      "place": "Europe; Athens, Greece (Olympics)",
+      "overview": [
+        "Road cycling emerged from nineteenth-century bicycle racing. As bicycle design and roads improved, long-distance contests became increasingly popular. Road cycling appeared at the first modern Olympics in 1896, and international championship structures developed after the founding of the UCI in 1900."
+      ],
+      "rules": [
+        "Road races reward endurance, tactics and positioning in a group. Time trials instead compare individual or team times over a defined course. Stage races combine results across several days."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympic debut"
+        ],
+        [
+          "1900",
+          "UCI founded"
+        ],
+        [
+          "1921",
+          "First UCI amateur road world championships"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1896 (олимпийский этап)",
+      "place": "Европа; Афины, Греция (Олимпиада)",
+      "overview": [
+        "Шоссейный велоспорт вырос из велосипедных гонок XIX века. Совершенствование велосипедов и дорог способствовало популярности соревнований на длинные дистанции. Шоссейные гонки вошли в программу первых современных Олимпийских игр в 1896 году, а после создания UCI в 1900 году развивалась система международных чемпионатов."
+      ],
+      "rules": [
+        "Шоссейные гонки требуют выносливости, тактики и выбора позиции в группе. В гонках с раздельным стартом сравнивается время отдельных спортсменов или команд. Многодневки объединяют результаты нескольких этапов."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Олимпийский дебют"
+        ],
+        [
+          "1900",
+          "Создание UCI"
+        ],
+        [
+          "1921",
+          "Первый любительский чемпионат мира UCI на шоссе"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1896 (олімпійський етап)",
+      "place": "Європа; Афіни, Греція (Олімпіада)",
+      "overview": [
+        "Шосейний велоспорт виріс із велосипедних перегонів XIX століття. Удосконалення велосипедів і доріг сприяло популярності змагань на довгі дистанції. Шосейні перегони увійшли до програми перших сучасних Олімпійських ігор 1896 року, а після створення UCI 1900 року розвивалася система міжнародних чемпіонатів."
+      ],
+      "rules": [
+        "Шосейні перегони потребують витривалості, тактики й вибору позиції в групі. У перегонах із роздільним стартом порівнюють час окремих спортсменів або команд. Багатоденні перегони об’єднують результати кількох етапів."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Олімпійський дебют"
+        ],
+        [
+          "1900",
+          "Створення UCI"
+        ],
+        [
+          "1921",
+          "Перший аматорський чемпіонат світу UCI на шосе"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "en": {
+      "date": "1893 (world championship milestone)",
+      "place": "Chicago, USA; earlier European and American roots",
+      "overview": [
+        "Track cycling grew from bicycle races on purpose-built oval tracks. The 1893 world championships in Chicago marked a major international milestone. Track cycling joined the modern Olympic programme in 1896 and developed both sprint and endurance disciplines."
+      ],
+      "rules": [
+        "Riders compete on a banked velodrome using specialized bicycles. Sprint, pursuit, points races and other events test different combinations of speed, endurance and tactics."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Track world championships in Chicago"
+        ],
+        [
+          "1896",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1893 (этап чемпионата мира)",
+      "place": "Чикаго, США; более ранние европейские и американские истоки",
+      "overview": [
+        "Трековый велоспорт вырос из велосипедных гонок на специально построенных овальных трассах. Чемпионат мира 1893 года в Чикаго стал важным международным этапом. В 1896 году трековые гонки вошли в современную олимпийскую программу, а затем развивались спринтерские дисциплины и гонки на выносливость."
+      ],
+      "rules": [
+        "Спортсмены соревнуются на велодроме с наклонными виражами на специализированных велосипедах. Спринт, гонки преследования и очковые гонки проверяют различные сочетания скорости, выносливости и тактики."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Чемпионат мира в Чикаго"
+        ],
+        [
+          "1896",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1893 (етап чемпіонату світу)",
+      "place": "Чикаго, США; давніші європейські та американські витоки",
+      "overview": [
+        "Трековий велоспорт виріс із велосипедних перегонів на спеціально побудованих овальних трасах. Чемпіонат світу 1893 року в Чикаго став важливим міжнародним етапом. 1896 року трекові перегони увійшли до сучасної олімпійської програми, а згодом розвивалися спринтерські дисципліни та перегони на витривалість."
+      ],
+      "rules": [
+        "Спортсмени змагаються на велодромі з нахиленими віражами на спеціалізованих велосипедах. Спринт, перегони переслідування й очкові перегони перевіряють різні поєднання швидкості, витривалості та тактики."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Чемпіонат світу в Чикаго"
+        ],
+        [
+          "1896",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "en": {
+      "date": "1970s (modern development); 1990 (UCI Worlds)",
+      "place": "California, USA; wider off-road traditions",
+      "overview": [
+        "Off-road cycling predates the modern mountain bike. In the 1970s Californian riding communities helped develop specialized bicycles for rough terrain. International competition expanded, with the first UCI mountain bike world championships in Durango in 1990 and an Olympic debut in 1996."
+      ],
+      "rules": [
+        "Cross-country combines climbing and descending over varied terrain. Downhill emphasizes timed descents, while other formats such as enduro combine several sections under distinct rules."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Development of modern mountain bikes"
+        ],
+        [
+          "1990",
+          "UCI world championships in Durango"
+        ],
+        [
+          "1996",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1970-е (современное развитие); 1990 (чемпионат мира UCI)",
+      "place": "Калифорния, США; более широкие внедорожные традиции",
+      "overview": [
+        "Внедорожные велосипедные поездки существовали до современного маунтинбайка. В 1970-х сообщества велосипедистов Калифорнии способствовали развитию специальных велосипедов для сложного рельефа. Первый чемпионат мира UCI прошёл в Дуранго в 1990 году, а олимпийский дебют состоялся в 1996 году."
+      ],
+      "rules": [
+        "Кросс-кантри сочетает подъёмы и спуски по разнообразной местности. Даунхилл ориентирован на скоростные спуски, а другие форматы, например эндуро, объединяют несколько участков по отдельным правилам."
+      ],
+      "timeline": [
+        [
+          "1970-е",
+          "Развитие современных горных велосипедов"
+        ],
+        [
+          "1990",
+          "Чемпионат мира UCI в Дуранго"
+        ],
+        [
+          "1996",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1970-ті (сучасний розвиток); 1990 (чемпіонат світу UCI)",
+      "place": "Каліфорнія, США; ширші позашляхові традиції",
+      "overview": [
+        "Позашляхові велосипедні поїздки існували до сучасного маунтинбайку. У 1970-х спільноти велосипедистів Каліфорнії сприяли розвитку спеціальних велосипедів для складного рельєфу. Перший чемпіонат світу UCI пройшов у Дуранго 1990 року, а олімпійський дебют відбувся 1996 року."
+      ],
+      "rules": [
+        "Крос-кантрі поєднує підйоми та спуски різноманітною місцевістю. Даунхіл орієнтований на швидкісні спуски, а інші формати, наприклад ендуро, об’єднують кілька ділянок за окремими правилами."
+      ],
+      "timeline": [
+        [
+          "1970-ті",
+          "Розвиток сучасних гірських велосипедів"
+        ],
+        [
+          "1990",
+          "Чемпіонат світу UCI в Дуранго"
+        ],
+        [
+          "1996",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "en": {
+      "date": "1970s; 2008 (Olympic debut)",
+      "place": "California, USA",
+      "overview": [
+        "Bicycle motocross emerged when young cyclists imitated motorcycle racing on dirt tracks. Organized clubs and specialized compact bicycles helped establish BMX as an independent competitive discipline. It joined the Olympic programme in Beijing in 2008."
+      ],
+      "rules": [
+        "Riders race together on short courses featuring banks and jumps. Acceleration, balance and handling influence finishing position. Protective equipment is required under competition rules."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Organized BMX racing develops"
+        ],
+        [
+          "2008",
+          "Olympic debut in Beijing"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1970-е; 2008 (олимпийский дебют)",
+      "place": "Калифорния, США",
+      "overview": [
+        "Велосипедный мотокросс возник, когда молодые велосипедисты стали подражать мотоциклетным гонкам на грунтовых трассах. Клубы и специализированные компактные велосипеды помогли сформировать самостоятельную дисциплину BMX. В 2008 году она вошла в олимпийскую программу в Пекине."
+      ],
+      "rules": [
+        "Гонщики одновременно проходят короткую трассу с виражами и прыжковыми элементами. Разгон, равновесие и управление влияют на позицию на финише. Регламент предусматривает защитную экипировку."
+      ],
+      "timeline": [
+        [
+          "1970-е",
+          "Развитие организованных гонок BMX"
+        ],
+        [
+          "2008",
+          "Олимпийский дебют в Пекине"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1970-ті; 2008 (олімпійський дебют)",
+      "place": "Каліфорнія, США",
+      "overview": [
+        "Велосипедний мотокрос виник, коли молоді велосипедисти почали наслідувати мотоциклетні перегони на ґрунтових трасах. Клуби й спеціалізовані компактні велосипеди допомогли сформувати самостійну дисципліну BMX. 2008 року вона увійшла до олімпійської програми в Пекіні."
+      ],
+      "rules": [
+        "Гонщики одночасно проходять коротку трасу з віражами та стрибковими елементами. Розгін, рівновага й керування впливають на позицію на фініші. Регламент передбачає захисне спорядження."
+      ],
+      "timeline": [
+        [
+          "1970-ті",
+          "Розвиток організованих перегонів BMX"
+        ],
+        [
+          "2008",
+          "Олімпійський дебют у Пекіні"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "en": {
+      "date": "Late 1970s–1980s; 2017 (UCI Worlds)",
+      "place": "United States",
+      "overview": [
+        "BMX freestyle developed from riders exploring tricks beyond BMX racing. Street riding, ramps and purpose-built parks encouraged new styles. The UCI introduced international championships in 2017; the park format made its Olympic debut at Tokyo 2020, held in 2021."
+      ],
+      "rules": [
+        "Freestyle competitions evaluate routines using criteria such as difficulty, execution and originality. Park riding uses ramps and obstacles, while other forms include flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "UCI world championship milestone"
+        ],
+        [
+          "2021",
+          "Olympic debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Конец 1970-х — 1980-е; 2017 (чемпионат мира UCI)",
+      "place": "США",
+      "overview": [
+        "BMX-фристайл вырос из экспериментов велосипедистов с трюками за пределами гонок BMX. Уличное катание, рампы и специальные парки способствовали появлению новых стилей. В 2017 году UCI ввёл международные чемпионаты; формат парк дебютировал на Играх Токио-2020, проведённых в 2021 году."
+      ],
+      "rules": [
+        "В соревнованиях оценивают сложность, исполнение и оригинальность программы. Формат парк использует рампы и препятствия, а среди других направлений есть флэтленд."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Этап чемпионата мира UCI"
+        ],
+        [
+          "2021",
+          "Олимпийский дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Кінець 1970-х — 1980-ті; 2017 (чемпіонат світу UCI)",
+      "place": "США",
+      "overview": [
+        "BMX-фристайл виріс з експериментів велосипедистів із трюками за межами перегонів BMX. Вуличне катання, рампи та спеціальні парки сприяли появі нових стилів. 2017 року UCI запровадив міжнародні чемпіонати; формат парк дебютував на Іграх Токіо-2020, проведених 2021 року."
+      ],
+      "rules": [
+        "На змаганнях оцінюють складність, виконання й оригінальність програми. Формат парк використовує рампи та перешкоди, а серед інших напрямів є флетленд."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Етап чемпіонату світу UCI"
+        ],
+        [
+          "2021",
+          "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "en": {
+      "date": "Early 20th century; 1950 (UCI Worlds)",
+      "place": "France and Western Europe",
+      "overview": [
+        "Cyclocross developed in Europe from off-season bicycle racing over fields and mixed terrain. The discipline required riders to adapt to mud, grass and obstacles rather than relying on paved roads. International organization led to the first UCI world championships in Paris in 1950."
+      ],
+      "rules": [
+        "Riders complete repeated laps of a mixed-surface circuit and may dismount to pass obstacles. Results depend on race position; handling and repeated efforts are important."
+      ],
+      "timeline": [
+        [
+          "Early 20th century",
+          "Development of cyclocross"
+        ],
+        [
+          "1950",
+          "First UCI world championships"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "Начало XX века; 1950 (чемпионат мира UCI)",
+      "place": "Франция и Западная Европа",
+      "overview": [
+        "Велокросс развился в Европе из межсезонных велосипедных гонок по полям и смешанному рельефу. Дисциплина требовала приспосабливаться к грязи, траве и препятствиям вместо езды только по асфальту. Международная организация привела к проведению первого чемпионата мира UCI в Париже в 1950 году."
+      ],
+      "rules": [
+        "Гонщики проходят несколько кругов по трассе со смешанным покрытием и могут спешиваться для преодоления препятствий. Результат определяется местом на финише; важны управление велосипедом и повторные ускорения."
+      ],
+      "timeline": [
+        [
+          "Начало XX века",
+          "Развитие велокросса"
+        ],
+        [
+          "1950",
+          "Первый чемпионат мира UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "Початок XX століття; 1950 (чемпіонат світу UCI)",
+      "place": "Франція та Західна Європа",
+      "overview": [
+        "Велокрос розвинувся в Європі з міжсезонних велосипедних перегонів полями та змішаним рельєфом. Дисципліна вимагала пристосовуватися до бруду, трави й перешкод замість їзди лише асфальтом. Міжнародна організація привела до проведення першого чемпіонату світу UCI в Парижі 1950 року."
+      ],
+      "rules": [
+        "Гонщики проходять кілька кіл трасою зі змішаним покриттям і можуть спішуватися для подолання перешкод. Результат визначає місце на фініші; важливі керування велосипедом і повторні прискорення."
+      ],
+      "timeline": [
+        [
+          "Початок XX століття",
+          "Розвиток велокросу"
+        ],
+        [
+          "1950",
+          "Перший чемпіонат світу UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "en": {
+      "date": "21st century (modern competition); 2022 (UCI Worlds)",
+      "place": "United States and international development; Veneto, Italy (2022)",
+      "overview": [
+        "Riding on unpaved roads is as old as road cycling itself. Modern gravel competition emerged as a distinct format through endurance events on mixed roads and the development of specialized bicycles. The first UCI gravel world championships took place in Italy in 2022."
+      ],
+      "rules": [
+        "Gravel races combine unpaved roads, smoother surfaces and varied distances. Equipment choices balance efficiency with comfort and handling; events may differ in support and racing rules."
+      ],
+      "timeline": [
+        [
+          "21st century",
+          "Expansion of modern gravel events"
+        ],
+        [
+          "2022",
+          "First UCI gravel world championships"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "XXI век (современные соревнования); 2022 (чемпионат мира UCI)",
+      "place": "США и международное развитие; Венето, Италия (2022)",
+      "overview": [
+        "Езда по грунтовым дорогам существует столько же, сколько сам шоссейный велоспорт. Современные гравийные гонки сформировались как отдельный формат благодаря соревнованиям на выносливость по смешанным дорогам и развитию специализированных велосипедов. Первый чемпионат мира UCI прошёл в Италии в 2022 году."
+      ],
+      "rules": [
+        "Гравийные гонки объединяют грунтовые дороги, более гладкие покрытия и разные дистанции. Выбор оборудования учитывает эффективность, комфорт и управляемость; правила поддержки и соревнований могут различаться."
+      ],
+      "timeline": [
+        [
+          "XXI век",
+          "Распространение современных гравийных гонок"
+        ],
+        [
+          "2022",
+          "Первый чемпионат мира UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "XXI століття (сучасні змагання); 2022 (чемпіонат світу UCI)",
+      "place": "США та міжнародний розвиток; Венето, Італія (2022)",
+      "overview": [
+        "Їзда ґрунтовими дорогами існує стільки ж, скільки сам шосейний велоспорт. Сучасні гравійні перегони сформувалися як окремий формат завдяки змаганням на витривалість змішаними дорогами й розвитку спеціалізованих велосипедів. Перший чемпіонат світу UCI пройшов в Італії 2022 року."
+      ],
+      "rules": [
+        "Гравійні перегони об’єднують ґрунтові дороги, гладші покриття та різні дистанції. Вибір обладнання враховує ефективність, комфорт і керованість; правила підтримки та змагань можуть відрізнятися."
+      ],
+      "timeline": [
+        [
+          "XXI століття",
+          "Поширення сучасних гравійних перегонів"
+        ],
+        [
+          "2022",
+          "Перший чемпіонат світу UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "en": {
+      "date": "1940s–1950s (modern organized development)",
+      "place": "Great Britain",
+      "overview": [
+        "Cycle speedway developed from bicycle races inspired by motorcycle speedway. It became particularly associated with British community clubs during and after the Second World War. Purpose-built tracks and organized leagues helped transform informal races into a regulated sport."
+      ],
+      "rules": [
+        "Riders compete in short heats on compact oval tracks with loose surfaces. Specialized bicycles generally have a single gear and no brakes. Finishing positions earn points under the applicable competition rules."
+      ],
+      "timeline": [
+        [
+          "1940s–1950s",
+          "Development of British clubs and organized racing"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    },
+    "ru": {
+      "date": "1940–1950-е (современное организованное развитие)",
+      "place": "Великобритания",
+      "overview": [
+        "Велосипедный спидвей вырос из велосипедных гонок, вдохновлённых мотоциклетным спидвеем. Он особенно связан с британскими клубами, развивавшимися во время и после Второй мировой войны. Специальные трассы и организованные лиги превратили неформальные гонки в регламентированный спорт."
+      ],
+      "rules": [
+        "Гонщики соревнуются в коротких заездах на компактных овальных трассах с рыхлым покрытием. Специальные велосипеды обычно имеют одну передачу и не оснащаются тормозами. Очки начисляют по порядку финиша согласно регламенту."
+      ],
+      "timeline": [
+        [
+          "1940–1950-е",
+          "Развитие британских клубов и организованных гонок"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    },
+    "uk": {
+      "date": "1940–1950-ті (сучасний організований розвиток)",
+      "place": "Велика Британія",
+      "overview": [
+        "Велосипедний спідвей виріс із велосипедних перегонів, натхненних мотоциклетним спідвеєм. Він особливо пов’язаний із британськими клубами, які розвивалися під час і після Другої світової війни. Спеціальні траси й організовані ліги перетворили неформальні перегони на регламентований спорт."
+      ],
+      "rules": [
+        "Гонщики змагаються в коротких заїздах на компактних овальних трасах із сипким покриттям. Спеціальні велосипеди зазвичай мають одну передачу й не обладнані гальмами. Бали нараховують за порядком фінішу відповідно до регламенту."
+      ],
+      "timeline": [
+        [
+          "1940–1950-ті",
+          "Розвиток британських клубів та організованих перегонів"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
   }
 }
