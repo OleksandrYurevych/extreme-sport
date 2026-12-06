@@ -1,0 +1,86 @@
+{
+  "status": "research queue — not for sale",
+  "checked": "2026-12-06",
+  "athletes": [
+    {
+      "id": "islam-makhachev",
+      "name": "Islam Makhachev",
+      "country": "RU",
+      "sport": "MMA / UFC",
+      "source": "https://www.ufc.com/athlete/islam-makhachev",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "max-verstappen",
+      "name": "Max Verstappen",
+      "country": "NL",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/drivers",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "lando-norris",
+      "name": "Lando Norris",
+      "country": "GB",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/drivers",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "charles-leclerc",
+      "name": "Charles Leclerc",
+      "country": "MC",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/drivers",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "luka-doncic",
+      "name": "Luka Dončić",
+      "country": "SI",
+      "sport": "Basketball",
+      "source": "https://www.nba.com/player/1629029/luka-doncic/profile",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "nikola-jokic",
+      "name": "Nikola Jokić",
+      "country": "RS",
+      "sport": "Basketball",
+      "source": "https://www.nba.com/news/2026-27-international-players-opening-night?output=1",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "giannis-antetokounmpo",
+      "name": "Giannis Antetokounmpo",
+      "country": "GR",
+      "sport": "Basketball",
+      "source": "https://www.nba.com/news/2026-27-international-players-opening-night?output=1",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "shai-gilgeous-alexander",
+      "name": "Shai Gilgeous-Alexander",
+      "country": "CA",
+      "sport": "Basketball",
+      "source": "https://www.nba.com/news/2026-27-international-players-opening-night?output=1",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "carlos-alcaraz",
+      "name": "Carlos Alcaraz",
+      "country": "ES",
+      "sport": "Tennis",
+      "source": "https://www.atptour.com/en/players/carlos-alcaraz/a0e2/overview?os=0",
+      "socialVerification": "pending"
+    },
+    {
+      "id": "jannik-sinner",
+      "name": "Jannik Sinner",
+      "country": "IT",
+      "sport": "Tennis",
+      "source": "https://www.atptour.com/en/rankings/singles",
+      "socialVerification": "pending"
+    }
+  ]
+}
