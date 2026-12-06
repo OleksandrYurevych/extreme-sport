@@ -221,6 +221,193 @@
       "gender": "female",
       "cardNumber": 20,
       "socialVerification": "pending"
+    },
+    {
+      "id": "alex-pereira",
+      "name": "Alex Pereira",
+      "country": "BR",
+      "sport": "MMA / UFC",
+      "source": "https://www.ufc.com/rankings",
+      "sortSurname": "Pereira",
+      "gender": "male",
+      "cardNumber": 21,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "alexander-volkanovski",
+      "name": "Alexander Volkanovski",
+      "country": "AU",
+      "sport": "MMA / UFC",
+      "source": "https://www.ufc.com/rankings",
+      "sortSurname": "Volkanovski",
+      "gender": "male",
+      "cardNumber": 22,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "tom-aspinall",
+      "name": "Tom Aspinall",
+      "country": "GB",
+      "sport": "MMA / UFC",
+      "source": "https://www.ufc.com/rankings",
+      "sortSurname": "Aspinall",
+      "gender": "male",
+      "cardNumber": 23,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "merab-dvalishvili",
+      "name": "Merab Dvalishvili",
+      "country": "GE",
+      "sport": "MMA / UFC",
+      "source": "https://www.ufc.com/rankings",
+      "sortSurname": "Dvalishvili",
+      "gender": "male",
+      "cardNumber": 24,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "george-russell",
+      "name": "George Russell",
+      "country": "GB",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/results/2026/drivers",
+      "sortSurname": "Russell",
+      "gender": "male",
+      "cardNumber": 25,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "oscar-piastri",
+      "name": "Oscar Piastri",
+      "country": "AU",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/results/2026/drivers",
+      "sortSurname": "Piastri",
+      "gender": "male",
+      "cardNumber": 26,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "carlos-sainz",
+      "name": "Carlos Sainz",
+      "country": "ES",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/results/2026/drivers",
+      "sortSurname": "Sainz",
+      "gender": "male",
+      "cardNumber": 27,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "alexander-albon",
+      "name": "Alexander Albon",
+      "country": "TH",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/results/2026/drivers",
+      "sortSurname": "Albon",
+      "gender": "male",
+      "cardNumber": 28,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "elena-rybakina",
+      "name": "Elena Rybakina",
+      "country": "KZ",
+      "sport": "Tennis",
+      "source": "https://www.wtatennis.com/players",
+      "sortSurname": "Rybakina",
+      "gender": "female",
+      "cardNumber": 29,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "jessica-pegula",
+      "name": "Jessica Pegula",
+      "country": "US",
+      "sport": "Tennis",
+      "source": "https://www.wtatennis.com/players",
+      "sortSurname": "Pegula",
+      "gender": "female",
+      "cardNumber": 30,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "jasmine-paolini",
+      "name": "Jasmine Paolini",
+      "country": "IT",
+      "sport": "Tennis",
+      "source": "https://www.wtatennis.com/players",
+      "sortSurname": "Paolini",
+      "gender": "female",
+      "cardNumber": 31,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "elina-svitolina",
+      "name": "Elina Svitolina",
+      "country": "UA",
+      "sport": "Tennis",
+      "source": "https://www.wtatennis.com/players",
+      "sortSurname": "Svitolina",
+      "gender": "female",
+      "cardNumber": 32,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "alexander-zverev",
+      "name": "Alexander Zverev",
+      "country": "DE",
+      "sport": "Tennis",
+      "source": "https://www.atptour.com/en/rankings/singles/",
+      "sortSurname": "Zverev",
+      "gender": "male",
+      "cardNumber": 33,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "novak-djokovic",
+      "name": "Novak Djokovic",
+      "country": "RS",
+      "sport": "Tennis",
+      "source": "https://www.atptour.com/en/rankings/singles/",
+      "sortSurname": "Djokovic",
+      "gender": "male",
+      "cardNumber": 34,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "daniil-medvedev",
+      "name": "Daniil Medvedev",
+      "country": "RU",
+      "sport": "Tennis",
+      "source": "https://www.atptour.com/en/rankings/singles/",
+      "sortSurname": "Medvedev",
+      "gender": "male",
+      "cardNumber": 35,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "taylor-fritz",
+      "name": "Taylor Fritz",
+      "country": "US",
+      "sport": "Tennis",
+      "source": "https://www.atptour.com/en/rankings/singles/",
+      "sortSurname": "Fritz",
+      "gender": "male",
+      "cardNumber": 36,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "alex-de-minaur",
+      "name": "Alex de Minaur",
+      "country": "AU",
+      "sport": "Tennis",
+      "source": "https://www.atptour.com/en/rankings/singles/",
+      "sortSurname": "de Minaur",
+      "gender": "male",
+      "cardNumber": 37,
+      "socialVerification": "pending"
     }
   ],
   "sorting": {
