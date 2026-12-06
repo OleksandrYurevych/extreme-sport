@@ -227,11 +227,26 @@
     "primary": "sport",
     "secondary": "sortSurname",
     "filters": [
-      "country",
-      "gender",
       "sport"
+    ],
+    "search": [
+      "name",
+      "sortSurname"
     ],
     "stableId": "id",
     "cardNumber": "immutable"
+  },
+  "presentation": {
+    "catalogList": [
+      "name",
+      "countryFlag",
+      "cardUnlockPrice"
+    ],
+    "photos": false,
+    "countryFilter": false,
+    "genderFilter": false,
+    "catalogUnlockPrice": 10000,
+    "cardUnlockPrice": 2000,
+    "socialUnlockPrice": 1000
   }
 }
