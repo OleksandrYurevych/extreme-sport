@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Michael Phelps",
+    "en": "The American swimmer won 28 Olympic medals, including eight golds at Beijing 2008. He returned after London 2012 to compete at Rio 2016.",
+    "ru": "Американский пловец завоевал 28 олимпийских медалей, включая восемь золотых в Пекине в 2008 году. После Лондона-2012 вернулся к соревнованиям в Рио-2016.",
+    "uk": "Американський плавець здобув 28 олімпійських медалей, зокрема вісім золотих у Пекіні 2008 року. Після Лондона-2012 повернувся до змагань у Ріо-2016.",
+    "source": "https://www.olympics.com/ioc/news/michael-phelps-training-regimen-workut-diet"
+  },
+  {
+    "name": "Larisa Latynina",
+    "en": "The gymnast represented the Soviet Union and earned 18 Olympic medals between 1956 and 1964. Her overall medal record stood until 2012.",
+    "ru": "Гимнастка, выступавшая за СССР, завоевала 18 олимпийских медалей в 1956–1964 годах. Её рекорд по общему числу медалей продержался до 2012 года.",
+    "uk": "Гімнастка, яка представляла СРСР, здобула 18 олімпійських медалей у 1956–1964 роках. Її рекорд за загальною кількістю медалей протримався до 2012 року.",
+    "source": "https://www.olympics.com/ioc/news/record-breaking-gymnast-latynina-certain-she-was-born-a-winner"
+  },
+  {
+    "name": "Paavo Nurmi",
+    "en": "The Finnish distance runner won nine Olympic gold medals across the 1920, 1924 and 1928 Games.",
+    "ru": "Финский бегун на длинные дистанции завоевал девять золотых медалей на Олимпиадах 1920, 1924 и 1928 годов.",
+    "uk": "Фінський бігун на довгі дистанції здобув дев’ять золотих медалей на Олімпіадах 1920, 1924 і 1928 років.",
+    "source": "https://www.olympics.com/ioc/news/paris-1924-olympic-games-and-pierre-de-coubertin-s-enduring-love-for-france"
+  },
+  {
+    "name": "Usain Bolt",
+    "en": "The Jamaican sprinter won eight Olympic gold medals after medal reallocations, including the 100 m titles at three consecutive Games.",
+    "ru": "Ямайский спринтер завоевал восемь олимпийских золотых медалей с учётом перераспределения наград, включая победы на 100 м на трёх Олимпиадах подряд.",
+    "uk": "Ямайський спринтер здобув вісім олімпійських золотих медалей з урахуванням перерозподілу нагород, зокрема перемоги на 100 м на трьох Олімпіадах поспіль.",
+    "source": "https://www.olympics.com/ioc/news/bolt-faces-up-to-his-final-race"
+  },
+  {
+    "name": "Simone Biles",
+    "en": "At Rio 2016 the American gymnast won four gold medals: team, all-around, vault and floor exercise.",
+    "ru": "На Олимпиаде в Рио-2016 американская гимнастка завоевала четыре золотые медали: командное первенство, многоборье, опорный прыжок и вольные упражнения.",
+    "uk": "На Олімпіаді в Ріо-2016 американська гімнастка здобула чотири золоті медалі: командна першість, багатоборство, опорний стрибок і вільні вправи.",
+    "source": "https://www.olympics.com/ioc/news/simone-biles-timeline-key-moments-gymnastics-great"
+  }
+]
