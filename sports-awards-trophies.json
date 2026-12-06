@@ -1,0 +1,366 @@
+{
+  "awards": [
+    {
+      "id": 1,
+      "en": "FIFA World Cup Trophy",
+      "ru": "Кубок мира FIFA",
+      "uk": "Кубок світу FIFA",
+      "sport": "Football",
+      "year": "1974",
+      "description": {
+        "en": "The current trophy replaced the Jules Rimet Trophy in 1974.",
+        "ru": "Современный трофей сменил Кубок Жюля Риме в 1974 году.",
+        "uk": "Сучасний трофей замінив Кубок Жуля Ріме 1974 року."
+      },
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/trophy-design-history-jules-rimet",
+      "status": "intro"
+    },
+    {
+      "id": 2,
+      "en": "Wimbledon trophies",
+      "ru": "Трофеи Уимблдона",
+      "uk": "Трофеї Вімблдону",
+      "sport": "Tennis",
+      "year": "1877",
+      "description": {
+        "en": "The championships began in 1877; the men's singles cup and women's Venus Rosewater Dish have separate histories.",
+        "ru": "Турнир проводится с 1877 года; мужской кубок и женское блюдо Венеры имеют отдельную историю.",
+        "uk": "Турнір проводиться з 1877 року; чоловічий кубок і жіноча таріль Венери мають окрему історію."
+      },
+      "source": "https://www.wimbledon.com/en_GB/trophies",
+      "status": "intro"
+    },
+    {
+      "id": 3,
+      "en": "Olympic medals",
+      "ru": "Олимпийские медали",
+      "uk": "Олімпійські медалі",
+      "sport": "Olympics",
+      "year": "1896",
+      "description": {
+        "en": "Modern Olympic results and medal awards are documented by edition. Early medal conventions differ from today's.",
+        "ru": "Результаты и награды современных Игр систематизированы по годам. Ранние правила награждения отличались от современных.",
+        "uk": "Результати й нагороди сучасних Ігор систематизовані за роками. Ранні правила нагородження відрізнялися від сучасних."
+      },
+      "source": "https://www.olympics.com/en/olympic-games/olympic-results",
+      "status": "intro"
+    }
+  ],
+  "planned": [
+    {
+      "id": 4,
+      "name": "FIFA Women's World Cup",
+      "sport": "Football",
+      "source": "https://www.fifa.com/",
+      "status": "research"
+    },
+    {
+      "id": 5,
+      "name": "UEFA Champions League trophy",
+      "sport": "Football",
+      "source": "https://www.uefa.com/uefachampionsleague/",
+      "status": "research"
+    },
+    {
+      "id": 6,
+      "name": "Ballon d'Or",
+      "sport": "Football",
+      "source": "https://www.ballondor.com/",
+      "status": "research"
+    },
+    {
+      "id": 7,
+      "name": "Webb Ellis Cup",
+      "sport": "Rugby",
+      "source": "https://www.rugbyworldcup.com/",
+      "status": "research"
+    },
+    {
+      "id": 8,
+      "name": "Stanley Cup",
+      "sport": "Ice hockey",
+      "source": "https://www.nhl.com/",
+      "status": "research"
+    },
+    {
+      "id": 9,
+      "name": "IIHF World Championship",
+      "sport": "Ice hockey",
+      "source": "https://www.iihf.com/",
+      "status": "research"
+    },
+    {
+      "id": 10,
+      "name": "FIBA Basketball World Cup",
+      "sport": "Basketball",
+      "source": "https://www.fiba.basketball/",
+      "status": "research"
+    },
+    {
+      "id": 11,
+      "name": "FIVB World Championship",
+      "sport": "Volleyball",
+      "source": "https://en.volleyballworld.com/",
+      "status": "research"
+    },
+    {
+      "id": 12,
+      "name": "IHF World Championship",
+      "sport": "Handball",
+      "source": "https://www.ihf.info/",
+      "status": "research"
+    },
+    {
+      "id": 13,
+      "name": "ICC Cricket World Cup",
+      "sport": "Cricket",
+      "source": "https://www.icc-cricket.com/",
+      "status": "research"
+    },
+    {
+      "id": 14,
+      "name": "Davis Cup",
+      "sport": "Tennis",
+      "source": "https://www.daviscup.com/",
+      "status": "research"
+    },
+    {
+      "id": 15,
+      "name": "Billie Jean King Cup",
+      "sport": "Tennis",
+      "source": "https://www.billiejeankingcup.com/",
+      "status": "research"
+    },
+    {
+      "id": 16,
+      "name": "Australian Open trophies",
+      "sport": "Tennis",
+      "source": "https://ausopen.com/",
+      "status": "research"
+    },
+    {
+      "id": 17,
+      "name": "Roland-Garros trophies",
+      "sport": "Tennis",
+      "source": "https://www.rolandgarros.com/",
+      "status": "research"
+    },
+    {
+      "id": 18,
+      "name": "US Open trophies",
+      "sport": "Tennis",
+      "source": "https://www.usopen.org/",
+      "status": "research"
+    },
+    {
+      "id": 19,
+      "name": "FIA Formula 1 World Championship",
+      "sport": "Motorsport",
+      "source": "https://www.formula1.com/",
+      "status": "research"
+    },
+    {
+      "id": 20,
+      "name": "MotoGP World Championship",
+      "sport": "Motorsport",
+      "source": "https://www.motogp.com/",
+      "status": "research"
+    },
+    {
+      "id": 21,
+      "name": "World Athletics Championships",
+      "sport": "Athletics",
+      "source": "https://worldathletics.org/",
+      "status": "research"
+    },
+    {
+      "id": 22,
+      "name": "World Aquatics Championships",
+      "sport": "Aquatics",
+      "source": "https://www.worldaquatics.com/",
+      "status": "research"
+    },
+    {
+      "id": 23,
+      "name": "UCI World Championships rainbow jersey",
+      "sport": "Cycling",
+      "source": "https://www.uci.org/",
+      "status": "research"
+    },
+    {
+      "id": 24,
+      "name": "World Gymnastics Championships",
+      "sport": "Gymnastics",
+      "source": "https://www.gymnastics.sport/",
+      "status": "research"
+    },
+    {
+      "id": 25,
+      "name": "World Judo Championships",
+      "sport": "Judo",
+      "source": "https://www.ijf.org/",
+      "status": "research"
+    },
+    {
+      "id": 26,
+      "name": "World Wrestling Championships",
+      "sport": "Wrestling",
+      "source": "https://uww.org/",
+      "status": "research"
+    },
+    {
+      "id": 27,
+      "name": "World Weightlifting Championships",
+      "sport": "Weightlifting",
+      "source": "https://iwf.sport/",
+      "status": "research"
+    },
+    {
+      "id": 28,
+      "name": "World Fencing Championships",
+      "sport": "Fencing",
+      "source": "https://fie.org/",
+      "status": "research"
+    },
+    {
+      "id": 29,
+      "name": "World Archery Championships",
+      "sport": "Archery",
+      "source": "https://www.worldarchery.sport/",
+      "status": "research"
+    },
+    {
+      "id": 30,
+      "name": "World Taekwondo Championships",
+      "sport": "Taekwondo",
+      "source": "https://www.worldtaekwondo.org/",
+      "status": "research"
+    },
+    {
+      "id": 31,
+      "name": "World Karate Championships",
+      "sport": "Karate",
+      "source": "https://www.wkf.net/",
+      "status": "research"
+    },
+    {
+      "id": 32,
+      "name": "World Table Tennis Championships",
+      "sport": "Table tennis",
+      "source": "https://www.ittf.com/",
+      "status": "research"
+    },
+    {
+      "id": 33,
+      "name": "BWF World Championships",
+      "sport": "Badminton",
+      "source": "https://bwfbadminton.com/",
+      "status": "research"
+    },
+    {
+      "id": 34,
+      "name": "FIDE World Chess Championship",
+      "sport": "Chess",
+      "source": "https://www.fide.com/",
+      "status": "research"
+    },
+    {
+      "id": 35,
+      "name": "Mr. Olympia",
+      "sport": "Bodybuilding",
+      "source": "https://mrolympia.com/",
+      "status": "research"
+    },
+    {
+      "id": 36,
+      "name": "Paralympic medals",
+      "sport": "Paralympics",
+      "source": "https://www.paralympic.org/",
+      "status": "research"
+    },
+    {
+      "id": 37,
+      "name": "World Games medals",
+      "sport": "Multisport",
+      "source": "https://www.theworldgames.org/",
+      "status": "research"
+    },
+    {
+      "id": 38,
+      "name": "FIS World Championships",
+      "sport": "Winter sport",
+      "source": "https://www.fis-ski.com/",
+      "status": "research"
+    },
+    {
+      "id": 39,
+      "name": "IBU World Championships",
+      "sport": "Biathlon",
+      "source": "https://www.biathlonworld.com/",
+      "status": "research"
+    },
+    {
+      "id": 40,
+      "name": "ISU World Figure Skating Championships",
+      "sport": "Figure skating",
+      "source": "https://www.isu.org/",
+      "status": "research"
+    },
+    {
+      "id": 41,
+      "name": "World Surf League titles",
+      "sport": "Surfing",
+      "source": "https://www.worldsurfleague.com/",
+      "status": "research"
+    },
+    {
+      "id": 42,
+      "name": "World Skate championships",
+      "sport": "Skateboarding",
+      "source": "https://www.worldskate.org/",
+      "status": "research"
+    },
+    {
+      "id": 43,
+      "name": "World Boxing Championships",
+      "sport": "Boxing",
+      "source": "https://worldboxing.org/",
+      "status": "research"
+    },
+    {
+      "id": 44,
+      "name": "UFC championship belts",
+      "sport": "MMA",
+      "source": "https://www.ufc.com/",
+      "status": "research"
+    },
+    {
+      "id": 45,
+      "name": "IFSC World Championships",
+      "sport": "Climbing",
+      "source": "https://www.ifsc-climbing.org/",
+      "status": "research"
+    },
+    {
+      "id": 46,
+      "name": "World Rowing Championships",
+      "sport": "Rowing",
+      "source": "https://worldrowing.com/",
+      "status": "research"
+    },
+    {
+      "id": 47,
+      "name": "World Sailing Championships",
+      "sport": "Sailing",
+      "source": "https://www.sailing.org/",
+      "status": "research"
+    },
+    {
+      "id": 48,
+      "name": "World Triathlon Championships",
+      "sport": "Triathlon",
+      "source": "https://triathlon.org/",
+      "status": "research"
+    }
+  ]
+}
