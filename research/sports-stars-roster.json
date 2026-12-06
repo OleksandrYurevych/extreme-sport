@@ -8,7 +8,10 @@
       "country": "RU",
       "sport": "MMA / UFC",
       "source": "https://www.ufc.com/athlete/islam-makhachev",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 1,
+      "sortSurname": "Makhachev",
+      "gender": "male"
     },
     {
       "id": "max-verstappen",
@@ -16,7 +19,10 @@
       "country": "NL",
       "sport": "Formula 1",
       "source": "https://www.formula1.com/en/drivers",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 2,
+      "sortSurname": "Verstappen",
+      "gender": "male"
     },
     {
       "id": "lando-norris",
@@ -24,7 +30,10 @@
       "country": "GB",
       "sport": "Formula 1",
       "source": "https://www.formula1.com/en/drivers",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 3,
+      "sortSurname": "Norris",
+      "gender": "male"
     },
     {
       "id": "charles-leclerc",
@@ -32,7 +41,10 @@
       "country": "MC",
       "sport": "Formula 1",
       "source": "https://www.formula1.com/en/drivers",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 4,
+      "sortSurname": "Leclerc",
+      "gender": "male"
     },
     {
       "id": "luka-doncic",
@@ -40,7 +52,10 @@
       "country": "SI",
       "sport": "Basketball",
       "source": "https://www.nba.com/player/1629029/luka-doncic/profile",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 5,
+      "sortSurname": "Dončić",
+      "gender": "male"
     },
     {
       "id": "nikola-jokic",
@@ -48,7 +63,10 @@
       "country": "RS",
       "sport": "Basketball",
       "source": "https://www.nba.com/news/2026-27-international-players-opening-night?output=1",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 6,
+      "sortSurname": "Jokić",
+      "gender": "male"
     },
     {
       "id": "giannis-antetokounmpo",
@@ -56,7 +74,10 @@
       "country": "GR",
       "sport": "Basketball",
       "source": "https://www.nba.com/news/2026-27-international-players-opening-night?output=1",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 7,
+      "sortSurname": "Antetokounmpo",
+      "gender": "male"
     },
     {
       "id": "shai-gilgeous-alexander",
@@ -64,7 +85,10 @@
       "country": "CA",
       "sport": "Basketball",
       "source": "https://www.nba.com/news/2026-27-international-players-opening-night?output=1",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 8,
+      "sortSurname": "Gilgeous-Alexander",
+      "gender": "male"
     },
     {
       "id": "carlos-alcaraz",
@@ -72,7 +96,10 @@
       "country": "ES",
       "sport": "Tennis",
       "source": "https://www.atptour.com/en/players/carlos-alcaraz/a0e2/overview?os=0",
-      "socialVerification": "pending"
+      "socialVerification": "pending",
+      "cardNumber": 9,
+      "sortSurname": "Alcaraz",
+      "gender": "male"
     },
     {
       "id": "jannik-sinner",
@@ -80,7 +107,131 @@
       "country": "IT",
       "sport": "Tennis",
       "source": "https://www.atptour.com/en/rankings/singles",
+      "socialVerification": "pending",
+      "cardNumber": 10,
+      "sortSurname": "Sinner",
+      "gender": "male"
+    },
+    {
+      "id": "ilia-topuria",
+      "name": "Ilia Topuria",
+      "country": "GE",
+      "sport": "MMA / UFC",
+      "source": "https://www.ufc.com/athlete/ilia-topuria",
+      "sortSurname": "Topuria",
+      "gender": "male",
+      "cardNumber": 11,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "valentina-shevchenko",
+      "name": "Valentina Shevchenko",
+      "country": "KG",
+      "sport": "MMA / UFC",
+      "source": "https://www.ufc.com/athlete/valentina-shevchenko",
+      "sortSurname": "Shevchenko",
+      "gender": "female",
+      "cardNumber": 12,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "zhang-weili",
+      "name": "Zhang Weili",
+      "country": "CN",
+      "sport": "MMA / UFC",
+      "source": "https://www.ufc.com/athlete/zhang-weili",
+      "sortSurname": "Zhang",
+      "gender": "female",
+      "cardNumber": 13,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "lewis-hamilton",
+      "name": "Lewis Hamilton",
+      "country": "GB",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/drivers",
+      "sortSurname": "Hamilton",
+      "gender": "male",
+      "cardNumber": 14,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "fernando-alonso",
+      "name": "Fernando Alonso",
+      "country": "ES",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/drivers",
+      "sortSurname": "Alonso",
+      "gender": "male",
+      "cardNumber": 15,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "kimi-antonelli",
+      "name": "Kimi Antonelli",
+      "country": "IT",
+      "sport": "Formula 1",
+      "source": "https://www.formula1.com/en/results/2026/drivers",
+      "sortSurname": "Antonelli",
+      "gender": "male",
+      "cardNumber": 16,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "aryna-sabalenka",
+      "name": "Aryna Sabalenka",
+      "country": "BY",
+      "sport": "Tennis",
+      "source": "https://www.wtatennis.com/rankings/singles/",
+      "sortSurname": "Sabalenka",
+      "gender": "female",
+      "cardNumber": 17,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "iga-swiatek",
+      "name": "Iga Świątek",
+      "country": "PL",
+      "sport": "Tennis",
+      "source": "https://www.wtatennis.com/rankings/singles/",
+      "sortSurname": "Świątek",
+      "gender": "female",
+      "cardNumber": 18,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "coco-gauff",
+      "name": "Coco Gauff",
+      "country": "US",
+      "sport": "Tennis",
+      "source": "https://www.wtatennis.com/rankings/singles/",
+      "sortSurname": "Gauff",
+      "gender": "female",
+      "cardNumber": 19,
+      "socialVerification": "pending"
+    },
+    {
+      "id": "marta-kostyuk",
+      "name": "Marta Kostyuk",
+      "country": "UA",
+      "sport": "Tennis",
+      "source": "https://www.wtatennis.com/players",
+      "sortSurname": "Kostyuk",
+      "gender": "female",
+      "cardNumber": 20,
       "socialVerification": "pending"
     }
-  ]
+  ],
+  "sorting": {
+    "primary": "sport",
+    "secondary": "sortSurname",
+    "filters": [
+      "country",
+      "gender",
+      "sport"
+    ],
+    "stableId": "id",
+    "cardNumber": "immutable"
+  }
 }
