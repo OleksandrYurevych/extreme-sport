@@ -7709,6 +7709,52 @@
           "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
         ]
       ]
+    },
+    "pl": {
+      "title": "Parkour",
+      "date": "Lata 90. XX wieku",
+      "place": "Lisses i Évry, Francja",
+      "overview": [
+        "Współczesny parkour rozwinął się na przedmieściach Paryża w latach 90. XX wieku dzięki grupom praktyków badających efektywne pokonywanie przeszkód. David Belle i członkowie grupy Yamakasi przyczynili się do rozwoju pokrewnych tradycji ruchowych. Filmy i media przybliżyły później tę praktykę międzynarodowej publiczności."
+      ],
+      "rules": [
+        "Parkour obejmuje bieganie, skakanie, przeskakiwanie i wspinanie się po przeszkodach. Zawody mogą oceniać szybkość lub wykonanie freestyle, natomiast wielu praktyków trenuje bez rywalizacji."
+      ],
+      "timeline": [
+        [
+          "1990s",
+          "Rozwój w Lisses i Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Parkour",
+      "date": "1990er Jahre",
+      "place": "Lisses und Évry, Frankreich",
+      "overview": [
+        "Moderner Parkour entwickelte sich in den 1990er Jahren in den Pariser Vororten durch Gruppen, die effiziente Bewegungen über Hindernisse erkundeten. David Belle und Mitglieder des Yamakasi-Kollektivs trugen zu verwandten Bewegungstraditionen bei. Filme und Medien machten die Praxis später international bekannt."
+      ],
+      "rules": [
+        "Parkour umfasst Laufen, Springen, Überwinden und Erklettern von Hindernissen. Wettkämpfe können Geschwindigkeit oder Freestyle-Leistung bewerten, während viele Parkour ohne Wettkampf betreiben."
+      ],
+      "timeline": [
+        [
+          "1990s",
+          "Entwicklung in Lisses und Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
     }
   },
   "Figure skating": {
@@ -7841,6 +7887,60 @@
           "https://www.isu.org/history?lang=en"
         ]
       ]
+    },
+    "pl": {
+      "title": "Łyżwiarstwo figurowe",
+      "date": "1882",
+      "place": "Wiedeń, Austria",
+      "overview": [
+        "Jazda na łyżwach rozwinęła się od transportu i rekreacji do występów artystycznych. Międzynarodowe zawody w Wiedniu w 1882 roku i założenie ISU w 1892 roku pomogły ustalić wspólne standardy. Łyżwiarstwo figurowe pojawiło się na letnich igrzyskach w 1908 roku, przed pierwszymi zimowymi igrzyskami w 1924 roku."
+      ],
+      "rules": [
+        "Konkurencje solowe, pary sportowe i taniec na lodzie mają odrębne elementy techniczne i kryteria oceny. Łyżwiarze łączą kontrolę krawędzi łyżew, kroki i choreografię."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Założenie ISU"
+        ],
+        [
+          "1908",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Eiskunstlauf",
+      "date": "1882",
+      "place": "Wien, Österreich",
+      "overview": [
+        "Das Schlittschuhlaufen entwickelte sich von Fortbewegung und Freizeitbeschäftigung zur künstlerischen Darbietung. Der internationale Wettbewerb in Wien 1882 und die Gründung der ISU 1892 halfen, gemeinsame Standards zu etablieren. Eiskunstlauf war 1908 bei den Olympischen Sommerspielen vertreten, noch vor den ersten Winterspielen 1924."
+      ],
+      "rules": [
+        "Einzellauf, Paarlauf und Eistanz haben unterschiedliche technische Elemente und Wertungskriterien. Läufer verbinden Kantenkontrolle, Schritte und choreografierte Bewegungen."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Gründung der ISU"
+        ],
+        [
+          "1908",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
     }
   },
   "Speed skating": {
@@ -7965,6 +8065,60 @@
         [
           "1924",
           "الظهور الأولمبي الشتوي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Łyżwiarstwo szybkie",
+      "date": "1893 (oficjalne mistrzostwa świata)",
+      "place": "Amsterdam, Holandia; starsze tradycje północnoeuropejskie",
+      "overview": [
+        "Jazda na łyżwach po zamarzniętych drogach wodnych przez wieki służyła celom praktycznym. Holenderskie tradycje jazdy długodystansowej obrazują przejście do zorganizowanych wyścigów. Po rozpoczęciu międzynarodowej działalności organizacyjnej w 1892 roku Amsterdam gościł oficjalne mistrzostwa świata ISU w 1893 roku."
+      ],
+      "rules": [
+        "Zawodnicy na długim torze ścigają się z czasem na owalu, zwykle o długości 400 metrów. Konkurencje dystansowe sprawdzają rozłożenie tempa, technikę i wytrzymałość; start masowy ma inny format."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Oficjalne mistrzostwa świata ISU"
+        ],
+        [
+          "1924",
+          "Debiut na zimowych igrzyskach"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Eisschnelllauf",
+      "date": "1893 (offizielle Weltmeisterschaft)",
+      "place": "Amsterdam, Niederlande; ältere nordeuropäische Traditionen",
+      "overview": [
+        "Schlittschuhlaufen auf zugefrorenen Wasserwegen erfüllte jahrhundertelang praktische Zwecke. Niederländische Langstreckentraditionen verdeutlichen den Übergang zu organisierten Rennen. Nach dem Beginn der internationalen Verbandsarbeit 1892 fanden 1893 in Amsterdam die offiziellen ISU-Weltmeisterschaften statt."
+      ],
+      "rules": [
+        "Auf der Langbahn laufen Athleten gegen die Uhr auf einem meist 400 Meter langen Oval. Distanzrennen prüfen Tempoeinteilung, Technik und Ausdauer; der Massenstart hat ein anderes Wettkampfformat."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Offizielle ISU-Weltmeisterschaft"
+        ],
+        [
+          "1924",
+          "Debüt bei den Olympischen Winterspielen"
         ]
       ],
       "sources": [
@@ -8125,6 +8279,68 @@
           "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
         ]
       ]
+    },
+    "pl": {
+      "title": "Biathlon",
+      "date": "1960 (współczesny debiut olimpijski)",
+      "place": "Skandynawia (korzenie); Squaw Valley, USA (debiut olimpijski)",
+      "overview": [
+        "Biathlon wywodzi się z tradycji narciarskich związanych z polowaniem i przemieszczaniem się wojska w północnej Europie. Patrol wojskowy na zimowych igrzyskach w 1924 roku był poprzednikiem współczesnej rywalizacji. Nowoczesna indywidualna konkurencja olimpijska zadebiutowała w 1960 roku, a konkurencje kobiet w 1992 roku."
+      ],
+      "rules": [
+        "Zawodnicy łączą biegi narciarskie ze strzelaniem do tarcz. Nietrafienia skutkują karami czasowymi lub dodatkowymi odcinkami, zależnie od konkurencji. Formaty obejmują bieg indywidualny, sprint, pościg, start masowy i sztafetę."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Patrol wojskowy w Chamonix"
+        ],
+        [
+          "1960",
+          "Współczesny debiut olimpijski"
+        ],
+        [
+          "1992",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Biathlon",
+      "date": "1960 (modernes olympisches Debüt)",
+      "place": "Skandinavien (Wurzeln); Squaw Valley, USA (olympisches Debüt)",
+      "overview": [
+        "Biathlon entstand aus Skitraditionen, die in Nordeuropa mit Jagd und militärischer Fortbewegung verbunden waren. Der Militärpatrouillenlauf bei den Winterspielen 1924 war ein Vorläufer des modernen Wettkampfs. Der moderne olympische Einzelwettbewerb debütierte 1960; Frauenwettbewerbe folgten 1992."
+      ],
+      "rules": [
+        "Athleten verbinden Skilanglauf mit Schießen auf Zielscheiben. Fehlschüsse führen je nach Disziplin zu Zeit- oder Streckenstrafen. Formate sind Einzel, Sprint, Verfolgung, Massenstart und Staffel."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Militärpatrouillenlauf in Chamonix"
+        ],
+        [
+          "1960",
+          "Modernes olympisches Debüt"
+        ],
+        [
+          "1992",
+          "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
     }
   },
   "Cross-country skiing": {
@@ -8249,6 +8465,60 @@
         [
           "1952",
           "المنافسات الأولمبية للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Biegi narciarskie",
+      "date": "Początek XIX wieku (zorganizowane wyścigi)",
+      "place": "Skandynawia",
+      "overview": [
+        "Narty służą do przemieszczania się od tysiącleci. Skandynawskie tradycje wyścigowe przekształciły się w zorganizowane zawody na początku XIX wieku. Utworzenie FIS w Chamonix w 1924 roku sprzyjało międzynarodowemu ujednoliceniu zasad, a biegi narciarskie znalazły się w programie tych pierwszych zimowych igrzysk."
+      ],
+      "rules": [
+        "Zawodnicy pokonują zróżnicowany zaśnieżony teren techniką klasyczną lub dowolną. Wyścigi obejmują sprinty, biegi dystansowe i sztafety, z różnymi formami startu."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Pierwsze zimowe igrzyska i założenie FIS"
+        ],
+        [
+          "1952",
+          "Olimpijskie konkurencje kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Skilanglauf",
+      "date": "Frühes 19. Jahrhundert (organisierte Rennen)",
+      "place": "Skandinavien",
+      "overview": [
+        "Skier werden seit Jahrtausenden zur Fortbewegung genutzt. Skandinavische Renntraditionen entwickelten sich bis zum frühen 19. Jahrhundert zu organisierten Wettkämpfen. Die Gründung der FIS in Chamonix 1924 förderte internationale Standards; Skilanglauf gehörte zu diesen ersten Winterspielen."
+      ],
+      "rules": [
+        "Athleten bewegen sich in klassischer oder freier Technik durch unterschiedliches verschneites Gelände. Rennen umfassen Sprints, Distanzwettbewerbe und Staffeln mit verschiedenen Startformen."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Erste Olympische Winterspiele und Gründung der FIS"
+        ],
+        [
+          "1952",
+          "Olympische Frauenwettbewerbe"
         ]
       ],
       "sources": [
@@ -8409,6 +8679,68 @@
           "https://www.olympedia.org/sports/ALP"
         ]
       ]
+    },
+    "pl": {
+      "title": "Narciarstwo alpejskie",
+      "date": "1911 (wczesny udokumentowany zjazd)",
+      "place": "Montana, Szwajcaria",
+      "overview": [
+        "Alpejska rywalizacja wyrosła z narciarstwa rekreacyjnego w regionach górskich. Udokumentowany zjazd odbył się w Montanie w 1911 roku, a zawody slalomowe w Mürren w 1922 roku. Narciarstwo alpejskie weszło do programu olimpijskiego w 1936 roku jako kombinacja."
+      ],
+      "rules": [
+        "Narciarze pokonują oznaczone trasy zjazdowe na czas. Zjazd i supergigant kładą nacisk na prędkość; slalom i gigant na kontrolowane skręty między bramkami."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Zjazd w Montanie"
+        ],
+        [
+          "1922",
+          "Slalom w Mürren"
+        ],
+        [
+          "1936",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Ski alpin",
+      "date": "1911 (frühes belegtes Abfahrtsrennen)",
+      "place": "Montana, Schweiz",
+      "overview": [
+        "Alpine Skirennen entwickelten sich aus dem Freizeitskifahren in Bergregionen. 1911 fand in Montana ein belegtes Abfahrtsrennen statt, 1922 folgte ein Slalomwettbewerb in Mürren. Ski alpin wurde 1936 als Kombination olympisch."
+      ],
+      "rules": [
+        "Skifahrer bewältigen markierte Abfahrtsstrecken gegen die Uhr. Abfahrt und Super-G betonen Geschwindigkeit; Slalom und Riesenslalom kontrollierte Schwünge durch Tore."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Abfahrtsrennen in Montana"
+        ],
+        [
+          "1922",
+          "Slalom in Mürren"
+        ],
+        [
+          "1936",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
     }
   },
   "Snowboarding": {
@@ -8541,6 +8873,60 @@
           "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
         ]
       ]
+    },
+    "pl": {
+      "title": "Snowboarding",
+      "date": "1965 (prototyp Snurfera)",
+      "place": "Michigan, USA",
+      "overview": [
+        "Snowboarding wyewoluował z prób jazdy bokiem po śniegu. Prototyp Snurfera Shermana Poppena z 1965 roku był ważnym etapem, lecz nie jedynym poprzednikiem współczesnego snowboardu. Późniejszy sprzęt i zorganizowane zawody rozszerzyły dyscyplinę, która dołączyła do zimowych igrzysk w Nagano w 1998 roku."
+      ],
+      "rules": [
+        "Zawodnicy zjeżdżają po ośnieżonym terenie na jednej desce. Formaty obejmują wyścigi na czas, snowboard cross i oceniane konkurencje freestyle, takie jak halfpipe i slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Prototyp Snurfera"
+        ],
+        [
+          "1998",
+          "Debiut olimpijski w Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Snowboarden",
+      "date": "1965 (Snurfer-Prototyp)",
+      "place": "Michigan, USA",
+      "overview": [
+        "Snowboarden entwickelte sich aus Versuchen, seitlich auf Schnee zu fahren. Sherman Poppens Snurfer-Prototyp von 1965 war ein wichtiger Meilenstein, aber nicht der einzige Vorläufer des modernen Snowboards. Spätere Ausrüstung und organisierte Wettbewerbe erweiterten die Disziplin, die 1998 in Nagano olympisch wurde."
+      ],
+      "rules": [
+        "Fahrer gleiten auf einem Brett über verschneites Gelände. Wettkampfformate umfassen Zeitrennen, Snowboardcross und bewertete Freestyle-Disziplinen wie Halfpipe und Slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Snurfer-Prototyp"
+        ],
+        [
+          "1998",
+          "Olympisches Debüt in Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
     }
   },
   "Bobsleigh": {
@@ -8665,6 +9051,60 @@
         [
           "1924",
           "الظهور الأولمبي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Bobsleje",
+      "date": "1897 (pierwszy klub)",
+      "place": "St. Moritz, Szwajcaria",
+      "overview": [
+        "Bobsleje rozwinęły się z rekreacyjnego saneczkarstwa w Alpach Szwajcarskich. Zimowi goście przyczynili się do organizacji wyścigów i budowy specjalnych sterowanych sań. Klub bobslejowy St. Moritz powstał w 1897 roku, a sport znalazł się w programie pierwszych zimowych igrzysk w 1924 roku."
+      ],
+      "rules": [
+        "Załogi zjeżdżają po specjalnie zbudowanym lodowym torze w sterowanych saniach. Przyspieszenie na starcie, sterowanie i płynny tor jazdy wpływają na czas. Formaty obejmują dwójki, czwórki i monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Założenie klubu w St. Moritz"
+        ],
+        [
+          "1924",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Bobfahren",
+      "date": "1897 (erster Verein)",
+      "place": "St. Moritz, Schweiz",
+      "overview": [
+        "Bobfahren entstand aus dem Freizeitschlitteln in den Schweizer Alpen. Wintergäste halfen, organisierte Rennen und spezielle lenkbare Schlitten zu etablieren. Der St. Moritz Bobsleigh Club wurde 1897 gegründet; der Sport gehörte 1924 zu den ersten Olympischen Winterspielen."
+      ],
+      "rules": [
+        "Besatzungen fahren in einem lenkbaren Schlitten eine eigens gebaute Eisbahn hinab. Startbeschleunigung, Lenkung und eine gleichmäßige Fahrlinie beeinflussen die Fahrzeit. Formate umfassen Zweierbob, Viererbob und Monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Gründung des Vereins in St. Moritz"
+        ],
+        [
+          "1924",
+          "Olympisches Debüt"
         ]
       ],
       "sources": [
@@ -8825,6 +9265,68 @@
           "https://worldcurling.org/about/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Curling",
+      "date": "1838 (formalne przyjęcie zasad)",
+      "place": "Edynburg, Szkocja; starsze tradycje szkockie",
+      "overview": [
+        "Curling rozwinął się na zamarzniętych szkockich wodach przed pojawieniem się sztucznego lodu. Szkockie kluby organizowały grę, a osadnicy przenieśli ją do innych krajów. Grand Caledonian Curling Club, utworzony w Edynburgu w 1838 roku, formalnie przyjął zasady wspierające jednolitą rywalizację."
+      ],
+      "rules": [
+        "Drużyny przesuwają kamienie po lodzie w stronę okrągłego celu zwanego domem. Szczotkowanie może wpływać na ruch kamienia. Punkty przyznaje się na podstawie położenia kamieni względem najbliższego kamienia przeciwnika po każdej partii (endzie)."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Założenie Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Zawody olimpijskie"
+        ],
+        [
+          "1998",
+          "Powrót jako dyscyplina medalowa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Curling",
+      "date": "1838 (formelle Annahme der Regeln)",
+      "place": "Edinburgh, Schottland; ältere schottische Traditionen",
+      "overview": [
+        "Curling entstand auf zugefrorenen schottischen Gewässern, bevor Kunsteis verfügbar war. Schottische Vereine organisierten das Spiel, und Auswanderer brachten es in andere Länder. Der 1838 in Edinburgh gegründete Grand Caledonian Curling Club verabschiedete offiziell Regeln für einheitliche Wettbewerbe."
+      ],
+      "rules": [
+        "Mannschaften lassen Steine auf dem Eis zu einem kreisförmigen Ziel, dem Haus, gleiten. Wischen kann die Bewegung des Steins beeinflussen. Am Ende jedes Ends werden Punkte nach der Lage der eigenen Steine im Verhältnis zum nächstgelegenen gegnerischen Stein vergeben."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Gründung des Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Olympischer Wettbewerb"
+        ],
+        [
+          "1998",
+          "Rückkehr als Medaillensportart"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
     }
   },
   "Diving": {
@@ -8949,6 +9451,60 @@
         [
           "2000",
           "دخول الغطس المتزامن البرنامج الأولمبي"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Skoki do wody",
+      "date": "1904 (debiut olimpijski)",
+      "place": "Europa; St. Louis, USA (debiut olimpijski)",
+      "overview": [
+        "Współczesne sportowe skoki do wody wyrosły z pływania i europejskich tradycji gimnastycznych. Pierwszy występ olimpijski w 1904 roku oznaczał przejście do uznanej międzynarodowo rywalizacji. Później ujednolicono sprzęt, współczynniki trudności i sędziowanie."
+      ],
+      "rules": [
+        "Zawodnicy wykonują ruchy akrobatyczne z trampoliny lub wieży. Sędziowie oceniają wykonanie i trudność; w konkurencjach synchronicznych także koordynację."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Debiut olimpijski"
+        ],
+        [
+          "2000",
+          "Skoki synchroniczne w programie olimpijskim"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Wasserspringen",
+      "date": "1904 (olympisches Debüt)",
+      "place": "Europa; St. Louis, USA (olympisches Debüt)",
+      "overview": [
+        "Modernes Wettkampf-Wasserspringen entwickelte sich aus Schwimmen und europäischen Turntraditionen. Das erste olympische Auftreten 1904 markierte den Übergang zum international anerkannten Wettkampf. Anschließend wurden Geräte, Schwierigkeitsgrade und Wertung standardisiert."
+      ],
+      "rules": [
+        "Springer führen akrobatische Bewegungen vom Sprungbrett oder Turm aus. Bewertet werden Ausführung und Schwierigkeit; beim Synchronspringen zusätzlich die Abstimmung."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olympisches Debüt"
+        ],
+        [
+          "2000",
+          "Synchronspringen wird olympisch"
         ]
       ],
       "sources": [
@@ -9109,6 +9665,68 @@
           "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Pływanie artystyczne",
+      "date": "1923 (klub baletu wodnego)",
+      "place": "Chicago, USA; szersze korzenie międzynarodowe",
+      "overview": [
+        "Pływanie artystyczne rozwinęło się z baletu wodnego i pokazów w wodzie. Katherine Curtis założyła klub na Uniwersytecie Chicagowskim w 1923 roku, a jej grupa wystąpiła na wystawie światowej w Chicago w 1934 roku. Międzynarodowe mistrzostwa i uznanie olimpijskie przekształciły tradycje pokazowe w oceniany sport."
+      ],
+      "rules": [
+        "Zawodnicy wykonują choreograficzne układy w wodzie przy muzyce. Trudność, wykonanie i prezentację artystyczną ocenia się według przepisów konkurencji."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Klub baletu wodnego w Chicago"
+        ],
+        [
+          "1973",
+          "Mistrzostwa świata"
+        ],
+        [
+          "1984",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Synchronschwimmen",
+      "date": "1923 (Wasserballettverein)",
+      "place": "Chicago, USA; weitere internationale Wurzeln",
+      "overview": [
+        "Synchronschwimmen entwickelte sich aus Wasserballett und Wasserdarbietungen. Katherine Curtis gründete 1923 einen Verein an der University of Chicago; ihre Gruppe trat 1934 auf der Weltausstellung in Chicago auf. Internationale Meisterschaften und olympische Anerkennung machten aus den Darbietungstraditionen einen bewerteten Sport."
+      ],
+      "rules": [
+        "Athleten zeigen choreografierte Übungen im Wasser zu Musik. Schwierigkeit, Ausführung und künstlerische Darstellung werden nach dem jeweiligen Regelwerk bewertet."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Wasserballettverein in Chicago"
+        ],
+        [
+          "1973",
+          "Weltmeisterschaften"
+        ],
+        [
+          "1984",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
     }
   },
   "Water polo": {
@@ -9233,6 +9851,60 @@
         [
           "2000",
           "الظهور الأولمبي الأول للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Piłka wodna",
+      "date": "1900 (etap olimpijski)",
+      "place": "Wielka Brytania (współczesne korzenie); Paryż, Francja (igrzyska)",
+      "overview": [
+        "Piłka wodna rozwinęła się z brytyjskich gier piłkarskich w wodzie w XIX wieku. Wczesne odmiany różniły się od dzisiejszej regulaminowej gry basenowej. Międzynarodowe zawody sprzyjały wspólnym zasadom; konkurencja mężczyzn pojawiła się na igrzyskach w Paryżu w 1900 roku, a kobiet sto lat później."
+      ],
+      "rules": [
+        "Dwie drużyny próbują zdobywać bramki, rzucając piłkę do bramki przeciwnika. Istotne są pływanie, podania i ustawienie obronne; faule i czas posiadania piłki regulują przepisy."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debiut olimpijski mężczyzn"
+        ],
+        [
+          "2000",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Wasserball",
+      "date": "1900 (olympischer Meilenstein)",
+      "place": "Großbritannien (moderne Wurzeln); Paris, Frankreich (Olympische Spiele)",
+      "overview": [
+        "Wasserball entstand aus britischen Ballspielen im Wasser des 19. Jahrhunderts. Frühe Varianten unterschieden sich vom heutigen reglementierten Beckensport. Internationale Wettbewerbe förderten gemeinsame Regeln; der Männerwettbewerb erschien 1900 bei den Spielen in Paris, der Frauenwettbewerb ein Jahrhundert später."
+      ],
+      "rules": [
+        "Zwei Mannschaften versuchen, den Ball ins gegnerische Tor zu werfen. Schwimmen, Passen und defensive Positionierung sind wesentlich; Fouls und Ballbesitzzeiten sind geregelt."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisches Debüt der Männer"
+        ],
+        [
+          "2000",
+          "Olympisches Debüt der Frauen"
         ]
       ],
       "sources": [
@@ -9373,6 +10045,60 @@
           "https://www.worldrowing.com/about/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Wioślarstwo",
+      "date": "1829 (wyścig Oxford–Cambridge)",
+      "place": "Anglia; starsze tradycje wioślarskie na świecie",
+      "overview": [
+        "Wiosłowanie służy transportowi i handlowi od tysiącleci. Nowoczesne wioślarstwo sportowe rozwinęło się w Anglii, gdzie w 1829 roku odbył się pierwszy wyścig Oxford–Cambridge. Międzynarodowa działalność organizacyjna rozpoczęła się w Turynie w 1892 roku, wspierając ujednolicenie wyścigów i międzynarodowe regaty."
+      ],
+      "rules": [
+        "Załogi napędzają łodzie wiosłami, siedząc tyłem do kierunku ruchu. W wioślarstwie długowiosłowym zawodnik używa jednego wiosła, a w krótkowiosłowym dwóch. Klasy łodzi obejmują konkurencje indywidualne i załogowe."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Pierwszy wyścig Oxford–Cambridge"
+        ],
+        [
+          "1892",
+          "Utworzenie federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Rudern",
+      "date": "1829 (Oxford-Cambridge-Rennen)",
+      "place": "England; ältere Rudertraditionen weltweit",
+      "overview": [
+        "Rudern dient seit Jahrtausenden dem Transport und Handel. Modernes Wettkampfrudern entwickelte sich in England, wo 1829 das erste Oxford-Cambridge-Rennen stattfand. Die internationale Verbandsarbeit begann 1892 in Turin und förderte standardisierte Rennen und internationale Regatten."
+      ],
+      "rules": [
+        "Mannschaften treiben Boote mit Rudern an und sitzen entgegen der Fahrtrichtung. Beim Riemenrudern nutzt jeder Athlet ein Ruder, beim Skullen zwei. Bootsklassen umfassen Einzel- und Mannschaftswettbewerbe."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Erstes Oxford-Cambridge-Rennen"
+        ],
+        [
+          "1892",
+          "Gründung des internationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
     }
   },
   "Surfing": {
@@ -9497,6 +10223,60 @@
         [
           "2021",
           "الظهور الأولمبي الأول في طوكيو 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Surfing",
+      "date": "Starożytne tradycje; 1964 (mistrzostwa świata)",
+      "place": "Polinezja, zwłaszcza Hawaje; Manly, Australia (1964)",
+      "overview": [
+        "Jazda na falach ma głębokie korzenie w kulturze polinezyjskiej, zwłaszcza na Hawajach, i nie można przypisać jej jednego roku wynalezienia. Nowoczesne deski, podróże międzynarodowe i zorganizowane zawody rozszerzyły surfing w XX wieku. Mistrzostwa w Manly w 1964 roku były ważnym etapem rywalizacji międzynarodowej."
+      ],
+      "rules": [
+        "Surferzy poruszają się po załamujących się falach; w zawodach ocenia się jakość, trudność i wykonanie manewrów. Klasy desek i kryteria oceny zależą od dyscypliny."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Mistrzostwa świata w Manly"
+        ],
+        [
+          "2021",
+          "Debiut olimpijski na Tokio 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Wellenreiten",
+      "date": "Alte Traditionen; 1964 (Weltmeisterschaften)",
+      "place": "Polynesien, besonders Hawaii; Manly, Australien (1964)",
+      "overview": [
+        "Wellenreiten hat tiefe Wurzeln in der polynesischen Kultur, insbesondere auf Hawaii, und lässt sich keinem einzelnen Erfindungsjahr zuordnen. Moderne Bretter, internationale Reisen und organisierte Wettbewerbe verbreiteten den Sport im 20. Jahrhundert. Die Meisterschaften in Manly 1964 waren ein Meilenstein internationaler Wettbewerbe."
+      ],
+      "rules": [
+        "Surfer reiten brechende Wellen; im Wettkampf werden Qualität, Schwierigkeit und Ausführung der Manöver bewertet. Brettklassen und Wertungskriterien variieren je nach Disziplin."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Weltmeisterschaften in Manly"
+        ],
+        [
+          "2021",
+          "Olympisches Debüt bei Tokio 2020"
         ]
       ],
       "sources": [
@@ -9637,6 +10417,60 @@
           "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Windsurfing",
+      "date": "Lata 60. XX wieku (rozwój współczesnej deski z żaglem)",
+      "place": "USA i inne wczesne ośrodki rozwoju",
+      "overview": [
+        "Windsurfing wyłonił się z eksperymentów łączących żeglarstwo i jazdę na desce. Kilku wynalazców opracowało wczesne projekty, dlatego przypisanie wynalazku jednej osobie jest sporne. Jim Drake i Hoyle Schweitzer złożyli wniosek patentowy w USA w 1968 roku; produkcja komercyjna pomogła rozpowszechnić sport na świecie."
+      ],
+      "rules": [
+        "Zawodnicy sterują deską za pomocą ruchomego żagla. Dyscypliny obejmują wyścigi po trasie, slalom, jazdę na falach i freestyle. Klasy sprzętu i przepisy różnią się."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Wniosek patentowy Drake'a i Schweitzera"
+        ],
+        [
+          "1984",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Windsurfen",
+      "date": "1960er Jahre (Entwicklung des modernen Segelbretts)",
+      "place": "USA und andere frühe Entwicklungszentren",
+      "overview": [
+        "Windsurfen entstand aus Versuchen, Segeln und Brettsport zu verbinden. Mehrere Erfinder trugen frühe Entwürfe bei, weshalb eine alleinige Zuschreibung umstritten ist. Jim Drake und Hoyle Schweitzer reichten 1968 eine US-Patentanmeldung ein; die kommerzielle Produktion förderte die internationale Verbreitung."
+      ],
+      "rules": [
+        "Athleten steuern ein Brett mit einem beweglichen Segel. Wettkampfdisziplinen umfassen Kursrennen, Slalom, Wellenreiten und Freestyle. Ausrüstungsklassen und Regeln unterscheiden sich."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Patentanmeldung von Drake und Schweitzer"
+        ],
+        [
+          "1984",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
     }
   },
   "Kitesurfing": {
@@ -9769,6 +10603,60 @@
           "https://windlines.org/kite/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Kitesurfing",
+      "date": "1984 (zgłoszenie patentu na nadmuchiwany latawiec)",
+      "place": "Francja; późniejszy rozwój międzynarodowy",
+      "overview": [
+        "Przemieszczanie się po wodzie z napędem latawcowym ma wielu poprzedników. W 1984 roku francuscy bracia Bruno i Dominique Legaignoux zgłosili patent na nadmuchiwany latawiec, który pomógł rozwiązać problem ponownego startu z wody. Sprzęt komercyjny pojawił się w latach 90., a formaty rywalizacji rozwinęły się międzynarodowo."
+      ],
+      "rules": [
+        "Zawodnicy używają latawca pociągowego do poruszania się po wodzie na desce. Wyścigi, freestyle i jazda na falach mają odrębne formaty. Profesjonalne szkolenie i odpowiednie warunki są ważne dla bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Zgłoszenie patentu na nadmuchiwany latawiec"
+        ],
+        [
+          "1997",
+          "Komercyjny sprzęt Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kitesurfen",
+      "date": "1984 (Patentanmeldung für aufblasbaren Drachen)",
+      "place": "Frankreich; spätere internationale Entwicklung",
+      "overview": [
+        "Die Fortbewegung auf dem Wasser mit Zugdrachen hat mehrere Vorläufer. 1984 meldeten die französischen Brüder Bruno und Dominique Legaignoux einen aufblasbaren Drachen zum Patent an, der das Problem des Wiederstarts aus dem Wasser zu lösen half. Kommerzielle Ausrüstung erschien in den 1990er Jahren; Wettkampfformen verbreiteten sich international."
+      ],
+      "rules": [
+        "Fahrer nutzen einen Zugdrachen, um sich auf einem Brett über das Wasser zu bewegen. Rennen, Freestyle und Wellenreiten haben eigene Formate. Professionelle Anleitung und geeignete Bedingungen sind für die Sicherheit wichtig."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Patentanmeldung für aufblasbaren Drachen"
+        ],
+        [
+          "1997",
+          "Kommerzielle Wipika-Ausrüstung"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
     }
   },
   "Freediving": {
@@ -9873,6 +10761,52 @@
         [
           "1992",
           "تأسيس الرابطة الدولية لتطوير الغوص الحر"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Nurkowanie na wstrzymanym oddechu",
+      "date": "Starożytne korzenie; 1992 (założenie AIDA)",
+      "place": "Morze Śródziemne, Azja Wschodnia, Pacyfik i inne regiony",
+      "overview": [
+        "Nurkowanie na wstrzymanym oddechu od dawna służy zbieraniu zasobów, połowom i innym celom praktycznym w wielu kulturach. Próby rekordowe i zorganizowane zawody XX wieku przekształciły część tej tradycji w sport. AIDA powstała w 1992 roku w celu opracowania zasad i nadzoru."
+      ],
+      "rules": [
+        "Konkurencje basenowe oceniają czas lub dystans, a głębokościowe osiągniętą głębokość według określonych zasad. Nurkowanie na bezdechu grozi utratą przytomności i utonięciem; nigdy nie wolno go uprawiać samemu, a przeszkolona asekuracja jest niezbędna."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Założenie AIDA"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Apnoetauchen",
+      "date": "Alte Wurzeln; 1992 (Gründung der AIDA)",
+      "place": "Mittelmeer, Ostasien, Pazifik und andere Regionen",
+      "overview": [
+        "Tauchen mit angehaltenem Atem diente in vielen Kulturen seit Langem dem Sammeln, Fischen und anderen praktischen Zwecken. Rekordversuche und organisierte Wettbewerbe des 20. Jahrhunderts machten Teile dieser Tradition zum Wettkampfsport. 1992 wurde die AIDA zur Entwicklung von Regeln und Aufsicht gegründet."
+      ],
+      "rules": [
+        "Beckendisziplinen bewerten Dauer oder Strecke, Tiefendisziplinen die Tiefe nach festgelegten Regeln. Apnoetauchen birgt die Gefahr von Bewusstlosigkeit und Ertrinken und darf niemals allein ausgeübt werden; geschulte Sicherheitsaufsicht ist unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Gründung der AIDA"
         ]
       ],
       "sources": [
@@ -10013,6 +10947,60 @@
           "https://www.si.edu/spotlight/skateboards"
         ]
       ]
+    },
+    "pl": {
+      "title": "Jazda na deskorolce",
+      "date": "Lata 50. XX wieku",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "Skateboarding wyłonił się z eksperymentów z deskami na kółkach i kalifornijskiej kultury surfingowej. Surferzy chcieli odtworzyć wrażenie jazdy na falach na lądzie. Nie ustalono jednego wynalazcy. Komercyjne deski, ulepszone kółka i specjalne parki pomogły przekształcić tę aktywność w globalny sport."
+      ],
+      "rules": [
+        "Zawody street i park nagradzają kontrolowane triki, trudność i wykonanie. Skateboarding zadebiutował olimpijsko na Tokio 2020, rozegranym w 2021 roku."
+      ],
+      "timeline": [
+        [
+          "1950s",
+          "Wczesny rozwój komercyjny"
+        ],
+        [
+          "2021",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Skateboarding",
+      "date": "1950er Jahre",
+      "place": "Kalifornien, USA",
+      "overview": [
+        "Skateboarding entstand aus Experimenten mit rollenden Brettern und der kalifornischen Surfkultur. Surfer wollten das Gefühl des Wellenreitens an Land nachbilden. Ein einzelner Erfinder ist nicht sicher belegt. Kommerzielle Bretter, verbesserte Rollen und spezielle Parks machten die Aktivität zum weltweiten Sport."
+      ],
+      "rules": [
+        "Street- und Park-Wettbewerbe bewerten kontrollierte Tricks, Schwierigkeit und Ausführung. Skateboarding feierte sein olympisches Debüt bei Tokio 2020, das 2021 stattfand."
+      ],
+      "timeline": [
+        [
+          "1950s",
+          "Frühe kommerzielle Entwicklung"
+        ],
+        [
+          "2021",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
     }
   },
   "Mountaineering": {
@@ -10137,6 +11125,60 @@
         [
           "1857",
           "تأسيس نادي جبال الألب"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Alpinizm",
+      "date": "1786 (historyczne wejście)",
+      "place": "Mont Blanc, Alpy",
+      "overview": [
+        "Ludzie wspinali się na góry w celach praktycznych i kulturowych na długo przed alpinizmem rekreacyjnym. Jacques Balmat i Michel-Gabriel Paccard osiągnęli szczyt Mont Blanc w 1786 roku, co było ważnym etapem eksploracji Alp. W XIX wieku powstały kluby, w tym Alpine Club w 1857 roku, które pomogły spopularyzować tę aktywność."
+      ],
+      "rules": [
+        "Alpinizm łączy przemieszczanie się w terenie górskim, nawigację i wspinaczkę. Nie ma jednego uniwersalnego formatu zawodów. Pogoda, wysokość i teren stwarzają poważne zagrożenia wymagające szkolenia i profesjonalnej oceny."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Pierwsze odnotowane wejście na Mont Blanc"
+        ],
+        [
+          "1857",
+          "Założenie Alpine Club"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Bergsteigen",
+      "date": "1786 (historische Besteigung)",
+      "place": "Mont Blanc, Alpen",
+      "overview": [
+        "Menschen bestiegen Berge aus praktischen und kulturellen Gründen lange vor dem Freizeitbergsteigen. Jacques Balmat und Michel-Gabriel Paccard erreichten 1786 den Gipfel des Mont Blanc, einen Meilenstein der Alpenerkundung. Im 19. Jahrhundert entstanden Vereine, darunter 1857 der Alpine Club, die das Bergsteigen populärer machten."
+      ],
+      "rules": [
+        "Bergsteigen verbindet Fortbewegung im Gebirge, Orientierung und Klettern. Es gibt kein allgemeingültiges Wettkampfformat. Wetter, Höhe und Gelände verursachen erhebliche Gefahren, die Ausbildung und fachkundige Beurteilung erfordern."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Erste dokumentierte Besteigung des Mont Blanc"
+        ],
+        [
+          "1857",
+          "Gründung des Alpine Club"
         ]
       ],
       "sources": [
@@ -10277,6 +11319,60 @@
           "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
         ]
       ]
+    },
+    "pl": {
+      "title": "Wspinaczka sportowa",
+      "date": "1985 (etap rywalizacji)",
+      "place": "Bardonecchia, Włochy",
+      "overview": [
+        "Wspinaczka sportowa rozwinęła się ze wspinaczki skalnej, z rosnącym naciskiem na sprawność sportową i ujednolicone drogi. Zawody SportRoccia w 1985 roku stanowiły punkt zwrotny w rywalizacji międzynarodowej. Sztuczne ściany umożliwiły później organizację bardziej jednolitych zawodów niezależnie od naturalnego terenu."
+      ],
+      "rules": [
+        "Wspinaczka na prowadzenie mierzy postęp na drodze, wspinaczka na czas porównuje czasy, a bouldering ocenia ukończenie krótkich problemów. Każda dyscyplina ma własne zasady punktacji i bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Zawody SportRoccia"
+        ],
+        [
+          "2021",
+          "Debiut olimpijski na Tokio 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Sportklettern",
+      "date": "1985 (Wettkampfmeilenstein)",
+      "place": "Bardonecchia, Italien",
+      "overview": [
+        "Sportklettern entwickelte sich aus dem Felsklettern, mit wachsender Betonung sportlicher Leistung und standardisierter Routen. Der SportRoccia-Wettkampf 1985 markierte einen Wendepunkt im internationalen Wettbewerb. Künstliche Wände ermöglichten anschließend einheitlichere Veranstaltungen unabhängig vom natürlichen Gelände."
+      ],
+      "rules": [
+        "Leadklettern misst den Fortschritt auf einer Route, Speedklettern vergleicht Zeiten, und Bouldern bewertet das Bewältigen kurzer Probleme. Jede Disziplin hat eigene Wertungs- und Sicherheitsstandards."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "SportRoccia-Wettkampf"
+        ],
+        [
+          "2021",
+          "Olympisches Debüt bei Tokio 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
     }
   },
   "Bouldering": {
@@ -10401,6 +11497,60 @@
         [
           "1999",
           "أول مسابقات كأس العالم لتسلق الصخور القصيرة"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Bouldering",
+      "date": "1998 (formalne uznanie konkurencji)",
+      "place": "Międzynarodowa społeczność wspinaczkowa; wcześniejsze korzenie w Europie i USA",
+      "overview": [
+        "Bouldering rozpoczął się od pokonywania krótkich problemów skalnych, zarówno w ramach treningu, jak i jako samodzielna aktywność. Nie można przypisać jego dokładnych początków jednej osobie. W 1998 roku uznano bouldering za odrębną dyscyplinę międzynarodowych zawodów, a w 1999 roku odbyły się konkurencje Pucharu Świata."
+      ],
+      "rules": [
+        "Zawodnicy próbują pokonać krótkie, wymagające drogi zwane problemami. Punktacja uwzględnia ukończone problemy, chwyty pośrednie i liczbę prób zgodnie z formatem. Materace i odpowiedni nadzór ograniczają, lecz nie eliminują ryzyka urazów."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Formalne uznanie konkurencji"
+        ],
+        [
+          "1999",
+          "Pierwsze zawody Pucharu Świata w boulderingu"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Bouldern",
+      "date": "1998 (formelle Anerkennung als Wettkampfdisziplin)",
+      "place": "Internationale Klettergemeinschaft; frühere Wurzeln in Europa und den USA",
+      "overview": [
+        "Bouldern begann mit dem Klettern kurzer Felsprobleme, sowohl als Training als auch als eigenständige Aktivität. Seine genauen Ursprünge lassen sich keiner einzelnen Person zuschreiben. 1998 wurde Bouldern als eigene internationale Wettkampfdisziplin anerkannt; 1999 folgten Weltcupwettbewerbe."
+      ],
+      "rules": [
+        "Athleten versuchen, kurze anspruchsvolle Routen, sogenannte Boulderprobleme, zu bewältigen. Die Wertung berücksichtigt je nach Format abgeschlossene Probleme, Zwischengriffe und Versuche. Matten und geeignete Aufsicht verringern das Verletzungsrisiko, beseitigen es aber nicht."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Formelle Anerkennung als Wettkampfdisziplin"
+        ],
+        [
+          "1999",
+          "Erste Boulder-Weltcupwettbewerbe"
         ]
       ],
       "sources": [
@@ -10541,6 +11691,60 @@
           "https://www.fai.org/news/garnerin-1797"
         ]
       ]
+    },
+    "pl": {
+      "title": "Spadochroniarstwo",
+      "date": "1797 (udokumentowany etap spadochroniarstwa)",
+      "place": "Paryż, Francja",
+      "overview": [
+        "André-Jacques Garnerin wykonał historyczny skok spadochronowy z balonu 22 października 1797 roku. Był to ważny etap spadochroniarstwa, a nie początek współczesnej rywalizacji sportowej. W XX wieku rozwój lotnictwa i technologii spadochronowej umożliwił organizację dyscyplin rekreacyjnych i sportowych."
+      ],
+      "rules": [
+        "Dyscypliny obejmują lądowanie na celność, skoki formacyjne i konkurencje artystyczne. Aktywność wiąże się z poważnym ryzykiem i wymaga certyfikowanego szkolenia, odpowiedniego wyposażenia i przestrzegania przepisów lotniczych."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Udokumentowany skok Garnerina"
+        ],
+        [
+          "20th century",
+          "Rozwój zorganizowanego sportu spadochronowego"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Fallschirmspringen",
+      "date": "1797 (belegter Meilenstein des Fallschirmsports)",
+      "place": "Paris, Frankreich",
+      "overview": [
+        "André-Jacques Garnerin vollführte am 22. Oktober 1797 einen historischen Fallschirmabsprung aus einem Ballon. Dies war ein Meilenstein des Fallschirmspringens, nicht der Beginn des modernen Wettkampfsports. Im 20. Jahrhundert ermöglichten Luftfahrt und Fallschirmtechnik organisierte Freizeit- und Sportdisziplinen."
+      ],
+      "rules": [
+        "Wettkampfdisziplinen umfassen Zielspringen, Formationsspringen und künstlerische Wettbewerbe. Die Aktivität birgt erhebliche Risiken und erfordert zertifizierte Ausbildung, geeignete Ausrüstung und die Einhaltung luftfahrtrechtlicher Vorschriften."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Dokumentierter Absprung Garnerins"
+        ],
+        [
+          "20th century",
+          "Entwicklung des organisierten Fallschirmsports"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
     }
   },
   "Paragliding": {
@@ -10645,6 +11849,52 @@
         [
           "سبعينيات القرن العشرين",
           "التطور السريع للطيران الحر الحديث"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Paralotniarstwo",
+      "date": "Lata 70. XX wieku (współczesny rozwój)",
+      "place": "Europa, zwłaszcza Francja; międzynarodowe korzenie techniczne",
+      "overview": [
+        "Paralotniarstwo wyewoluowało z technologii spadochronowej i eksperymentów z indywidualnym lotem swobodnym. W latach 70. i następnych dekadach ulepszone napełniane powietrzem skrzydła pozwoliły tej aktywności rozwijać się niezależnie od tradycyjnego spadochroniarstwa. Kluby i organizacje międzynarodowe wspierały szkolenia i rywalizację."
+      ],
+      "rules": [
+        "Piloci latają na lekkich elastycznych skrzydłach bez silnika. Formaty zawodów obejmują przeloty i konkurencje celnościowe. Ocena pogody, fachowe szkolenie i przestrzeganie zasad korzystania z przestrzeni powietrznej są niezbędne."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Szybki rozwój współczesnego lotu swobodnego"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Gleitschirmfliegen",
+      "date": "1970er Jahre (moderne Entwicklung)",
+      "place": "Europa, besonders Frankreich; internationale technologische Wurzeln",
+      "overview": [
+        "Gleitschirmfliegen entwickelte sich aus Fallschirmtechnik und Experimenten mit individuellem Freiflug. In den 1970er Jahren und später ermöglichten verbesserte luftgefüllte Flügel eine eigenständige Entwicklung gegenüber dem herkömmlichen Fallschirmspringen. Vereine und internationale Organisationen förderten Ausbildung und Wettkampf."
+      ],
+      "rules": [
+        "Piloten fliegen mit leichten flexiblen Flügeln ohne Motor. Wettkampfformate umfassen Streckenflug und Zielwettbewerbe. Wetterbeurteilung, qualifizierte Ausbildung und regelkonforme Luftraumnutzung sind unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Rasche Entwicklung des modernen Freiflugs"
         ]
       ],
       "sources": [
@@ -10785,6 +12035,60 @@
           "https://old.fai.org/civl-our-sport2"
         ]
       ]
+    },
+    "pl": {
+      "title": "Lotniarstwo",
+      "date": "Lata 60.–70. XX wieku",
+      "place": "Australia, USA i inne ośrodki rozwoju",
+      "overview": [
+        "Lotniarstwo ma korzenie we wczesnych eksperymentach lotniczych. W połowie XX wieku nowe konstrukcje elastycznych skrzydeł zwiększyły praktyczność lekkich osobistych szybowców. John Dickenson należał do ważnych pionierów. Aktywność rozpowszechniła się międzynarodowo w latach 70."
+      ],
+      "rules": [
+        "Lotnie są bezsilnikowymi statkami powietrznymi, zwykle sterowanymi przez przesuwanie ciężaru ciała pilota. Zawody mogą obejmować zadania dystansowe i przeloty. Lot wymaga specjalistycznego szkolenia i odpowiednich warunków środowiskowych."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Rozwój współczesnych lotni"
+        ],
+        [
+          "1970s",
+          "Ekspansja międzynarodowa"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Drachenfliegen",
+      "date": "1960er–1970er Jahre",
+      "place": "Australien, USA und andere Entwicklungszentren",
+      "overview": [
+        "Drachenfliegen wurzelt in frühen Luftfahrtexperimenten. Mitte des 20. Jahrhunderts machten neue flexible Flügelkonstruktionen leichte persönliche Gleitfluggeräte praktikabler. John Dickenson war einer der bedeutenden Pioniere. In den 1970er Jahren verbreitete sich die Aktivität international."
+      ],
+      "rules": [
+        "Hängegleiter sind motorlose Luftfahrzeuge, die meist durch Gewichtsverlagerung des Piloten gesteuert werden. Wettbewerbe können Distanz- und Streckenflugaufgaben umfassen. Fliegen erfordert spezielle Ausbildung und geeignete Umweltbedingungen."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Entwicklung moderner Hängegleiter"
+        ],
+        [
+          "1970s",
+          "Internationale Verbreitung"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
     }
   },
   "BASE jumping": {
@@ -10889,6 +12193,52 @@
         [
           "1978",
           "بونيش يوثق الاختصاص الناشئ"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "BASE jumping",
+      "date": "1978 (współczesna popularyzacja)",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "BASE jumping wyewoluował ze skoków spadochronowych ze stałych obiektów zamiast ze statków powietrznych. Wcześniejsze przykłady poprzedzały współczesny ruch. Filmy Carla Boenisha dokumentujące skoki w Kalifornii w 1978 roku pomogły zwiększyć rozpoznawalność aktywności i ukształtować jej tożsamość."
+      ],
+      "rules": [
+        "Nazwa odnosi się do budynków, anten, przęseł i formacji skalnych. W odróżnieniu od głównego nurtu sportu spadochronowego aktywność ta wiąże się ze szczególnie poważnym ryzykiem i ograniczeniami prawnymi. Ten opis historyczny nie jest instruktażem praktycznym."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish dokumentuje powstającą dyscyplinę"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "BASE-Jumping",
+      "date": "1978 (moderne Popularisierung)",
+      "place": "Kalifornien, USA",
+      "overview": [
+        "BASE-Jumping entwickelte sich aus Fallschirmabsprüngen von festen Objekten statt aus Luftfahrzeugen. Frühere Beispiele gingen der modernen Bewegung voraus. Carl Boenishs Filme über Sprünge in Kalifornien 1978 machten die Aktivität bekannter und trugen zur Herausbildung ihrer Identität bei."
+      ],
+      "rules": [
+        "Der Name verweist auf Gebäude, Antennen, Brücken und natürliche Felsformationen. Anders als der etablierte Fallschirmsport birgt diese Aktivität besonders schwere Risiken und unterliegt rechtlichen Einschränkungen. Dieser historische Überblick ist keine praktische Anleitung."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish dokumentiert die entstehende Disziplin"
         ]
       ],
       "sources": [
