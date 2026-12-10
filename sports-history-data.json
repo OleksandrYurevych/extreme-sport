@@ -14549,6 +14549,28 @@
           "https://worldobstacle.org/adventure-racing"
         ]
       ]
+    },
+    "ro": {
+      "date": "1989 (reper al curselor moderne de expediție)",
+      "place": "Noua Zeelandă; rădăcini internaționale mai largi",
+      "overview": [
+        "Cursele de aventură au apărut din expedițiile de anduranță, concursurile de orientare și evenimentele multisport. Existau anterior curse în sălbăticie, însă Raid Gauloises, lansat în Noua Zeelandă în 1989, a contribuit la consacrarea formatului modern de expediție. Ulterior s-au dezvoltat serii internaționale."
+      ],
+      "rules": [
+        "Echipele sau participanții individuali parcurg trasee care combină orientarea și mai multe activități, adesea drumeția, ciclismul montan și vâslitul. Cooperarea, rezistența și deciziile prudente sunt importante; fiecare eveniment are reguli proprii."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Lansarea Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
     }
   },
   "Rhythmic gymnastics": {
@@ -14641,6 +14663,36 @@
           "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
         ]
       ]
+    },
+    "ro": {
+      "date": "1963 (primul campionat mondial)",
+      "place": "Europa; Budapesta, Ungaria (1963)",
+      "overview": [
+        "Gimnastica ritmică s-a dezvoltat din tradițiile europene de educație prin mișcare, dans și gimnastică expresivă. Primele campionate mondiale au avut loc la Budapesta în 1963, când disciplina a intrat în cadrul FIG. Proba individuală a debutat olimpic în 1984, iar cea de ansamblu în 1996."
+      ],
+      "rules": [
+        "Gimnastele combină mișcări coregrafice cu obiecte precum cercul, mingea, măciucile și panglica. Arbitrii evaluează dificultatea, expresivitatea artistică și execuția conform codului aplicabil."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Primul campionat mondial"
+        ],
+        [
+          "1984",
+          "Debutul olimpic individual"
+        ],
+        [
+          "1996",
+          "Debutul olimpic al ansamblurilor"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
     }
   },
   "Trampoline": {
@@ -14721,6 +14773,32 @@
           "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul XX; 2000 (debut olimpic)",
+      "place": "Statele Unite (dezvoltarea aparatului modern); Sydney, Australia (2000)",
+      "overview": [
+        "Gimnastica modernă la trambulină s-a dezvoltat prin îmbunătățirea aparatelor elastice și organizarea pregătirii acrobatice în secolul XX. Competițiile internaționale au consacrat trambulina ca disciplină distinctă a gimnasticii. Proba individuală a debutat olimpic la Sydney în 2000."
+      ],
+      "rules": [
+        "Sportivii execută succesiuni de elemente aeriene controlate pe trambulină. Punctajul ține cont de dificultate, execuție și alte măsurători specifice probei. Trambulina sincronizată este un format competițional separat."
+      ],
+      "timeline": [
+        [
+          "Secolul XX",
+          "Dezvoltarea trambulinei competiționale"
+        ],
+        [
+          "2000",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
     }
   },
   "Aerobic gymnastics": {
@@ -14793,6 +14871,32 @@
         [
           "1996",
           "Офіційне визнання дисципліни FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1995 (primul campionat mondial FIG)",
+      "place": "Dezvoltare internațională; Paris, Franța (1995)",
+      "overview": [
+        "Gimnastica aerobică a evoluat din exercițiile fizice pe muzică și aerobicul competițional. FIG a organizat primele campionate mondiale în 1995 și a recunoscut oficial disciplina în 1996. Această evoluție a stabilit un sistem internațional structurat de arbitraj și competiție."
+      ],
+      "rules": [
+        "Sportivii execută secvențe continue de mișcări de intensitate ridicată pe muzică, integrând elemente de dificultate, coordonare și prezentare artistică. Probele individuale și de grup sunt evaluate conform codului relevant."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Primul campionat mondial FIG"
+        ],
+        [
+          "1996",
+          "Recunoașterea oficială a disciplinei de către FIG"
         ]
       ],
       "sources": [
@@ -14893,6 +14997,36 @@
           "https://www.worldarchery.sport/sport/history"
         ]
       ]
+    },
+    "ro": {
+      "date": "1900 (debut olimpic); 1931 (federație)",
+      "place": "Rădăcini antice în întreaga lume; Paris, Franța (1900)",
+      "overview": [
+        "Tirul cu arcul are rădăcini antice în vânătoare și tradițiile culturale ale multor regiuni. Întrecerile organizate la țintă au evoluat în sportul modern. Tirul cu arcul a apărut la Jocurile Olimpice de la Paris în 1900; federația internațională a fost înființată în 1931, iar disciplina a revenit permanent în programul olimpic în 1972."
+      ],
+      "rules": [
+        "Tirul cu arcul sportiv evaluează precizia la ținte în condiții reglementate. Probele la țintă, în teren și alte formate au sisteme de punctaj diferite. Supravegherea calificată și instalațiile sportive dedicate sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debut olimpic"
+        ],
+        [
+          "1931",
+          "Înființarea federației internaționale"
+        ],
+        [
+          "1972",
+          "Revenire permanentă în programul olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
     }
   },
   "Sport shooting": {
@@ -14973,6 +15107,32 @@
           "https://www.issf-sports.org/issf/history"
         ]
       ]
+    },
+    "ro": {
+      "date": "1896 (reper olimpic); 1907 (federație)",
+      "place": "Europa; Zürich, Elveția (1907)",
+      "overview": [
+        "Tirul la țintă organizat s-a dezvoltat prin cluburi și competiții naționale înaintea Jocurilor Olimpice moderne. Tirul a figurat la Jocurile de la Atena din 1896. În 1907, delegații reuniți la Zürich au înființat federația internațională cunoscută astăzi ca ISSF, sprijinind regulamentele comune și campionatele internaționale."
+      ],
+      "rules": [
+        "Tirul sportiv este o competiție de precizie desfășurată în instalații autorizate, sub supraveghere strictă și conform regulilor de siguranță. Probele olimpice includ pușcă, pistol și talere, cu sisteme de punctaj distincte."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olimpic modern"
+        ],
+        [
+          "1907",
+          "Înființarea federației internaționale"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
     }
   },
   "Darts": {
@@ -15033,6 +15193,28 @@
         [
           "1925",
           "Створення Національної асоціації дартсу"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1925 (Asociația Națională de Darts)",
+      "place": "Anglia",
+      "overview": [
+        "Dartsul modern a evoluat din jocurile recreative britanice la țintă. Ligile din puburi și cele susținute de berării s-au extins la începutul secolului XX, generând nevoia unor reguli unitare. Asociația Națională de Darts a fost înființată în 1925, iar turneele naționale ulterioare au contribuit la transformarea jocului într-un sport organizat pentru spectatori."
+      ],
+      "rules": [
+        "Jucătorii aruncă săgeți către o țintă numerotată. În formatul obișnuit 501, ei reduc punctajul inițial la exact zero, încheind de regulă cu o dublă. Alte formate au reguli proprii."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Înființarea Asociației Naționale de Darts"
         ]
       ],
       "sources": [
@@ -15121,6 +15303,32 @@
           "https://www.umb-carom.org/org/history"
         ]
       ]
+    },
+    "ro": {
+      "date": "1923 (reper al federației internaționale)",
+      "place": "Europa; originile mai vechi sunt disputate",
+      "overview": [
+        "Biliardul este o familie de sporturi cu tacul care a evoluat de-a lungul secolelor în Europa. Biliardul carambol modern și jocurile cu buzunare au dezvoltat mese și sisteme de punctaj diferite. Federația internațională de biliard amator UIFAB a fost înființată în 1923; UMB, succesoarea sa în biliardul carambol, a fost fondată în 1959."
+      ],
+      "rules": [
+        "În disciplinele de carambol, jucătorii obțin puncte prin contacte prescrise între bile pe o masă fără buzunare. Biliardul la trei mante este un format important. Biliardul cu buzunare și snookerul au reguli distincte."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Înființarea UIFAB"
+        ],
+        [
+          "1959",
+          "Înființarea UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
     }
   },
   "Snooker": {
@@ -15193,6 +15401,32 @@
         [
           "1927",
           "Перемога Джо Девіса на ранньому професійному чемпіонаті"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1875 (data tradițională a originii)",
+      "place": "Jabalpur, India",
+      "overview": [
+        "Originea snookerului este atribuită în general ofițerilor britanici din Jabalpur, India, în jurul anului 1875, care au experimentat cu jocuri existente de biliard și bile colorate suplimentare. Jocul s-a răspândit în Marea Britanie și a evoluat într-o competiție profesionistă. Joe Davis a devenit o figură centrală a primelor campionate profesioniste."
+      ],
+      "rules": [
+        "Jucătorii folosesc bila albă pentru a introduce bilele roșii și colorate în buzunare, în ordinea prescrisă. Fiecare bilă are o valoare în puncte. Punctajul mai mare câștigă jocul individual (frame), iar meciurile cuprind un număr stabilit de jocuri."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Originea datată tradițional în India"
+        ],
+        [
+          "1927",
+          "Joe Davis câștigă un campionat profesionist timpuriu"
         ]
       ],
       "sources": [
@@ -15281,6 +15515,32 @@
           "https://bca-pool.com/page/37"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea (dezvoltarea americană modernă)",
+      "place": "Statele Unite; rădăcini europene ale biliardului",
+      "overview": [
+        "Biliardul american cu buzunare s-a dezvoltat din mai multe jocuri ale secolului al XIX-lea, inclusiv pool cu cincisprezece bile. Îmbunătățirea echipamentului și standardele competiționale au sprijinit răspândirea sa. Jocurile moderne cu opt și nouă bile au apărut ca formate distincte la începutul secolului XX; jocul cu nouă bile este datat de obicei în jurul anului 1920."
+      ],
+      "rules": [
+        "Jucătorii folosesc tacul pentru a direcționa bila albă către bilele obiect și a le introduce în buzunare. Jocurile cu opt și nouă bile au succesiuni de ținte și condiții de victorie diferite."
+      ],
+      "timeline": [
+        [
+          "Secolul al XIX-lea",
+          "Dezvoltarea biliardului american cu buzunare"
+        ],
+        [
+          "În jurul anului 1920",
+          "Apariția jocului cu nouă bile"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
     }
   },
   "Bowling": {
@@ -15349,6 +15609,28 @@
           "https://bowl.com/about-us/history-of-bowling"
         ]
       ]
+    },
+    "ro": {
+      "date": "1895 (reper organizatoric al bowlingului cu zece popice)",
+      "place": "New York, SUA; tradiții europene mai vechi",
+      "overview": [
+        "Jocurile care presupun rostogolirea bilelor spre popice sau ținte existau cu mult înaintea bowlingului modern. Bowlingul cu zece popice s-a dezvoltat în Statele Unite din tradiții anterioare. Congresul American de Bowling a fost organizat la New York în 1895, promovând reguli și echipamente standardizate."
+      ],
+      "rules": [
+        "În bowlingul cu zece popice, jucătorul rostogolește o bilă pe pistă pentru a doborî cele zece popice. Un joc are zece cadre; strike-urile și spare-urile aduc bonusuri. Alte variante folosesc echipamente și punctaje diferite."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Organizarea Congresului American de Bowling"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
     }
   },
   "Bocce": {
@@ -15409,6 +15691,28 @@
         [
           "1947",
           "Створення першої італійської ліги в районі Ріволі"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1947 (reper al ligii italiene)",
+      "place": "Italia; tradiții mai vechi de jocuri cu bile",
+      "overview": [
+        "Bocce face parte dintr-o familie largă de jocuri tradiționale cu bile, dezvoltate în regiunea mediteraneeană și în alte locuri. Jocul italian modern s-a răspândit internațional prin comunități și migrație. În 1947, echipele din zona Rivoli, lângă Torino, au format o ligă italiană, marcând o etapă importantă a organizării formale."
+      ],
+      "rules": [
+        "Jucătorii rostogolesc sau aruncă bile către o bilă-țintă mai mică, numită pallino. Punctele depind de apropierea de țintă la finalul unei runde. Disciplinele de bocce folosesc reguli specifice de teren și aruncare."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Prima ligă italiană formată în zona Rivoli"
         ]
       ],
       "sources": [
@@ -15509,6 +15813,36 @@
           "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
         ]
       ]
+    },
+    "ro": {
+      "date": "1907–1910 (originea tradițională și prima competiție)",
+      "place": "La Ciotat, Provence, Franța",
+      "overview": [
+        "Pétanque s-a dezvoltat din jocurile provensale cu bile la începutul secolului XX. Relatarea tradițională datează apariția în 1907; inventarul patrimoniului cultural francez identifică o primă competiție la La Ciotat în 1910. O federație națională a fost înființată în 1945."
+      ],
+      "rules": [
+        "Jucătorii aruncă bile metalice dintr-un cerc marcat spre o bilă-țintă mică din lemn. Echipele primesc puncte pentru bilele mai apropiate de țintă decât cea mai apropiată bilă a adversarului. Precizia și amplasarea tactică sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Data tradițională a originii"
+        ],
+        [
+          "1910",
+          "Prima competiție consemnată în inventarul patrimoniului"
+        ],
+        [
+          "1945",
+          "Înființarea federației naționale"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
     }
   },
   "Croquet": {
@@ -15581,6 +15915,32 @@
         [
           "1868",
           "Створення All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1856 (reguli înregistrate)",
+      "place": "Irlanda și Anglia",
+      "overview": [
+        "Originea exactă a crochetului modern rămâne disputată. Jocul s-a răspândit din Irlanda în Anglia în secolul al XIX-lea, iar Isaac Spratt a înregistrat o descriere scrisă la Londra în 1856. All England Croquet Club a fost înființat la Wimbledon în 1868."
+      ],
+      "rules": [
+        "Jucătorii lovesc bilele cu ciocane de joc pentru a le trece prin porți pe gazon. Association croquet și golf croquet folosesc structuri diferite ale tururilor și reguli tactice distincte. Punctajul depinde de îndeplinirea obiectivelor prescrise."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt înregistrează regulile scrise"
+        ],
+        [
+          "1868",
+          "Înființarea All England Croquet Club"
         ]
       ],
       "sources": [
@@ -16289,6 +16649,32 @@
           "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani a dezvoltat un format de fotbal în sală în Uruguay în 1930. Jocul s-a răspândit în America de Sud și apoi în întreaga lume. FIFA a organizat primul său campionat mondial în 1989, în Țările de Jos."
+      ],
+      "rules": [
+        "Cinci jucători de fiecare echipă concurează pe un teren cu suprafață dură, folosind o minge cu ricoșeu redus. Formatul pune accent pe controlul apropiat al mingii, pase rapide și înlocuiri."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani dezvoltă futsalul"
+        ],
+        [
+          "1989",
+          "Primul campionat mondial FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
     }
   },
   "Beach soccer": {
@@ -16361,6 +16747,32 @@
         [
           "2005",
           "Перший чемпіонат світу FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1992 (codificarea modernă)",
+      "place": "Tradițiile plajelor braziliene; dezvoltare internațională",
+      "overview": [
+        "Fotbalul informal pe plajă exista de decenii, cu o tradiție deosebit de puternică în Brazilia. Competiția modernă standardizată s-a dezvoltat la începutul anilor 1990. Un turneu internațional la Miami în 1993 a sporit vizibilitatea; Cupa Mondială FIFA de fotbal pe plajă a început în 2005."
+      ],
+      "rules": [
+        "Echipe de cinci jucători concurează desculțe pe nisip. Meciurile au trei reprize; suprafața favorizează un control specific al mingii și jocul aerian."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Turneu internațional la Miami"
+        ],
+        [
+          "2005",
+          "Prima Cupă Mondială FIFA de fotbal pe plajă"
         ]
       ],
       "sources": [
@@ -16449,6 +16861,32 @@
           "https://www.fivb.com/beach-volleyball/the-game/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Anii 1910–1930; 1996 (Jocurile Olimpice)",
+      "place": "Hawaii și California, SUA",
+      "overview": [
+        "Voleiul pe plajă a apărut din adaptările în aer liber ale voleiului de sală. Jocurile timpurii pe plajele din Hawaii și competițiile ulterioare cu doi jucători din California au contribuit la formarea disciplinei. A devenit sport olimpic cu medalii la Atlanta în 1996."
+      ],
+      "rules": [
+        "Două persoane de fiecare echipă concurează pe nisip, de o parte și de alta a fileului. Echipele au, în general, până la trei atingeri pentru a returna mingea, inclusiv atingerea la blocaj în voleiul pe plajă."
+      ],
+      "timeline": [
+        [
+          "Anii 1910–1930",
+          "Dezvoltarea timpurie pe plajă"
+        ],
+        [
+          "1996",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
     }
   },
   "Netball": {
@@ -16521,6 +16959,32 @@
         [
           "1963",
           "Перший чемпіонат світу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Anii 1890",
+      "place": "Regatul Unit; rădăcini în baschetul american",
+      "overview": [
+        "Netballul s-a dezvoltat din adaptările timpurii ale baschetului în anii 1890. Colegiile britanice de educație fizică au contribuit la consacrarea unui joc distinct, răspândit în școli și în țările Commonwealthului. Organizarea internațională a permis desfășurarea regulată a campionatelor."
+      ],
+      "rules": [
+        "Șapte jucători de fiecare echipă ocupă poziții definite pe teren. Jucătorii pasează mingea în loc să dribleze, iar aruncătorii desemnați încearcă să înscrie printr-un inel ridicat."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Conturarea jocului distinct timpuriu"
+        ],
+        [
+          "1963",
+          "Primul campionat mondial"
         ]
       ],
       "sources": [
@@ -16609,6 +17073,32 @@
           "https://inside.floorball.sport/our-sport/floorball-history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Anii 1970; 1986 (IFF)",
+      "place": "Suedia",
+      "overview": [
+        "Floorballul modern s-a dezvoltat în Suedia în anii 1970, folosind crose ușoare și o minge de plastic. Suedia, Finlanda și Elveția au înființat Federația Internațională de Floorball în 1986. Campionatele mondiale au urmat în anii 1990."
+      ],
+      "rules": [
+        "Echipele joacă în sală cu cinci jucători de câmp și un portar de fiecare parte. Jucătorii folosesc crose pentru a înscrie cu o minge de plastic perforată."
+      ],
+      "timeline": [
+        [
+          "Anii 1970",
+          "Dezvoltarea jocului modern"
+        ],
+        [
+          "1986",
+          "Înființarea IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
     }
   },
   "Sepak takraw": {
@@ -16681,6 +17171,32 @@
         [
           "1965",
           "Регіональні Ігри й азійська федерація"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1965 (reper competițional regional)",
+      "place": "Asia de Sud-Est",
+      "overview": [
+        "Jocurile tradiționale care implică lovirea cu piciorul a mingilor împletite s-au dezvoltat în întreaga Asie de Sud-Est. Variantele moderne cu fileu au fost organizate în Thailanda și Malaya în anii 1930. Regulile regionale și federația asiatică au contribuit la includerea sepak takraw ca probă cu medalii la Jocurile SEAP din 1965."
+      ],
+      "rules": [
+        "Echipele trimit mingea peste fileu folosind părțile corpului permise, cu excepția mâinilor și brațelor. Formatul regu folosește de obicei trei jucători de fiecare parte."
+      ],
+      "timeline": [
+        [
+          "Anii 1930",
+          "Apariția variantelor moderne organizate"
+        ],
+        [
+          "1965",
+          "Jocurile SEAP și federația asiatică"
         ]
       ],
       "sources": [
@@ -16769,6 +17285,32 @@
           "https://oca.asia/sports/info/14/75/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul XX (organizare modernă); 1990 (Jocurile Asiatice)",
+      "place": "Asia de Sud, în special India",
+      "overview": [
+        "Kabaddi s-a dezvoltat din întrecerile tradiționale pe echipe din Asia de Sud. Organizațiile naționale și regulile scrise au contribuit la dezvoltarea competiției moderne. Sportul a intrat în programul Jocurilor Asiatice în 1990, iar organizarea internațională s-a extins odată cu prima Cupă Mondială de la Mumbai, în 2004."
+      ],
+      "rules": [
+        "În formatul standard, un atacant intră în jumătatea adversă pentru a atinge apărătorii și a reveni în siguranță conform regulilor. Apărătorii încearcă să îl oprească. Echipele alternează atacurile și acumulează puncte."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Probă cu medalii la Jocurile Asiatice"
+        ],
+        [
+          "2004",
+          "Cupa Mondială și reperul federației internaționale"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
     }
   },
   "Australian rules football": {
@@ -16841,6 +17383,32 @@
         [
           "1859",
           "Перші офіційні правила"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1859 (reguli scrise)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Primele meciuri din Melbourne, în 1858, au precedat primele reguli oficiale redactate în mai 1859. Jocul a evoluat într-un cod distinct al fotbalului australian prin cluburi și ligi regionale. Competiția națională ulterioară a reunit echipe din întreaga țară."
+      ],
+      "rules": [
+        "Jucătorii deplasează o minge ovală prin lovituri cu piciorul sau pase cu pumnul. Prinderea directă a unei mingi provenite dintr-o lovitură eligibilă poate acorda un mark. Golurile și punctele secundare (behinds) au valori diferite."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Primele meciuri consemnate"
+        ],
+        [
+          "1859",
+          "Primele reguli oficiale"
         ]
       ],
       "sources": [
@@ -16929,6 +17497,32 @@
           "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
         ]
       ]
+    },
+    "ro": {
+      "date": "1884–1885 (codificare modernă)",
+      "place": "Irlanda",
+      "overview": [
+        "Jocurile tradiționale irlandeze de fotbal au precedat codul modern. Înființarea Asociației Atletice Gaelice (GAA) la Thurles în 1884 a sprijinit conservarea și organizarea activităților sportive naționale. Regulile scrise elaborate în iarna următoare au contribuit la stabilirea unor competiții comune între cluburi."
+      ],
+      "rules": [
+        "Echipele deplasează o minge rotundă prin lovituri cu piciorul, purtare și pase cu mâna permise. Se poate înscrie peste bara transversală sau în poartă, conform regulamentului competiției."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Înființarea GAA"
+        ],
+        [
+          "1885",
+          "Codificarea timpurie"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
     }
   },
   "Hurling": {
@@ -17001,6 +17595,32 @@
         [
           "1885",
           "Ранні офіційні правила"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Rădăcini irlandeze antice; 1884 (organizare modernă)",
+      "place": "Irlanda",
+      "overview": [
+        "Hurlingul are rădăcini adânci în cultura irlandeză, documentele istorice consemnând diferite forme locale. În secolul al XIX-lea, eforturile de revitalizare a jocului au condus la organizarea cluburilor. Înființarea GAA în 1884 și regulile formale ulterioare au contribuit la transformarea tradițiilor regionale în sportul național modern."
+      ],
+      "rules": [
+        "Jucătorii folosesc o crosă de lemn numită hurley pentru a lovi o minge mică numită sliotar. Se înscrie în poartă sau peste bara transversală; căștile de protecție sunt obligatorii în jocul organizat."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Înființarea GAA"
+        ],
+        [
+          "1885",
+          "Primele reguli formale"
         ]
       ],
       "sources": [
@@ -17089,6 +17709,32 @@
           "https://wfdf.sport/history/history-of-ultimate/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1968 (primul joc cunoscut)",
+      "place": "Maplewood, New Jersey, SUA",
+      "overview": [
+        "Elevii de la Columbia High School au dezvoltat un joc de echipă cu disc zburător la sfârșitul anilor 1960. Primul meci cunoscut a avut loc în 1968. Echipele universitare și campionatele internaționale ulterioare au extins participarea, punând accent pe responsabilitatea jucătorilor și fair-play."
+      ],
+      "rules": [
+        "Echipele înscriu prin prinderea discului în zona de țintă adversă. Jucătorul care ține discul nu poate alerga cu el. Principiul Spirit of the Game pune accent pe fair-play și autoarbitraj."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Primul joc cunoscut"
+        ],
+        [
+          "1986",
+          "Campionate mondiale pentru echipe naționale sub egida WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
     }
   },
   "Greco-Roman wrestling": {
@@ -17161,6 +17807,32 @@
         [
           "1908",
           "Остаточне повернення до олімпійської програми"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea; 1896 (debut olimpic)",
+      "place": "Europa continentală; Atena, Grecia (1896)",
+      "overview": [
+        "În ciuda denumirii, stilul greco-roman modern a apărut din tradițiile europene de lupte, fără a reproduce direct întrecerile antice. A figurat la primele Jocuri Olimpice moderne în 1896 și a revenit permanent în program în 1908."
+      ],
+      "rules": [
+        "Luptătorii urmăresc victoria prin tuș sau la puncte. Prizele sub talie și folosirea activă a picioarelor împotriva adversarului sunt interzise în acest stil."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olimpic modern"
+        ],
+        [
+          "1908",
+          "Revenire permanentă în programul olimpic"
         ]
       ],
       "sources": [
