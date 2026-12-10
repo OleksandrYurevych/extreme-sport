@@ -29595,6 +29595,60 @@
           "https://worldcroquet.org/croquet-information/association-croquet/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Croquet",
+      "date": "1856 (règles enregistrées)",
+      "place": "Irlande et Angleterre",
+      "overview": [
+        "L'origine exacte du croquet moderne demeure controversée. Il s'est répandu d'Irlande en Angleterre au XIXe siècle et Isaac Spratt a enregistré une description écrite du jeu à Londres en 1856. L'All England Croquet Club a été fondé à Wimbledon en 1868."
+      ],
+      "rules": [
+        "Les joueurs frappent des boules avec des maillets pour les faire passer sous des arceaux sur une pelouse. Le croquet association et le golf croquet ont des structures de tours et des règles tactiques différentes. Le score dépend de la réalisation des objectifs prescrits."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt enregistre les règles écrites"
+        ],
+        [
+          "1868",
+          "Fondation de l'All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Croquet",
+      "date": "1856 (reglas registradas)",
+      "place": "Irlanda e Inglaterra",
+      "overview": [
+        "El origen exacto del croquet moderno sigue siendo objeto de debate. Se difundió de Irlanda a Inglaterra durante el siglo XIX e Isaac Spratt registró una descripción escrita del juego en Londres en 1856. El All England Croquet Club se fundó en Wimbledon en 1868."
+      ],
+      "rules": [
+        "Los jugadores golpean bolas con mazos para hacerlas pasar por aros sobre el césped. El croquet de asociación y el croquet de golf tienen distintas estructuras de turnos y reglas tácticas. La puntuación depende de cumplir los objetivos prescritos."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt registra las reglas escritas"
+        ],
+        [
+          "1868",
+          "Fundación del All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
     }
   },
   "Rugby league": {
@@ -29753,6 +29807,52 @@
           "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
         ]
       ]
+    },
+    "fr": {
+      "title": "Rugby à XIII",
+      "date": "1895",
+      "place": "Huddersfield, Angleterre",
+      "overview": [
+        "Les clubs de rugby du nord de l'Angleterre ont formé la Northern Rugby Football Union le 29 août 1895 à la suite de désaccords sur l'indemnisation des joueurs qui s'absentaient de leur travail. Le nouveau code a progressivement élaboré des règles distinctes et s'est diffusé à l'international."
+      ],
+      "rules": [
+        "Les équipes de treize joueurs cherchent à marquer des essais et des buts. La possession est limitée par un nombre de plaquages."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Fondation de la Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Rugby a trece",
+      "date": "1895",
+      "place": "Huddersfield, Inglaterra",
+      "overview": [
+        "Los clubes de rugby del norte de Inglaterra formaron la Northern Rugby Football Union el 29 de agosto de 1895 tras desacuerdos sobre la compensación a los jugadores que faltaban al trabajo. El nuevo código desarrolló gradualmente reglas propias y se extendió internacionalmente."
+      ],
+      "rules": [
+        "Los equipos de trece jugadores buscan marcar ensayos y goles. La posesión está limitada por un número de placajes."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Fundación de la Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
     }
   },
   "Canadian football": {
@@ -29903,6 +30003,52 @@
         [
           "1958",
           "Gründung der CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Football canadien",
+      "date": "XIXe siècle ; 1958 (LCF)",
+      "place": "Canada",
+      "overview": [
+        "Le football canadien est issu de jeux proches du rugby pratiqués dans les écoles et les clubs canadiens. Les compétitions régionales ont développé des conventions distinctes. En 1958, les ligues fondatrices de l'Est et de l'Ouest se sont réunies au sein de la Ligue canadienne de football."
+      ],
+      "rules": [
+        "Le jeu canadien classique oppose douze joueurs par équipe et prévoit trois essais pour avancer de dix verges. Les points sont notamment marqués par des touchés et des placements."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Formation de la LCF"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Fútbol canadiense",
+      "date": "Siglo XIX; 1958 (CFL)",
+      "place": "Canadá",
+      "overview": [
+        "El fútbol canadiense evolucionó a partir de juegos similares al rugby practicados en escuelas y clubes canadienses. Las competiciones regionales desarrollaron convenciones distintas. En 1958, las ligas fundadoras del este y del oeste se unieron para formar la Canadian Football League."
+      ],
+      "rules": [
+        "El juego canadiense convencional utiliza doce jugadores por equipo y tres oportunidades para avanzar diez yardas. La puntuación incluye touchdowns y goles de campo."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Formación de la CFL"
         ]
       ],
       "sources": [
@@ -30097,6 +30243,60 @@
           "https://www.wbsc.org/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Softball",
+      "date": "1887 (origine traditionnelle)",
+      "place": "Chicago, États-Unis",
+      "overview": [
+        "L'origine du softball est traditionnellement attribuée à une partie de baseball en salle organisée par George Hancock à Chicago en 1887. Des versions en plein air et du matériel normalisé ont ensuite été développés. Le softball à lancer rapide est devenu un sport olympique en 1996."
+      ],
+      "rules": [
+        "Les équipes alternent les phases de frappe et de défense. Le lancer par-dessous distingue le softball du baseball ; les variantes à lancer rapide et lent suivent des règles différentes."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Origine traditionnelle à Chicago"
+        ],
+        [
+          "1996",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Sóftbol",
+      "date": "1887 (origen tradicional)",
+      "place": "Chicago, Estados Unidos",
+      "overview": [
+        "El origen del sóftbol se atribuye tradicionalmente a un partido de béisbol bajo techo organizado por George Hancock en Chicago en 1887. Posteriormente se desarrollaron versiones al aire libre y material normalizado. El sóftbol de lanzamiento rápido se convirtió en deporte olímpico en 1996."
+      ],
+      "rules": [
+        "Los equipos alternan el bateo y la defensa. El lanzamiento por debajo del brazo distingue al sóftbol del béisbol; las modalidades de lanzamiento rápido y lento tienen reglamentos diferentes."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Origen tradicional en Chicago"
+        ],
+        [
+          "1996",
+          "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
     }
   },
   "Field hockey": {
@@ -30275,6 +30475,60 @@
         [
           "1924",
           "Gründung der FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Hockey sur gazon",
+      "date": "1876 (règles modernes)",
+      "place": "Royaume-Uni",
+      "overview": [
+        "Les jeux de crosse et de balle ont des antécédents anciens. Le hockey sur gazon moderne s'est développé dans les clubs britanniques, avec des règles écrites en 1876. L'organisation internationale a suivi avec la création de la FIH en 1924."
+      ],
+      "rules": [
+        "Les équipes utilisent des crosses pour déplacer la balle et marquer des buts. Le hockey en plein air standard oppose onze joueurs par équipe ; le hockey en salle est distinct."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Rédaction des règles modernes"
+        ],
+        [
+          "1924",
+          "Fondation de la FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Hockey sobre césped",
+      "date": "1876 (reglas modernas)",
+      "place": "Reino Unido",
+      "overview": [
+        "Los juegos de palo y pelota tienen antecedentes antiguos. El hockey sobre césped moderno se desarrolló en clubes británicos, con reglas escritas en 1876. La organización internacional llegó con la creación de la FIH en 1924."
+      ],
+      "rules": [
+        "Los equipos utilizan palos para mover la pelota y marcar goles. El hockey al aire libre estándar utiliza once jugadores por equipo; el hockey en sala es distinto."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Redacción de las reglas modernas"
+        ],
+        [
+          "1924",
+          "Fundación de la FIH"
         ]
       ],
       "sources": [
@@ -30469,6 +30723,60 @@
           "https://worldlacrosse.sport/origin-history/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Crosse (lacrosse)",
+      "date": "Plusieurs siècles avant le contact européen ; années 1860 (codification)",
+      "place": "Peuples autochtones d'Amérique du Nord ; Montréal, Canada",
+      "overview": [
+        "La crosse est née chez les peuples autochtones d'Amérique du Nord, avec une importance culturelle et cérémonielle. William George Beers a ensuite contribué à codifier une version compétitive moderne au Canada. Le premier championnat du monde masculin s'est tenu à Toronto en 1967."
+      ],
+      "rules": [
+        "Les joueurs transportent, passent et attrapent une balle à l'aide de crosses munies d'un filet et cherchent à marquer dans le but adverse. Les formats sur terrain, en salle et à six diffèrent."
+      ],
+      "timeline": [
+        [
+          "Années 1860",
+          "Élaboration des règles modernes"
+        ],
+        [
+          "1967",
+          "Championnat du monde masculin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Lacrosse",
+      "date": "Siglos antes del contacto europeo; década de 1860 (codificación)",
+      "place": "Pueblos indígenas de Norteamérica; Montreal, Canadá",
+      "overview": [
+        "El lacrosse nació entre los pueblos indígenas de Norteamérica, con importancia cultural y ceremonial. William George Beers contribuyó posteriormente a codificar una versión competitiva moderna en Canadá. El primer campeonato mundial masculino se celebró en Toronto en 1967."
+      ],
+      "rules": [
+        "Los jugadores transportan, pasan y atrapan una pelota con palos provistos de una red e intentan marcar en la portería rival. Las modalidades de campo, pista cubierta y seis jugadores son diferentes."
+      ],
+      "timeline": [
+        [
+          "Década de 1860",
+          "Desarrollo de las reglas modernas"
+        ],
+        [
+          "1967",
+          "Campeonato mundial masculino"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
     }
   },
   "Futsal": {
@@ -30647,6 +30955,60 @@
         [
           "1989",
           "Erste FIFA-Weltmeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani a élaboré un format de football en salle en Uruguay en 1930. Le jeu s'est répandu en Amérique du Sud, puis dans le monde entier. La FIFA a organisé son premier championnat du monde en 1989 aux Pays-Bas."
+      ],
+      "rules": [
+        "Deux équipes de cinq joueurs s'affrontent sur un terrain dur avec un ballon à faible rebond. Le format privilégie la maîtrise rapprochée du ballon, les passes rapides et les remplacements."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani développe le futsal"
+        ],
+        [
+          "1989",
+          "Premier championnat du monde FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Fútbol sala",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani desarrolló un formato de fútbol en pista cubierta en Uruguay en 1930. El juego se difundió por Sudamérica y posteriormente por todo el mundo. La FIFA organizó su primer campeonato mundial en 1989 en los Países Bajos."
+      ],
+      "rules": [
+        "Cinco jugadores por equipo compiten en una cancha dura con un balón de bote reducido. El formato da prioridad al control cercano, los pases rápidos y las sustituciones."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani desarrolla el fútbol sala"
+        ],
+        [
+          "1989",
+          "Primer campeonato mundial de la FIFA"
         ]
       ],
       "sources": [
@@ -30841,6 +31203,60 @@
           "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
         ]
       ]
+    },
+    "fr": {
+      "title": "Football de plage",
+      "date": "1992 (codification moderne)",
+      "place": "Traditions balnéaires brésiliennes ; développement international",
+      "overview": [
+        "Le football de plage informel existe depuis des décennies, avec une tradition particulièrement forte au Brésil. La compétition moderne normalisée s'est développée au début des années 1990. Un tournoi international à Miami en 1993 a accru sa visibilité ; la Coupe du monde FIFA de beach soccer a débuté en 2005."
+      ],
+      "rules": [
+        "Deux équipes de cinq joueurs s'affrontent pieds nus sur le sable. Les matchs comprennent trois périodes ; la surface favorise une maîtrise particulière du ballon et le jeu aérien."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Tournoi international à Miami"
+        ],
+        [
+          "2005",
+          "Première Coupe du monde FIFA de beach soccer"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Fútbol playa",
+      "date": "1992 (codificación moderna)",
+      "place": "Tradiciones playeras brasileñas; desarrollo internacional",
+      "overview": [
+        "El fútbol playa informal existía desde hacía décadas, con una tradición especialmente fuerte en Brasil. La competición moderna normalizada se desarrolló a principios de la década de 1990. Un torneo internacional en Miami en 1993 aumentó su visibilidad; la Copa Mundial de Fútbol Playa de la FIFA comenzó en 2005."
+      ],
+      "rules": [
+        "Los equipos de cinco jugadores compiten descalzos sobre arena. Los partidos constan de tres periodos; la superficie favorece un control del balón distintivo y el juego aéreo."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Torneo internacional en Miami"
+        ],
+        [
+          "2005",
+          "Primera Copa Mundial de Fútbol Playa de la FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
     }
   },
   "Beach volleyball": {
@@ -31019,6 +31435,60 @@
         [
           "1996",
           "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Beach-volley",
+      "date": "Années 1910–1930 ; 1996 (JO)",
+      "place": "Hawaï et Californie, États-Unis",
+      "overview": [
+        "Le beach-volley est issu d'adaptations en plein air du volley-ball en salle. Les premiers matchs sur les plages hawaïennes, puis les compétitions à deux joueurs en Californie, ont façonné la discipline. Il est devenu un sport olympique à médailles aux Jeux d'Atlanta en 1996."
+      ],
+      "rules": [
+        "Deux joueurs par équipe s'affrontent sur le sable de part et d'autre d'un filet. Les équipes disposent généralement de trois contacts au maximum pour renvoyer le ballon, le contact du contre étant compris en beach-volley."
+      ],
+      "timeline": [
+        [
+          "Années 1910–1930",
+          "Premiers développements sur les plages"
+        ],
+        [
+          "1996",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Vóley playa",
+      "date": "Décadas de 1910 a 1930; 1996 (JJ. OO.)",
+      "place": "Hawái y California, Estados Unidos",
+      "overview": [
+        "El vóley playa surgió de adaptaciones al aire libre del voleibol de sala. Los primeros partidos en las playas hawaianas y las posteriores competiciones de dos jugadores en California contribuyeron a definir la disciplina. Se convirtió en deporte olímpico con medallas en Atlanta 1996."
+      ],
+      "rules": [
+        "Dos jugadores por equipo compiten sobre arena a ambos lados de una red. Los equipos disponen normalmente de hasta tres contactos para devolver el balón, incluido el toque de bloqueo en el vóley playa."
+      ],
+      "timeline": [
+        [
+          "Décadas de 1910 a 1930",
+          "Primeros desarrollos en las playas"
+        ],
+        [
+          "1996",
+          "Debut olímpico"
         ]
       ],
       "sources": [
@@ -31213,6 +31683,60 @@
           "https://netball.sport/game/history-of-netball/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Netball",
+      "date": "Années 1890",
+      "place": "Royaume-Uni ; origines dans le basket-ball américain",
+      "overview": [
+        "Le netball est issu des premières adaptations du basket-ball dans les années 1890. Les établissements britanniques d'éducation physique ont contribué à établir un jeu distinct qui s'est largement diffusé dans les écoles et les pays du Commonwealth. L'organisation internationale a permis la tenue régulière de championnats."
+      ],
+      "rules": [
+        "Sept joueurs par équipe occupent des positions définies sur le terrain. Ils effectuent des passes plutôt que des dribbles et les tireurs désignés tentent de marquer dans un anneau surélevé."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Formation du premier jeu distinctif"
+        ],
+        [
+          "1963",
+          "Premier championnat du monde"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Netball",
+      "date": "Década de 1890",
+      "place": "Reino Unido; raíces en el baloncesto estadounidense",
+      "overview": [
+        "El netball surgió de las primeras adaptaciones del baloncesto en la década de 1890. Los centros británicos de educación física ayudaron a establecer un juego diferenciado que se difundió ampliamente en escuelas y países de la Commonwealth. La organización internacional permitió celebrar campeonatos periódicos."
+      ],
+      "rules": [
+        "Siete jugadores por equipo ocupan posiciones definidas en la cancha. Los jugadores pasan el balón en lugar de botarlo y los tiradores designados intentan encestar en un aro elevado."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Se configura el primer juego diferenciado"
+        ],
+        [
+          "1963",
+          "Primer campeonato mundial"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
     }
   },
   "Floorball": {
@@ -31391,6 +31915,60 @@
         [
           "1986",
           "Gründung der IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Floorball",
+      "date": "Années 1970 ; 1986 (IFF)",
+      "place": "Suède",
+      "overview": [
+        "Le floorball moderne s'est développé en Suède dans les années 1970 avec des crosses légères et une balle en plastique. La Suède, la Finlande et la Suisse ont fondé la Fédération internationale de floorball en 1986. Les championnats du monde ont suivi dans les années 1990."
+      ],
+      "rules": [
+        "Les équipes jouent en salle avec cinq joueurs de champ et un gardien de chaque côté. Les joueurs utilisent des crosses pour marquer avec une balle en plastique perforée."
+      ],
+      "timeline": [
+        [
+          "Années 1970",
+          "Développement du jeu moderne"
+        ],
+        [
+          "1986",
+          "Fondation de l'IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Floorball",
+      "date": "Década de 1970; 1986 (IFF)",
+      "place": "Suecia",
+      "overview": [
+        "El floorball moderno se desarrolló en Suecia durante la década de 1970 utilizando palos ligeros y una pelota de plástico. Suecia, Finlandia y Suiza fundaron la Federación Internacional de Floorball en 1986. Los campeonatos mundiales llegaron en la década de 1990."
+      ],
+      "rules": [
+        "Los equipos juegan en pista cubierta con cinco jugadores de campo y un portero por lado. Utilizan palos para marcar con una pelota de plástico perforada."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Desarrollo del juego moderno"
+        ],
+        [
+          "1986",
+          "Fundación de la IFF"
         ]
       ],
       "sources": [
@@ -31585,6 +32163,60 @@
           "https://www.sepaktakraw.ca/international-sepak-takraw-history"
         ]
       ]
+    },
+    "fr": {
+      "title": "Sepak takraw",
+      "date": "1965 (jalon de la compétition régionale)",
+      "place": "Asie du Sud-Est",
+      "overview": [
+        "Des jeux traditionnels consistant à frapper des balles tressées du pied se sont développés dans toute l'Asie du Sud-Est. Les versions modernes avec filet se sont organisées en Thaïlande et en Malaisie dans les années 1930. Les règles régionales et la fédération asiatique ont contribué à établir le sepak takraw comme épreuve à médailles aux Jeux SEAP de 1965."
+      ],
+      "rules": [
+        "Les équipes renvoient une balle par-dessus un filet avec les parties du corps autorisées, à l'exclusion des mains et des bras. Le format regu oppose normalement trois joueurs par équipe."
+      ],
+      "timeline": [
+        [
+          "Années 1930",
+          "Apparition de variantes modernes organisées"
+        ],
+        [
+          "1965",
+          "Jeux SEAP et fédération asiatique"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Sepak takraw",
+      "date": "1965 (hito de la competición regional)",
+      "place": "Sudeste asiático",
+      "overview": [
+        "Los juegos tradicionales consistentes en golpear con los pies pelotas trenzadas se desarrollaron por todo el Sudeste asiático. Las versiones modernas con red se organizaron en Tailandia y Malaya durante la década de 1930. Las reglas regionales y la federación asiática ayudaron a establecer el sepak takraw como prueba con medallas en los Juegos SEAP de 1965."
+      ],
+      "rules": [
+        "Los equipos devuelven una pelota por encima de una red utilizando las partes del cuerpo permitidas, salvo manos y brazos. El formato regu utiliza normalmente tres jugadores por equipo."
+      ],
+      "timeline": [
+        [
+          "Década de 1930",
+          "Surgen variantes modernas organizadas"
+        ],
+        [
+          "1965",
+          "Juegos SEAP y federación asiática"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
     }
   },
   "Kabaddi": {
@@ -31763,6 +32395,60 @@
         [
           "2004",
           "Weltcup und Meilenstein des internationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Kabaddi",
+      "date": "XXe siècle (organisation moderne) ; 1990 (Jeux asiatiques)",
+      "place": "Asie du Sud, notamment Inde",
+      "overview": [
+        "Le kabaddi est issu de concours collectifs traditionnels d'Asie du Sud. Les organisations nationales et les règles écrites ont contribué à développer la compétition moderne. Le sport a intégré les Jeux asiatiques en 1990 et son organisation internationale s'est développée avec la première Coupe du monde à Mumbai en 2004."
+      ],
+      "rules": [
+        "Dans le format standard, un attaquant pénètre dans la moitié adverse pour toucher des défenseurs et revenir en sécurité selon les règles. Les défenseurs cherchent à l'arrêter. Les équipes alternent les raids et accumulent des points."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Épreuve à médailles aux Jeux asiatiques"
+        ],
+        [
+          "2004",
+          "Jalon de la Coupe du monde et de la fédération internationale"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Kabaddi",
+      "date": "Siglo XX (organización moderna); 1990 (Juegos Asiáticos)",
+      "place": "Asia meridional, especialmente India",
+      "overview": [
+        "El kabaddi surgió de concursos tradicionales por equipos de Asia meridional. Las organizaciones nacionales y las reglas escritas ayudaron a desarrollar la competición moderna. El deporte entró en los Juegos Asiáticos en 1990 y la organización internacional se amplió con la primera Copa Mundial en Bombay en 2004."
+      ],
+      "rules": [
+        "En el formato estándar, un atacante entra en la mitad rival para tocar a los defensores y regresar a salvo conforme a las reglas. Los defensores intentan detenerlo. Los equipos alternan incursiones y acumulan puntos."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Prueba con medallas en los Juegos Asiáticos"
+        ],
+        [
+          "2004",
+          "Hito de la Copa Mundial y de la federación internacional"
         ]
       ],
       "sources": [
@@ -31957,6 +32643,60 @@
           "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
         ]
       ]
+    },
+    "fr": {
+      "title": "Football australien",
+      "date": "1859 (règles écrites)",
+      "place": "Melbourne, Australie",
+      "overview": [
+        "Les premiers matchs à Melbourne en 1858 ont précédé les premières règles officielles, rédigées en mai 1859. Le jeu a évolué vers un code de football australien distinct grâce aux clubs et aux ligues régionales. La compétition nationale ultérieure a réuni des équipes de tout le pays."
+      ],
+      "rules": [
+        "Les joueurs déplacent un ballon ovale en le frappant du pied ou en effectuant une passe à la main réglementaire. Une réception nette d'un coup de pied admissible peut donner droit à un mark. Les goals et les behinds ont des valeurs différentes."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Premiers matchs documentés"
+        ],
+        [
+          "1859",
+          "Premières règles officielles"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Fútbol australiano",
+      "date": "1859 (reglas escritas)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Los primeros partidos en Melbourne en 1858 precedieron a las primeras reglas oficiales, redactadas en mayo de 1859. El juego evolucionó hasta convertirse en un código de fútbol australiano diferenciado mediante clubes y ligas regionales. La competición nacional posterior reunió equipos de todo el país."
+      ],
+      "rules": [
+        "Los jugadores desplazan un balón ovalado mediante patadas o pases reglamentarios con la mano. Una recepción limpia de una patada que cumpla los requisitos puede otorgar un mark. Los goles y los behinds tienen valores distintos."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Primeros partidos documentados"
+        ],
+        [
+          "1859",
+          "Primeras reglas oficiales"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
     }
   },
   "Gaelic football": {
@@ -32135,6 +32875,60 @@
         [
           "1885",
           "Frühe Kodifizierung"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Football gaélique",
+      "date": "1884–1885 (codification moderne)",
+      "place": "Irlande",
+      "overview": [
+        "Les jeux de football traditionnels irlandais ont précédé le code moderne. La fondation de la Gaelic Athletic Association à Thurles en 1884 a soutenu la préservation et l'organisation des jeux nationaux. Des règles écrites ont été élaborées durant l'hiver suivant et ont contribué à établir des compétitions communes entre clubs."
+      ],
+      "rules": [
+        "Les équipes déplacent un ballon rond par des coups de pied, des portés et des passes à la main autorisés. Les points peuvent être marqués au-dessus de la barre transversale ou dans le but, selon le règlement."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Fondation de la GAA"
+        ],
+        [
+          "1885",
+          "Première codification"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Fútbol gaélico",
+      "date": "1884–1885 (codificación moderna)",
+      "place": "Irlanda",
+      "overview": [
+        "Los juegos tradicionales irlandeses de fútbol precedieron al código moderno. La fundación de la Gaelic Athletic Association en Thurles en 1884 apoyó la conservación y organización de los juegos nacionales. Las reglas escritas se desarrollaron durante el invierno siguiente y ayudaron a establecer competiciones comunes entre clubes."
+      ],
+      "rules": [
+        "Los equipos desplazan un balón redondo mediante patadas, conducciones y pases con la mano permitidos. Se puede puntuar por encima del travesaño o dentro de la portería, conforme al reglamento."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Fundación de la GAA"
+        ],
+        [
+          "1885",
+          "Primera codificación"
         ]
       ],
       "sources": [
@@ -32329,6 +33123,60 @@
           "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
         ]
       ]
+    },
+    "fr": {
+      "title": "Hurling",
+      "date": "Origines irlandaises anciennes ; 1884 (organisation moderne)",
+      "place": "Irlande",
+      "overview": [
+        "Le hurling est profondément ancré dans la culture irlandaise, et des documents historiques attestent différentes formes locales. Au XIXe siècle, les efforts de renaissance du jeu ont conduit à l'organisation de clubs. La fondation de la GAA en 1884 et les règles formelles ultérieures ont contribué à transformer les traditions régionales en sport national moderne."
+      ],
+      "rules": [
+        "Les joueurs utilisent une crosse en bois appelée hurley pour frapper une petite balle appelée sliotar. Ils marquent dans le but ou au-dessus de la barre transversale ; le casque de protection est obligatoire en compétition organisée."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Création de la GAA"
+        ],
+        [
+          "1885",
+          "Premières règles formelles"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Hurling",
+      "date": "Raíces irlandesas antiguas; 1884 (organización moderna)",
+      "place": "Irlanda",
+      "overview": [
+        "El hurling tiene profundas raíces en la cultura irlandesa, con documentos históricos que atestiguan distintas formas locales. Durante el siglo XIX, los esfuerzos por recuperar el juego condujeron a la organización de clubes. La fundación de la GAA en 1884 y las posteriores reglas formales ayudaron a transformar las tradiciones regionales en el deporte nacional moderno."
+      ],
+      "rules": [
+        "Los jugadores utilizan un palo de madera llamado hurley para golpear una pequeña pelota llamada sliotar. Se puntúa dentro de la portería o por encima del travesaño; el casco protector es obligatorio en el juego organizado."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Creación de la GAA"
+        ],
+        [
+          "1885",
+          "Primeras reglas formales"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
     }
   },
   "Ultimate": {
@@ -32507,6 +33355,60 @@
         [
           "1986",
           "Nationalmannschafts-Weltmeisterschaften unter der WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Ultimate frisbee",
+      "date": "1968 (premier match connu)",
+      "place": "Maplewood, New Jersey, États-Unis",
+      "overview": [
+        "Des élèves de la Columbia High School ont développé un jeu collectif avec un disque volant à la fin des années 1960. Le premier match connu a eu lieu en 1968. Les équipes universitaires puis les championnats internationaux ont élargi la participation, en privilégiant la responsabilité des joueurs et le fair-play."
+      ],
+      "rules": [
+        "Les équipes marquent en réceptionnant le disque dans la zone d'en-but adverse. Un joueur tenant le disque ne peut pas courir avec celui-ci. L'Esprit du jeu met l'accent sur le fair-play et l'auto-arbitrage."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Premier match connu"
+        ],
+        [
+          "1986",
+          "Championnats du monde des équipes nationales sous l'égide de la WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Ultimate frisbee",
+      "date": "1968 (primer partido conocido)",
+      "place": "Maplewood, Nueva Jersey, Estados Unidos",
+      "overview": [
+        "Estudiantes de la Columbia High School desarrollaron un juego colectivo con un disco volador a finales de la década de 1960. El primer partido conocido se celebró en 1968. Los equipos universitarios y los posteriores campeonatos internacionales ampliaron la participación, con énfasis en la responsabilidad de los jugadores y el juego limpio."
+      ],
+      "rules": [
+        "Los equipos puntúan al atrapar el disco en la zona de anotación rival. Un jugador que posee el disco no puede correr con él. El Espíritu de Juego destaca el juego limpio y el autoarbitraje."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Primer partido conocido"
+        ],
+        [
+          "1986",
+          "Campeonatos mundiales de selecciones nacionales auspiciados por la WFDF"
         ]
       ],
       "sources": [
@@ -32701,6 +33603,60 @@
           "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
         ]
       ]
+    },
+    "fr": {
+      "title": "Lutte gréco-romaine",
+      "date": "XIXe siècle ; 1896 (débuts olympiques)",
+      "place": "Europe continentale ; Athènes, Grèce (1896)",
+      "overview": [
+        "Malgré son nom, le style gréco-romain moderne est issu de traditions européennes de lutte plutôt que d'une reproduction directe des compétitions antiques. Il a figuré aux premiers Jeux olympiques modernes en 1896 et a réintégré définitivement le programme en 1908."
+      ],
+      "rules": [
+        "Les lutteurs cherchent à gagner par tombé ou aux points. Les prises sous la ceinture et l'utilisation active des jambes contre l'adversaire sont interdites dans ce style."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques modernes"
+        ],
+        [
+          "1908",
+          "Retour définitif au programme olympique"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Lucha grecorromana",
+      "date": "Siglo XIX; 1896 (debut olímpico)",
+      "place": "Europa continental; Atenas, Grecia (1896)",
+      "overview": [
+        "Pese a su nombre, el estilo grecorromano moderno surgió de tradiciones europeas de lucha, en lugar de reproducir directamente las competiciones antiguas. Apareció en los primeros Juegos Olímpicos modernos en 1896 y regresó permanentemente al programa en 1908."
+      ],
+      "rules": [
+        "Los luchadores buscan vencer por tocado o por puntos. Las presas por debajo de la cintura y el uso activo de las piernas contra el adversario están prohibidos en este estilo."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico moderno"
+        ],
+        [
+          "1908",
+          "Regreso permanente al programa olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
     }
   },
   "Freestyle wrestling": {
@@ -32879,6 +33835,60 @@
         [
           "2004",
           "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Lutte libre",
+      "date": "1904 (débuts olympiques)",
+      "place": "Grande-Bretagne et Amérique du Nord ; Saint-Louis, États-Unis (1904)",
+      "overview": [
+        "La lutte libre moderne est issue de plusieurs traditions de lutte avec saisies, notamment le catch wrestling britannique et nord-américain. Elle a figuré aux Jeux de Saint-Louis en 1904. Les règles internationales l'ont ensuite distinguée de la lutte gréco-romaine ; la lutte libre féminine a intégré les Jeux en 2004."
+      ],
+      "rules": [
+        "Les lutteurs marquent grâce à des amenées au sol maîtrisées, des mises en danger et d'autres actions autorisées, ou gagnent par tombé. Contrairement à la lutte gréco-romaine, la lutte libre autorise les attaques impliquant les jambes selon son règlement."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Débuts olympiques masculins"
+        ],
+        [
+          "2004",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Lucha libre olímpica",
+      "date": "1904 (debut olímpico)",
+      "place": "Gran Bretaña y Norteamérica; San Luis, Estados Unidos (1904)",
+      "overview": [
+        "La lucha libre moderna se desarrolló a partir de varias tradiciones de lucha de agarre, especialmente el catch wrestling británico y norteamericano. Apareció en los Juegos de San Luis en 1904. Las reglas internacionales la distinguieron posteriormente de la lucha grecorromana; la lucha libre femenina entró en los Juegos en 2004."
+      ],
+      "rules": [
+        "Los luchadores puntúan mediante derribos controlados, exposición de la espalda y otras acciones permitidas, o vencen por tocado. A diferencia de la lucha grecorromana, la lucha libre permite ataques que implican las piernas conforme a sus reglas."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Debut olímpico masculino"
+        ],
+        [
+          "2004",
+          "Debut olímpico femenino"
         ]
       ],
       "sources": [
@@ -33073,6 +34083,60 @@
           "https://www.kendo-fik.org/kendo/kendo-history"
         ]
       ]
+    },
+    "fr": {
+      "title": "Kendo",
+      "date": "1952 (fédération d'après-guerre) ; 1970 (fédération internationale)",
+      "place": "Japon",
+      "overview": [
+        "Le kendo est issu des écoles japonaises de maniement du sabre. L'entraînement avec des sabres en bambou et des armures de protection s'est développé au fil des siècles. La Fédération japonaise de kendo a été fondée en 1952, favorisant le renouveau d'après-guerre ; la fédération internationale et les premiers championnats du monde ont suivi en 1970."
+      ],
+      "rules": [
+        "Les pratiquants s'affrontent avec des sabres en bambou et des armures de protection, recherchant des touches valides selon des règles sportives strictes. L'étiquette, la discipline et la maîtrise sont au cœur de la tradition."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Fondation de la Fédération japonaise de kendo"
+        ],
+        [
+          "1970",
+          "FIK et premiers championnats du monde"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Kendo",
+      "date": "1952 (federación de posguerra); 1970 (federación internacional)",
+      "place": "Japón",
+      "overview": [
+        "El kendo evolucionó a partir de las escuelas japonesas de esgrima con sable. El entrenamiento con espadas de bambú y armaduras protectoras se desarrolló durante siglos. La Federación Japonesa de Kendo se fundó en 1952, apoyando su recuperación de posguerra; la federación internacional y los primeros campeonatos mundiales llegaron en 1970."
+      ],
+      "rules": [
+        "Los practicantes compiten con espadas de bambú y armaduras protectoras, buscando golpes válidos conforme a reglas deportivas estrictas. La etiqueta, la disciplina y la práctica controlada son fundamentales en la tradición."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Fundación de la Federación Japonesa de Kendo"
+        ],
+        [
+          "1970",
+          "FIK y primeros campeonatos mundiales"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
     }
   },
   "Wushu": {
@@ -33259,6 +34323,60 @@
           "https://iwuf.org/en/sport-wushu/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Wushu",
+      "date": "Origines chinoises anciennes ; 1990 (fédération internationale)",
+      "place": "Chine",
+      "overview": [
+        "Le wushu englobe divers arts martiaux chinois ayant une longue histoire d'entraînement physique, de pratique culturelle et de représentation. Au XXe siècle, des formes de compétition normalisées se sont développées. Un tournoi international sur invitation s'est tenu à Xi'an en 1985 et l'IWUF a été fondée en 1990."
+      ],
+      "rules": [
+        "Le wushu sportif moderne comprend le taolu, constitué d'enchaînements jugés, et le sanda, compétition de combat réglementée. Les exigences techniques, la notation et les règles de sécurité diffèrent entre ces disciplines."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Tournoi international sur invitation à Xi'an"
+        ],
+        [
+          "1990",
+          "Fondation de l'IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Wushu",
+      "date": "Raíces chinas antiguas; 1990 (federación internacional)",
+      "place": "China",
+      "overview": [
+        "El wushu abarca diversas artes marciales chinas con una larga historia de entrenamiento físico, práctica cultural y exhibición. Durante el siglo XX se desarrollaron formas competitivas normalizadas. En 1985 se celebró un torneo internacional por invitación en Xi'an y la IWUF se fundó en 1990."
+      ],
+      "rules": [
+        "El wushu deportivo moderno incluye taolu, rutinas evaluadas por jueces, y sanda, competición reglamentada de combate. Los requisitos técnicos, la puntuación y las normas de seguridad difieren entre estas disciplinas."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Torneo internacional por invitación en Xi'an"
+        ],
+        [
+          "1990",
+          "Fundación de la IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
     }
   },
   "Savate": {
@@ -33409,6 +34527,52 @@
         [
           "1985",
           "Gründung des internationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Savate boxe française",
+      "date": "XIXe siècle",
+      "place": "France",
+      "overview": [
+        "La boxe française est issue de traditions populaires françaises de combat et d'écoles de boxe du XIXe siècle. L'organisation internationale a suivi avec la création d'une fédération en 1985."
+      ],
+      "rules": [
+        "Les rencontres sportives utilisent des coups de poing et de pied réglementés, des équipements de protection et des catégories de poids. L'assaut privilégie le contact maîtrisé ; le combat autorise un contact plus fort dans le cadre des règles."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Fondation de la fédération internationale"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Savate (boxeo francés)",
+      "date": "Siglo XIX",
+      "place": "Francia",
+      "overview": [
+        "El boxeo francés evolucionó a partir de tradiciones populares francesas de combate y escuelas de boxeo del siglo XIX. La organización internacional llegó con la creación de una federación en 1985."
+      ],
+      "rules": [
+        "Los combates deportivos utilizan puñetazos y patadas reglamentados, equipo de protección y categorías de peso. El assaut prima el contacto controlado; el combat permite un contacto más intenso conforme a las reglas."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Fundación de la federación internacional"
         ]
       ],
       "sources": [
@@ -33575,6 +34739,52 @@
           "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
         ]
       ]
+    },
+    "fr": {
+      "title": "Capoeira",
+      "date": "Époque coloniale ; 2014 (reconnaissance UNESCO)",
+      "place": "Brésil",
+      "overview": [
+        "La capoeira s'est développée au sein des communautés afro-brésiliennes, associant expression martiale, musique, mouvement et identité culturelle. Sa date d'origine exacte reste incertaine. L'UNESCO a inscrit la ronde de capoeira en 2014."
+      ],
+      "rules": [
+        "Les participants interagissent dans un cercle appelé roda, accompagnés de musique et de chants. Les styles et les formats compétitifs diffèrent ; la pratique culturelle ne se limite pas au sport."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Inscription de la ronde de capoeira par l'UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Capoeira",
+      "date": "Época colonial; 2014 (reconocimiento de la UNESCO)",
+      "place": "Brasil",
+      "overview": [
+        "La capoeira se desarrolló entre las comunidades afrobrasileñas, combinando expresión marcial, música, movimiento e identidad cultural. Su fecha exacta de origen es incierta. La UNESCO inscribió la roda de capoeira en 2014."
+      ],
+      "rules": [
+        "Los participantes interactúan en un círculo llamado roda, acompañados de música y canto. Los estilos y los formatos competitivos difieren; la práctica cultural no se limita al deporte."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Inscripción de la roda de capoeira por la UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
     }
   },
   "Pankration": {
@@ -33733,6 +34943,52 @@
           "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
         ]
       ]
+    },
+    "fr": {
+      "title": "Pancrace",
+      "date": "648 av. J.-C.",
+      "place": "Olympie, Grèce antique",
+      "overview": [
+        "Le pancrace antique associait lutte et boxe et a intégré les Jeux olympiques antiques en 648 av. J.-C. Les renaissances sportives modernes se distinguent du concours antique et utilisent des règles de sécurité contemporaines."
+      ],
+      "rules": [
+        "Les formats modernes combinent techniques de frappe et de lutte réglementées. Les règles varient selon l'organisation compétente ; les pratiques antiques ne constituent pas des normes de sécurité modernes."
+      ],
+      "timeline": [
+        [
+          "648 av. J.-C.",
+          "Débuts aux Jeux olympiques antiques"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Pancracio",
+      "date": "648 a. C.",
+      "place": "Olimpia, antigua Grecia",
+      "overview": [
+        "El pancracio antiguo combinaba lucha y boxeo y entró en el festival olímpico en 648 a. C. Las recuperaciones deportivas modernas son distintas del concurso antiguo y utilizan normas de seguridad contemporáneas."
+      ],
+      "rules": [
+        "Los formatos modernos combinan golpeo y lucha de agarre reglamentados. Las reglas varían según la organización rectora; las prácticas antiguas no constituyen normas de seguridad modernas."
+      ],
+      "timeline": [
+        [
+          "648 a. C.",
+          "Debut en los Juegos Olímpicos antiguos"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
     }
   },
   "Aikido": {
@@ -33883,6 +35139,52 @@
         [
           "1931",
           "Gründung des Kobukan-Dōjō"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Aïkido",
+      "date": "XXe siècle",
+      "place": "Japon",
+      "overview": [
+        "Morihei Ueshiba a développé l'aïkido à partir des traditions martiales japonaises et de sa philosophie de l'harmonie. Le dojo Kobukan a ouvert en 1931. L'art s'est ensuite diffusé à l'international par l'intermédiaire d'écoles et d'associations."
+      ],
+      "rules": [
+        "De nombreuses écoles privilégient la pratique coopérative, l'équilibre, les mouvements maîtrisés et l'étiquette plutôt que la compétition. Certains styles possèdent des formats compétitifs."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Création du dojo Kobukan"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Aikido",
+      "date": "Siglo XX",
+      "place": "Japón",
+      "overview": [
+        "Morihei Ueshiba desarrolló el aikido a partir de las tradiciones marciales japonesas y su filosofía de la armonía. El dojo Kobukan abrió en 1931. Posteriormente, el arte se difundió internacionalmente mediante escuelas y asociaciones."
+      ],
+      "rules": [
+        "Muchas escuelas priorizan la práctica cooperativa, el equilibrio, el movimiento controlado y la etiqueta frente a la competición. Algunos estilos tienen formatos competitivos."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Creación del dojo Kobukan"
         ]
       ],
       "sources": [
