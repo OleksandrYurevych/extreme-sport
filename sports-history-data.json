@@ -159,6 +159,72 @@
           "https://theifab.com/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Piłka nożna",
+      "date": "1863 (współczesne zasady)",
+      "place": "Londyn, Anglia",
+      "overview": [
+        "Gry polegające na kopaniu piłki istniały w wielu społeczeństwach na długo przed współczesną piłką nożną. Nie ma jednego udokumentowanego wynalazcy wszystkich historycznych form tej gry.",
+        "W XIX-wiecznej Wielkiej Brytanii szkoły i kluby stosowały różne przepisy. Powstanie Football Association w Londynie w 1863 roku ustanowiło wspólne ramy piłki nożnej, odrębnej od gier typu rugby.",
+        "Sport rozpowszechnił się za pośrednictwem klubów, szkół i rozgrywek międzynarodowych. Jego atrakcyjność wynika z prostego celu: umieścić piłkę w bramce przeciwnika, łącząc indywidualną technikę z taktyką zespołową."
+      ],
+      "rules": [
+        "Dwie drużyny starają się zdobywać bramki; standardowa gra na otwartym boisku przewiduje jedenastu zawodników w każdej drużynie. Zawodnicy z pola zasadniczo nie mogą celowo zagrywać piłki ręką."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Powstanie Football Association"
+        ],
+        [
+          "1970",
+          "Wprowadzenie czerwonych i żółtych kartek na mistrzostwach świata FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Fußball",
+      "date": "1863 (moderne Regeln)",
+      "place": "London, England",
+      "overview": [
+        "Ballspiele mit Fußstößen gab es in vielen Gesellschaften lange vor dem modernen Fußball. Ein einzelner belegter Erfinder sämtlicher historischer Spielformen ist nicht bekannt.",
+        "Im Großbritannien des 19. Jahrhunderts spielten Schulen und Vereine nach unterschiedlichen Regeln. Die Gründung der Football Association in London 1863 schuf ein gemeinsames Regelwerk für den Fußball, das ihn von rugbyartigen Spielen abgrenzte.",
+        "Der Sport verbreitete sich über Vereine, Schulen und internationale Wettbewerbe. Seine Attraktivität beruht auf einem einfachen Ziel: den Ball ins gegnerische Tor zu befördern und individuelle Technik mit Mannschaftstaktik zu verbinden."
+      ],
+      "rules": [
+        "Zwei Mannschaften versuchen, Tore zu erzielen; beim üblichen Spiel im Freien stehen je elf Spieler auf dem Feld. Feldspieler dürfen den Ball grundsätzlich nicht absichtlich mit der Hand spielen."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Gründung der Football Association"
+        ],
+        [
+          "1970",
+          "Einführung roter und gelber Karten bei der FIFA-Weltmeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
     }
   },
   "Basketball": {
@@ -310,6 +376,72 @@
       ],
       "rules": [
         "تسجل الفرق النقاط بإدخال الكرة عبر حلقة مرتفعة. ويتكون كل فريق من خمسة لاعبين في الشكل القياسي على الملعب الكامل، بينما تعد منافسات 3×3 شكلًا مستقلًا."
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Koszykówka",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, USA",
+      "overview": [
+        "James Naismith opracował koszykówkę w 1891 roku w placówce znanej dziś jako Springfield College. Miał stworzyć aktywność w hali odpowiednią do zimowych zajęć wychowania fizycznego.",
+        "Wczesna gra wykorzystywała zawieszone wysoko kosze i krótki zestaw zasad. Kładła nacisk na podania i zdobywanie punktów zamiast zderzeń fizycznych charakterystycznych dla niektórych gier na świeżym powietrzu.",
+        "Wraz z rozwojem koszykówki zmieniały się sprzęt i przepisy. Zorganizowane zawody pomogły przekształcić szkolną aktywność w międzynarodowy sport drużynowy."
+      ],
+      "rules": [
+        "Drużyny zdobywają punkty, wrzucając piłkę do wysoko umieszczonej obręczy. Standardowa gra na pełnym boisku obejmuje pięciu zawodników w drużynie; 3x3 jest odrębną formą rywalizacji."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith tworzy koszykówkę"
+        ],
+        [
+          "1892",
+          "Publikacja pierwotnych zasad"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Basketball",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, USA",
+      "overview": [
+        "James Naismith entwickelte Basketball 1891 an der heute als Springfield College bekannten Einrichtung. Er sollte eine Hallenaktivität für den Sportunterricht im Winter entwerfen.",
+        "Das frühe Spiel verwendete erhöhte Körbe und ein kurzes Regelwerk. Es betonte Pässe und Korberfolge statt der körperlichen Zusammenstöße mancher Freiluftspiele.",
+        "Mit der Verbreitung des Basketballs entwickelten sich Ausrüstung und Regeln weiter. Organisierte Wettbewerbe machten aus einer Schulaktivität einen internationalen Mannschaftssport."
+      ],
+      "rules": [
+        "Mannschaften erzielen Punkte, indem sie den Ball durch einen erhöhten Korbring werfen. Beim üblichen Spiel auf dem ganzen Feld treten fünf Spieler je Mannschaft an; 3x3 ist eine eigene Wettkampfform."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith erfindet Basketball"
+        ],
+        [
+          "1892",
+          "Veröffentlichung der ursprünglichen Regeln"
+        ]
       ],
       "sources": [
         [
@@ -503,6 +635,80 @@
           "https://www.fivb.com/celebrating-126-years-of-volleyball/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Siatkówka",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, USA",
+      "overview": [
+        "William G. Morgan stworzył siatkówkę w 1895 roku, pracując jako instruktor wychowania fizycznego w YMCA w Holyoke. Szukał gry wymagającej mniej kontaktu fizycznego niż koszykówka.",
+        "Aktywność początkowo nazywana Mintonette rozwinęła się w grę sportową z siatką. Jej rozpowszechnienie w różnych krajach sprzyjało przyjęciu wspólnych przepisów międzynarodowych.",
+        "Założenie FIVB w 1947 roku i włączenie siatkówki halowej do igrzysk olimpijskich w 1964 roku były ważnymi etapami rozwoju międzynarodowego."
+      ],
+      "rules": [
+        "Drużyny rozdzielone siatką starają się doprowadzić do upadku piłki na boisku przeciwnika. W siatkówce halowej gra zwykle sześciu zawodników w drużynie, a w plażowej dwóch."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan tworzy grę"
+        ],
+        [
+          "1947",
+          "Założenie FIVB"
+        ],
+        [
+          "1964",
+          "Debiut olimpijski w Tokio"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Volleyball",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, USA",
+      "overview": [
+        "William G. Morgan erfand Volleyball 1895 während seiner Tätigkeit als Sportlehrer beim YMCA in Holyoke. Er suchte ein Spiel mit weniger Körperkontakt als Basketball.",
+        "Die zunächst Mintonette genannte Aktivität entwickelte sich zu einem wettkampforientierten Netzspiel. Ihre Verbreitung in verschiedenen Ländern förderte schließlich gemeinsame internationale Regeln.",
+        "Die Gründung der FIVB 1947 und die Aufnahme des Hallenvolleyballs in die Olympischen Spiele 1964 waren wichtige Meilensteine der internationalen Entwicklung."
+      ],
+      "rules": [
+        "Durch ein Netz getrennte Mannschaften versuchen, den Ball auf dem gegnerischen Spielfeld zu Boden zu bringen. Beim Hallenvolleyball spielen normalerweise sechs Personen pro Mannschaft, beim Beachvolleyball zwei."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan erfindet das Spiel"
+        ],
+        [
+          "1947",
+          "Gründung der FIVB"
+        ],
+        [
+          "1964",
+          "Olympisches Debüt in Tokio"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
     }
   },
   "Boxing": {
@@ -653,6 +859,72 @@
         [
           "1904",
           "الظهور الأولمبي الحديث الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Boks",
+      "date": "688 p.n.e. (debiut na starożytnych igrzyskach)",
+      "place": "Olimpia, starożytna Grecja; wcześniejsze tradycje w innych regionach",
+      "overview": [
+        "Walka na pięści istniała przed zorganizowanym sportem współczesnym. Nie można wskazać jednego roku ani wynalazcy jej powstania.",
+        "Boks włączono do programu starożytnych igrzysk olimpijskich w 688 roku p.n.e. Ówczesne pojedynki znacznie różniły się od współczesnego boksu regulaminowego.",
+        "Współczesny boks wykształcił system rund, kategorii wagowych, rękawic i sędziowania. Na nowożytnych igrzyskach olimpijskich pojawił się w 1904 roku."
+      ],
+      "rules": [
+        "Dwaj zawodnicy stosują dozwolone ciosy pięściami zgodnie z określonym regulaminem. Sędziowie i zabezpieczenie medyczne są niezbędni; zasady różnią się zależnie od formatu zawodów."
+      ],
+      "timeline": [
+        [
+          "688 BCE",
+          "Boks na starożytnych igrzyskach"
+        ],
+        [
+          "1904",
+          "Debiut na nowożytnych igrzyskach"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Boxen",
+      "date": "688 v. Chr. (antikes olympisches Debüt)",
+      "place": "Olympia, antikes Griechenland; frühere Wurzeln andernorts",
+      "overview": [
+        "Faustkämpfe gab es bereits vor dem modernen organisierten Sport. Ihr erstes Auftreten lässt sich keinem bestimmten Jahr oder Erfinder zuordnen.",
+        "Boxen wurde 688 v. Chr. in das Programm der antiken Olympischen Spiele aufgenommen. Die damaligen Wettkämpfe unterschieden sich erheblich vom heutigen reglementierten Boxen.",
+        "Das moderne Boxen entwickelte Runden, Gewichtsklassen, Handschuhe und Kampfrichterwesen. Bei den Olympischen Spielen der Neuzeit erschien es 1904."
+      ],
+      "rules": [
+        "Zwei Wettkämpfer führen erlaubte Faustschläge nach einem festgelegten Regelwerk aus. Kampfrichter und medizinische Schutzmaßnahmen sind unerlässlich; die Regeln unterscheiden sich je nach Wettkampfform."
+      ],
+      "timeline": [
+        [
+          "688 BCE",
+          "Boxen bei den antiken Olympischen Spielen"
+        ],
+        [
+          "1904",
+          "Olympisches Debüt der Neuzeit"
         ]
       ],
       "sources": [
@@ -827,6 +1099,72 @@
           "https://worldathletics.org/heritage/history/early-origins-to-1930s"
         ]
       ]
+    },
+    "pl": {
+      "title": "Lekkoatletyka",
+      "date": "1896 (nowożytne igrzyska); 1912 (federacja międzynarodowa)",
+      "place": "Ateny, Grecja; Sztokholm, Szwecja",
+      "overview": [
+        "Bieganie, skakanie i rzucanie to podstawowe ruchy człowieka o długiej historii zorganizowanej rywalizacji. Starożytnej lekkoatletyki nie można przypisać jednemu wynalazcy.",
+        "Lekkoatletyka znalazła się w programie pierwszych nowożytnych igrzysk olimpijskich w Atenach w 1896 roku. Ujednolicenie pomiarów i przepisów zwiększyło porównywalność wyników.",
+        "W 1912 roku przedstawiciele federacji krajowych założyli w Sztokholmie IAAF, organizację znaną dziś jako World Athletics. Międzynarodowy zarząd wspierał wspólne przepisy i uznawanie rekordów."
+      ],
+      "rules": [
+        "Lekkoatletyka obejmuje biegi stadionowe, skoki, rzuty, wieloboje, biegi uliczne i chód sportowy. Wyniki ocenia się według czasu, odległości, wysokości lub punktów, zależnie od konkurencji."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Nowożytne igrzyska w Atenach"
+        ],
+        [
+          "1912",
+          "Założenie federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Leichtathletik",
+      "date": "1896 (Olympische Spiele der Neuzeit); 1912 (internationaler Verband)",
+      "place": "Athen, Griechenland; Stockholm, Schweden",
+      "overview": [
+        "Laufen, Springen und Werfen sind grundlegende menschliche Bewegungen mit einer langen Geschichte organisierter Wettkämpfe. Die antike Leichtathletik lässt sich keinem einzelnen Erfinder zuschreiben.",
+        "Leichtathletik gehörte zum Programm der ersten Olympischen Spiele der Neuzeit 1896 in Athen. Standardisierte Messverfahren und Wettkampfregeln machten Ergebnisse zunehmend vergleichbar.",
+        "1912 gründeten Vertreter nationaler Verbände in Stockholm die IAAF, die heute World Athletics heißt. Die internationale Organisation förderte gemeinsame Regeln und die Anerkennung von Rekorden."
+      ],
+      "rules": [
+        "Leichtathletik umfasst Bahnlauf, Sprünge, Würfe, Mehrkampf, Straßenlauf und sportliches Gehen. Ergebnisse werden je nach Disziplin anhand von Zeit, Weite, Höhe oder Punkten bewertet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympische Spiele der Neuzeit in Athen"
+        ],
+        [
+          "1912",
+          "Gründung des internationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
     }
   },
   "Judo": {
@@ -969,6 +1307,64 @@
           "https://ijf.org/page/history"
         ]
       ]
+    },
+    "pl": {
+      "title": "Judo",
+      "date": "1882",
+      "place": "Tokio, Japonia",
+      "overview": [
+        "Jigoro Kano założył Kodokan judo w 1882 roku, rozwijając system edukacyjny na podstawie starszych japońskich tradycji jujutsu.",
+        "Zamiast traktować walkę jako cel sam w sobie, Kano podkreślał rozwój fizyczny, edukację intelektualną i etyczne postępowanie. Trening łączy ustalone formy (kata) i swobodną praktykę (randori).",
+        "Judo rozwinęło się w międzynarodowy sport wyczynowy i zadebiutowało na igrzyskach olimpijskich w Tokio w 1964 roku."
+      ],
+      "rules": [
+        "Judo sportowe kładzie nacisk na rzuty i kontrolowaną walkę chwytami; zwycięstwo można odnieść przez ippon. Przepisy ograniczają niebezpieczne techniki."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Założenie Kodokanu"
+        ],
+        [
+          "1964",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Judo",
+      "date": "1882",
+      "place": "Tokio, Japan",
+      "overview": [
+        "Jigoro Kano gründete 1882 das Kodokan-Judo und entwickelte aus älteren japanischen Jujutsu-Traditionen ein Erziehungssystem.",
+        "Statt den Kampf als Selbstzweck zu betrachten, betonte Kano körperliche Entwicklung, geistige Bildung und ethisches Verhalten. Das Training verbindet festgelegte Formen (Kata) und freies Üben (Randori).",
+        "Judo entwickelte sich zu einem internationalen Wettkampfsport und feierte 1964 in Tokio sein olympisches Debüt."
+      ],
+      "rules": [
+        "Wettkampf-Judo betont Würfe und kontrollierte Grifftechniken; ein Sieg durch Ippon ist möglich. Die Regeln beschränken gefährliche Techniken."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Gründung des Kodokan"
+        ],
+        [
+          "1964",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
     }
   },
   "Wrestling": {
@@ -1103,6 +1499,64 @@
         [
           "1896",
           "المصارعة اليونانية الرومانية في الألعاب الأولمبية الحديثة"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Zapasy",
+      "date": "708 p.n.e. (etap starożytnych igrzysk)",
+      "place": "Olimpia, starożytna Grecja; wcześniejsze tradycje na całym świecie",
+      "overview": [
+        "Zapasy są starożytną formą rywalizacji fizycznej, której tradycje występują w wielu kulturach. Ich powstania nie można przypisać jednej osobie ani dacie.",
+        "Zapasy pojawiły się w programie starożytnych igrzysk olimpijskich w 708 roku p.n.e. Później nowoczesne zapasy wypracowały ujednolicone przepisy i odrębne style.",
+        "Zapasy w stylu klasycznym znalazły się w programie igrzysk w Atenach w 1896 roku, pierwszych nowożytnych igrzysk olimpijskich. Następnie styl wolny stał się kolejną ważną dyscypliną olimpijską."
+      ],
+      "rules": [
+        "Zapaśnicy dążą do kontrolowania przeciwnika lub położenia go na łopatki albo wygrywają na punkty. Styl klasyczny i wolny różnią się dozwolonymi chwytami i użyciem nóg."
+      ],
+      "timeline": [
+        [
+          "708 BCE",
+          "Zapasy na starożytnych igrzyskach"
+        ],
+        [
+          "1896",
+          "Styl klasyczny na nowożytnych igrzyskach"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Ringen",
+      "date": "708 v. Chr. (antiker olympischer Meilenstein)",
+      "place": "Olympia, antikes Griechenland; ältere Traditionen weltweit",
+      "overview": [
+        "Ringen ist eine alte Form des körperlichen Wettkampfs mit Traditionen in zahlreichen Kulturen. Seine Erfindung lässt sich keiner einzelnen Person oder Jahreszahl zuordnen.",
+        "Ringen erschien 708 v. Chr. im Programm der antiken Olympischen Spiele. Das moderne organisierte Ringen entwickelte später standardisierte Regeln und verschiedene Stilarten.",
+        "Griechisch-römisches Ringen gehörte 1896 in Athen zu den ersten Olympischen Spielen der Neuzeit. Freistilringen wurde anschließend eine weitere wichtige olympische Disziplin."
+      ],
+      "rules": [
+        "Ringer versuchen, den Gegner zu kontrollieren, auf beide Schultern zu bringen oder nach Punkten zu gewinnen. Griechisch-römischer Stil und Freistil unterscheiden sich in erlaubten Griffen und dem Einsatz der Beine."
+      ],
+      "timeline": [
+        [
+          "708 BCE",
+          "Ringen bei den antiken Olympischen Spielen"
+        ],
+        [
+          "1896",
+          "Griechisch-römisches Ringen bei den Olympischen Spielen der Neuzeit"
         ]
       ],
       "sources": [
@@ -1273,6 +1727,72 @@
           "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
         ]
       ]
+    },
+    "pl": {
+      "title": "Pływanie",
+      "date": "1837 (etap zorganizowanej rywalizacji)",
+      "place": "Wielka Brytania; starożytne korzenie na całym świecie",
+      "overview": [
+        "Pływanie od starożytności służyło przetrwaniu, przemieszczaniu się i rekreacji. Nie istnieje jedna data jego powstania.",
+        "W 1837 roku w Wielkiej Brytanii utworzono National Swimming Society, co odzwierciedlało rozwój zorganizowanego pływania sportowego w XIX wieku.",
+        "Pływanie znalazło się w programie nowożytnych igrzysk olimpijskich w 1896 roku. Organizacja międzynarodowa i wspólne przepisy rozwijały się dalej w XX wieku."
+      ],
+      "rules": [
+        "Pływanie basenowe obejmuje styl dowolny, grzbietowy, klasyczny, motylkowy i zmienny. Pływanie na wodach otwartych jest odrębnym formatem rywalizacji."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Debiut na nowożytnych igrzyskach"
+        ],
+        [
+          "1908",
+          "Założenie federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Schwimmen",
+      "date": "1837 (Meilenstein des organisierten Wettkampfs)",
+      "place": "Großbritannien; antike Wurzeln weltweit",
+      "overview": [
+        "Schwimmen diente seit der Antike dem Überleben, der Fortbewegung und der Erholung. Für das Schwimmen selbst gibt es kein einzelnes Gründungsdatum.",
+        "1837 wurde in Großbritannien die National Swimming Society gegründet, was die Entstehung des organisierten Wettkampfschwimmens im 19. Jahrhundert widerspiegelte.",
+        "Schwimmen stand 1896 auf dem Programm der Olympischen Spiele der Neuzeit. Internationale Organisation und gemeinsame Wettkampfregeln entwickelten sich im 20. Jahrhundert weiter."
+      ],
+      "rules": [
+        "Beckenschwimmen umfasst Freistil, Rücken-, Brust-, Schmetterlings- und Lagenschwimmen. Freiwasserschwimmen ist eine eigene Wettkampfform."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Olympisches Debüt der Neuzeit"
+        ],
+        [
+          "1908",
+          "Gründung des internationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
     }
   },
   "Weightlifting": {
@@ -1435,6 +1955,72 @@
           "https://iwf.sport/weightlifting_/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Podnoszenie ciężarów",
+      "date": "1896 (etap nowożytnych igrzysk)",
+      "place": "Ateny, Grecja; wcześniejsze tradycje siłowe na całym świecie",
+      "overview": [
+        "Podnoszenie ciężkich przedmiotów jako próba siły istniało przez wieki w różnych kulturach. Początki zawodów siłowych są znacznie starsze niż współczesny sport ze sztangą.",
+        "Podnoszenie ciężarów znalazło się w programie pierwszych nowożytnych igrzysk olimpijskich w Atenach w 1896 roku, gdy format zawodów różnił się od dzisiejszego.",
+        "Rozwój międzynarodowych struktur od 1905 roku oraz późniejsze ujednolicenie bojów i kategorii wagowych przekształciły podnoszenie ciężarów w sport o szczegółowych przepisach."
+      ],
+      "rules": [
+        "Współczesne olimpijskie podnoszenie ciężarów składa się z rwania i podrzutu. Zawodnicy rywalizują w kategoriach wagowych, a wynik określa suma najlepszych udanych prób."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Pierwsze nowożytne igrzyska"
+        ],
+        [
+          "1905",
+          "Początki federacji międzynarodowej"
+        ],
+        [
+          "1913",
+          "Wczesne kategorie wagowe"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Gewichtheben",
+      "date": "1896 (olympischer Meilenstein der Neuzeit)",
+      "place": "Athen, Griechenland; frühere Kraftsporttraditionen weltweit",
+      "overview": [
+        "Das Heben schwerer Gegenstände als Kraftprobe existierte jahrhundertelang in verschiedenen Kulturen. Kraftwettkämpfe sind wesentlich älter als der moderne Langhantelsport.",
+        "Gewichtheben war bei den ersten Olympischen Spielen der Neuzeit 1896 in Athen vertreten, als sich die Wettkampfformate noch von den heutigen unterschieden.",
+        "Die Entwicklung internationaler Organisationen ab 1905 und die spätere Standardisierung der Hebetechniken und Gewichtsklassen machten Gewichtheben zu einem streng reglementierten Sport."
+      ],
+      "rules": [
+        "Das moderne olympische Gewichtheben besteht aus Reißen und Stoßen. Athleten treten in Gewichtsklassen an; das Ergebnis ergibt sich aus der Summe ihrer besten gültigen Versuche."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Erste Olympische Spiele der Neuzeit"
+        ],
+        [
+          "1905",
+          "Anfänge des internationalen Verbands"
+        ],
+        [
+          "1913",
+          "Frühe Körpergewichtsklassen"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
     }
   },
   "Tennis": {
@@ -1569,6 +2155,64 @@
         [
           "1877",
           "أول بطولة ويمبلدون"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Tenis",
+      "date": "Lata 70. XIX wieku (współczesny tenis ziemny)",
+      "place": "Wielka Brytania; średniowieczne tradycje europejskie",
+      "overview": [
+        "Współczesny tenis wywodzi się ze starszych europejskich gier na kortach, w których zawodnicy uderzali piłkę dłonią lub rakietą.",
+        "Tenis ziemny rozwinął się w XIX-wiecznej Wielkiej Brytanii. Przenośny sprzęt i opublikowane przepisy sprzyjały jego rozpowszechnieniu w latach 70. XIX wieku. Wimbledon rozpoczął się w 1877 roku.",
+        "Międzynarodowe turnieje i ujednolicone zasady pomogły uczynić tenis sportem globalnym. Formaty rywalizacji obejmują grę pojedynczą, podwójną i mieszaną."
+      ],
+      "rules": [
+        "Zawodnicy przebijają piłkę nad siatką na kort przeciwnika. System punktacji obejmuje punkty, gemy i sety, a nawierzchnia i format wpływają na taktykę."
+      ],
+      "timeline": [
+        [
+          "1870s",
+          "Rozpowszechnienie tenisa ziemnego"
+        ],
+        [
+          "1877",
+          "Pierwsze mistrzostwa Wimbledonu"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Tennis",
+      "date": "1870er Jahre (modernes Rasentennis)",
+      "place": "Großbritannien; mittelalterliche europäische Vorläufer",
+      "overview": [
+        "Modernes Tennis wurzelt in früheren europäischen Ballspielen auf Spielfeldern, bei denen Spieler den Ball mit der Hand oder einem Schläger schlugen.",
+        "Rasentennis entwickelte sich im Großbritannien des 19. Jahrhunderts. Tragbare Ausrüstung und veröffentlichte Regeln förderten die Verbreitung in den 1870er Jahren. Wimbledon begann 1877.",
+        "Internationale Turniere und standardisierte Regeln machten Tennis zu einem weltweiten Sport. Die Wettkampfformate umfassen Einzel, Doppel und gemischtes Doppel."
+      ],
+      "rules": [
+        "Spieler schlagen einen Ball über ein Netz ins gegnerische Feld. Das Zählsystem umfasst Punkte, Spiele und Sätze; Belag und Spielformat beeinflussen die Taktik."
+      ],
+      "timeline": [
+        [
+          "1870s",
+          "Verbreitung des Rasentennis"
+        ],
+        [
+          "1877",
+          "Erste Wimbledon-Meisterschaft"
         ]
       ],
       "sources": [
