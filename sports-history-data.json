@@ -18593,6 +18593,32 @@
           "https://uww.org/about-uww/history-wrestling-uww"
         ]
       ]
+    },
+    "ro": {
+      "date": "1904 (debut olimpic)",
+      "place": "Marea Britanie și America de Nord; St. Louis, SUA (1904)",
+      "overview": [
+        "Luptele libere moderne s-au dezvoltat din mai multe tradiții de luptă corp la corp, în special stilul catch wrestling din Marea Britanie și America de Nord. Au apărut la Jocurile Olimpice de la St. Louis în 1904. Regulile internaționale au diferențiat ulterior luptele libere de cele greco-romane; luptele libere feminine au intrat în programul olimpic în 2004."
+      ],
+      "rules": [
+        "Luptătorii obțin puncte prin doborâri controlate, expunerea spatelui și alte acțiuni permise sau câștigă prin tuș. Spre deosebire de stilul greco-roman, luptele libere permit atacurile care implică picioarele, conform regulamentului."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Debutul olimpic masculin"
+        ],
+        [
+          "2004",
+          "Debutul olimpic feminin"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
     }
   },
   "Kendo": {
@@ -18665,6 +18691,32 @@
         [
           "1970",
           "FIK і перший чемпіонат світу"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1952 (federația postbelică); 1970 (federația internațională)",
+      "place": "Japonia",
+      "overview": [
+        "Kendo a evoluat din școlile japoneze de scrimă. Antrenamentul cu săbii de bambus și armură de protecție s-a dezvoltat de-a lungul secolelor. Federația Japoneză de Kendo a fost înființată în 1952, sprijinind renașterea postbelică, iar federația internațională și primele campionate mondiale au urmat în 1970."
+      ],
+      "rules": [
+        "Practicanții concurează cu săbii de bambus și armură de protecție, urmărind lovituri valide conform unor reguli sportive stricte. Eticheta, disciplina și practica controlată sunt esențiale în această tradiție."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Înființarea Federației Japoneze de Kendo"
+        ],
+        [
+          "1970",
+          "Înființarea FIK și primele campionate mondiale"
         ]
       ],
       "sources": [
@@ -18753,6 +18805,32 @@
           "https://iwuf.org/en/sport-wushu/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Rădăcini chineze antice; 1990 (federația internațională)",
+      "place": "China",
+      "overview": [
+        "Wushu cuprinde diverse arte marțiale chinezești cu o istorie îndelungată de pregătire fizică, practică culturală și demonstrații. În secolul XX s-au dezvoltat forme competiționale standardizate. Un turneu internațional pe bază de invitație a avut loc la Xi'an în 1985, iar IWUF a fost înființată în 1990."
+      ],
+      "rules": [
+        "Wushu sportiv modern include taolu, exerciții evaluate de arbitri, și sanda, lupte competiționale reglementate. Cerințele tehnice, punctajul și regulile de siguranță diferă între aceste discipline."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Turneu internațional pe bază de invitație la Xi'an"
+        ],
+        [
+          "1990",
+          "Înființarea IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
     }
   },
   "Savate": {
@@ -18813,6 +18891,28 @@
         [
           "1985",
           "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea",
+      "place": "Franța",
+      "overview": [
+        "Boxul francez a evoluat din tradițiile populare franceze de luptă și școlile de box ale secolului al XIX-lea. Organizarea internațională a urmat odată cu înființarea unei federații în 1985."
+      ],
+      "rules": [
+        "Meciurile sportive folosesc lovituri de pumn și de picior reglementate, echipament de protecție și categorii de greutate. Formatul assaut pune accent pe contactul controlat; combat permite contact mai puternic în limitele regulamentului."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Înființarea federației internaționale"
         ]
       ],
       "sources": [
@@ -18889,6 +18989,28 @@
           "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
         ]
       ]
+    },
+    "ro": {
+      "date": "Epoca colonială; 2014 (recunoaștere UNESCO)",
+      "place": "Brazilia",
+      "overview": [
+        "Capoeira s-a dezvoltat în comunitățile afro-braziliene, combinând expresia marțială, muzica, mișcarea și identitatea culturală. Data exactă a originii sale este incertă. UNESCO a înscris cercul de capoeira în patrimoniul cultural imaterial în 2014."
+      ],
+      "rules": [
+        "Participanții interacționează într-un cerc numit roda, acompaniați de muzică și cântece. Stilurile și formatele competiționale diferă; practica culturală nu se limitează la sport."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Înscrierea cercului de capoeira de către UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
     }
   },
   "Pankration": {
@@ -18949,6 +19071,28 @@
         [
           "648 до н. е.",
           "Античний олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "648 î.Hr.",
+      "place": "Olympia, Grecia antică",
+      "overview": [
+        "Pancrațiul antic combina luptele și boxul și a intrat în programul festivalului olimpic în 648 î.Hr. Reconstituirile sportive moderne diferă de întrecerea antică și folosesc reguli contemporane de siguranță."
+      ],
+      "rules": [
+        "Formatele moderne combină loviturile și lupta corp la corp în condiții reglementate. Regulile diferă în funcție de organizația coordonatoare; practicile antice nu constituie standarde moderne de siguranță."
+      ],
+      "timeline": [
+        [
+          "648 î.Hr.",
+          "Debutul la Jocurile Olimpice antice"
         ]
       ],
       "sources": [
@@ -19025,6 +19169,28 @@
           "https://aikikai.or.jp/eng/aikido/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul XX",
+      "place": "Japonia",
+      "overview": [
+        "Morihei Ueshiba a dezvoltat aikido pornind de la tradițiile marțiale japoneze și filosofia sa despre armonie. Dojo-ul Kobukan a fost deschis în 1931. Arta s-a răspândit ulterior la nivel internațional prin școli și asociații."
+      ],
+      "rules": [
+        "Multe școli pun accent pe practica în cooperare, echilibru, mișcare controlată și etichetă, mai degrabă decât pe competiție. Unele stiluri au formate competiționale."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Înființarea dojo-ului Kobukan"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
     }
   },
   "Krav maga": {
@@ -19085,6 +19251,28 @@
         [
           "1960-ті",
           "Поширення цивільного навчання"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Mijlocul secolului XX",
+      "place": "Europa Centrală și Israel",
+      "overview": [
+        "Imi Lichtenfeld a avut un rol central în dezvoltarea Krav Maga, bazându-se pe experiența sa în pregătirea fizică și autoapărare. Sistemul s-a dezvoltat în Israel și s-a extins ulterior în instruirea civilă."
+      ],
+      "rules": [
+        "Krav Maga este în primul rând un sistem de autoapărare, nu un sport competițional standardizat. Programele diferă între școli; pregătirea supravegheată pune accent pe siguranță și evitarea conflictelor inutile."
+      ],
+      "timeline": [
+        [
+          "Anii 1960",
+          "Extinderea instruirii civile"
         ]
       ],
       "sources": [
@@ -19173,6 +19361,32 @@
           "https://www.swisscheer.ch/history"
         ]
       ]
+    },
+    "ro": {
+      "date": "1898 (reper organizatoric timpuriu)",
+      "place": "Minnesota, SUA",
+      "overview": [
+        "Cheerleadingul organizat s-a dezvoltat în jurul sportului universitar american. Universitatea din Minnesota este asociată cu un eveniment timpuriu important din 1898. Exercițiile competiționale au evoluat ulterior într-un sport independent; ICU a fost înființată în 2004."
+      ],
+      "rules": [
+        "Echipele execută exerciții coordonate care includ sărituri, dans, acrobații la sol și elemente de grup reglementate. Cerințele de arbitraj și siguranță diferă în funcție de categorie."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Reperul din Minnesota"
+        ],
+        [
+          "2004",
+          "Înființarea ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
     }
   },
   "Open water swimming": {
@@ -19245,6 +19459,32 @@
         [
           "2008",
           "Олімпійський дебют марафонського плавання"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1991 (reper al campionatelor mondiale)",
+      "place": "Dezvoltare internațională",
+      "overview": [
+        "Cursele de înot în râuri, lacuri și mări au o istorie îndelungată. Înotul în ape deschise a intrat în programul campionatelor mondiale de natație în 1991. Maratonul olimpic de înot pe 10 km a debutat la Beijing în 2008."
+      ],
+      "rules": [
+        "Înotătorii parcurg trasee marcate în ape naturale. Orientarea, rezistența și condițiile de mediu influențează performanța; sprijinul organizat pentru salvare este esențial."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Campionatele mondiale"
+        ],
+        [
+          "2008",
+          "Debutul olimpic al maratonului de înot"
         ]
       ],
       "sources": [
@@ -19337,6 +19577,36 @@
         [
           "1938",
           "Перший чемпіонат світу"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1936 (debut olimpic cu medalii)",
+      "place": "Europa; Berlin, Germania (1936)",
+      "overview": [
+        "Cursele de vâslit pe apă liniștită s-au dezvoltat din tradiții mai vechi de canoe și caiac. Organizarea internațională a început în 1924, competițiile olimpice cu medalii au urmat în 1936, iar primele campionate mondiale au avut loc în Suedia în 1938."
+      ],
+      "rules": [
+        "Sportivii concurează pe culoare desemnate, pe apă liniștită. Padelele de caiac au două pale, iar cele de canoe de sprint au una; clasele de ambarcațiuni și distanțele variază."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Înființarea federației internaționale"
+        ],
+        [
+          "1936",
+          "Debut olimpic cu medalii"
+        ],
+        [
+          "1938",
+          "Primele campionate mondiale"
         ]
       ],
       "sources": [
@@ -19449,6 +19719,40 @@
           "https://www.canoeicf.com/olympic-canoe-slalom-history"
         ]
       ]
+    },
+    "ro": {
+      "date": "1933",
+      "place": "Elveția",
+      "overview": [
+        "Slalomul de canoe a apărut în Elveția ca echivalent estival al slalomului pe schiuri și a evoluat într-o disciplină pe ape repezi. Campionatele mondiale au început în 1949. A apărut la Jocurile Olimpice din 1972 și a revenit permanent în 1992."
+      ],
+      "rules": [
+        "Sportivii navighează printr-o succesiune de porți pe un traseu cu apă curgătoare. Timpul și penalizările determină rezultatele. Instalațiile dedicate și personalul de siguranță calificat sunt importante."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Competiție timpurie"
+        ],
+        [
+          "1949",
+          "Campionatele mondiale"
+        ],
+        [
+          "1972",
+          "Debut olimpic"
+        ],
+        [
+          "1992",
+          "Revenire permanentă în programul olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
     }
   },
   "Kayaking": {
@@ -19509,6 +19813,28 @@
         [
           "1866",
           "Створення Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Origini arctice tradiționale; 1866 (reper al cluburilor)",
+      "place": "Regiunile arctice; Londra, Regatul Unit (1866)",
+      "overview": [
+        "Caiacele au rădăcini adânci în rândul popoarelor indigene arctice, inclusiv comunitățile inuite. Vâslitul recreativ din Europa secolului al XIX-lea a contribuit la apariția cluburilor; Royal Canoe Club a fost înființat la Londra în 1866. Caiacul modern include turismul, caiacul marin și disciplinele competiționale."
+      ],
+      "rules": [
+        "Caiacul este propulsat cu o padelă cu două pale. Formatele recreative și competiționale diferă considerabil; pregătirea, echipamentul de flotabilitate și condițiile adecvate sunt importante."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Înființarea Royal Canoe Club"
         ]
       ],
       "sources": [
@@ -19597,6 +19923,32 @@
           "https://www.sailing.org/inside-world-sailing/organisation/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1900",
+      "place": "Paris, Franța (debut olimpic)",
+      "overview": [
+        "Navigația cu vele a evoluat din navigația practică și cursele recreative de iahturi. Competiția olimpică a început în 1900, iar un organism internațional de conducere a fost înființat la Paris în 1907. Proiectarea ambarcațiunilor și clasele competiționale au evoluat considerabil."
+      ],
+      "rules": [
+        "Echipajele folosesc forța vântului pentru a naviga pe un traseu marcat. Cursele de flotă și duelurile între două ambarcațiuni folosesc formate de punctaj diferite; vremea și deciziile tactice sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debut olimpic"
+        ],
+        [
+          "1907",
+          "Înființarea organismului internațional de conducere"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
     }
   },
   "Stand-up paddleboarding": {
@@ -19657,6 +20009,28 @@
         [
           "2012",
           "Перший чемпіонат світу ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "2012 (reper al campionatului mondial)",
+      "place": "Hawaii și dezvoltare internațională",
+      "overview": [
+        "Vâslitul în picioare pe o placă are antecedente în mai multe culturi. SUP-ul modern a devenit strâns asociat cu cultura surfingului din Hawaii și s-a dezvoltat în discipline de curse și de navigare pe valuri. ISA a organizat primul său campionat mondial în 2012."
+      ],
+      "rules": [
+        "Sportivii stau în picioare pe o placă și folosesc o padelă. Cursele recompensează viteza de finalizare, iar surfingul SUP evaluează navigarea pe valuri. Echipamentul de flotabilitate și condițiile adecvate sunt importante."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Primul campionat mondial ISA"
         ]
       ],
       "sources": [
@@ -19733,6 +20107,28 @@
           "https://www.usawaterski.org/about-us"
         ]
       ]
+    },
+    "ro": {
+      "date": "1922",
+      "place": "Lacul Pepin, Minnesota, SUA",
+      "overview": [
+        "Ralph Samuelson a fost un pionier al schiului nautic modern în Minnesota, în 1922. Demonstrațiile au contribuit la popularizarea activității în deceniile următoare, iar competițiile organizate s-au dezvoltat în paralel cu navigația recreativă cu motor."
+      ],
+      "rules": [
+        "O ambarcațiune tractează sportivul aflat pe schiuri specializate. Probele tradiționale de concurs includ slalomul, figurile și săriturile, cu reguli diferite de punctaj. Apele desemnate și supravegherea calificată sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson demonstrează schiul nautic"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
     }
   },
   "Wakeboarding": {
@@ -19793,6 +20189,28 @@
         [
           "1985",
           "Розробка Skurfer"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1985 (reper de dezvoltare)",
+      "place": "California, SUA",
+      "overview": [
+        "Wakeboardingul a combinat influențe din surfing și schiul nautic. Tony Finn a dezvoltat Skurfer în 1985, o etapă importantă în evoluția plăcilor moderne. Modificările ulterioare ale echipamentului și competițiile au consacrat disciplina."
+      ],
+      "rules": [
+        "Sportivii se deplasează pe o placă, fiind tractați de o ambarcațiune sau de un sistem cu cablu. Probele arbitrate evaluează figurile controlate și execuția. Echipamentul de siguranță și locurile supravegheate sunt importante."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Dezvoltarea Skurfer"
         ]
       ],
       "sources": [
@@ -19881,6 +20299,32 @@
           "https://www.cmas.by/sport.php?id=4&lang=en"
         ]
       ]
+    },
+    "ro": {
+      "date": "1967 (reper al campionatului european)",
+      "place": "Angera, Italia",
+      "overview": [
+        "Înotul cu labe s-a dezvoltat în paralel cu sporturile subacvatice și îmbunătățirea labelor de înot. Un campionat european de activități subacvatice din 1967 a inclus înotul cu labe. Campionatele europene separate de înot cu labe au urmat în 1969."
+      ],
+      "rules": [
+        "Sportivii concurează folosind labe sau o monolabă, în bazin și în ape deschise. Regulile diferă în funcție de disciplină. Probele subacvatice necesită supraveghere de siguranță calificată."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Campionatul european de activități subacvatice"
+        ],
+        [
+          "1969",
+          "Campionatul european separat de înot cu labe"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
     }
   },
   "Dragon boat racing": {
@@ -19941,6 +20385,28 @@
         [
           "1991",
           "Створення IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Tradiții chineze antice; 1991 (IDBF)",
+      "place": "China; Hong Kong (federația internațională)",
+      "overview": [
+        "Cursele cu bărci-dragon au tradiții îndelungate în festivalurile chinezești, asociate cu comemorarea lui Qu Yuan. Competițiile internaționale moderne s-au dezvoltat în secolul XX. IDBF a fost înființată la Hong Kong în 1991."
+      ],
+      "rules": [
+        "Echipajele vâslesc în ritm coordonat în ambarcațiuni lungi, cu un toboșar și un cârmaci. Distanțele de concurs și dimensiunile echipajelor depind de clasă."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Înființarea IDBF"
         ]
       ],
       "sources": [
@@ -20029,6 +20495,32 @@
           "https://internationalrafting.com/about/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Sfârșitul anilor 1980 (reper competițional internațional)",
+      "place": "Dezvoltare internațională",
+      "overview": [
+        "Deplasarea cu pluta precedă sportul recreativ pe ape repezi. Ambarcațiunile gonflabile moderne au extins navigația recreativă pe râuri, iar evenimentele internaționale de rafting au apărut la sfârșitul anilor 1980. Standardele formale de pregătire a ghizilor au fost aprobate de congresul IRF în 1998."
+      ],
+      "rules": [
+        "Echipajele vâslesc în plute gonflabile pe râuri. Formatele competiționale includ sprintul, slalomul și cursele în aval. Ghizii calificați, echipamentul adecvat și planificarea siguranței sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "Sfârșitul anilor 1980",
+          "Primele evenimente internaționale"
+        ],
+        [
+          "1998",
+          "Aprobarea sistemului IRF de pregătire a ghizilor"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
     }
   },
   "Squash": {
@@ -20101,6 +20593,32 @@
         [
           "1967",
           "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "În jurul anului 1830",
+      "place": "Școala Harrow, Anglia",
+      "overview": [
+        "Squashul s-a dezvoltat din jocul mai vechi de rackets la școala Harrow. O minge mai moale producea ricoșeuri diferite și a încurajat un stil distinct de joc. În 1967 a fost înființată o federație internațională pentru coordonarea sportului."
+      ],
+      "rules": [
+        "Jucătorii lovesc alternativ mingea spre peretele frontal, în limitele terenului. Mingea poate atinge alți pereți și trebuie returnată înainte de al doilea ricoșeu pe podea. Regulile moderne acordă puncte la fiecare schimb."
+      ],
+      "timeline": [
+        [
+          "În jurul anului 1830",
+          "Dezvoltarea timpurie la Harrow"
+        ],
+        [
+          "1967",
+          "Înființarea federației internaționale"
         ]
       ],
       "sources": [
@@ -20189,6 +20707,32 @@
           "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
         ]
       ]
+    },
+    "ro": {
+      "date": "1969",
+      "place": "Acapulco, Mexic",
+      "overview": [
+        "Enrique Corcuera a construit un teren închis la Acapulco în 1969, marcând începutul padelului modern. Jocul s-a răspândit în Spania și alte țări. Un circuit mondial profesionist a fost înființat în 2005."
+      ],
+      "rules": [
+        "Padelul se joacă de obicei la dublu, cu palete solide, pe un teren închis. Pereții fac parte din joc conform unor reguli specifice, iar punctajul se bazează pe cel din tenis."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera creează terenul modern"
+        ],
+        [
+          "2005",
+          "Înființarea Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
     }
   },
   "Pickleball": {
@@ -20249,6 +20793,28 @@
         [
           "1965",
           "Створення гри на острові Бейнбрідж"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1965",
+      "place": "Insula Bainbridge, Washington, SUA",
+      "overview": [
+        "Joel Pritchard, Bill Bell și Barney McCallum au dezvoltat pickleballul în 1965 ca joc recreativ de familie. Combinând elemente ale mai multor sporturi cu racheta, jocul a dobândit ulterior reguli standardizate și turnee organizate."
+      ],
+      "rules": [
+        "Jucătorii la simplu sau dublu folosesc palete solide și o minge perforată pe un teren mic. Regula celor două ricoșeuri și zona de lângă fileu în care voleul este interzis disting jocul."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Crearea jocului pe insula Bainbridge"
         ]
       ],
       "sources": [
@@ -20337,6 +20903,32 @@
           "https://racquetball.eu/the-game/history-of-racquetball/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1950",
+      "place": "Greenwich, SUA",
+      "overview": [
+        "Joe Sobek a dezvoltat în 1950 o rachetă scurtă cu corzi pentru a crea un nou joc de sală. Organizarea internațională a urmat în 1979."
+      ],
+      "rules": [
+        "Jucătorii lovesc alternativ mingea spre peretele frontal înainte ca aceasta să atingă podeaua a doua oară."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Dezvoltarea rachetei"
+        ],
+        [
+          "1979",
+          "Înființarea federației internaționale"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
     }
   },
   "Lawn bowls": {
@@ -20397,6 +20989,28 @@
         [
           "XIX століття",
           "Сучасна клубна організація"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Evul Mediu; organizare modernă în secolul al XIX-lea",
+      "place": "Insulele Britanice",
+      "overview": [
+        "Jocul de bowls pe gazon s-a dezvoltat din jocurile europene tradiționale cu bile. Cluburile britanice au contribuit la conservarea și standardizarea jocului modern pe gazon în secolul al XIX-lea."
+      ],
+      "rules": [
+        "Jucătorii rostogolesc bile cu traiectorie curbată spre o bilă-țintă mică, numită jack. Punctele recompensează apropierea de jack."
+      ],
+      "timeline": [
+        [
+          "Secolul al XIX-lea",
+          "Organizarea cluburilor moderne"
         ]
       ],
       "sources": [
@@ -20485,6 +21099,32 @@
           "https://www.fis-ski.com/ski-jumping"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea; 1924 (Jocurile Olimpice)",
+      "place": "Norvegia; Chamonix, Franța (1924)",
+      "overview": [
+        "Săriturile cu schiurile s-au dezvoltat în Norvegia din schiul tradițional și concursurile organizate de sărituri. Disciplina a intrat în programul primelor Jocuri Olimpice de iarnă în 1924. Echipamentul, proiectarea trambulinelor și arbitrajul au evoluat de-a lungul secolului XX."
+      ],
+      "rules": [
+        "Rezultatele combină distanța săriturii și stilul, cu reguli de compensare în competițiile relevante. Sportivii concurează pe trambuline specializate."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Debut olimpic"
+        ],
+        [
+          "2014",
+          "Debutul olimpic feminin"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
     }
   },
   "Nordic combined": {
@@ -20545,6 +21185,28 @@
         [
           "1924",
           "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1924 (debut olimpic)",
+      "place": "Norvegia; Chamonix, Franța",
+      "overview": [
+        "Combinata nordică a apărut din competițiile scandinave de schi care testau atât săriturile, cât și rezistența. A fost inclusă în primele Jocuri Olimpice de iarnă în 1924. Formatele moderne combină rezultatele a două discipline distincte."
+      ],
+      "rules": [
+        "Sportivii concurează la sărituri cu schiurile și schi fond. În formatele de urmărire, punctajul la sărituri influențează ordinea de start și diferențele de timp."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Debut olimpic"
         ]
       ],
       "sources": [
