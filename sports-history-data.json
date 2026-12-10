@@ -21659,6 +21659,52 @@
           "https://pdpa.co.uk/history-split"
         ]
       ]
+    },
+    "pl": {
+      "title": "Dart",
+      "date": "1925 (National Darts Association)",
+      "place": "Anglia",
+      "overview": [
+        "Współczesny dart wywodzi się z brytyjskich rekreacyjnych gier celnościowych. Ligi pubów i browarów rozwijały się na początku XX wieku, zwiększając zapotrzebowanie na jednolite przepisy. W 1925 roku powstała National Darts Association, a późniejsze turnieje krajowe pomogły przekształcić grę w zorganizowany sport widowiskowy."
+      ],
+      "rules": [
+        "Gracze rzucają lotkami do numerowanej tarczy. W popularnym formacie 501 zmniejszają początkowy wynik do dokładnie zera, zwykle kończąc trafieniem w pole podwójne. Poszczególne formaty mają własne zasady."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Założenie National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Darts",
+      "date": "1925 (National Darts Association)",
+      "place": "England",
+      "overview": [
+        "Modernes Darts entstand aus britischen Freizeit-Zielspielen. Kneipen- und Brauereiligen verbreiteten sich im frühen 20. Jahrhundert und schufen Bedarf an einheitlichen Regeln. 1925 wurde die National Darts Association gegründet; spätere nationale Turniere machten das Spiel zu einem organisierten Zuschauersport."
+      ],
+      "rules": [
+        "Spieler werfen Pfeile auf eine nummerierte Scheibe. Beim verbreiteten 501-Format reduzieren sie den Ausgangspunktestand auf genau null, normalerweise mit einem Doppelfeld als Abschluss. Verschiedene Formate haben eigene Regeln."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Gründung der National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
     }
   },
   "Billiards": {
@@ -21783,6 +21829,60 @@
         [
           "1959",
           "تأسيس UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Bilard",
+      "date": "1923 (powstanie federacji międzynarodowej)",
+      "place": "Europa; wcześniejsze początki są sporne",
+      "overview": [
+        "Bilard to rodzina gier z kijem, która rozwijała się w Europie przez stulecia. Współczesny bilard karambolowy i gry z łuzami wykształciły różne stoły oraz systemy punktacji. Międzynarodowa amatorska federacja bilardowa UIFAB powstała w 1923 roku; jej następcę w bilardzie karambolowym, UMB, założono w 1959 roku."
+      ],
+      "rules": [
+        "W karambolu gracze zdobywają punkty dzięki określonym kontaktom między bilami na stole bez łuz. Bilard trójbandowy jest jednym z głównych formatów. Bilard z łuzami i snooker mają odrębne przepisy."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Założenie UIFAB"
+        ],
+        [
+          "1959",
+          "Założenie UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Billard",
+      "date": "1923 (internationaler Verbandsmeilenstein)",
+      "place": "Europa; frühere Ursprünge umstritten",
+      "overview": [
+        "Billard ist eine Familie von Queuesportarten, die sich über Jahrhunderte in Europa entwickelten. Modernes Karambolagebillard und Taschenspiele entwickelten unterschiedliche Tische und Wertungssysteme. 1923 wurde der internationale Amateurbillardverband UIFAB gegründet; sein Nachfolger im Karambolagebillard, die UMB, entstand 1959."
+      ],
+      "rules": [
+        "Bei Karambolagedisziplinen erzielen Spieler Punkte durch vorgeschriebene Ballkontakte auf einem Tisch ohne Taschen. Dreibandbillard ist eine wichtige Variante. Poolbillard und Snooker haben eigene Regeln."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Gründung der UIFAB"
+        ],
+        [
+          "1959",
+          "Gründung der UMB"
         ]
       ],
       "sources": [
@@ -21923,6 +22023,60 @@
           "https://www.wpbsa.com/about-us/history/full-history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Snooker",
+      "date": "1875 (tradycyjna data powstania)",
+      "place": "Dźabalpur, Indie",
+      "overview": [
+        "Początki snookera zwykle przypisuje się brytyjskim oficerom wojskowym w Dźabalpurze w Indiach około 1875 roku, którzy eksperymentowali z istniejącymi grami bilardowymi i dodatkowymi kolorowymi bilami. Gra rozpowszechniła się w Wielkiej Brytanii i rozwinęła w zawodową rywalizację. Joe Davis stał się kluczową postacią wczesnych mistrzostw zawodowych."
+      ],
+      "rules": [
+        "Gracze używają białej bili do wbijania czerwonych i kolorowych bil w określonej kolejności. Każda bila ma przypisaną wartość punktową. Wyższy wynik daje zwycięstwo we frejmie, a mecze składają się z określonej liczby frejmów."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Tradycyjna data powstania w Indiach"
+        ],
+        [
+          "1927",
+          "Joe Davis wygrywa wczesne mistrzostwa zawodowe"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Snooker",
+      "date": "1875 (traditionelles Ursprungsdatum)",
+      "place": "Jabalpur, Indien",
+      "overview": [
+        "Snooker wird gewöhnlich auf britische Militäroffiziere in Jabalpur, Indien, um 1875 zurückgeführt, die mit bestehenden Billardspielen und zusätzlichen farbigen Kugeln experimentierten. Das Spiel verbreitete sich in Großbritannien und entwickelte sich zum Profiwettbewerb. Joe Davis wurde eine zentrale Figur der frühen Profimeisterschaften."
+      ],
+      "rules": [
+        "Spieler versenken mithilfe der weißen Spielkugel rote und farbige Kugeln in vorgeschriebener Reihenfolge. Jede Kugel hat einen Punktwert. Die höhere Punktzahl gewinnt einen Frame; Matches bestehen aus einer festgelegten Anzahl von Frames."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Traditionell datierter Ursprung in Indien"
+        ],
+        [
+          "1927",
+          "Joe Davis gewinnt frühe Profimeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
     }
   },
   "Pool": {
@@ -22055,6 +22209,60 @@
           "https://bca-pool.com/page/37"
         ]
       ]
+    },
+    "pl": {
+      "title": "Bilard amerykański (pool)",
+      "date": "XIX wiek (współczesny rozwój amerykański)",
+      "place": "USA; europejskie korzenie gier bilardowych",
+      "overview": [
+        "Amerykański bilard z łuzami rozwinął się z kilku XIX-wiecznych gier, w tym poola z piętnastoma bilami. Udoskonalenia sprzętu i standardy zawodów sprzyjały jego rozwojowi. Współczesna ósemka i dziewiątka wyłoniły się jako odrębne formaty na początku XX wieku; powstanie dziewiątki zwykle datuje się na około 1920 rok."
+      ],
+      "rules": [
+        "Gracze używają kija, aby skierować białą bilę w bile rozgrywane i wbijać je do łuz. Ósemka i dziewiątka mają różne kolejności celów i warunki zwycięstwa."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Rozwój amerykańskiego bilardu z łuzami"
+        ],
+        [
+          "Around 1920",
+          "Powstanie dziewiątki"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Poolbillard",
+      "date": "19. Jahrhundert (moderne amerikanische Entwicklung)",
+      "place": "USA; europäische Billardwurzeln",
+      "overview": [
+        "Amerikanisches Poolbillard entwickelte sich aus mehreren Spielen des 19. Jahrhunderts, darunter Fifteen-Ball-Pool. Verbesserungen der Ausrüstung und Wettkampfstandards förderten seine Verbreitung. Modernes 8-Ball und 9-Ball entstanden im frühen 20. Jahrhundert als eigene Formate; 9-Ball wird gewöhnlich auf etwa 1920 datiert."
+      ],
+      "rules": [
+        "Spieler stoßen mit dem Queue die Spielkugel gegen Objektkugeln, um diese in Taschen zu versenken. 8-Ball und 9-Ball haben unterschiedliche Zielfolgen und Siegbedingungen."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Entwicklung des amerikanischen Poolbillards"
+        ],
+        [
+          "Around 1920",
+          "Entstehung von 9-Ball"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
     }
   },
   "Bowling": {
@@ -22167,6 +22375,52 @@
           "https://bowl.com/about-us/history-of-bowling"
         ]
       ]
+    },
+    "pl": {
+      "title": "Bowling",
+      "date": "1895 (etap organizacji gry w dziesięć kręgli)",
+      "place": "Nowy Jork, USA; starsze europejskie tradycje gry w kręgle",
+      "overview": [
+        "Gry polegające na toczeniu kul w kierunku kręgli lub celów istniały na długo przed współczesnym bowlingiem. Bowling z dziesięcioma kręglami rozwinął się w USA ze starszych tradycji. W 1895 roku w Nowym Jorku powstał American Bowling Congress, który promował ujednolicone zasady i sprzęt."
+      ],
+      "rules": [
+        "W bowlingu zawodnik toczy kulę po torze, aby strącić dziesięć kręgli. Gra składa się z dziesięciu rund; strike i spare dają premie punktowe. Inne odmiany gry w kręgle używają odmiennego sprzętu i punktacji."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Utworzenie American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Bowling",
+      "date": "1895 (organisatorischer Meilenstein des Tenpin-Bowlings)",
+      "place": "New York, USA; ältere europäische Kegeltraditionen",
+      "overview": [
+        "Spiele, bei denen Kugeln auf Kegel oder Ziele gerollt werden, gab es lange vor dem modernen Bowling. Tenpin-Bowling entwickelte sich in den USA aus älteren Traditionen. 1895 wurde in New York der American Bowling Congress gegründet, der einheitliche Regeln und Ausrüstung förderte."
+      ],
+      "rules": [
+        "Beim Tenpin-Bowling rollt ein Spieler eine Kugel über eine Bahn, um zehn Pins umzuwerfen. Ein Spiel besteht aus zehn Frames; Strikes und Spares bringen Zusatzpunkte. Andere Kegelvarianten verwenden andere Geräte und Wertungen."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Gründung des American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
     }
   },
   "Bocce": {
@@ -22271,6 +22525,52 @@
         [
           "1947",
           "تشكيل أول دوري إيطالي في منطقة ريفولي"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Bocce",
+      "date": "1947 (powstanie włoskiej ligi)",
+      "place": "Włochy; starsze tradycje gier w kule",
+      "overview": [
+        "Bocce należy do szerokiej rodziny tradycyjnych gier w kule rozwijanych w rejonie Morza Śródziemnego i poza nim. Współczesna włoska gra rozpowszechniła się międzynarodowo za pośrednictwem społeczności i migracji. W 1947 roku drużyny z okolic Rivoli pod Turynem utworzyły włoską ligę, co było ważnym etapem formalnej organizacji."
+      ],
+      "rules": [
+        "Gracze toczą lub rzucają kule w stronę mniejszej kuli docelowej zwanej pallino. Punkty zależą od odległości od celu po zakończeniu rundy. Poszczególne dyscypliny bocce mają własne przepisy dotyczące boiska i rzutów."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Powstanie pierwszej włoskiej ligi w okolicach Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Boccia",
+      "date": "1947 (Meilenstein der italienischen Liga)",
+      "place": "Italien; ältere Kugelspieltraditionen",
+      "overview": [
+        "Boccia gehört zu einer großen Familie traditioneller Kugelspiele, die sich im Mittelmeerraum und anderswo entwickelten. Das moderne italienische Spiel verbreitete sich über Gemeinschaften und Migration international. 1947 gründeten Mannschaften um Rivoli bei Turin eine italienische Liga, einen wichtigen Schritt der formellen Organisation."
+      ],
+      "rules": [
+        "Spieler rollen oder werfen Kugeln in Richtung einer kleineren Zielkugel, des Pallino. Punkte richten sich am Rundenende nach der Nähe zur Zielkugel. Die einzelnen Boccia-Disziplinen haben eigene Bahn- und Wurfregeln."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Erste italienische Liga im Raum Rivoli gegründet"
         ]
       ],
       "sources": [
@@ -22431,6 +22731,68 @@
           "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
         ]
       ]
+    },
+    "pl": {
+      "title": "Pétanque (petanka)",
+      "date": "1907–1910 (tradycyjne powstanie i pierwsze zawody)",
+      "place": "La Ciotat, Prowansja, Francja",
+      "overview": [
+        "Pétanque wyrosła z prowansalskich gier w kule na początku XX wieku. Tradycyjna relacja datuje jej powstanie na 1907 rok; francuski rejestr dziedzictwa kulturowego wskazuje pierwsze zawody w La Ciotat w 1910 roku. Federację krajową utworzono w 1945 roku."
+      ],
+      "rules": [
+        "Gracze rzucają metalowe kule z wyznaczonego okręgu w kierunku małej drewnianej kuli docelowej. Drużyny zdobywają punkty za kule położone bliżej celu niż najbliższa kula przeciwnika. Celność i taktyczne rozmieszczenie są kluczowe."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Tradycyjna data powstania"
+        ],
+        [
+          "1910",
+          "Pierwsze zawody odnotowane w rejestrze dziedzictwa"
+        ],
+        [
+          "1945",
+          "Utworzenie federacji krajowej"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Pétanque",
+      "date": "1907–1910 (traditioneller Ursprung und erster Wettbewerb)",
+      "place": "La Ciotat, Provence, Frankreich",
+      "overview": [
+        "Pétanque entwickelte sich im frühen 20. Jahrhundert aus provenzalischen Kugelspielen. Die traditionelle Überlieferung datiert seine Entstehung auf 1907; das französische Kulturerbeverzeichnis nennt einen ersten Wettbewerb 1910 in La Ciotat. 1945 wurde ein nationaler Verband gegründet."
+      ],
+      "rules": [
+        "Spieler werfen Metallkugeln aus einem markierten Kreis auf eine kleine hölzerne Zielkugel zu. Mannschaften erhalten Punkte für Kugeln, die näher am Ziel liegen als die nächste gegnerische Kugel. Genauigkeit und taktische Platzierung sind entscheidend."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Traditionelles Ursprungsdatum"
+        ],
+        [
+          "1910",
+          "Erster im Kulturerbeverzeichnis erfasster Wettbewerb"
+        ],
+        [
+          "1945",
+          "Gründung des nationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
     }
   },
   "Croquet": {
@@ -22563,6 +22925,60 @@
           "https://worldcroquet.org/croquet-information/association-croquet/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Krokiet",
+      "date": "1856 (zarejestrowane przepisy)",
+      "place": "Irlandia i Anglia",
+      "overview": [
+        "Dokładne pochodzenie współczesnego krokieta pozostaje sporne. Gra rozpowszechniła się z Irlandii do Anglii w XIX wieku, a Isaac Spratt zarejestrował jej pisemny opis w Londynie w 1856 roku. All England Croquet Club powstał w Wimbledonie w 1868 roku."
+      ],
+      "rules": [
+        "Gracze uderzają kule młotkami przez bramki na trawniku. Association croquet i golf croquet mają odmienne zasady kolejności ruchów i taktyki. Punktacja zależy od realizacji określonych celów."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt rejestruje pisemne przepisy"
+        ],
+        [
+          "1868",
+          "Założenie All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Krocket",
+      "date": "1856 (registrierte Regeln)",
+      "place": "Irland und England",
+      "overview": [
+        "Der genaue Ursprung des modernen Krocket ist umstritten. Das Spiel verbreitete sich im 19. Jahrhundert von Irland nach England, und Isaac Spratt registrierte 1856 in London eine schriftliche Spielbeschreibung. 1868 wurde der All England Croquet Club in Wimbledon gegründet."
+      ],
+      "rules": [
+        "Spieler schlagen Kugeln mit Schlägern durch Tore auf einem Rasen. Association Croquet und Golf Croquet haben unterschiedliche Zugfolgen und taktische Regeln. Die Wertung hängt vom Erreichen der vorgeschriebenen Ziele ab."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt registriert schriftliche Regeln"
+        ],
+        [
+          "1868",
+          "Gründung des All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
     }
   },
   "Rugby league": {
@@ -22675,6 +23091,52 @@
           "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
         ]
       ]
+    },
+    "pl": {
+      "title": "Rugby league",
+      "date": "1895",
+      "place": "Huddersfield, Anglia",
+      "overview": [
+        "Kluby rugby z północnej Anglii utworzyły Northern Rugby Football Union 29 sierpnia 1895 roku po sporach dotyczących rekompensat dla zawodników opuszczających pracę. Nowa odmiana stopniowo wypracowała odrębne zasady i rozpowszechniła się międzynarodowo."
+      ],
+      "rules": [
+        "Trzynastoosobowe drużyny dążą do zdobywania przyłożeń i punktów z kopnięć na bramkę. Posiadanie piłki ogranicza liczba szarż."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Założenie Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Rugby League",
+      "date": "1895",
+      "place": "Huddersfield, England",
+      "overview": [
+        "Nordenglische Rugbyvereine gründeten am 29. August 1895 die Northern Rugby Football Union nach Meinungsverschiedenheiten über Entschädigungen für Arbeitsausfälle der Spieler. Die neue Spielform entwickelte nach und nach eigene Regeln und verbreitete sich international."
+      ],
+      "rules": [
+        "Mannschaften mit dreizehn Spielern versuchen, Versuche und Tore zu erzielen. Der Ballbesitz wird durch eine begrenzte Anzahl von Tacklings beschränkt."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Gründung der Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
     }
   },
   "Canadian football": {
@@ -22779,6 +23241,52 @@
         [
           "1958",
           "تأسيس الدوري الكندي لكرة القدم"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Futbol kanadyjski",
+      "date": "XIX wiek; 1958 (CFL)",
+      "place": "Kanada",
+      "overview": [
+        "Futbol kanadyjski rozwinął się z gier typu rugby w kanadyjskich szkołach i klubach. Regionalne zawody wykształciły własne zasady. W 1958 roku wschodnia i zachodnia liga założycielska połączyły się w Canadian Football League."
+      ],
+      "rules": [
+        "Tradycyjna gra kanadyjska obejmuje dwunastu zawodników w każdej drużynie i trzy próby zdobycia dziesięciu jardów. Punktacja obejmuje przyłożenia i kopnięcia na bramkę."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Powstanie CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Canadian Football",
+      "date": "19. Jahrhundert; 1958 (CFL)",
+      "place": "Kanada",
+      "overview": [
+        "Canadian Football entstand aus rugbyartigen Spielen an kanadischen Schulen und in Vereinen. Regionale Wettbewerbe entwickelten eigene Konventionen. 1958 schlossen sich die östliche und westliche Gründungsliga zur Canadian Football League zusammen."
+      ],
+      "rules": [
+        "Das herkömmliche kanadische Spiel verwendet zwölf Spieler pro Mannschaft und drei Downs, um zehn Yards Raumgewinn zu erzielen. Touchdowns und Field Goals zählen zur Wertung."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Gründung der CFL"
         ]
       ],
       "sources": [
@@ -22919,6 +23427,60 @@
           "https://www.wbsc.org/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Softball",
+      "date": "1887 (tradycyjna data powstania)",
+      "place": "Chicago, USA",
+      "overview": [
+        "Początki softballu tradycyjnie wiąże się z halową grą w baseball zorganizowaną przez George'a Hancocka w Chicago w 1887 roku. Później rozwinęły się odmiany na świeżym powietrzu i ujednolicony sprzęt. Softball fastpitch stał się sportem olimpijskim w 1996 roku."
+      ],
+      "rules": [
+        "Drużyny na zmianę odbijają piłkę i grają w polu. Rzut od dołu odróżnia softball od baseballu; fastpitch i slowpitch stosują odmienne przepisy."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Tradycyjne powstanie w Chicago"
+        ],
+        [
+          "1996",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Softball",
+      "date": "1887 (traditioneller Ursprung)",
+      "place": "Chicago, USA",
+      "overview": [
+        "Softball wird traditionell auf ein Hallen-Baseballspiel zurückgeführt, das George Hancock 1887 in Chicago organisierte. Später entstanden Freiluftvarianten und standardisierte Ausrüstung. Fastpitch-Softball wurde 1996 olympisch."
+      ],
+      "rules": [
+        "Mannschaften wechseln zwischen Schlag- und Feldspiel. Der Unterhandwurf unterscheidet Softball von Baseball; Fastpitch und Slowpitch verwenden unterschiedliche Regeln."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Traditioneller Ursprung in Chicago"
+        ],
+        [
+          "1996",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
     }
   },
   "Field hockey": {
@@ -23043,6 +23605,60 @@
         [
           "1924",
           "تأسيس الاتحاد الدولي للهوكي"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Hokej na trawie",
+      "date": "1876 (współczesne zasady)",
+      "place": "Wielka Brytania",
+      "overview": [
+        "Gry z kijem i piłką mają starożytne odpowiedniki. Współczesny hokej na trawie rozwinął się w brytyjskich klubach, a pisemne zasady powstały w 1876 roku. Organizacja międzynarodowa nastąpiła wraz z utworzeniem FIH w 1924 roku."
+      ],
+      "rules": [
+        "Drużyny używają kijów do przemieszczania piłki i zdobywania bramek. Standardowy hokej na boisku obejmuje jedenastu zawodników w każdej drużynie; hokej halowy jest odrębną odmianą."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Opracowanie współczesnych zasad"
+        ],
+        [
+          "1924",
+          "Założenie FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Feldhockey",
+      "date": "1876 (moderne Regeln)",
+      "place": "Vereinigtes Königreich",
+      "overview": [
+        "Stock- und Ballspiele haben antike Vorläufer. Modernes Feldhockey entwickelte sich in britischen Vereinen mit schriftlichen Regeln von 1876. Die internationale Organisation folgte mit der Gründung der FIH 1924."
+      ],
+      "rules": [
+        "Mannschaften bewegen einen Ball mit Schlägern und erzielen Tore. Beim üblichen Feldhockey spielen elf Personen je Mannschaft; Hallenhockey ist eine eigene Variante."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Entwurf moderner Regeln"
+        ],
+        [
+          "1924",
+          "Gründung der FIH"
         ]
       ],
       "sources": [
@@ -23183,6 +23799,60 @@
           "https://worldlacrosse.sport/origin-history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Lacrosse",
+      "date": "Stulecia przed kontaktem z Europejczykami; lata 60. XIX wieku (kodyfikacja)",
+      "place": "Rdzenna Ameryka Północna; Montreal, Kanada",
+      "overview": [
+        "Lacrosse powstał wśród rdzennych ludów Ameryki Północnej i miał znaczenie kulturowe oraz ceremonialne. William George Beers pomógł później skodyfikować współczesną wersję sportową w Kanadzie. Pierwsze mistrzostwa świata mężczyzn odbyły się w Toronto w 1967 roku."
+      ],
+      "rules": [
+        "Gracze przenoszą, podają i chwytają piłkę kijami z siatką, próbując zdobyć bramkę przeciwnika. Formaty field, box i sixes różnią się zasadami."
+      ],
+      "timeline": [
+        [
+          "1860s",
+          "Opracowanie współczesnych przepisów"
+        ],
+        [
+          "1967",
+          "Mistrzostwa świata mężczyzn"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Lacrosse",
+      "date": "Jahrhunderte vor europäischem Kontakt; 1860er Jahre (Kodifizierung)",
+      "place": "Indigene Bevölkerung Nordamerikas; Montreal, Kanada",
+      "overview": [
+        "Lacrosse entstand bei indigenen Völkern Nordamerikas und hatte kulturelle und zeremonielle Bedeutung. William George Beers half später, eine moderne Wettkampfversion in Kanada zu kodifizieren. Die erste Weltmeisterschaft der Männer fand 1967 in Toronto statt."
+      ],
+      "rules": [
+        "Spieler tragen, passen und fangen einen Ball mit Netzschlägern und versuchen, ein Tor beim Gegner zu erzielen. Field-, Box- und Sixes-Formate unterscheiden sich."
+      ],
+      "timeline": [
+        [
+          "1860s",
+          "Entwicklung moderner Regeln"
+        ],
+        [
+          "1967",
+          "Weltmeisterschaft der Männer"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
     }
   },
   "Futsal": {
@@ -23307,6 +23977,60 @@
         [
           "1989",
           "أول بطولة عالم للاتحاد الدولي لكرة القدم"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevideo, Urugwaj",
+      "overview": [
+        "Juan Carlos Ceriani opracował halową odmianę piłki nożnej w Urugwaju w 1930 roku. Gra rozpowszechniła się w Ameryce Południowej, a następnie na całym świecie. FIFA zorganizowała pierwsze mistrzostwa świata w 1989 roku w Holandii."
+      ],
+      "rules": [
+        "Pięcioosobowe drużyny rywalizują na twardym boisku, używając piłki o ograniczonym odbiciu. Format kładzie nacisk na ścisłą kontrolę piłki, szybkie podania i zmiany zawodników."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani opracowuje futsal"
+        ],
+        [
+          "1989",
+          "Pierwsze mistrzostwa świata FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani entwickelte 1930 in Uruguay eine Hallenfußballvariante. Das Spiel verbreitete sich in Südamerika und später weltweit. Die FIFA veranstaltete 1989 in den Niederlanden ihre erste Weltmeisterschaft."
+      ],
+      "rules": [
+        "Fünf Spieler pro Mannschaft treten auf einem Hartplatz mit einem sprungreduzierten Ball an. Das Format betont enge Ballführung, schnelle Pässe und Auswechslungen."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani entwickelt Futsal"
+        ],
+        [
+          "1989",
+          "Erste FIFA-Weltmeisterschaft"
         ]
       ],
       "sources": [
@@ -23447,6 +24171,60 @@
           "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
         ]
       ]
+    },
+    "pl": {
+      "title": "Piłka nożna plażowa",
+      "date": "1992 (współczesna kodyfikacja)",
+      "place": "Brazylijskie tradycje plażowe; rozwój międzynarodowy",
+      "overview": [
+        "Nieformalna piłka nożna na plaży istniała przez dziesięciolecia, ze szczególnie silną tradycją w Brazylii. Współczesna ujednolicona rywalizacja rozwinęła się na początku lat 90. Turniej międzynarodowy w Miami w 1993 roku zwiększył rozpoznawalność; mistrzostwa świata FIFA w piłce plażowej rozpoczęły się w 2005 roku."
+      ],
+      "rules": [
+        "Pięcioosobowe drużyny rywalizują boso na piasku. Mecze składają się z trzech części; nawierzchnia sprzyja charakterystycznej kontroli piłki i grze w powietrzu."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Turniej międzynarodowy w Miami"
+        ],
+        [
+          "2005",
+          "Pierwsze mistrzostwa świata FIFA w piłce plażowej"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Beach Soccer",
+      "date": "1992 (moderne Kodifizierung)",
+      "place": "Brasilianische Strandtraditionen; internationale Entwicklung",
+      "overview": [
+        "Informeller Strandfußball existierte jahrzehntelang mit einer besonders starken Tradition in Brasilien. Moderne standardisierte Wettbewerbe entwickelten sich in den frühen 1990er Jahren. Ein internationales Turnier 1993 in Miami erhöhte die Bekanntheit; die FIFA-Beachsoccer-Weltmeisterschaft begann 2005."
+      ],
+      "rules": [
+        "Fünf Spieler pro Mannschaft treten barfuß auf Sand an. Spiele bestehen aus drei Abschnitten; der Untergrund begünstigt besondere Ballkontrolle und das Spiel in der Luft."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Internationales Turnier in Miami"
+        ],
+        [
+          "2005",
+          "Erste FIFA-Beachsoccer-Weltmeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
     }
   },
   "Beach volleyball": {
@@ -23571,6 +24349,60 @@
         [
           "1996",
           "الظهور الأولمبي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Siatkówka plażowa",
+      "date": "Lata 10.–30. XX wieku; 1996 (igrzyska)",
+      "place": "Hawaje i Kalifornia, USA",
+      "overview": [
+        "Siatkówka plażowa wyłoniła się z plenerowych odmian siatkówki halowej. Wczesne gry na hawajskich plażach i późniejsza rywalizacja dwuosobowa w Kalifornii pomogły ukształtować dyscyplinę. Stała się sportem medalowym na igrzyskach w Atlancie w 1996 roku."
+      ],
+      "rules": [
+        "Po dwóch zawodników w drużynie rywalizuje na piasku po obu stronach siatki. Drużyny mają zwykle do trzech kontaktów na przebicie piłki, wliczając dotknięcie w bloku."
+      ],
+      "timeline": [
+        [
+          "1910s–1930s",
+          "Wczesny rozwój na plażach"
+        ],
+        [
+          "1996",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Beachvolleyball",
+      "date": "1910er–1930er Jahre; 1996 (Olympische Spiele)",
+      "place": "Hawaii und Kalifornien, USA",
+      "overview": [
+        "Beachvolleyball entstand aus Freiluftvarianten des Hallenvolleyballs. Frühe Spiele an hawaiianischen Stränden und spätere Zweierwettbewerbe in Kalifornien prägten die Disziplin. 1996 wurde sie bei den Spielen in Atlanta olympische Medaillensportart."
+      ],
+      "rules": [
+        "Je zwei Spieler treten auf Sand über ein Netz gegeneinander an. Mannschaften haben gewöhnlich bis zu drei Ballkontakte für die Rückgabe, wobei beim Beachvolleyball der Blockkontakt mitzählt."
+      ],
+      "timeline": [
+        [
+          "1910s–1930s",
+          "Frühe Entwicklung am Strand"
+        ],
+        [
+          "1996",
+          "Olympisches Debüt"
         ]
       ],
       "sources": [
@@ -23711,6 +24543,60 @@
           "https://netball.sport/game/history-of-netball/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Netball",
+      "date": "Lata 90. XIX wieku",
+      "place": "Wielka Brytania; amerykańskie korzenie koszykówki",
+      "overview": [
+        "Netball rozwinął się z wczesnych adaptacji koszykówki w latach 90. XIX wieku. Brytyjskie szkoły wychowania fizycznego pomogły ukształtować odrębną grę, która rozpowszechniła się w szkołach i państwach Wspólnoty Narodów. Organizacja międzynarodowa umożliwiła regularne mistrzostwa."
+      ],
+      "rules": [
+        "Siedmiu graczy w drużynie zajmuje określone pozycje na boisku. Zawodnicy podają piłkę zamiast kozłować, a wyznaczeni strzelcy próbują trafiać do podwyższonej obręczy."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Kształtowanie się odrębnej wczesnej gry"
+        ],
+        [
+          "1963",
+          "Pierwsze mistrzostwa świata"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Netball",
+      "date": "1890er Jahre",
+      "place": "Vereinigtes Königreich; amerikanische Basketballwurzeln",
+      "overview": [
+        "Netball entwickelte sich aus frühen Basketballvarianten der 1890er Jahre. Britische Ausbildungsstätten für Leibeserziehung halfen, ein eigenständiges Spiel zu etablieren, das sich an Schulen und in Commonwealth-Ländern verbreitete. Die internationale Organisation ermöglichte regelmäßige Meisterschaften."
+      ],
+      "rules": [
+        "Sieben Spieler pro Mannschaft besetzen festgelegte Feldpositionen. Spieler passen statt zu dribbeln; ausgewählte Werfer versuchen, durch einen erhöhten Ring zu treffen."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Eigenständiges frühes Spiel nimmt Gestalt an"
+        ],
+        [
+          "1963",
+          "Erste Weltmeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
     }
   },
   "Floorball": {
@@ -23835,6 +24721,60 @@
         [
           "1986",
           "تأسيس الاتحاد الدولي للفلوربول"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Unihokej",
+      "date": "Lata 70. XX wieku; 1986 (IFF)",
+      "place": "Szwecja",
+      "overview": [
+        "Współczesny unihokej rozwinął się w Szwecji w latach 70. XX wieku z użyciem lekkich kijów i plastikowej piłki. Szwecja, Finlandia i Szwajcaria utworzyły International Floorball Federation w 1986 roku. Mistrzostwa świata odbywały się od lat 90."
+      ],
+      "rules": [
+        "Drużyny grają w hali po pięciu zawodników z pola i bramkarzu. Gracze używają kijów do zdobywania bramek perforowaną plastikową piłką."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Rozwój współczesnej gry"
+        ],
+        [
+          "1986",
+          "Założenie IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Floorball",
+      "date": "1970er Jahre; 1986 (IFF)",
+      "place": "Schweden",
+      "overview": [
+        "Modernes Floorball entwickelte sich in Schweden in den 1970er Jahren mit leichten Schlägern und einem Kunststoffball. Schweden, Finnland und die Schweiz gründeten 1986 die International Floorball Federation. Weltmeisterschaften folgten in den 1990er Jahren."
+      ],
+      "rules": [
+        "Mannschaften spielen in der Halle mit je fünf Feldspielern und einem Torhüter. Die Spieler erzielen mit Schlägern und einem gelochten Kunststoffball Tore."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Entwicklung des modernen Spiels"
+        ],
+        [
+          "1986",
+          "Gründung der IFF"
         ]
       ],
       "sources": [
@@ -23975,6 +24915,60 @@
           "https://www.sepaktakraw.ca/international-sepak-takraw-history"
         ]
       ]
+    },
+    "pl": {
+      "title": "Sepak takraw",
+      "date": "1965 (etap rywalizacji regionalnej)",
+      "place": "Azja Południowo-Wschodnia",
+      "overview": [
+        "Tradycyjne gry polegające na kopaniu plecionych piłek rozwijały się w całej Azji Południowo-Wschodniej. Współczesne odmiany z siatką zorganizowano w Tajlandii i na Malajach w latach 30. XX wieku. Regionalne przepisy i azjatycka federacja pomogły ustanowić sepak takraw konkurencją medalową igrzysk SEAP w 1965 roku."
+      ],
+      "rules": [
+        "Drużyny przebijają piłkę nad siatką dozwolonymi częściami ciała poza dłońmi i rękami. Format regu zwykle obejmuje trzech zawodników po każdej stronie."
+      ],
+      "timeline": [
+        [
+          "1930s",
+          "Powstanie zorganizowanych współczesnych odmian"
+        ],
+        [
+          "1965",
+          "Igrzyska SEAP i azjatycka federacja"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Sepak Takraw",
+      "date": "1965 (regionaler Wettkampfmeilenstein)",
+      "place": "Südostasien",
+      "overview": [
+        "Traditionelle Spiele mit Fußtritten gegen geflochtene Bälle entwickelten sich in ganz Südostasien. Moderne Netzvarianten wurden in Thailand und Malaya in den 1930er Jahren organisiert. Regionale Regeln und der asiatische Verband halfen, Sepak Takraw 1965 bei den SEAP Games als Medaillendisziplin zu etablieren."
+      ],
+      "rules": [
+        "Mannschaften spielen einen Ball mit erlaubten Körperteilen außer Händen und Armen über ein Netz zurück. Das Regu-Format umfasst gewöhnlich drei Spieler pro Seite."
+      ],
+      "timeline": [
+        [
+          "1930s",
+          "Organisierte moderne Varianten entstehen"
+        ],
+        [
+          "1965",
+          "SEAP Games und asiatischer Verband"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
     }
   },
   "Kabaddi": {
@@ -24099,6 +25093,60 @@
         [
           "2004",
           "كأس العالم ومحطة الاتحاد الدولي"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kabaddi",
+      "date": "XX wiek (współczesna organizacja); 1990 (igrzyska azjatyckie)",
+      "place": "Azja Południowa, zwłaszcza Indie",
+      "overview": [
+        "Kabaddi wyrosło z tradycyjnych południowoazjatyckich zawodów drużynowych. Organizacje krajowe i pisemne przepisy pomogły rozwinąć współczesną rywalizację. Sport wszedł do programu igrzysk azjatyckich w 1990 roku, a organizacja międzynarodowa rozszerzyła się wraz z pierwszym Pucharem Świata w Mumbaju w 2004 roku."
+      ],
+      "rules": [
+        "W standardowym formacie zawodnik atakujący wchodzi na połowę przeciwnika, aby dotknąć obrońców i bezpiecznie powrócić zgodnie z przepisami. Obrońcy próbują go zatrzymać. Drużyny na zmianę atakują i gromadzą punkty."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Konkurencja medalowa igrzysk azjatyckich"
+        ],
+        [
+          "2004",
+          "Puchar Świata i etap federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kabaddi",
+      "date": "20. Jahrhundert (moderne Organisation); 1990 (Asienspiele)",
+      "place": "Südasien, besonders Indien",
+      "overview": [
+        "Kabaddi entstand aus traditionellen südasiatischen Mannschaftswettkämpfen. Nationale Organisationen und schriftliche Regeln halfen, moderne Wettbewerbe zu entwickeln. 1990 wurde der Sport Teil der Asienspiele; mit dem ersten Weltcup 2004 in Mumbai erweiterte sich die internationale Organisation."
+      ],
+      "rules": [
+        "Im Standardformat betritt ein Angreifer die gegnerische Hälfte, um Verteidiger zu berühren und regelkonform sicher zurückzukehren. Verteidiger versuchen, ihn aufzuhalten. Mannschaften wechseln sich mit Angriffen ab und sammeln Punkte."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Medaillendisziplin der Asienspiele"
+        ],
+        [
+          "2004",
+          "Weltcup und Meilenstein des internationalen Verbands"
         ]
       ],
       "sources": [
@@ -24239,6 +25287,60 @@
           "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
         ]
       ]
+    },
+    "pl": {
+      "title": "Futbol australijski",
+      "date": "1859 (pisemne przepisy)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Wczesne mecze w Melbourne w 1858 roku poprzedziły pierwsze oficjalne zasady spisane w maju 1859 roku. Gra rozwinęła się w odrębną australijską odmianę futbolu poprzez kluby i ligi regionalne. Późniejsze rozgrywki krajowe połączyły drużyny z całego kraju."
+      ],
+      "rules": [
+        "Zawodnicy przemieszczają owalną piłkę kopnięciami lub odbiciami dłonią. Czyste złapanie piłki po odpowiednim kopnięciu może dać prawo do mark. Bramki i trafienia behind mają różne wartości punktowe."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Wczesne odnotowane mecze"
+        ],
+        [
+          "1859",
+          "Pierwsze oficjalne przepisy"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Australian Football",
+      "date": "1859 (schriftliche Regeln)",
+      "place": "Melbourne, Australien",
+      "overview": [
+        "Frühe Spiele in Melbourne 1858 gingen den ersten offiziellen Regeln vom Mai 1859 voraus. Das Spiel entwickelte sich durch Vereine und regionale Ligen zu einer eigenständigen australischen Football-Variante. Spätere nationale Wettbewerbe vereinten Mannschaften aus dem ganzen Land."
+      ],
+      "rules": [
+        "Spieler bewegen einen ovalen Ball durch Kicken oder Handpass. Ein sauberer Fang nach einem regelgerechten Kick kann einen Mark einbringen. Goals und Behinds haben unterschiedliche Punktwerte."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Frühe dokumentierte Spiele"
+        ],
+        [
+          "1859",
+          "Erste offizielle Regeln"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
     }
   },
   "Gaelic football": {
@@ -24363,6 +25465,60 @@
         [
           "1885",
           "التقنين المبكر"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Futbol gaelicki",
+      "date": "1884–1885 (współczesna kodyfikacja)",
+      "place": "Irlandia",
+      "overview": [
+        "Tradycyjne irlandzkie gry piłkarskie poprzedzały współczesną odmianę. Założenie Gaelic Athletic Association w Thurles w 1884 roku wspierało zachowanie i organizację narodowych rozrywek. Pisemne przepisy rozwinęły się w następną zimę i pomogły ustanowić wspólne rozgrywki klubowe."
+      ],
+      "rules": [
+        "Drużyny przemieszczają okrągłą piłkę dozwolonymi kopnięciami, przenoszeniem i podaniami ręką. Punkty zdobywa się nad poprzeczką lub do bramki, zgodnie z przepisami zawodów."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Założenie GAA"
+        ],
+        [
+          "1885",
+          "Wczesna kodyfikacja"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Gaelic Football",
+      "date": "1884–1885 (moderne Kodifizierung)",
+      "place": "Irland",
+      "overview": [
+        "Traditionelle irische Fußballspiele gingen dem modernen Regelwerk voraus. Die Gründung der Gaelic Athletic Association 1884 in Thurles unterstützte die Bewahrung und Organisation nationaler Freizeitspiele. Schriftliche Regeln entstanden im folgenden Winter und förderten einheitliche Vereinswettbewerbe."
+      ],
+      "rules": [
+        "Mannschaften bewegen einen runden Ball mit erlaubten Tritten, Tragen und Handpässen. Punkte können gemäß den Wettkampfregeln über der Querlatte oder durch ein Tor erzielt werden."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Gründung der GAA"
+        ],
+        [
+          "1885",
+          "Frühe Kodifizierung"
         ]
       ],
       "sources": [
@@ -24503,6 +25659,60 @@
           "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
         ]
       ]
+    },
+    "pl": {
+      "title": "Hurling",
+      "date": "Starożytne irlandzkie korzenie; 1884 (współczesna organizacja)",
+      "place": "Irlandia",
+      "overview": [
+        "Hurling ma głębokie korzenie w kulturze irlandzkiej, a źródła historyczne dokumentują różne lokalne odmiany. W XIX wieku starania o odrodzenie gry doprowadziły do organizacji klubów. Założenie GAA w 1884 roku i późniejsze formalne przepisy pomogły przekształcić regionalne tradycje we współczesny sport narodowy."
+      ],
+      "rules": [
+        "Gracze używają drewnianego kija hurley do uderzania małej piłki zwanej sliotar. Punkty zdobywa się do bramki lub nad poprzeczką; w zorganizowanej grze wymagane są kaski ochronne."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Założenie GAA"
+        ],
+        [
+          "1885",
+          "Wczesne formalne przepisy"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Hurling",
+      "date": "Alte irische Wurzeln; 1884 (moderne Organisation)",
+      "place": "Irland",
+      "overview": [
+        "Hurling hat tiefe Wurzeln in der irischen Kultur; historische Aufzeichnungen dokumentieren verschiedene lokale Spielformen. Im 19. Jahrhundert führten Bemühungen um die Wiederbelebung des Spiels zur Vereinsorganisation. Die Gründung der GAA 1884 und spätere formelle Regeln machten aus regionalen Traditionen den modernen Nationalsport."
+      ],
+      "rules": [
+        "Spieler schlagen einen kleinen Ball, den Sliotar, mit einem hölzernen Hurley. Punkte werden ins Tor oder über die Querlatte erzielt; im organisierten Spiel sind Schutzhelme vorgeschrieben."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Gründung der GAA"
+        ],
+        [
+          "1885",
+          "Frühe formelle Regeln"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
     }
   },
   "Ultimate": {
@@ -24627,6 +25837,60 @@
         [
           "1986",
           "بطولات العالم للمنتخبات الوطنية برعاية الاتحاد العالمي للقرص الطائر"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Ultimate frisbee",
+      "date": "1968 (pierwsza znana gra)",
+      "place": "Maplewood, New Jersey, USA",
+      "overview": [
+        "Uczniowie Columbia High School opracowali grę drużynową z latającym dyskiem pod koniec lat 60. XX wieku. Pierwszy znany mecz odbył się w 1968 roku. Drużyny uczelniane i późniejsze mistrzostwa międzynarodowe poszerzyły uczestnictwo, z naciskiem na odpowiedzialność zawodników i fair play."
+      ],
+      "rules": [
+        "Drużyny zdobywają punkty, chwytając dysk w strefie końcowej przeciwnika. Zawodnik trzymający dysk nie może z nim biec. Spirit of the Game podkreśla uczciwą grę i samodzielne sędziowanie przez zawodników."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Pierwsza znana gra"
+        ],
+        [
+          "1986",
+          "Mistrzostwa świata drużyn narodowych pod egidą WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Ultimate Frisbee",
+      "date": "1968 (erstes bekanntes Spiel)",
+      "place": "Maplewood, New Jersey, USA",
+      "overview": [
+        "Schüler der Columbia High School entwickelten Ende der 1960er Jahre ein Mannschaftsspiel mit einer Flugscheibe. Das erste bekannte Spiel fand 1968 statt. Hochschulteams und spätere internationale Meisterschaften erweiterten die Teilnahme, wobei Eigenverantwortung und Fairplay im Mittelpunkt standen."
+      ],
+      "rules": [
+        "Mannschaften erzielen Punkte, indem sie die Scheibe in der gegnerischen Endzone fangen. Ein Spieler mit der Scheibe darf nicht damit laufen. Der Spirit of the Game betont Fairplay und Selbstregulierung durch die Spieler."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Erstes bekanntes Spiel"
+        ],
+        [
+          "1986",
+          "Nationalmannschafts-Weltmeisterschaften unter der WFDF"
         ]
       ],
       "sources": [
@@ -24767,6 +26031,60 @@
           "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
         ]
       ]
+    },
+    "pl": {
+      "title": "Zapasy w stylu klasycznym",
+      "date": "XIX wiek; 1896 (debiut olimpijski)",
+      "place": "Europa kontynentalna; Ateny, Grecja (1896)",
+      "overview": [
+        "Wbrew nazwie współczesny styl klasyczny wyłonił się z europejskich tradycji zapaśniczych, a nie z bezpośredniego odtworzenia starożytnej rywalizacji. Pojawił się na pierwszych nowożytnych igrzyskach w 1896 roku i na stałe powrócił do programu w 1908 roku."
+      ],
+      "rules": [
+        "Zapaśnicy dążą do położenia przeciwnika na łopatki lub zwycięstwa punktowego. Chwyty poniżej pasa i aktywne używanie nóg przeciwko przeciwnikowi są w tym stylu zabronione."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Współczesny debiut olimpijski"
+        ],
+        [
+          "1908",
+          "Stały powrót do programu olimpijskiego"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Griechisch-römisches Ringen",
+      "date": "19. Jahrhundert; 1896 (olympisches Debüt)",
+      "place": "Kontinentaleuropa; Athen, Griechenland (1896)",
+      "overview": [
+        "Trotz seines Namens entstand der moderne griechisch-römische Stil aus europäischen Ringtraditionen, statt antike Wettkämpfe direkt nachzubilden. Er war 1896 bei den ersten Olympischen Spielen der Neuzeit vertreten und kehrte 1908 dauerhaft ins Programm zurück."
+      ],
+      "rules": [
+        "Ringer streben einen Schultersieg oder Punktsieg an. Griffe unterhalb der Taille und der aktive Einsatz der Beine gegen den Gegner sind in diesem Stil verboten."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Neuzeit"
+        ],
+        [
+          "1908",
+          "Dauerhafte Rückkehr ins olympische Programm"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
     }
   },
   "Freestyle wrestling": {
@@ -24899,6 +26217,60 @@
           "https://uww.org/about-uww/history-wrestling-uww"
         ]
       ]
+    },
+    "pl": {
+      "title": "Zapasy w stylu wolnym",
+      "date": "1904 (debiut olimpijski)",
+      "place": "Wielka Brytania i Ameryka Północna; St. Louis, USA (1904)",
+      "overview": [
+        "Współczesny styl wolny rozwinął się z kilku tradycji walki chwytanej, zwłaszcza catch wrestlingu w Wielkiej Brytanii i Ameryce Północnej. Pojawił się na igrzyskach w St. Louis w 1904 roku. Międzynarodowe przepisy później odróżniły styl wolny od klasycznego; zapasy kobiet w stylu wolnym weszły do programu olimpijskiego w 2004 roku."
+      ],
+      "rules": [
+        "Zapaśnicy zdobywają punkty za kontrolowane sprowadzenia, odsłonięcie pleców i inne dozwolone działania lub wygrywają przez położenie na łopatki. W odróżnieniu od stylu klasycznego przepisy stylu wolnego dopuszczają ataki z udziałem nóg."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Debiut olimpijski mężczyzn"
+        ],
+        [
+          "2004",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Freistilringen",
+      "date": "1904 (olympisches Debüt)",
+      "place": "Großbritannien und Nordamerika; St. Louis, USA (1904)",
+      "overview": [
+        "Modernes Freistilringen entwickelte sich aus mehreren Grappling-Traditionen, besonders dem Catch Wrestling in Großbritannien und Nordamerika. Es war 1904 bei den Olympischen Spielen in St. Louis vertreten. Internationale Regeln unterschieden später den Freistil vom griechisch-römischen Ringen; Freistilringen der Frauen wurde 2004 olympisch."
+      ],
+      "rules": [
+        "Ringer erzielen Punkte durch kontrollierte Takedowns, das Bringen des Gegners in die Rückenlage und weitere erlaubte Aktionen oder gewinnen durch Schultersieg. Anders als der griechisch-römische Stil erlaubt der Freistil regelkonforme Angriffe unter Einbeziehung der Beine."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olympisches Debüt der Männer"
+        ],
+        [
+          "2004",
+          "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
     }
   },
   "Kendo": {
@@ -25023,6 +26395,60 @@
         [
           "1970",
           "تأسيس الاتحاد الدولي للكيندو وإقامة أول بطولات العالم"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kendo",
+      "date": "1952 (powojenna federacja); 1970 (federacja międzynarodowa)",
+      "place": "Japonia",
+      "overview": [
+        "Kendo wyewoluowało z japońskich szkół szermierki. Trening z bambusowymi mieczami i ochronnymi zbrojami rozwijał się przez stulecia. All Japan Kendo Federation powstała w 1952 roku, wspierając powojenne odrodzenie, a w 1970 roku powstała federacja międzynarodowa i odbyły się pierwsze mistrzostwa świata."
+      ],
+      "rules": [
+        "Zawodnicy rywalizują z bambusowymi mieczami i zbrojami ochronnymi, dążąc do prawidłowych trafień według ścisłych przepisów sportowych. Etykieta, dyscyplina i kontrolowana praktyka są istotą tradycji."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Założenie All Japan Kendo Federation"
+        ],
+        [
+          "1970",
+          "FIK i pierwsze mistrzostwa świata"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kendō",
+      "date": "1952 (Nachkriegsverband); 1970 (internationaler Verband)",
+      "place": "Japan",
+      "overview": [
+        "Kendō entwickelte sich aus japanischen Schwertkampfschulen. Das Training mit Bambusschwertern und Schutzrüstung entstand über Jahrhunderte. 1952 wurde die All Japan Kendo Federation zur Förderung der Wiederbelebung nach dem Krieg gegründet; 1970 folgten der internationale Verband und die ersten Weltmeisterschaften."
+      ],
+      "rules": [
+        "Praktizierende treten mit Bambusschwertern und Schutzrüstung an und streben gültige Treffer unter strengen Sportregeln an. Etikette, Disziplin und kontrolliertes Üben sind zentrale Bestandteile der Tradition."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Gründung der All Japan Kendo Federation"
+        ],
+        [
+          "1970",
+          "FIK und erste Weltmeisterschaften"
         ]
       ],
       "sources": [
