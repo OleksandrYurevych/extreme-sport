@@ -225,6 +225,72 @@
           "https://theifab.com/history/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Football",
+      "date": "1863 (règles modernes)",
+      "place": "Londres, Angleterre",
+      "overview": [
+        "Des jeux de ballon au pied existaient dans de nombreuses sociétés bien avant le football moderne. Aucun inventeur unique de toutes les formes historiques du jeu n'est attesté.",
+        "Dans la Grande-Bretagne du XIXe siècle, écoles et clubs jouaient selon des règles différentes. La création de la Football Association à Londres en 1863 a établi un cadre commun pour le football, distinct des jeux de type rugby.",
+        "Le sport s'est diffusé grâce aux clubs, aux écoles et aux compétitions internationales. Son attrait repose sur un objectif simple : envoyer le ballon dans le but adverse en associant technique individuelle et tactique collective."
+      ],
+      "rules": [
+        "Deux équipes cherchent à marquer des buts ; le jeu de plein air standard compte onze joueurs par équipe. Les joueurs de champ ne peuvent généralement pas toucher délibérément le ballon de la main."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Création de la Football Association"
+        ],
+        [
+          "1970",
+          "Introduction des cartons rouges et jaunes à la Coupe du monde de la FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Fútbol",
+      "date": "1863 (reglas modernas)",
+      "place": "Londres, Inglaterra",
+      "overview": [
+        "Los juegos de pelota con los pies existían en numerosas sociedades mucho antes del fútbol moderno. No hay un inventor único documentado de todas las formas históricas del juego.",
+        "En la Gran Bretaña del siglo XIX, escuelas y clubes jugaban con reglas diferentes. La creación de la Football Association en Londres en 1863 estableció un marco común para el fútbol asociación, distinto de los juegos de tipo rugby.",
+        "El deporte se difundió mediante clubes, escuelas y competiciones internacionales. Su atractivo se basa en un objetivo sencillo: llevar el balón a la portería rival combinando técnica individual y táctica colectiva."
+      ],
+      "rules": [
+        "Dos equipos intentan marcar goles; el formato habitual al aire libre cuenta con once jugadores por equipo. Los jugadores de campo generalmente no pueden tocar deliberadamente el balón con las manos."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Creación de la Football Association"
+        ],
+        [
+          "1970",
+          "Introducción de las tarjetas rojas y amarillas en la Copa Mundial de la FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
     }
   },
   "Basketball": {
@@ -441,6 +507,72 @@
         [
           "1892",
           "Veröffentlichung der ursprünglichen Regeln"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Basket-ball",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, États-Unis",
+      "overview": [
+        "James Naismith a élaboré le basket-ball en 1891 dans l'établissement aujourd'hui appelé Springfield College. Il devait concevoir une activité en salle adaptée à l'éducation physique hivernale.",
+        "Le jeu initial utilisait des paniers surélevés et un bref ensemble de règles. Il privilégiait les passes et les paniers plutôt que les collisions physiques propres à certains jeux de plein air.",
+        "Avec la diffusion du basket-ball, le matériel et les règles ont évolué. Les compétitions organisées ont contribué à transformer une activité scolaire en sport collectif international."
+      ],
+      "rules": [
+        "Les équipes marquent en lançant le ballon dans un anneau surélevé. Le format standard sur terrain entier compte cinq joueurs par équipe ; le 3x3 est un format compétitif distinct."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith invente le basket-ball"
+        ],
+        [
+          "1892",
+          "Publication des règles originales"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Baloncesto",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, Estados Unidos",
+      "overview": [
+        "James Naismith desarrolló el baloncesto en 1891 en la institución hoy conocida como Springfield College. Su tarea consistía en idear una actividad bajo techo adecuada para la educación física durante el invierno.",
+        "El juego inicial utilizaba cestas elevadas y un breve conjunto de reglas. Daba prioridad a los pases y la anotación frente a los choques físicos característicos de algunos juegos al aire libre.",
+        "A medida que se difundió el baloncesto, evolucionaron el material y las reglas. Las competiciones organizadas ayudaron a convertir una actividad escolar en un deporte colectivo internacional."
+      ],
+      "rules": [
+        "Los equipos puntúan al lanzar el balón a través de un aro elevado. El formato habitual en cancha completa emplea cinco jugadores por equipo; el 3x3 constituye una modalidad competitiva independiente."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith inventa el baloncesto"
+        ],
+        [
+          "1892",
+          "Publicación de las reglas originales"
         ]
       ],
       "sources": [
@@ -709,6 +841,80 @@
           "https://www.fivb.com/celebrating-126-years-of-volleyball/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Volley-ball",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, États-Unis",
+      "overview": [
+        "William G. Morgan a créé le volley-ball en 1895 alors qu'il travaillait dans l'éducation physique au YMCA de Holyoke. Il recherchait un jeu comportant moins de contacts physiques que le basket-ball.",
+        "Initialement appelée Mintonette, l'activité est devenue un jeu compétitif avec filet. Sa diffusion dans plusieurs pays a favorisé l'adoption de règles internationales communes.",
+        "La fondation de la FIVB en 1947 et l'intégration du volley-ball en salle aux Jeux olympiques de 1964 ont marqué des étapes majeures de son développement international."
+      ],
+      "rules": [
+        "Les équipes séparées par un filet cherchent à faire tomber le ballon dans le camp adverse. Le volley-ball en salle compte normalement six joueurs par équipe ; le beach-volley en compte deux."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan crée le jeu"
+        ],
+        [
+          "1947",
+          "Fondation de la FIVB"
+        ],
+        [
+          "1964",
+          "Débuts olympiques à Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Voleibol",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, Estados Unidos",
+      "overview": [
+        "William G. Morgan creó el voleibol en 1895 mientras trabajaba en educación física en la YMCA de Holyoke. Buscaba un juego con menos contacto físico que el baloncesto.",
+        "La actividad, llamada originalmente Mintonette, evolucionó hasta convertirse en un juego competitivo con red. Su difusión entre países favoreció finalmente la adopción de reglas internacionales comunes.",
+        "La fundación de la FIVB en 1947 y la incorporación del voleibol de sala a los Juegos Olímpicos de 1964 fueron hitos importantes de su desarrollo internacional."
+      ],
+      "rules": [
+        "Los equipos, separados por una red, intentan que el balón toque el suelo del campo contrario. El voleibol de sala suele contar con seis jugadores por equipo; el de playa, con dos."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan crea el juego"
+        ],
+        [
+          "1947",
+          "Fundación de la FIVB"
+        ],
+        [
+          "1964",
+          "Debut olímpico en Tokio"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
     }
   },
   "Boxing": {
@@ -925,6 +1131,72 @@
         [
           "1904",
           "Olympisches Debüt der Neuzeit"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Boxe",
+      "date": "688 av. J.-C. (débuts olympiques antiques)",
+      "place": "Olympie, Grèce antique ; racines antérieures ailleurs",
+      "overview": [
+        "Les combats à coups de poing sont antérieurs au sport moderne organisé. Leur première apparition exacte ne peut être attribuée à une année ou à un inventeur précis.",
+        "La boxe est entrée au programme olympique antique en 688 av. J.-C. Les combats antiques différaient considérablement de la boxe réglementée actuelle.",
+        "La boxe moderne a développé des systèmes de reprises, de catégories de poids, de gants et d'arbitrage. Elle est apparue aux Jeux olympiques modernes en 1904."
+      ],
+      "rules": [
+        "Deux adversaires utilisent les coups de poing autorisés selon un règlement défini. L'arbitrage et les protections médicales sont indispensables ; les règles varient selon les formats."
+      ],
+      "timeline": [
+        [
+          "688 BCE",
+          "Boxe aux Jeux olympiques antiques"
+        ],
+        [
+          "1904",
+          "Débuts olympiques modernes"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Boxeo",
+      "date": "688 a. C. (debut olímpico antiguo)",
+      "place": "Olimpia, Grecia antigua; raíces anteriores en otros lugares",
+      "overview": [
+        "La lucha a puñetazos precede al deporte moderno organizado. Su primera aparición exacta no puede atribuirse a un año o inventor concreto.",
+        "El boxeo entró en el programa olímpico antiguo en 688 a. C. Los combates antiguos diferían considerablemente del boxeo reglamentado contemporáneo.",
+        "El boxeo moderno desarrolló sistemas de asaltos, categorías de peso, guantes y arbitraje. Apareció en los Juegos Olímpicos modernos en 1904."
+      ],
+      "rules": [
+        "Dos competidores utilizan golpes de puño permitidos conforme a un reglamento definido. Los árbitros y las medidas de protección médica son esenciales; las reglas varían según la modalidad."
+      ],
+      "timeline": [
+        [
+          "688 BCE",
+          "Boxeo en los Juegos Olímpicos antiguos"
+        ],
+        [
+          "1904",
+          "Debut olímpico moderno"
         ]
       ],
       "sources": [
@@ -1165,6 +1437,72 @@
           "https://worldathletics.org/heritage/history/early-origins-to-1930s"
         ]
       ]
+    },
+    "fr": {
+      "title": "Athlétisme",
+      "date": "1896 (Jeux olympiques modernes) ; 1912 (fédération internationale)",
+      "place": "Athènes, Grèce ; Stockholm, Suède",
+      "overview": [
+        "Courir, sauter et lancer sont des mouvements humains fondamentaux possédant une longue histoire de compétitions organisées. L'athlétisme antique ne peut être attribué à un seul inventeur.",
+        "L'athlétisme figurait aux premiers Jeux olympiques modernes à Athènes en 1896. La normalisation des mesures et des règles de compétition a rendu les résultats de plus en plus comparables.",
+        "En 1912, des représentants de fédérations nationales ont fondé l'IAAF à Stockholm, aujourd'hui appelée World Athletics. Cette organisation internationale a favorisé des règles communes et la reconnaissance des records."
+      ],
+      "rules": [
+        "L'athlétisme comprend les courses sur piste, les sauts, les lancers, les épreuves combinées, la course sur route et la marche athlétique. Les résultats sont évalués selon le temps, la distance, la hauteur ou les points, suivant l'épreuve."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Jeux olympiques modernes d'Athènes"
+        ],
+        [
+          "1912",
+          "Fondation de la fédération internationale"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Atletismo",
+      "date": "1896 (Juegos Olímpicos modernos); 1912 (federación internacional)",
+      "place": "Atenas, Grecia; Estocolmo, Suecia",
+      "overview": [
+        "Correr, saltar y lanzar son movimientos humanos fundamentales con una larga historia de competiciones organizadas. El atletismo antiguo no puede atribuirse a un solo inventor.",
+        "El atletismo se disputó en los primeros Juegos Olímpicos modernos, celebrados en Atenas en 1896. La normalización de las mediciones y las reglas de competición hizo que los resultados fueran cada vez más comparables.",
+        "En 1912, representantes de federaciones nacionales fundaron en Estocolmo la IAAF, actualmente denominada World Athletics. La organización internacional impulsó las reglas comunes y el reconocimiento de récords."
+      ],
+      "rules": [
+        "El atletismo incluye carreras en pista, saltos, lanzamientos, pruebas combinadas, carreras en ruta y marcha atlética. Los resultados se valoran por tiempo, distancia, altura o puntos según la prueba."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Juegos Olímpicos modernos de Atenas"
+        ],
+        [
+          "1912",
+          "Fundación de la federación internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
     }
   },
   "Judo": {
@@ -1365,6 +1703,64 @@
           "https://ijf.org/page/history"
         ]
       ]
+    },
+    "fr": {
+      "title": "Judo",
+      "date": "1882",
+      "place": "Tokyo, Japon",
+      "overview": [
+        "Jigoro Kano a fondé le judo Kodokan en 1882, développant un système éducatif à partir des anciennes traditions japonaises de jujutsu.",
+        "Plutôt que de considérer le combat comme une fin en soi, Kano mettait l'accent sur le développement physique, l'éducation intellectuelle et la conduite éthique. La pratique associe les formes structurées (kata) et la pratique libre (randori).",
+        "Le judo est devenu un sport de compétition international et a fait ses débuts olympiques à Tokyo en 1964."
+      ],
+      "rules": [
+        "Le judo de compétition privilégie les projections et les techniques de contrôle, avec une victoire possible par ippon. Le règlement limite les techniques dangereuses."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Fondation du Kodokan"
+        ],
+        [
+          "1964",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Judo",
+      "date": "1882",
+      "place": "Tokio, Japón",
+      "overview": [
+        "Jigoro Kano fundó el judo Kodokan en 1882, desarrollando un sistema educativo a partir de antiguas tradiciones japonesas de jujutsu.",
+        "En lugar de considerar el combate un fin en sí mismo, Kano destacó el desarrollo físico, la educación intelectual y la conducta ética. La práctica combina formas estructuradas (kata) y práctica libre (randori).",
+        "El judo se convirtió en un deporte competitivo internacional y debutó en los Juegos Olímpicos de Tokio en 1964."
+      ],
+      "rules": [
+        "El judo competitivo destaca las proyecciones y las técnicas de control, con posibilidad de victoria mediante ippon. Las reglas restringen las técnicas peligrosas."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Fundación del Kodokan"
+        ],
+        [
+          "1964",
+          "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
     }
   },
   "Wrestling": {
@@ -1557,6 +1953,64 @@
         [
           "1896",
           "Griechisch-römisches Ringen bei den Olympischen Spielen der Neuzeit"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Lutte",
+      "date": "708 av. J.-C. (étape olympique antique)",
+      "place": "Olympie, Grèce antique ; traditions antérieures dans le monde",
+      "overview": [
+        "La lutte est une forme ancienne de compétition physique dont les traditions existent dans de nombreuses cultures. Son invention ne peut être attribuée à une seule personne ou année.",
+        "La lutte est apparue au programme olympique antique en 708 av. J.-C. La lutte moderne organisée a ensuite développé des règles normalisées et des styles distincts.",
+        "La lutte gréco-romaine figurait aux Jeux d'Athènes de 1896, premiers Jeux olympiques modernes. La lutte libre est ensuite devenue une autre grande discipline olympique."
+      ],
+      "rules": [
+        "Les lutteurs cherchent à contrôler ou à immobiliser leur adversaire sur les épaules, ou à gagner aux points. Les styles gréco-romain et libre diffèrent par les prises autorisées et l'utilisation des jambes."
+      ],
+      "timeline": [
+        [
+          "708 BCE",
+          "Lutte aux Jeux olympiques antiques"
+        ],
+        [
+          "1896",
+          "Lutte gréco-romaine aux Jeux olympiques modernes"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Lucha deportiva",
+      "date": "708 a. C. (hito olímpico antiguo)",
+      "place": "Olimpia, Grecia antigua; tradiciones anteriores en todo el mundo",
+      "overview": [
+        "La lucha es una forma antigua de competición física con tradiciones presentes en numerosas culturas. Su invención no puede atribuirse a una sola persona o año.",
+        "La lucha apareció en el programa olímpico antiguo en 708 a. C. La lucha moderna organizada desarrolló posteriormente reglas normalizadas y estilos diferenciados.",
+        "La lucha grecorromana estuvo presente en Atenas 1896, los primeros Juegos Olímpicos modernos. La lucha libre se convirtió después en otra gran disciplina olímpica."
+      ],
+      "rules": [
+        "Los luchadores intentan controlar o inmovilizar al adversario sobre los hombros, o ganar por puntos. Los estilos grecorromano y libre difieren en los agarres permitidos y el uso de las piernas."
+      ],
+      "timeline": [
+        [
+          "708 BCE",
+          "Lucha en los Juegos Olímpicos antiguos"
+        ],
+        [
+          "1896",
+          "Lucha grecorromana en los Juegos Olímpicos modernos"
         ]
       ],
       "sources": [
@@ -1793,6 +2247,72 @@
           "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
         ]
       ]
+    },
+    "fr": {
+      "title": "Natation",
+      "date": "1837 (étape de la compétition organisée)",
+      "place": "Grande-Bretagne ; racines anciennes dans le monde entier",
+      "overview": [
+        "Depuis l'Antiquité, la natation sert à la survie, au déplacement et aux loisirs. Il n'existe pas de date unique de naissance de la natation elle-même.",
+        "La National Swimming Society a été créée en Grande-Bretagne en 1837, témoignant de l'émergence de la natation de compétition organisée au XIXe siècle.",
+        "La natation figurait aux Jeux olympiques modernes de 1896. L'organisation internationale et les règles communes de compétition se sont développées au XXe siècle."
+      ],
+      "rules": [
+        "La natation en piscine comprend la nage libre, le dos, la brasse, le papillon et les épreuves quatre nages. La natation en eau libre constitue un format distinct."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Débuts olympiques modernes"
+        ],
+        [
+          "1908",
+          "Fondation de la fédération internationale"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Natación",
+      "date": "1837 (hito de la competición organizada)",
+      "place": "Gran Bretaña; raíces antiguas en todo el mundo",
+      "overview": [
+        "Desde la Antigüedad, la natación ha servido para la supervivencia, el transporte y la recreación. No existe una fecha única de fundación de la natación en sí.",
+        "La National Swimming Society se estableció en Gran Bretaña en 1837, reflejando el surgimiento de la natación competitiva organizada en el siglo XIX.",
+        "La natación estuvo presente en los Juegos Olímpicos modernos de 1896. La organización internacional y las reglas comunes de competición siguieron desarrollándose durante el siglo XX."
+      ],
+      "rules": [
+        "La natación en piscina incluye pruebas de estilo libre, espalda, braza, mariposa y estilos combinados. La natación en aguas abiertas es una modalidad competitiva independiente."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Debut olímpico moderno"
+        ],
+        [
+          "1908",
+          "Fundación de la federación internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
     }
   },
   "Weightlifting": {
@@ -2021,6 +2541,72 @@
           "https://iwf.sport/weightlifting_/history/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Haltérophilie",
+      "date": "1896 (étape olympique moderne)",
+      "place": "Athènes, Grèce ; traditions de force antérieures dans le monde",
+      "overview": [
+        "Soulever des objets lourds pour éprouver sa force existe depuis des siècles dans diverses cultures. Les concours de force sont bien plus anciens que le sport moderne avec barre.",
+        "L'haltérophilie figurait aux premiers Jeux olympiques modernes à Athènes en 1896, à une époque où les formats différaient de ceux d'aujourd'hui.",
+        "Le développement de l'organisation internationale à partir de 1905 et la normalisation ultérieure des mouvements et catégories de poids ont transformé l'haltérophilie en un sport très réglementé."
+      ],
+      "rules": [
+        "L'haltérophilie olympique moderne comprend l'arraché et l'épaulé-jeté. Les athlètes concourent par catégorie de poids ; le total de leurs meilleurs essais réussis détermine le résultat."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Premiers Jeux olympiques modernes"
+        ],
+        [
+          "1905",
+          "Origines de la fédération internationale"
+        ],
+        [
+          "1913",
+          "Premières catégories de poids corporel"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Halterofilia",
+      "date": "1896 (hito olímpico moderno)",
+      "place": "Atenas, Grecia; tradiciones de fuerza anteriores en todo el mundo",
+      "overview": [
+        "Levantar objetos pesados como prueba de fuerza ha existido durante siglos en diversas culturas. El origen de los concursos de fuerza es mucho más antiguo que el deporte moderno con barra.",
+        "La halterofilia se incluyó en los primeros Juegos Olímpicos modernos de Atenas en 1896, cuando los formatos de competición diferían de los actuales.",
+        "El desarrollo de la organización internacional desde 1905 y la posterior normalización de los levantamientos y las categorías de peso transformaron la halterofilia en un deporte muy reglamentado."
+      ],
+      "rules": [
+        "La halterofilia olímpica moderna consta de arrancada y dos tiempos. Los atletas compiten por categorías de peso y el resultado se determina sumando sus mejores levantamientos válidos."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Primeros Juegos Olímpicos modernos"
+        ],
+        [
+          "1905",
+          "Orígenes de la federación internacional"
+        ],
+        [
+          "1913",
+          "Primeras categorías de peso corporal"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
     }
   },
   "Tennis": {
@@ -2221,6 +2807,64 @@
           "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Tennis",
+      "date": "Années 1870 (tennis sur gazon moderne)",
+      "place": "Grande-Bretagne ; antécédents européens médiévaux",
+      "overview": [
+        "Le tennis moderne trouve ses racines dans des jeux de cour européens plus anciens, dont certains consistaient à frapper une balle avec la main ou une raquette.",
+        "Le tennis sur gazon s'est développé dans la Grande-Bretagne du XIXe siècle ; le matériel transportable et les règles publiées ont favorisé sa diffusion dans les années 1870. Wimbledon a débuté en 1877.",
+        "Les tournois internationaux et les règles normalisées ont contribué à faire du tennis un sport mondial. Ses formats comprennent le simple, le double et le double mixte."
+      ],
+      "rules": [
+        "Les joueurs frappent une balle par-dessus un filet dans le court adverse. Le système de comptage utilise des points, des jeux et des sets ; la surface et le format influencent les tactiques."
+      ],
+      "timeline": [
+        [
+          "1870s",
+          "Diffusion du tennis sur gazon"
+        ],
+        [
+          "1877",
+          "Premier championnat de Wimbledon"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Tenis",
+      "date": "Década de 1870 (tenis moderno sobre hierba)",
+      "place": "Gran Bretaña; antecedentes europeos medievales",
+      "overview": [
+        "El tenis moderno tiene raíces en antiguos juegos europeos de cancha, incluidos aquellos en los que se golpeaba una pelota con la mano o una raqueta.",
+        "El tenis sobre hierba se desarrolló en la Gran Bretaña del siglo XIX; el material portátil y las reglas publicadas facilitaron su difusión durante la década de 1870. Wimbledon comenzó en 1877.",
+        "Los torneos internacionales y las reglas normalizadas contribuyeron a convertir el tenis en un deporte mundial. Sus formatos competitivos incluyen individuales, dobles y dobles mixtos."
+      ],
+      "rules": [
+        "Los jugadores golpean la pelota por encima de una red hacia la cancha contraria. La puntuación se organiza en puntos, juegos y sets; la superficie y el formato influyen en la táctica."
+      ],
+      "timeline": [
+        [
+          "1870s",
+          "Difusión del tenis sobre hierba"
+        ],
+        [
+          "1877",
+          "Primer campeonato de Wimbledon"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
     }
   },
   "Calisthenics": {
@@ -2371,6 +3015,52 @@
         [
           "19th century",
           "Calisthenics entwickelt sich zu einem System der Leibeserziehung."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Callisthénie",
+      "date": "Début du XIXe siècle (mouvement éducatif documenté)",
+      "place": "Grande-Bretagne et Europe ; traditions d'exercice plus anciennes dans le monde",
+      "overview": [
+        "Les exercices au poids du corps n'ont pas d'inventeur unique. Dans la Grande-Bretagne du XIXe siècle, la callisthénie est devenue une approche identifiable de l'éducation physique, notamment grâce à l'enseignement de Marian Mason. Les traditions d'exercice antérieures ne doivent pas être confondues avec la fondation d'une discipline compétitive moderne."
+      ],
+      "rules": [
+        "Le terme recouvre aujourd'hui des exercices au poids du corps, notamment les pompes, les tractions et les positions statiques contrôlées. Le street workout de compétition est un développement apparenté mais distinct."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "La callisthénie se développe comme système d'éducation physique."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Calistenia",
+      "date": "Principios del siglo XIX (movimiento educativo documentado)",
+      "place": "Gran Bretaña y Europa; tradiciones de ejercicio anteriores en todo el mundo",
+      "overview": [
+        "El ejercicio con el peso corporal no tiene un inventor único. En la Gran Bretaña del siglo XIX, la calistenia se convirtió en un método reconocible de educación física, que incluía la enseñanza de Marian Mason. Las tradiciones de ejercicio anteriores no deben confundirse con la fundación de una disciplina competitiva moderna."
+      ],
+      "rules": [
+        "Hoy el término abarca ejercicios con el peso corporal, como flexiones, dominadas y posiciones estáticas controladas. El street workout competitivo es un desarrollo relacionado, pero distinto."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "La calistenia se desarrolla como sistema de educación física."
         ]
       ],
       "sources": [
@@ -2537,6 +3227,52 @@
           "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
         ]
       ]
+    },
+    "fr": {
+      "title": "Acrobatie",
+      "date": "Âge du bronze (premiers témoignages artistiques) ; 1999 (championnats FIG)",
+      "place": "Cultures anciennes ; Gand, Belgique (1999)",
+      "overview": [
+        "Le mouvement acrobatique possède des racines profondes dans les arts du spectacle et la culture physique. Des images de l'âge du bronze montrent des prouesses telles que le saut au-dessus de taureaux, mais n'établissent pas un lieu de naissance unique. Les arts du cirque, les équilibres en duo et les acrobaties au sol ont ensuite développé des traditions différentes."
+      ],
+      "rules": [
+        "La gymnastique acrobatique de compétition se pratique en duos et groupes, qui présentent des exercices d'équilibre, dynamiques et combinés en musique. Les juges évaluent l'exécution, la difficulté et l'aspect artistique. En 1999, Gand a accueilli les premiers championnats du monde de l'ère FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Premiers championnats du monde d'acrobatie sous l'égide de la FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Acrobacia",
+      "date": "Edad del Bronce (primeros testimonios artísticos); 1999 (hito de campeonatos FIG)",
+      "place": "Culturas antiguas; Gante, Bélgica (1999)",
+      "overview": [
+        "El movimiento acrobático tiene profundas raíces en los espectáculos y la cultura física. Imágenes de la Edad del Bronce muestran proezas como saltar sobre toros, pero no establecen un lugar de nacimiento único de la acrobacia. El circo, los equilibrios en pareja y las acrobacias de suelo desarrollaron posteriormente tradiciones diferentes."
+      ],
+      "rules": [
+        "La gimnasia acrobática competitiva emplea parejas y grupos que realizan ejercicios de equilibrio, dinámicos y combinados con música. Los jueces valoran ejecución, dificultad y calidad artística. En 1999 Gante acogió los primeros campeonatos mundiales de la era FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Primeros campeonatos mundiales de acrobacia bajo la FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
     }
   },
   "Artistic gymnastics": {
@@ -2687,6 +3423,52 @@
         [
           "1896",
           "Gerätturnen bei den ersten Olympischen Spielen der Neuzeit."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Gymnastique artistique",
+      "date": "1881 (étape fédérale) ; 1896 (Jeux olympiques)",
+      "place": "Europe ; Athènes, Grèce (1896)",
+      "overview": [
+        "La gymnastique moderne est issue des traditions européennes d'éducation physique, avec des antécédents plus anciens dans de nombreuses cultures. Une fédération internationale a été créée en 1881, et la gymnastique artistique a figuré aux premiers Jeux olympiques modernes en 1896. Au fil du temps, les agrès et les systèmes de notation ont été normalisés."
+      ],
+      "rules": [
+        "Les athlètes exécutent des exercices aux agrès, associant force, équilibre, souplesse et précision. Les programmes masculins et féminins diffèrent par les agrès ; la difficulté et l'exécution sont notées."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Gymnastique artistique aux premiers Jeux olympiques modernes."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Gimnasia artística",
+      "date": "1881 (hito federativo); 1896 (Juegos Olímpicos)",
+      "place": "Europa; Atenas, Grecia (1896)",
+      "overview": [
+        "La gimnasia moderna surgió de las tradiciones europeas de educación física, con antecedentes más antiguos en numerosas culturas. En 1881 se estableció una federación internacional y la gimnasia artística se incluyó en los primeros Juegos Olímpicos modernos en 1896. Con el tiempo se normalizaron los aparatos y los sistemas de puntuación."
+      ],
+      "rules": [
+        "Los atletas realizan ejercicios en aparatos, combinando fuerza, equilibrio, flexibilidad y precisión. Los programas masculino y femenino difieren en sus aparatos; se puntúan dificultad y ejecución."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Gimnasia artística en los primeros Juegos Olímpicos modernos."
         ]
       ],
       "sources": [
@@ -2853,6 +3635,52 @@
           "https://www.jka.or.jp/en/about-jka/history/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Karaté",
+      "date": "Début du XXe siècle (diffusion moderne)",
+      "place": "Okinawa et Japon continental",
+      "overview": [
+        "Le karaté a évolué à partir des traditions martiales d'Okinawa, dont la pratique appelée Te. Ses débuts précis ne peuvent être rattachés à une seule année. Gichin Funakoshi a contribué à introduire la discipline au Japon continental, puis son enseignement organisé s'est diffusé internationalement."
+      ],
+      "rules": [
+        "Le karaté sportif comprend le kata, où des séquences normalisées sont évaluées, et le kumite, combat compétitif contrôlé. Les règles et la notation dépendent de l'organisation."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "La JKA commence à envoyer des instructeurs à l'étranger."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Kárate",
+      "date": "Principios del siglo XX (difusión moderna)",
+      "place": "Okinawa y Japón continental",
+      "overview": [
+        "El kárate evolucionó a partir de las tradiciones marciales de Okinawa, incluida la práctica conocida como Te. Sus comienzos exactos no pueden atribuirse a un solo año. Gichin Funakoshi ayudó a introducir la disciplina en el Japón continental y la enseñanza organizada se difundió posteriormente a escala internacional."
+      ],
+      "rules": [
+        "El kárate deportivo incluye kata, en el que se evalúan secuencias normalizadas, y kumite, combate competitivo controlado. Las reglas y la puntuación dependen de la organización."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "La JKA comienza a enviar instructores al extranjero."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
     }
   },
   "Mixed martial arts (MMA)": {
@@ -3003,6 +3831,52 @@
         [
           "1993",
           "Start der UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Arts martiaux mixtes (MMA)",
+      "date": "1993 (lancement de l'UFC, popularisation moderne)",
+      "place": "États-Unis ; traditions de combat mixte antérieures dans le monde",
+      "overview": [
+        "Les arts martiaux mixtes associent des techniques issues de plusieurs disciplines de combat. Des concours antérieurs existaient dans différents pays : 1993 ne correspond donc pas à l'invention du combat mixte lui-même. Le lancement de l'UFC en 1993 a donné au format moderne une plus grande visibilité internationale. Les modifications réglementaires de la décennie suivante ont contribué à normaliser le sport."
+      ],
+      "rules": [
+        "Le MMA combine techniques de frappe et de lutte dans un cadre réglementaire défini. Les catégories de poids, les arbitres et les mesures médicales distinguent la compétition réglementée du combat incontrôlé."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Lancement de l'UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Artes marciales mixtas (MMA)",
+      "date": "1993 (lanzamiento de UFC, popularización moderna)",
+      "place": "Estados Unidos; tradiciones anteriores de combate mixto en todo el mundo",
+      "overview": [
+        "Las artes marciales mixtas combinan técnicas de diversas disciplinas de combate. Existieron competiciones anteriores en distintos países, por lo que 1993 no es la fecha de invención del combate mixto en sí. El lanzamiento de UFC en 1993 dio mayor visibilidad internacional al formato moderno. Los cambios reglamentarios de la década siguiente ayudaron a normalizar el deporte."
+      ],
+      "rules": [
+        "Las MMA combinan golpeo y lucha de agarre dentro de un reglamento definido. Las categorías de peso, los árbitros y las medidas médicas distinguen la competición reglamentada de la lucha sin control."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Lanzamiento de UFC."
         ]
       ],
       "sources": [
@@ -3260,6 +4134,78 @@
           "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
         ]
       ]
+    },
+    "fr": {
+      "title": "Rugby à XV",
+      "date": "1871 (premier match international)",
+      "place": "Grande-Bretagne",
+      "overview": [
+        "Le rugby est issu du football pratiqué dans les écoles britanniques. L'histoire selon laquelle William Webb Ellis aurait ramassé le ballon en 1823 est une légende fondatrice, non une invention solidement documentée. Les clubs ont progressivement adopté des règles communes, permettant des compétitions organisées.",
+        "En 1871, l'Écosse et l'Angleterre ont disputé le premier match international de rugby à XV. Celui-ci s'est développé séparément du rugby à XIII après la scission de 1895. Les compétitions internationales ont aidé à diffuser le jeu au-delà de la Grande-Bretagne."
+      ],
+      "rules": [
+        "Des équipes de quinze joueurs font avancer le ballon en courant, en le frappant au pied et en effectuant des passes vers l'arrière. Les essais, transformations, pénalités et drops contribuent au score."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Légende fondatrice traditionnelle"
+        ],
+        [
+          "1871",
+          "Premier match international"
+        ],
+        [
+          "1895",
+          "Scission entre rugby à XV et rugby à XIII"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Rugby a XV",
+      "date": "1871 (primer partido internacional)",
+      "place": "Gran Bretaña",
+      "overview": [
+        "El rugby se desarrolló a partir del fútbol escolar británico. La historia de que William Webb Ellis recogió el balón en 1823 es una leyenda fundacional, no una invención sólidamente documentada. Los clubes adoptaron gradualmente reglas comunes que hicieron posible la competición organizada.",
+        "En 1871 Escocia e Inglaterra disputaron el primer partido internacional de rugby a XV. Esta modalidad se desarrolló por separado del rugby a XIII tras la escisión de 1895. Las competiciones internacionales contribuyeron a difundir el juego fuera de Gran Bretaña."
+      ],
+      "rules": [
+        "Equipos de quince jugadores avanzan con el balón corriendo, pateando y pasando hacia atrás. Los ensayos, conversiones, golpes de castigo y drops contribuyen a la puntuación."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Leyenda fundacional tradicional"
+        ],
+        [
+          "1871",
+          "Primer partido internacional"
+        ],
+        [
+          "1895",
+          "Escisión entre rugby a XV y rugby a XIII"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
     }
   },
   "Baseball": {
@@ -3445,6 +4391,62 @@
         [
           "1846",
           "Belegtes Spiel auf den Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Baseball",
+      "date": "1845 (règles des Knickerbockers)",
+      "place": "New York, États-Unis",
+      "overview": [
+        "Le baseball est issu de jeux de batte et de balle plus anciens. Aucun inventeur unique ne peut être établi. Le club new-yorkais des Knickerbockers a adopté des règles écrites en septembre 1845, étape importante du développement du jeu moderne.",
+        "Les archives de matchs de 1845 montrent pourquoi la célèbre rencontre de 1846 ne doit pas être présentée comme le premier match de baseball de l'histoire. Les clubs, les ligues professionnelles et la normalisation des règles ont ensuite façonné ce sport."
+      ],
+      "rules": [
+        "Deux équipes alternent entre la frappe et la défense. Les frappeurs tentent d'atteindre les bases et de marquer des points ; les défenseurs cherchent à éliminer les adversaires. Un match professionnel standard compte neuf manches."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Adoption des règles des Knickerbockers"
+        ],
+        [
+          "1846",
+          "Match documenté à Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Béisbol",
+      "date": "1845 (reglas de los Knickerbockers)",
+      "place": "Nueva York, Estados Unidos",
+      "overview": [
+        "El béisbol surgió de juegos anteriores de bate y pelota. No se puede establecer un inventor único. El club neoyorquino Knickerbocker adoptó reglas escritas en septiembre de 1845, un hito importante en el desarrollo del juego moderno.",
+        "Los registros de partidos de 1845 muestran por qué el famoso encuentro de 1846 no debe describirse como el primer partido de béisbol de la historia. Los clubes, las ligas profesionales y las reglas normalizadas configuraron posteriormente el deporte."
+      ],
+      "rules": [
+        "Dos equipos alternan el bateo y la defensa. Los bateadores intentan alcanzar bases y anotar carreras; los defensores buscan conseguir eliminaciones. Un partido profesional estándar consta de nueve entradas."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Adopción de las reglas de los Knickerbockers"
+        ],
+        [
+          "1846",
+          "Partido documentado en Elysian Fields"
         ]
       ],
       "sources": [
@@ -3702,6 +4704,78 @@
           "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
         ]
       ]
+    },
+    "fr": {
+      "title": "Cricket",
+      "date": "1744 (premières règles écrites)",
+      "place": "Angleterre",
+      "overview": [
+        "Le cricket est né en Angleterre avant la rédaction de ses premières règles officielles. Le code de 1744 et ses révisions ultérieures ont établi une base pour des compétitions cohérentes.",
+        "Le jeu s'est diffusé internationalement par les voyages, le commerce et l'expansion coloniale. En 1844, les États-Unis et le Canada ont disputé un match international, et les rencontres Angleterre-Australie de 1877 sont reconnues comme les premiers Test matches."
+      ],
+      "rules": [
+        "Des équipes de onze joueurs alternent entre la frappe et la défense. Les points sont marqués en courant entre les guichets ou en envoyant la balle aux limites du terrain. Le cricket Test, les matchs d'un jour et le Twenty20 diffèrent par leur durée et leur format."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Rédaction des premières règles"
+        ],
+        [
+          "1844",
+          "Match international États-Unis–Canada"
+        ],
+        [
+          "1877",
+          "Premiers Test matches reconnus"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Críquet",
+      "date": "1744 (primeras reglas escritas)",
+      "place": "Inglaterra",
+      "overview": [
+        "El críquet se originó en Inglaterra antes de que se redactaran sus primeras reglas formales. El código de 1744 y sus revisiones posteriores establecieron una base para una competición uniforme.",
+        "El juego se difundió internacionalmente mediante los viajes, el comercio y la expansión colonial. En 1844 Estados Unidos y Canadá disputaron un partido internacional, y los encuentros Inglaterra-Australia de 1877 se reconocen como los primeros partidos Test."
+      ],
+      "rules": [
+        "Los equipos de once jugadores alternan el bateo y la defensa. Se anotan carreras corriendo entre los wickets o golpeando la pelota hasta los límites del campo. El críquet Test, de un día y Twenty20 difieren en duración y formato."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Redacción de las primeras reglas"
+        ],
+        [
+          "1844",
+          "Partido internacional Estados Unidos–Canadá"
+        ],
+        [
+          "1877",
+          "Primeros partidos Test reconocidos"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
     }
   },
   "Ice hockey": {
@@ -3911,6 +4985,70 @@
         [
           "1908",
           "Gründung des internationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Hockey sur glace",
+      "date": "1875 (match organisé en salle)",
+      "place": "Montréal, Canada",
+      "overview": [
+        "Le hockey sur glace a évolué à partir de jeux plus anciens de crosse et de balle pratiqués sur la glace. Son développement ne peut être attribué à une seule invention. Un match organisé en salle s'est déroulé à la patinoire Victoria de Montréal le 3 mars 1875.",
+        "Les règles et les clubs se sont développés au Canada à la fin du XIXe siècle. La fédération internationale a été fondée en 1908, créant une base institutionnelle pour les compétitions internationales."
+      ],
+      "rules": [
+        "Les équipes utilisent des crosses pour envoyer un palet dans le but adverse. Le jeu standard compte cinq patineurs et un gardien par équipe, avec des remplacements, des pénalités et trois périodes."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Match organisé à Montréal"
+        ],
+        [
+          "1908",
+          "Fondation de la fédération internationale"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Hockey sobre hielo",
+      "date": "1875 (partido organizado bajo techo)",
+      "place": "Montreal, Canadá",
+      "overview": [
+        "El hockey sobre hielo evolucionó a partir de juegos anteriores de palo y pelota sobre hielo. Su desarrollo no puede atribuirse a una única invención. El 3 de marzo de 1875 se celebró un partido organizado bajo techo en la pista Victoria de Montreal.",
+        "Las reglas y los clubes se desarrollaron en Canadá a finales del siglo XIX. La federación internacional se fundó en 1908, proporcionando una base institucional para la competición internacional."
+      ],
+      "rules": [
+        "Los equipos utilizan palos para dirigir un disco a la portería contraria. El juego estándar emplea cinco patinadores y un portero por equipo, con sustituciones, penalizaciones y tres periodos."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Partido organizado en Montreal"
+        ],
+        [
+          "1908",
+          "Fundación de la federación internacional"
         ]
       ],
       "sources": [
@@ -4172,6 +5310,78 @@
           "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
         ]
       ]
+    },
+    "fr": {
+      "title": "Handball",
+      "date": "Début du XXe siècle ; débuts olympiques en 1936",
+      "place": "Europe du Nord et centrale",
+      "overview": [
+        "Le handball moderne est issu de jeux de ballon européens et de traditions d'éducation physique. Des formats en plein air et en salle sont apparus ; aucune date unique ne résume l'ensemble de cette évolution.",
+        "Le handball à onze est apparu aux Jeux de Berlin en 1936. La fédération internationale a été fondée en 1946. Le handball masculin en salle est entré au programme olympique à Munich en 1972, suivi du handball féminin en 1976."
+      ],
+      "rules": [
+        "Les équipes en salle comptent sept joueurs, dont le gardien. Les joueurs se font des passes, dribblent et tirent au but adverse."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Handball à onze aux Jeux olympiques"
+        ],
+        [
+          "1946",
+          "Fondation de l'IHF"
+        ],
+        [
+          "1972",
+          "Débuts olympiques masculins en salle"
+        ],
+        [
+          "1976",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Balonmano",
+      "date": "Principios del siglo XX; debut olímpico en 1936",
+      "place": "Europa septentrional y central",
+      "overview": [
+        "El balonmano moderno se desarrolló a partir de juegos europeos de pelota y tradiciones de educación física. Surgieron modalidades al aire libre y bajo techo; ninguna fecha única recoge todo el proceso.",
+        "El balonmano de campo apareció en Berlín en 1936. La federación internacional se fundó en 1946. El balonmano masculino de sala entró en el programa olímpico en Múnich en 1972, seguido del femenino en 1976."
+      ],
+      "rules": [
+        "Los equipos de sala cuentan con siete jugadores, incluido el portero. Los jugadores pasan, botan y lanzan el balón hacia la portería contraria."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Balonmano de campo en los Juegos Olímpicos"
+        ],
+        [
+          "1946",
+          "Fundación de la IHF"
+        ],
+        [
+          "1972",
+          "Debut olímpico masculino de sala"
+        ],
+        [
+          "1976",
+          "Debut olímpico femenino"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
     }
   },
   "American football": {
@@ -4393,6 +5603,70 @@
           "https://www.profootballhof.com/football-history/birth-of-pro-football"
         ]
       ]
+    },
+    "fr": {
+      "title": "Football américain",
+      "date": "Années 1880 (règles modernes)",
+      "place": "États-Unis",
+      "overview": [
+        "Le football américain s'est développé à partir des traditions du football association et du rugby dans les universités américaines. La rencontre Rutgers-Princeton de 1869 était plus proche du football association que du football américain actuel.",
+        "Walter Camp a contribué à transformer le jeu de type rugby durant les années 1880, en introduisant un système distinct de possession et de tentatives. Les compétitions professionnelles se sont ensuite développées à partir des clubs sportifs."
+      ],
+      "rules": [
+        "Les équipes font avancer le ballon en courant et en effectuant des passes, cherchant à marquer des touchdowns ou des field goals. Une série de tentatives limite les possibilités de progression."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Rencontre universitaire Rutgers-Princeton"
+        ],
+        [
+          "1880s",
+          "Réformes des règles par Camp"
+        ],
+        [
+          "1892",
+          "Premier paiement professionnel documenté"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Fútbol americano",
+      "date": "Década de 1880 (reglas modernas)",
+      "place": "Estados Unidos",
+      "overview": [
+        "El fútbol americano se desarrolló a partir de las tradiciones del fútbol asociación y el rugby en las universidades estadounidenses. El encuentro Rutgers-Princeton de 1869 se parecía más al fútbol asociación que al fútbol americano actual.",
+        "Walter Camp contribuyó a transformar el juego de tipo rugby durante la década de 1880, introduciendo un sistema diferenciado de posesión y oportunidades. La competición profesional se desarrolló posteriormente a partir de clubes deportivos."
+      ],
+      "rules": [
+        "Los equipos avanzan con el balón mediante carreras y pases, buscando touchdowns o goles de campo. Una serie de oportunidades limita las posibilidades de avanzar."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Encuentro universitario Rutgers-Princeton"
+        ],
+        [
+          "1880s",
+          "Reformas reglamentarias de Camp"
+        ],
+        [
+          "1892",
+          "Pago profesional temprano documentado"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
     }
   },
   "Table tennis": {
@@ -4606,6 +5880,70 @@
         [
           "1988",
           "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Tennis de table",
+      "date": "Fin du XIXe siècle ; 1926 (étape fédérale)",
+      "place": "Angleterre ; Berlin et Londres (1926)",
+      "overview": [
+        "Le tennis de table a évolué comme adaptation en salle des jeux de raquette après la popularisation du tennis sur gazon à la fin du XIXe siècle. Le matériel initial variait considérablement.",
+        "L'organisation internationale en 1926 a établi des structures communes de compétition et les premiers championnats du monde à Londres. Le tennis de table est devenu olympique en 1988."
+      ],
+      "rules": [
+        "En simple ou en double, les joueurs frappent une balle légère par-dessus un filet installé sur une table. Les effets, le placement et la rapidité de réaction déterminent les tactiques."
+      ],
+      "timeline": [
+        [
+          "1880s",
+          "La popularité du tennis sur gazon stimule les variantes en salle"
+        ],
+        [
+          "1926",
+          "ITTF et premiers championnats du monde"
+        ],
+        [
+          "1988",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Tenis de mesa",
+      "date": "Finales del siglo XIX; 1926 (hito federativo)",
+      "place": "Inglaterra; Berlín y Londres (1926)",
+      "overview": [
+        "El tenis de mesa evolucionó como adaptación bajo techo de los juegos de raqueta después de que el tenis sobre hierba ganara popularidad a finales del siglo XIX. El material inicial variaba considerablemente.",
+        "La organización internacional en 1926 estableció estructuras comunes de competición y los primeros campeonatos mundiales en Londres. El tenis de mesa entró en los Juegos Olímpicos en 1988."
+      ],
+      "rules": [
+        "En individuales y dobles, los jugadores golpean una pelota ligera sobre una red instalada en una mesa. Los efectos, la colocación y la velocidad de reacción determinan la táctica."
+      ],
+      "timeline": [
+        [
+          "1880s",
+          "La popularidad del tenis sobre hierba estimula las variantes de interior"
+        ],
+        [
+          "1926",
+          "ITTF y primeros campeonatos mundiales"
+        ],
+        [
+          "1988",
+          "Debut olímpico"
         ]
       ],
       "sources": [
@@ -4863,6 +6201,78 @@
           "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
         ]
       ]
+    },
+    "fr": {
+      "title": "Badminton",
+      "date": "XIXe siècle ; 1934 (étape fédérale)",
+      "place": "Inde britannique et Grande-Bretagne",
+      "overview": [
+        "Des jeux de volant plus anciens existaient dans plusieurs cultures. Le badminton moderne s'est développé à partir de pratiques du XIXe siècle en Inde britannique et en Grande-Bretagne, plutôt qu'à une date d'invention unique et certaine.",
+        "La fédération internationale a été fondée à Londres le 5 juillet 1934. Le badminton est devenu un sport olympique à médailles en 1992, et la fédération a adopté le nom BWF en 2006."
+      ],
+      "rules": [
+        "Les joueurs utilisent des raquettes pour frapper un volant par-dessus un filet. Le simple et le double exigent agilité, précision du placement et changements rapides de direction."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Développement du jeu moderne"
+        ],
+        [
+          "1934",
+          "Fondation de la fédération internationale"
+        ],
+        [
+          "1992",
+          "Débuts olympiques avec médailles"
+        ],
+        [
+          "2006",
+          "Adoption du nom BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Bádminton",
+      "date": "Siglo XIX; 1934 (hito federativo)",
+      "place": "India británica y Gran Bretaña",
+      "overview": [
+        "En varias culturas existían juegos anteriores con volante. El bádminton moderno se desarrolló mediante prácticas del siglo XIX en la India británica y Gran Bretaña, más que en una fecha única de invención firmemente establecida.",
+        "La federación internacional se fundó en Londres el 5 de julio de 1934. El bádminton se convirtió en deporte olímpico con medallas en 1992 y la federación adoptó el nombre BWF en 2006."
+      ],
+      "rules": [
+        "Los jugadores utilizan raquetas para golpear un volante por encima de una red. Las modalidades individual y de dobles requieren agilidad, colocación precisa y cambios rápidos de dirección."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Desarrollo del juego moderno"
+        ],
+        [
+          "1934",
+          "Fundación de la federación internacional"
+        ],
+        [
+          "1992",
+          "Debut olímpico con medallas"
+        ],
+        [
+          "2006",
+          "Adopción del nombre BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
     }
   },
   "Golf": {
@@ -5056,6 +6466,62 @@
           "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Golf",
+      "date": "1457 (preuve documentaire) ; 1744 (règles écrites)",
+      "place": "Écosse",
+      "overview": [
+        "L'invention exacte du golf reste incertaine. Un acte du Parlement écossais de 1457 interdisant le golf et le football démontre que le golf était déjà connu à cette époque.",
+        "Des règles écrites de compétition sont apparues à Édimbourg en 1744. Les clubs et les parcours ont ensuite développé des conventions communes, notamment le parcours familier de dix-huit trous."
+      ],
+      "rules": [
+        "Les joueurs cherchent à terminer un parcours avec le moins de coups possible. Le stroke play et le match play sont des formats de comptage distincts."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Document du Parlement écossais"
+        ],
+        [
+          "1744",
+          "Règles écrites de compétition"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Golf",
+      "date": "1457 (prueba documental); 1744 (reglas escritas)",
+      "place": "Escocia",
+      "overview": [
+        "La invención exacta del golf es incierta. Una ley del Parlamento escocés de 1457 que prohibía el golf y el fútbol demuestra que el golf ya era conocido en aquella época.",
+        "En Edimburgo aparecieron reglas escritas de competición en 1744. Los clubes y campos desarrollaron posteriormente convenciones comunes, incluida la conocida vuelta de dieciocho hoyos."
+      ],
+      "rules": [
+        "Los jugadores intentan completar un recorrido con el menor número de golpes posible. El juego por golpes y el juego por hoyos son formatos de puntuación distintos."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Registro del Parlamento escocés"
+        ],
+        [
+          "1744",
+          "Reglas escritas de competición"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
     }
   },
   "Fencing": {
@@ -5241,6 +6707,62 @@
         [
           "1913",
           "Gründung der FIE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Escrime",
+      "date": "1896 (étape olympique moderne)",
+      "place": "Europe ; Athènes, Grèce (Jeux olympiques)",
+      "overview": [
+        "L'escrime sportive moderne est issue du maniement historique de l'épée et des traditions européennes d'enseignement. Le passage du combat pratique à la compétition réglementée s'est accompagné de changements de matériel et de notation.",
+        "L'escrime figurait aux premiers Jeux olympiques modernes de 1896. La création de la fédération internationale en 1913 a contribué à coordonner les règles et les compétitions internationales."
+      ],
+      "rules": [
+        "L'escrime de compétition comprend trois armes : fleuret, épée et sabre. Les surfaces valables et les conventions de notation diffèrent ; le matériel de protection est indispensable."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques modernes"
+        ],
+        [
+          "1913",
+          "Fondation de la FIE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Esgrima",
+      "date": "1896 (hito olímpico moderno)",
+      "place": "Europa; Atenas, Grecia (Juegos Olímpicos)",
+      "overview": [
+        "La esgrima deportiva moderna surgió del manejo histórico de la espada y de las tradiciones europeas de enseñanza. La transición del combate práctico a la competición reglamentada implicó cambios en el material y la puntuación.",
+        "La esgrima estuvo presente en los primeros Juegos Olímpicos modernos de 1896. La creación de la federación internacional en 1913 contribuyó a coordinar las reglas y las competiciones internacionales."
+      ],
+      "rules": [
+        "La esgrima competitiva tiene tres armas: florete, espada y sable. Sus zonas válidas de toque y convenciones de puntuación difieren; el equipo de protección es esencial."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico moderno"
+        ],
+        [
+          "1913",
+          "Fundación de la FIE"
         ]
       ],
       "sources": [
