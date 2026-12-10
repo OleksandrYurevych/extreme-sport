@@ -16805,6 +16805,60 @@
           "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
         ]
       ]
+    },
+    "pl": {
+      "title": "Biegi przez płotki",
+      "date": "1896 (olimpijski etap biegu na 110 m)",
+      "place": "Wielka Brytania (współczesne korzenie); Ateny, Grecja (igrzyska)",
+      "overview": [
+        "Biegi przez płotki rozwinęły się w XIX-wiecznej brytyjskiej lekkoatletyce. Bieg mężczyzn na 110 m przez płotki znalazł się w programie pierwszych nowożytnych igrzysk w 1896 roku. Ujednolicone wysokości przeszkód, odstępy i zasady torów sprzyjały późniejszej rywalizacji międzynarodowej."
+      ],
+      "rules": [
+        "Biegacze pokonują serię płotków, ścigając się z przeciwnikami. Dystanse obejmują 100, 110 i 400 m, a specyfikacje zależą od konkurencji."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debiut olimpijski mężczyzn na 110 m przez płotki"
+        ],
+        [
+          "1900",
+          "Debiut olimpijski mężczyzn na 400 m przez płotki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Hürdenlauf",
+      "date": "1896 (olympischer Meilenstein über 110 m)",
+      "place": "Großbritannien (moderne Wurzeln); Athen, Griechenland (Olympische Spiele)",
+      "overview": [
+        "Der Hürdenlauf entwickelte sich in der britischen Leichtathletik des 19. Jahrhunderts. Der 110-Meter-Hürdenlauf der Männer gehörte 1896 zu den ersten Olympischen Spielen der Neuzeit. Standardisierte Hürdenhöhen, Abstände und Bahnregeln förderten später internationale Wettbewerbe."
+      ],
+      "rules": [
+        "Läufer überwinden eine Reihe von Hürden im Wettlauf gegen ihre Gegner. Die Distanzen umfassen 100, 110 und 400 Meter; die Vorgaben unterscheiden sich je nach Disziplin."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Männer über 110 m Hürden"
+        ],
+        [
+          "1900",
+          "Olympisches Debüt der Männer über 400 m Hürden"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
     }
   },
   "Steeplechase": {
@@ -16929,6 +16983,60 @@
         [
           "2008",
           "الظهور الأولمبي الأول للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Bieg z przeszkodami",
+      "date": "1920 (olimpijski etap biegu na 3000 m)",
+      "place": "Wielka Brytania (korzenie); Antwerpia, Belgia (igrzyska)",
+      "overview": [
+        "Steeplechase zawdzięcza nazwę wyścigom przez tereny wiejskie między wieżami kościołów. Współczesna konkurencja stadionowa wyrosła z biegów przeszkodowych; format 3000 m mężczyzn pojawił się na igrzyskach w 1920 roku. Konkurencja kobiet zadebiutowała w 2008 roku."
+      ],
+      "rules": [
+        "Bieg na 3000 m łączy wysiłek wytrzymałościowy z pokonywaniem stałych przeszkód i rowów z wodą. Różni się od zwykłych biegów przez płotki tym, że przeszkody są sztywne."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olimpijski format 3000 m"
+        ],
+        [
+          "2008",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Hindernislauf",
+      "date": "1920 (olympischer Meilenstein über 3000 m)",
+      "place": "Großbritannien (Wurzeln); Antwerpen, Belgien (Olympische Spiele)",
+      "overview": [
+        "Der Steeplechase verdankt seinen Namen Geländerennen zwischen Kirchtürmen. Der moderne Bahnwettbewerb entwickelte sich aus Hindernisrennen; das 3000-Meter-Format der Männer erschien bei Olympia 1920. Der olympische Frauenwettbewerb debütierte 2008."
+      ],
+      "rules": [
+        "Der 3000-Meter-Hindernislauf verbindet Ausdauerlauf mit festen Hindernissen und Wassergräben. Anders als beim gewöhnlichen Hürdenlauf sind die Hindernisse starr."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympisches 3000-Meter-Format"
+        ],
+        [
+          "2008",
+          "Olympisches Debüt der Frauen"
         ]
       ],
       "sources": [
@@ -17069,6 +17177,60 @@
           "https://worldathletics.org/our-sport"
         ]
       ]
+    },
+    "pl": {
+      "title": "Biegi przełajowe",
+      "date": "XIX wiek (zorganizowana współczesna rywalizacja)",
+      "place": "Wielka Brytania",
+      "overview": [
+        "Biegi przełajowe wyrosły z terenowych gier pościgowych i wyścigów klubowych w Wielkiej Brytanii. Zawody międzynarodowe rozwijały się w XX wieku; pierwsze mistrzostwa świata IAAF w biegach przełajowych odbyły się w 1973 roku. Naturalny teren pozostaje podstawową cechą tras."
+      ],
+      "rules": [
+        "Biegacze rywalizują na zróżnicowanych naturalnych nawierzchniach, często w klasyfikacji indywidualnej i drużynowej. Dystanse i warunki tras różnią się między zawodami."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Rozwój wyścigów klubowych"
+        ],
+        [
+          "1973",
+          "Pierwsze mistrzostwa świata IAAF w biegach przełajowych"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Crosslauf",
+      "date": "19. Jahrhundert (organisierter moderner Wettkampf)",
+      "place": "Großbritannien",
+      "overview": [
+        "Crosslauf entstand aus Verfolgungsspielen im Freien und Vereinsrennen in Großbritannien. Internationale Wettbewerbe nahmen im 20. Jahrhundert zu; die ersten IAAF-Crosslauf-Weltmeisterschaften fanden 1973 statt. Natürliches Gelände bleibt ein zentrales Merkmal der Strecken."
+      ],
+      "rules": [
+        "Läufer treten auf unterschiedlichen natürlichen Untergründen an, häufig mit Einzel- und Mannschaftswertungen. Distanzen und Streckenbedingungen unterscheiden sich je nach Wettbewerb."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Wachstum der Vereinsrennen"
+        ],
+        [
+          "1973",
+          "Erste IAAF-Crosslauf-Weltmeisterschaften"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
     }
   },
   "Long jump": {
@@ -17193,6 +17355,60 @@
         [
           "1948",
           "الظهور الأولمبي الأول للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Skok w dal",
+      "date": "1896 (etap nowożytnych igrzysk)",
+      "place": "Starożytna Grecja; Ateny, Grecja (1896)",
+      "overview": [
+        "Skok na odległość był częścią starożytnego greckiego pięcioboju, w którym zawodnicy używali ciężarków trzymanych w dłoniach. Współczesny skok w dal wykształcił inne techniki i wszedł do programu olimpijskiego mężczyzn w 1896 roku. Rywalizacja olimpijska kobiet rozpoczęła się w 1948 roku."
+      ],
+      "rules": [
+        "Zawodnicy odbijają się przed linią spalonego skoku i lądują w piaskownicy. Wynik określa odległość od linii odbicia do najbliższego śladu lądowania."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debiut olimpijski mężczyzn"
+        ],
+        [
+          "1948",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Weitsprung",
+      "date": "1896 (olympischer Meilenstein der Neuzeit)",
+      "place": "Antikes Griechenland; Athen, Griechenland (1896)",
+      "overview": [
+        "Der Weitsprung war Teil des antiken griechischen Fünfkampfs, bei dem Athleten Handgewichte benutzten. Der moderne Weitsprung entwickelte andere Techniken und wurde 1896 olympische Männerdisziplin. Der olympische Frauenwettbewerb begann 1948."
+      ],
+      "rules": [
+        "Athleten springen vor der Absprunggrenze ab und landen in einer Sandgrube. Die Entfernung von der Absprunglinie bis zur nächstgelegenen Landespur bestimmt das Ergebnis."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Männer"
+        ],
+        [
+          "1948",
+          "Olympisches Debüt der Frauen"
         ]
       ],
       "sources": [
@@ -17353,6 +17569,68 @@
           "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
         ]
       ]
+    },
+    "pl": {
+      "title": "Skok wzwyż",
+      "date": "Początek XIX wieku; 1896 (igrzyska)",
+      "place": "Szkocja; Ateny, Grecja (1896)",
+      "overview": [
+        "Zawody w skoku wzwyż były popularne w Szkocji na początku XIX wieku. Konkurencja mężczyzn weszła do programu nowożytnych igrzysk w 1896 roku, a kobiet w 1928 roku. Technika flopu Fosbury'ego zyskała światowy rozgłos na igrzyskach w 1968 roku i zmieniła sposób skakania."
+      ],
+      "rules": [
+        "Zawodnicy odbijają się z jednej nogi, aby pokonać poziomą poprzeczkę. Trzy kolejne nieudane próby eliminują zawodnika; podstawowym wynikiem jest największa prawidłowo pokonana wysokość."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debiut olimpijski mężczyzn"
+        ],
+        [
+          "1928",
+          "Debiut olimpijski kobiet"
+        ],
+        [
+          "1968",
+          "Flop Fosbury'ego zyskuje międzynarodowy rozgłos"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Hochsprung",
+      "date": "Frühes 19. Jahrhundert; 1896 (Olympische Spiele)",
+      "place": "Schottland; Athen, Griechenland (1896)",
+      "overview": [
+        "Hochsprungwettbewerbe waren im frühen 19. Jahrhundert in Schottland beliebt. Der Männerwettbewerb wurde 1896 olympisch, der Frauenwettbewerb 1928. Der Fosbury-Flop erlangte bei den Olympischen Spielen 1968 weltweite Aufmerksamkeit und revolutionierte die Technik."
+      ],
+      "rules": [
+        "Athleten springen mit einem Fuß ab, um eine waagerechte Latte zu überwinden. Drei aufeinanderfolgende Fehlversuche führen zum Ausscheiden; die größte gültige Höhe ist das Hauptergebnis."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Männer"
+        ],
+        [
+          "1928",
+          "Olympisches Debüt der Frauen"
+        ],
+        [
+          "1968",
+          "Fosbury-Flop erlangt internationale Bekanntheit"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
     }
   },
   "Triple jump": {
@@ -17505,6 +17783,68 @@
           "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
         ]
       ]
+    },
+    "pl": {
+      "title": "Trójskok",
+      "date": "1896 (debiut olimpijski)",
+      "place": "Ateny, Grecja; starsze europejskie tradycje skoków",
+      "overview": [
+        "Trójskok ma korzenie w tradycyjnych zawodach skokowych. Na igrzyskach w 1896 roku sekwencja różniła się od współczesnej konkurencji. Układ skok, krok i skok ujednolicono w 1908 roku. Trójskok kobiet stał się konkurencją olimpijską w 1996 roku."
+      ],
+      "rules": [
+        "Zawodnicy kolejno wykonują skok na tej samej nodze, krok na drugą nogę i skok do piaskownicy. Najlepsza prawidłowa odległość określa wynik."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debiut olimpijski"
+        ],
+        [
+          "1908",
+          "Ujednolicenie współczesnej sekwencji"
+        ],
+        [
+          "1996",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Dreisprung",
+      "date": "1896 (olympisches Debüt)",
+      "place": "Athen, Griechenland; ältere europäische Sprungtraditionen",
+      "overview": [
+        "Der Dreisprung wurzelt in traditionellen Sprungwettbewerben. Bei den Spielen 1896 unterschied sich die Sprungfolge von der heutigen Disziplin. Die Abfolge Hop, Step und Jump wurde 1908 standardisiert. Der Dreisprung der Frauen wurde 1996 olympisch."
+      ],
+      "rules": [
+        "Athleten führen nacheinander einen Sprung auf dasselbe Bein, einen Schritt auf das andere Bein und einen Sprung in die Sandgrube aus. Die beste gültige Weite bestimmt das Ergebnis."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt"
+        ],
+        [
+          "1908",
+          "Standardisierung der modernen Sprungfolge"
+        ],
+        [
+          "1996",
+          "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
     }
   },
   "Pole vault": {
@@ -17629,6 +17969,60 @@
         [
           "2000",
           "الظهور الأولمبي الأول للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Skok o tyczce",
+      "date": "1896 (etap nowożytnych igrzysk)",
+      "place": "Europa i Ameryka Północna; Ateny, Grecja (1896)",
+      "overview": [
+        "Tyczek używano dawniej do pokonywania naturalnych przeszkód. Zawody w skoku na wysokość przekształciły się w nowoczesną konkurencję lekkoatletyczną, która pojawiła się na igrzyskach w 1896 roku. Przejście od sztywnych tyczek do elastycznych tyczek kompozytowych zmieniło sport. Olimpijski skok o tyczce kobiet rozpoczął się w 2000 roku."
+      ],
+      "rules": [
+        "Zawodnicy używają specjalnej tyczki, aby pokonać poziomą poprzeczkę i wylądować na materacu ochronnym. Podstawowym wynikiem jest największa prawidłowo pokonana wysokość. Specjalistyczne szkolenie i obiekty są niezbędne."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debiut olimpijski mężczyzn"
+        ],
+        [
+          "2000",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Stabhochsprung",
+      "date": "1896 (olympischer Meilenstein der Neuzeit)",
+      "place": "Europa und Nordamerika; Athen, Griechenland (1896)",
+      "overview": [
+        "Stäbe wurden früher zur Überwindung natürlicher Hindernisse verwendet. Der wettkampforientierte Höhensprung mit dem Stab entwickelte sich zur modernen Leichtathletikdisziplin und war 1896 olympisch. Der Übergang von starren zu flexiblen Verbundwerkstoffstäben veränderte den Sport. Der olympische Stabhochsprung der Frauen begann 2000."
+      ],
+      "rules": [
+        "Athleten überwinden mit einem speziellen Stab eine waagerechte Latte und landen auf einer Schutzmatte. Die größte gültige Höhe ist das Hauptergebnis. Fachkundige Betreuung und geeignete Anlagen sind unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Männer"
+        ],
+        [
+          "2000",
+          "Olympisches Debüt der Frauen"
         ]
       ],
       "sources": [
@@ -17769,6 +18163,60 @@
           "https://worldathletics.org/disciplines/throwing/shot-put"
         ]
       ]
+    },
+    "pl": {
+      "title": "Pchnięcie kulą",
+      "date": "XIX wiek (współczesny rozwój); 1896 (igrzyska)",
+      "place": "Szkocja; Ateny, Grecja (1896)",
+      "overview": [
+        "Zawody w pchaniu kamieni mają starożytne odpowiedniki. Współczesne pchnięcie kulą rozwinęło się częściowo ze szkockich Highland Games, w których zawodnicy pchali ciężkie przedmioty zza linii. Pchnięcie kulą mężczyzn pojawiło się na igrzyskach w 1896 roku, a kobiet w 1948 roku."
+      ],
+      "rules": [
+        "Zawodnicy wypychają ciężki kulisty przyrząd od barku w obrębie wyznaczonego koła. Wygrywa najdłuższa prawidłowa odległość. Przyrządy i zasady koła są ujednolicone dla poszczególnych kategorii."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debiut olimpijski mężczyzn"
+        ],
+        [
+          "1948",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kugelstoßen",
+      "date": "19. Jahrhundert (moderne Entwicklung); 1896 (Olympische Spiele)",
+      "place": "Schottland; Athen, Griechenland (1896)",
+      "overview": [
+        "Wettbewerbe im Steinstoßen haben antike Vorläufer. Modernes Kugelstoßen entwickelte sich teilweise aus den schottischen Highland Games, bei denen Teilnehmer schwere Gegenstände von hinter einer Linie stießen. Kugelstoßen der Männer war 1896 olympisch, das der Frauen 1948."
+      ],
+      "rules": [
+        "Athleten stoßen ein schweres kugelförmiges Gerät von der Schulter aus innerhalb eines markierten Kreises. Die größte gültige Weite gewinnt. Geräte und Kreisregeln sind nach Kategorie standardisiert."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Männer"
+        ],
+        [
+          "1948",
+          "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
     }
   },
   "Discus throw": {
@@ -17893,6 +18341,60 @@
         [
           "1928",
           "الظهور الأولمبي الأول للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Rzut dyskiem",
+      "date": "Starożytna Grecja; 1896 (etap nowożytnych igrzysk)",
+      "place": "Starożytna Grecja; Ateny, Grecja (1896)",
+      "overview": [
+        "Rzut dyskiem był częścią starożytnego greckiego pięcioboju. Dyscyplinę przywrócono na pierwszych nowożytnych igrzyskach w 1896 roku, choć współczesny sprzęt i techniki różnią się od starożytnej praktyki. Rzut dyskiem kobiet należał do pierwszych kobiecych konkurencji lekkoatletycznych na igrzyskach w 1928 roku."
+      ],
+      "rules": [
+        "Zawodnicy rzucają okrągłym przyrządem z wyznaczonego koła do określonego sektora. Najdłuższy prawidłowy rzut określa wynik. Zawody odbywają się na zabezpieczonym obszarze rzutów."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Współczesny debiut olimpijski mężczyzn"
+        ],
+        [
+          "1928",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Diskuswurf",
+      "date": "Antikes Griechenland; 1896 (olympischer Meilenstein der Neuzeit)",
+      "place": "Antikes Griechenland; Athen, Griechenland (1896)",
+      "overview": [
+        "Diskuswerfen gehörte zum antiken griechischen Fünfkampf. Die Disziplin wurde bei den ersten Olympischen Spielen der Neuzeit 1896 wiederbelebt, obwohl sich moderne Geräte und Techniken von der antiken Praxis unterscheiden. Der Diskuswurf der Frauen zählte 1928 zu den ersten olympischen Leichtathletikdisziplinen der Frauen."
+      ],
+      "rules": [
+        "Athleten werfen ein rundes Gerät aus einem markierten Kreis in einen festgelegten Sektor. Der weiteste gültige Wurf bestimmt das Ergebnis. Der Wettkampf findet in einem geschützten Wurfbereich statt."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Männer in der Neuzeit"
+        ],
+        [
+          "1928",
+          "Olympisches Debüt der Frauen"
         ]
       ],
       "sources": [
@@ -18033,6 +18535,60 @@
           "https://worldathletics.org/disciplines/throws/javelin-throw"
         ]
       ]
+    },
+    "pl": {
+      "title": "Rzut oszczepem",
+      "date": "1908 (współczesny debiut olimpijski)",
+      "place": "Starożytna Grecja (korzenie historyczne); Londyn, Wielka Brytania (1908)",
+      "overview": [
+        "Rzut oszczepem ma korzenie w polowaniach i starożytnych zawodach sportowych, w tym greckim pięcioboju. Współczesną konkurencję olimpijską mężczyzn wprowadzono w 1908 roku, a kobiet w 1932 roku. Późniejsze zmiany konstrukcji sprzętu wpłynęły na charakterystykę lotu i rekordy."
+      ],
+      "rules": [
+        "Zawodnicy rzucają ujednoliconym oszczepem sportowym z rozbiegu do oznaczonego sektora. Wygrywa najdłuższy prawidłowy rzut. Obszar zawodów podlega ścisłym procedurom bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Debiut olimpijski mężczyzn"
+        ],
+        [
+          "1932",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Speerwurf",
+      "date": "1908 (olympisches Debüt der Neuzeit)",
+      "place": "Antikes Griechenland (historische Wurzeln); London, Vereinigtes Königreich (1908)",
+      "overview": [
+        "Speerwerfen wurzelt in Jagd und antiken Sportwettbewerben, darunter dem griechischen Fünfkampf. Der moderne olympische Männerwettbewerb wurde 1908 eingeführt; der Frauenwettbewerb folgte 1932. Spätere Änderungen der Gerätekonstruktion veränderten Flugeigenschaften und Wettkampfrekorde."
+      ],
+      "rules": [
+        "Athleten werfen einen standardisierten Sportspeer von einer Anlaufbahn in einen markierten Sektor. Der weiteste gültige Wurf gewinnt. Strenge Sicherheitsverfahren gelten im Wettkampfbereich."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Olympisches Debüt der Männer"
+        ],
+        [
+          "1932",
+          "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
     }
   },
   "Hammer throw": {
@@ -18157,6 +18713,60 @@
         [
           "2000",
           "الظهور الأولمبي الأول للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Rzut młotem",
+      "date": "1900 (debiut olimpijski)",
+      "place": "Wyspy Brytyjskie (tradycyjne korzenie); Paryż, Francja (1900)",
+      "overview": [
+        "Rzut młotem rozwinął się z tradycyjnych zawodów siłowych na Wyspach Brytyjskich. Legendarnych relacji o znacznie starszych zawodach rzutowych nie należy traktować jako potwierdzonych dat powstania. Współczesna konkurencja mężczyzn weszła do programu olimpijskiego w 1900 roku, a kobiet w 2000 roku."
+      ],
+      "rules": [
+        "Przyrząd sportowy składa się z metalowej kuli, drutu i uchwytu. Zawodnicy rywalizują na odległość w regulaminowym kole otoczonym klatką bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debiut olimpijski mężczyzn"
+        ],
+        [
+          "2000",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Hammerwurf",
+      "date": "1900 (olympisches Debüt)",
+      "place": "Britische Inseln (traditionelle Wurzeln); Paris, Frankreich (1900)",
+      "overview": [
+        "Hammerwerfen entwickelte sich aus traditionellen Kraftwettbewerben auf den Britischen Inseln. Legendäre Berichte über viel ältere Wurfwettbewerbe sollten nicht als bestätigte Gründungsdaten gelten. Der moderne Männerwettbewerb wurde 1900 olympisch, der Frauenwettbewerb folgte 2000."
+      ],
+      "rules": [
+        "Das Sportgerät besteht aus einer Metallkugel, Draht und Griff. Athleten werfen auf Weite innerhalb eines reglementierten Wurfkreises mit Schutzkäfig."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisches Debüt der Männer"
+        ],
+        [
+          "2000",
+          "Olympisches Debüt der Frauen"
         ]
       ],
       "sources": [
@@ -18297,6 +18907,60 @@
           "https://worldathletics.org/disciplines/combined/decathlon"
         ]
       ]
+    },
+    "pl": {
+      "title": "Dziesięciobój",
+      "date": "1911 (współczesny format); 1912 (debiut olimpijski)",
+      "place": "Europa; Sztokholm, Szwecja (1912)",
+      "overview": [
+        "Wieloboje lekkoatletyczne mają starożytne odpowiedniki, zwłaszcza grecki pięciobój. Współczesny format dziesięciu konkurencji rozegrano w 1911 roku i wprowadzono na igrzyskach w Sztokholmie w 1912 roku, gdzie zwyciężył Jim Thorpe. Tabele punktowe ewoluowały, aby porównywać wyniki różnych konkurencji."
+      ],
+      "rules": [
+        "Dziesięciobój na stadionie obejmuje dziesięć konkurencji biegowych, skokowych i rzutowych rozgrywanych przez dwa dni. Wyniki przelicza się na punkty, a wygrywa najwyższa suma."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Rozegranie współczesnego formatu"
+        ],
+        [
+          "1912",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Zehnkampf",
+      "date": "1911 (modernes Format); 1912 (olympisches Debüt)",
+      "place": "Europa; Stockholm, Schweden (1912)",
+      "overview": [
+        "Leichtathletische Mehrkämpfe haben antike Vorläufer, insbesondere den griechischen Fünfkampf. Das moderne Format mit zehn Disziplinen wurde 1911 ausgetragen und 1912 in Stockholm olympisch, wo Jim Thorpe gewann. Punktetabellen entwickelten sich, um Leistungen verschiedener Disziplinen vergleichbar zu machen."
+      ],
+      "rules": [
+        "Der Freiluft-Zehnkampf umfasst zehn Lauf-, Sprung- und Wurfdisziplinen über zwei Tage. Leistungen werden in Punkte umgerechnet; die höchste Gesamtpunktzahl gewinnt."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Austragung des modernen Formats"
+        ],
+        [
+          "1912",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
     }
   },
   "Heptathlon": {
@@ -18421,6 +19085,60 @@
         [
           "1984",
           "الظهور الأولمبي الأول للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Siedmiobój",
+      "date": "1981 (pierwszy zatwierdzony rekord świata kobiet); 1984 (igrzyska)",
+      "place": "Międzynarodowa lekkoatletyka; Los Angeles, USA (1984)",
+      "overview": [
+        "Kobiecy siedmiobój stadionowy rozwinął się z wcześniejszego pięcioboju. Pierwszy zatwierdzony przez IAAF rekord świata kobiet w siedmioboju ustanowiono w 1981 roku. Konkurencja zastąpiła olimpijski pięciobój kobiet w Los Angeles w 1984 roku. Halowy siedmiobój mężczyzn to odrębny format siedmiu konkurencji."
+      ],
+      "rules": [
+        "Kobiecy siedmiobój stadionowy obejmuje bieg przez płotki, skok wzwyż, pchnięcie kulą, 200 m, skok w dal, rzut oszczepem i 800 m w ciągu dwóch dni. Wyniki przelicza się na punkty i sumuje."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Pierwszy zatwierdzony rekord świata kobiet"
+        ],
+        [
+          "1984",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Siebenkampf",
+      "date": "1981 (erster anerkannter Frauenweltrekord); 1984 (Olympische Spiele)",
+      "place": "Internationale Leichtathletik; Los Angeles, USA (1984)",
+      "overview": [
+        "Der Freiluft-Siebenkampf der Frauen entwickelte sich aus dem früheren Fünfkampf. Der erste von der IAAF anerkannte Frauenweltrekord im Siebenkampf wurde 1981 aufgestellt. Die Disziplin ersetzte 1984 in Los Angeles den olympischen Frauenfünfkampf. Der Hallen-Siebenkampf der Männer ist ein eigenes Format mit sieben Disziplinen."
+      ],
+      "rules": [
+        "Der Freiluft-Siebenkampf der Frauen verbindet Hürdenlauf, Hochsprung, Kugelstoßen, 200 Meter, Weitsprung, Speerwurf und 800 Meter über zwei Tage. Ergebnisse werden in Punkte umgerechnet und addiert."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Erster anerkannter Frauenweltrekord"
+        ],
+        [
+          "1984",
+          "Olympisches Debüt der Frauen"
         ]
       ],
       "sources": [
@@ -18581,6 +19299,68 @@
           "https://triathlon.org/about"
         ]
       ]
+    },
+    "pl": {
+      "title": "Triathlon",
+      "date": "1974 (etap współczesnej rywalizacji)",
+      "place": "San Diego, Kalifornia, USA",
+      "overview": [
+        "Wcześniejsze wielodyscyplinowe zawody wytrzymałościowe istniały w kilku krajach. Zawody w San Diego w 1974 roku stały się ważnym etapem współczesnego triathlonu. Międzynarodowa organizacja powstała w 1989 roku, a triathlon wszedł do programu olimpijskiego w Sydney w 2000 roku."
+      ],
+      "rules": [
+        "Zawodnicy kolejno pływają, jadą na rowerze i biegną. Zmiany dyscyplin wliczają się do czasu wyścigu. Zawody sprinterskie, standardowe i na dłuższych dystansach mają różne regulaminy."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Zawody w San Diego"
+        ],
+        [
+          "1989",
+          "Założenie federacji międzynarodowej"
+        ],
+        [
+          "2000",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Triathlon",
+      "date": "1974 (moderner Wettkampfmeilenstein)",
+      "place": "San Diego, Kalifornien, USA",
+      "overview": [
+        "Frühere Ausdauerwettkämpfe mit mehreren Sportarten gab es in verschiedenen Ländern. Der Wettbewerb in San Diego 1974 wurde ein wichtiger Meilenstein des modernen Triathlons. 1989 folgte die internationale Organisation; Triathlon wurde 2000 in Sydney olympisch."
+      ],
+      "rules": [
+        "Athleten absolvieren nacheinander Schwimmen, Radfahren und Laufen. Wechselzeiten zählen zur Wettkampfzeit. Sprint-, Standard- und längere Distanzen haben unterschiedliche Regelwerke."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Wettkampf in San Diego"
+        ],
+        [
+          "1989",
+          "Gründung des internationalen Verbands"
+        ],
+        [
+          "2000",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
     }
   },
   "Duathlon": {
@@ -18705,6 +19485,60 @@
         [
           "1994",
           "اعتماد المسافة القياسية للبطولات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Duathlon",
+      "date": "1990 (pierwsze mistrzostwa świata)",
+      "place": "Cathedral City, Kalifornia, USA",
+      "overview": [
+        "Duathlon rozwinął się jako format wielodyscyplinowy łączący bieganie i jazdę na rowerze bez etapu pływackiego. Pierwsze mistrzostwa świata w 1990 roku były ważnym etapem instytucjonalnym, a standardowy dystans mistrzowski ustalono w 1994 roku."
+      ],
+      "rules": [
+        "Zawodnicy biegną, jadą na rowerze i ponownie biegną. Standardowy format to 10 km biegu, 40 km jazdy na rowerze i 5 km biegu; istnieją też krótsze i terenowe odmiany."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Pierwsze mistrzostwa świata"
+        ],
+        [
+          "1994",
+          "Ustalenie standardowego dystansu mistrzowskiego"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Duathlon",
+      "date": "1990 (erste Weltmeisterschaft)",
+      "place": "Cathedral City, Kalifornien, USA",
+      "overview": [
+        "Duathlon entwickelte sich als Mehrsportformat aus Laufen und Radfahren ohne Schwimmetappe. Die erste Weltmeisterschaft 1990 war ein wichtiger institutioneller Meilenstein; die Standard-Meisterschaftsdistanz wurde 1994 festgelegt."
+      ],
+      "rules": [
+        "Athleten laufen, fahren Rad und laufen erneut. Das Standardformat umfasst 10 km Laufen, 40 km Radfahren und 5 km Laufen; kürzere und geländebasierte Formate existieren ebenfalls."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Erste Weltmeisterschaft"
+        ],
+        [
+          "1994",
+          "Festlegung der Standard-Meisterschaftsdistanz"
         ]
       ],
       "sources": [
@@ -18885,6 +19719,76 @@
           "https://www.uipmworld.org/node/197440"
         ]
       ]
+    },
+    "pl": {
+      "title": "Pięciobój nowoczesny",
+      "date": "1912",
+      "place": "Sztokholm, Szwecja",
+      "overview": [
+        "Pierre de Coubertin propagował współczesną wersję starożytnej koncepcji sprawdzania zawodnika w wielu dyscyplinach. Olimpijska konkurencja z 1912 roku obejmowała szermierkę, strzelanie, pływanie, jazdę konną i bieganie. Po igrzyskach w Paryżu w 2024 roku jazdę konną zastąpił wyścig z przeszkodami; zmieniony format wszedł do zawodów seniorów UIPM w 2025 roku."
+      ],
+      "rules": [
+        "Obecny format łączy szermierkę, wyścig z przeszkodami, pływanie, bieganie i strzelanie laserowe; ostatnie dwie dyscypliny tworzą Laser Run. Wyniki wszystkich dyscyplin określają rezultat końcowy."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debiut olimpijski"
+        ],
+        [
+          "2024",
+          "Ostatnia edycja olimpijska z jazdą konną"
+        ],
+        [
+          "2025",
+          "Zawody seniorów przyjmują wyścig z przeszkodami"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Moderner Fünfkampf",
+      "date": "1912",
+      "place": "Stockholm, Schweden",
+      "overview": [
+        "Pierre de Coubertin förderte eine moderne Version des antiken Konzepts, Athleten in mehreren Disziplinen zu prüfen. Der olympische Wettbewerb 1912 umfasste Fechten, Schießen, Schwimmen, Reiten und Laufen. Nach den Spielen von Paris 2024 ersetzte ein Hindernisrennen das Reiten; das geänderte Format wurde 2025 in den UIPM-Wettkampf der Erwachsenen aufgenommen."
+      ],
+      "rules": [
+        "Das heutige Format verbindet Fechten, Hindernisrennen, Schwimmen, Laufen und Laserschießen; die letzten beiden werden im Laser Run kombiniert. Die Ergebnisse aller Disziplinen bestimmen das Gesamtergebnis."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisches Debüt"
+        ],
+        [
+          "2024",
+          "Letzte olympische Ausgabe mit Reiten"
+        ],
+        [
+          "2025",
+          "Erwachsenenwettkämpfe übernehmen Hindernisrennen"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
     }
   },
   "Trail running": {
@@ -19037,6 +19941,68 @@
           "https://worldathletics.org/disciplines/trail-running/trail-running"
         ]
       ]
+    },
+    "pl": {
+      "title": "Biegi trailowe",
+      "date": "2007 (pierwsze mistrzostwa świata); wcześniejsze tradycje",
+      "place": "Rozwój międzynarodowy",
+      "overview": [
+        "Bieganie po naturalnych szlakach znacznie poprzedza współczesny sport. Dyscyplina rozwijała się dzięki biegom górskim i wytrzymałościowym; IAU zorganizowała pierwsze mistrzostwa świata w trailu w 2007 roku. ITRA powstała w 2013 roku, a biegi trailowe uzyskały formalne uznanie IAAF w 2015 roku."
+      ],
+      "rules": [
+        "Zawodnicy biegną głównie po naturalnym terenie, często ze znacznymi zmianami wysokości. Dystanse, teren, wsparcie i obowiązkowy sprzęt różnią się według regulaminu wyścigu."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Pierwsze mistrzostwa świata w trailu"
+        ],
+        [
+          "2013",
+          "Założenie ITRA"
+        ],
+        [
+          "2015",
+          "Uznanie przez IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Trailrunning",
+      "date": "2007 (erste Weltmeisterschaften); frühere Traditionen",
+      "place": "Internationale Entwicklung",
+      "overview": [
+        "Laufen auf Naturpfaden ist wesentlich älter als moderner Sport. Die Disziplin entwickelte sich aus Berg- und Ausdauerläufen; die IAU organisierte 2007 ihre ersten Trail-Weltmeisterschaften. 2013 wurde die ITRA gegründet, und Trailrunning erhielt 2015 die formelle Anerkennung der IAAF."
+      ],
+      "rules": [
+        "Athleten laufen überwiegend in natürlichem Gelände, häufig mit erheblichen Höhenunterschieden. Distanzen, Gelände, Unterstützung und Pflichtausrüstung variieren nach Rennregeln."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Erste Trail-Weltmeisterschaften"
+        ],
+        [
+          "2013",
+          "Gründung der ITRA"
+        ],
+        [
+          "2015",
+          "Anerkennung durch die IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
     }
   },
   "Obstacle course racing": {
@@ -19141,6 +20107,52 @@
         [
           "ثمانينيات وتسعينيات القرن العشرين",
           "تطور الأشكال الحديثة لسباقات العقبات"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Biegi z przeszkodami OCR",
+      "date": "Lata 80.–90. XX wieku (współczesne formaty zawodów)",
+      "place": "Rozwój międzynarodowy; brak jednego miejsca powstania",
+      "overview": [
+        "Zawody przeszkodowe czerpią z wojskowego treningu fizycznego, gier terenowych i wyścigów wytrzymałościowych. Krótsze wyścigi przygodowe w latach 80. i 90. pomogły ustanowić trasy ze sztucznymi przeszkodami. Komercyjne serie wyścigowe poszerzyły później uczestnictwo, a organizacje międzynarodowe opracowały formaty zawodów."
+      ],
+      "rules": [
+        "Zawodnicy biegną i pokonują przeszkody sprawdzające równowagę, chwyt, koordynację i wytrzymałość. Dystanse, kary i punktacja zależą od wyścigu. Nadzorowane obiekty i odpowiednie przygotowanie są ważne dla bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "1980s–1990s",
+          "Rozwój współczesnych formatów biegów z przeszkodami"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Hindernisrennen (OCR)",
+      "date": "1980er–1990er Jahre (moderne Wettkampfformate)",
+      "place": "Internationale Entwicklung; kein einzelner Ursprungsort",
+      "overview": [
+        "Hinderniswettbewerbe schöpfen aus militärischem Körpertraining, Spielen im Freien und Ausdauerrennen. Kürzere Abenteuerrennen der 1980er und 1990er Jahre halfen, Strecken mit künstlichen Hindernissen zu etablieren. Kommerzielle Rennserien erweiterten später die Teilnahme; internationale Organisationen entwickelten Wettkampfformate."
+      ],
+      "rules": [
+        "Teilnehmer laufen und überwinden Hindernisse, die Gleichgewicht, Griffkraft, Koordination und Ausdauer prüfen. Distanzen, Strafen und Wertung variieren je nach Rennen. Beaufsichtigte Anlagen und geeignete Vorbereitung sind für die Sicherheit wichtig."
+      ],
+      "timeline": [
+        [
+          "1980s–1990s",
+          "Entwicklung moderner Hindernisrennformate"
         ]
       ],
       "sources": [
@@ -19321,6 +20333,76 @@
           "https://orienteering.sport/iof/history-and-archives/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Bieg na orientację",
+      "date": "1893–1897 (wczesne udokumentowane zawody publiczne)",
+      "place": "Austria i Norwegia",
+      "overview": [
+        "Nawigacja z użyciem map ma starsze korzenie praktyczne i wojskowe. Badania opublikowane przez IOF wskazują udokumentowane publiczne zawody rowerowe na orientację w Wiedniu w 1893 roku, poprzedzające znane publiczne zawody piesze w Oslo w 1897 roku. IOF założono w Kopenhadze w 1961 roku."
+      ],
+      "rules": [
+        "Zawodnicy przemieszczają się między punktami kontrolnymi, korzystając z mapy i, gdy jest to dozwolone, kompasu. Szybkość i wybór trasy mają znaczenie w większości formatów; inne kładą nacisk na dokładność nawigacji."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Udokumentowane zawody rowerowe na orientację w Wiedniu"
+        ],
+        [
+          "1897",
+          "Publiczne zawody piesze na orientację w Oslo"
+        ],
+        [
+          "1961",
+          "Założenie IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Orientierungslauf",
+      "date": "1893–1897 (frühe dokumentierte öffentliche Wettbewerbe)",
+      "place": "Österreich und Norwegen",
+      "overview": [
+        "Navigation mithilfe von Karten hat ältere praktische und militärische Wurzeln. Von der IOF veröffentlichte Forschung weist einen dokumentierten öffentlichen Fahrrad-Orientierungswettbewerb 1893 in Wien nach, der einem bekannten öffentlichen Fuß-Orientierungswettbewerb 1897 in Oslo vorausging. Die IOF wurde 1961 in Kopenhagen gegründet."
+      ],
+      "rules": [
+        "Athleten navigieren zwischen Kontrollpunkten mithilfe einer Karte und, sofern erlaubt, eines Kompasses. Geschwindigkeit und Routenwahl sind in den meisten Formaten wichtig; andere betonen Navigationsgenauigkeit."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Dokumentierter Fahrrad-Orientierungswettbewerb in Wien"
+        ],
+        [
+          "1897",
+          "Öffentlicher Fuß-Orientierungswettbewerb in Oslo"
+        ],
+        [
+          "1961",
+          "Gründung der IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
     }
   },
   "Adventure racing": {
@@ -19425,6 +20507,52 @@
         [
           "1989",
           "انطلاق سباق ريد غولواز"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Rajdy przygodowe",
+      "date": "1989 (etap współczesnych wyścigów ekspedycyjnych)",
+      "place": "Nowa Zelandia; szersze korzenie międzynarodowe",
+      "overview": [
+        "Rajdy przygodowe wyłoniły się z wypraw wytrzymałościowych, zawodów nawigacyjnych i imprez wielodyscyplinowych. Wcześniejsze wyścigi w dzikim terenie już istniały, lecz Raid Gauloises rozpoczęty w Nowej Zelandii w 1989 roku pomógł ustanowić współczesny format wyścigów ekspedycyjnych. Później rozwinęły się międzynarodowe serie wyścigowe."
+      ],
+      "rules": [
+        "Zespoły lub osoby pokonują trasy łączące nawigację i wiele aktywności, często trekking, kolarstwo górskie i wiosłowanie. Ważne są współpraca, wytrzymałość i bezpieczne podejmowanie decyzji; każde wydarzenie ma własne zasady."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Rozpoczęcie Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Adventure Racing",
+      "date": "1989 (Meilenstein moderner Expeditionsrennen)",
+      "place": "Neuseeland; weitere internationale Wurzeln",
+      "overview": [
+        "Adventure Racing entstand aus Ausdauerexpeditionen, Navigationswettbewerben und Mehrsportveranstaltungen. Frühere Wildnisrennen existierten bereits, doch der 1989 in Neuseeland gestartete Raid Gauloises half, das moderne Expeditionsrennformat zu etablieren. Internationale Rennserien entwickelten sich anschließend."
+      ],
+      "rules": [
+        "Teams oder Einzelpersonen bewältigen Strecken, die Navigation und mehrere Aktivitäten verbinden, häufig Trekking, Mountainbiking und Paddeln. Teamarbeit, Ausdauer und sichere Entscheidungen sind wichtig; jede Veranstaltung hat eigene Regeln."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Start des Raid Gauloises"
         ]
       ],
       "sources": [
@@ -19585,6 +20713,68 @@
           "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
         ]
       ]
+    },
+    "pl": {
+      "title": "Gimnastyka artystyczna",
+      "date": "1963 (pierwsze mistrzostwa świata)",
+      "place": "Europa; Budapeszt, Węgry (1963)",
+      "overview": [
+        "Gimnastyka artystyczna rozwinęła się z europejskiej edukacji ruchowej, tańca i tradycji gimnastyki ekspresyjnej. Pierwsze mistrzostwa świata odbyły się w Budapeszcie w 1963 roku, gdy dyscyplina stała się częścią FIG. Indywidualna gimnastyka artystyczna weszła do programu olimpijskiego w 1984 roku, a grupowa w 1996 roku."
+      ],
+      "rules": [
+        "Gimnastyczki łączą choreografię z przyrządami takimi jak obręcz, piłka, maczugi i wstążka. Sędziowie oceniają trudność, artyzm i wykonanie według obowiązującego kodeksu."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Pierwsze mistrzostwa świata"
+        ],
+        [
+          "1984",
+          "Indywidualny debiut olimpijski"
+        ],
+        [
+          "1996",
+          "Grupowy debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Rhythmische Sportgymnastik",
+      "date": "1963 (erste Weltmeisterschaft)",
+      "place": "Europa; Budapest, Ungarn (1963)",
+      "overview": [
+        "Rhythmische Sportgymnastik entwickelte sich aus europäischer Bewegungserziehung, Tanz und Ausdrucksgymnastik. Die ersten Weltmeisterschaften fanden 1963 in Budapest statt, als die Disziplin Teil der FIG wurde. Die Einzeldisziplin wurde 1984 olympisch, der Gruppenwettbewerb folgte 1996."
+      ],
+      "rules": [
+        "Gymnastinnen verbinden choreografierte Bewegungen mit Handgeräten wie Reifen, Ball, Keulen und Band. Kampfrichter bewerten Schwierigkeit, Ausdruck und Ausführung nach dem geltenden Wertungscode."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Erste Weltmeisterschaft"
+        ],
+        [
+          "1984",
+          "Olympisches Debüt im Einzel"
+        ],
+        [
+          "1996",
+          "Olympisches Debüt der Gruppe"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
     }
   },
   "Trampoline": {
@@ -19717,6 +20907,60 @@
           "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
         ]
       ]
+    },
+    "pl": {
+      "title": "Gimnastyka na trampolinie",
+      "date": "XX wiek; 2000 (debiut olimpijski)",
+      "place": "USA (rozwój współczesnego sprzętu); Sydney, Australia (2000)",
+      "overview": [
+        "Współczesna gimnastyka na trampolinie rozwinęła się dzięki udoskonaleniu sprzętu sprężystego i zorganizowanemu treningowi akrobatycznemu w XX wieku. Międzynarodowa rywalizacja ustanowiła trampolinę odrębną dyscypliną gimnastyczną. Konkurencja indywidualna zadebiutowała na igrzyskach w Sydney w 2000 roku."
+      ],
+      "rules": [
+        "Zawodnicy wykonują na trampolinie sekwencje kontrolowanych elementów w powietrzu. Punktacja uwzględnia trudność, wykonanie i inne pomiary właściwe konkurencji. Skoki synchroniczne na trampolinie to odrębny format zawodów."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Rozwój trampoliny sportowej"
+        ],
+        [
+          "2000",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Trampolinturnen",
+      "date": "20. Jahrhundert; 2000 (olympisches Debüt)",
+      "place": "USA (Entwicklung moderner Geräte); Sydney, Australien (2000)",
+      "overview": [
+        "Modernes Trampolinturnen entwickelte sich im 20. Jahrhundert durch Verbesserungen der Sprunggeräte und organisiertes Akrobatiktraining. Internationale Wettbewerbe etablierten das Trampolin als eigene Turnsportdisziplin. Der Einzelwettbewerb feierte 2000 in Sydney sein olympisches Debüt."
+      ],
+      "rules": [
+        "Athleten zeigen Folgen kontrollierter Luftelemente auf dem Trampolin. Die Wertung berücksichtigt Schwierigkeit, Ausführung und weitere wettkampfspezifische Messgrößen. Synchrontrampolin ist ein eigenes Wettkampfformat."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Entwicklung des Wettkampf-Trampolinturnens"
+        ],
+        [
+          "2000",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
     }
   },
   "Aerobic gymnastics": {
@@ -19841,6 +21085,60 @@
         [
           "1996",
           "الاعتراف الرسمي بالاختصاص من الاتحاد الدولي للجمباز"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Aerobik sportowy",
+      "date": "1995 (pierwsze mistrzostwa świata FIG)",
+      "place": "Rozwój międzynarodowy; Paryż, Francja (1995)",
+      "overview": [
+        "Aerobik sportowy wywodzi się z ćwiczeń przy muzyce i aerobiku wyczynowego. FIG zorganizowała pierwsze mistrzostwa świata w 1995 roku i formalnie uznała dyscyplinę w 1996 roku. Rozwój ten ustanowił uporządkowany międzynarodowy system sędziowania i rywalizacji."
+      ],
+      "rules": [
+        "Zawodnicy wykonują ciągłe sekwencje ruchów o wysokiej intensywności przy muzyce, łącząc elementy trudności, koordynację i prezentację artystyczną. Formaty indywidualne i grupowe ocenia się według odpowiedniego kodeksu."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Pierwsze mistrzostwa świata FIG"
+        ],
+        [
+          "1996",
+          "Oficjalne uznanie dyscypliny przez FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Aerobicturnen",
+      "date": "1995 (erste FIG-Weltmeisterschaft)",
+      "place": "Internationale Entwicklung; Paris, Frankreich (1995)",
+      "overview": [
+        "Aerobicturnen entstand aus Übungen zu Musik und Wettkampfaerobic. Die FIG veranstaltete 1995 ihre ersten Weltmeisterschaften und erkannte die Disziplin 1996 offiziell an. Diese Entwicklung schuf ein strukturiertes internationales Wertungs- und Wettkampfsystem."
+      ],
+      "rules": [
+        "Athleten zeigen fortlaufende hochintensive Bewegungsfolgen zu Musik und verbinden Schwierigkeitselemente, Koordination und künstlerische Darstellung. Einzel- und Gruppenformate werden nach dem jeweiligen Wertungscode beurteilt."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Erste FIG-Weltmeisterschaft"
+        ],
+        [
+          "1996",
+          "Offizielle Anerkennung durch die FIG"
         ]
       ],
       "sources": [
@@ -20001,6 +21299,68 @@
           "https://www.worldarchery.sport/sport/history"
         ]
       ]
+    },
+    "pl": {
+      "title": "Łucznictwo",
+      "date": "1900 (debiut olimpijski); 1931 (federacja)",
+      "place": "Starożytne korzenie na całym świecie; Paryż, Francja (1900)",
+      "overview": [
+        "Łucznictwo ma starożytne korzenie w polowaniach i tradycjach kulturowych wielu regionów. Zorganizowana rywalizacja w strzelaniu do tarczy rozwinęła się we współczesny sport. Łucznictwo pojawiło się na igrzyskach w Paryżu w 1900 roku; federacja międzynarodowa powstała w 1931 roku, a dyscyplina na stałe powróciła do programu olimpijskiego w 1972 roku."
+      ],
+      "rules": [
+        "Łucznictwo sportowe ocenia celność w strzelaniu do tarcz w regulaminowych warunkach. Łucznictwo tarczowe, terenowe i inne formaty mają odmienne systemy punktacji. Wykwalifikowany nadzór i wyznaczone obiekty sportowe są niezbędne."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debiut olimpijski"
+        ],
+        [
+          "1931",
+          "Utworzenie federacji międzynarodowej"
+        ],
+        [
+          "1972",
+          "Stały powrót do programu olimpijskiego"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Bogenschießen",
+      "date": "1900 (olympisches Debüt); 1931 (Verband)",
+      "place": "Antike Wurzeln weltweit; Paris, Frankreich (1900)",
+      "overview": [
+        "Bogenschießen hat antike Wurzeln in der Jagd und in kulturellen Traditionen vieler Regionen. Organisierte Zielwettbewerbe entwickelten sich zum modernen Sport. Bogenschießen war 1900 in Paris olympisch; der internationale Verband wurde 1931 gegründet, und 1972 kehrte die Disziplin dauerhaft ins olympische Programm zurück."
+      ],
+      "rules": [
+        "Sportliches Bogenschießen bewertet die Zielgenauigkeit unter reglementierten Bedingungen. Scheiben-, Feld- und weitere Formate haben unterschiedliche Wertungssysteme. Qualifizierte Aufsicht und ausgewiesene Sportanlagen sind unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisches Debüt"
+        ],
+        [
+          "1931",
+          "Gründung des internationalen Verbands"
+        ],
+        [
+          "1972",
+          "Dauerhafte Rückkehr ins olympische Programm"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
     }
   },
   "Sport shooting": {
@@ -20125,6 +21485,60 @@
         [
           "1907",
           "تأسيس الاتحاد الدولي"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Strzelectwo sportowe",
+      "date": "1896 (etap olimpijski); 1907 (federacja)",
+      "place": "Europa; Zurych, Szwajcaria (1907)",
+      "overview": [
+        "Zorganizowane strzelanie do tarczy rozwijało się w klubach krajowych i zawodach przed nowożytnymi igrzyskami. Strzelectwo znalazło się w programie igrzysk w Atenach w 1896 roku. W 1907 roku delegaci zebrani w Zurychu założyli federację międzynarodową znaną dziś jako ISSF, wspierając wspólne przepisy i mistrzostwa międzynarodowe."
+      ],
+      "rules": [
+        "Strzelectwo sportowe jest konkurencją precyzyjną prowadzoną na zatwierdzonych obiektach pod ścisłym nadzorem i zgodnie z zasadami bezpieczeństwa. Konkurencje olimpijskie obejmują karabin, pistolet i strzelbę, z odrębnymi systemami punktacji."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Współczesny debiut olimpijski"
+        ],
+        [
+          "1907",
+          "Założenie federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Sportschießen",
+      "date": "1896 (olympischer Meilenstein); 1907 (Verband)",
+      "place": "Europa; Zürich, Schweiz (1907)",
+      "overview": [
+        "Organisiertes Scheibenschießen entwickelte sich bereits vor den Olympischen Spielen der Neuzeit in nationalen Vereinen und Wettbewerben. Schießen gehörte 1896 zum Programm der Spiele in Athen. 1907 gründeten Delegierte in Zürich den heute als ISSF bekannten internationalen Verband, der gemeinsame Vorschriften und internationale Meisterschaften förderte."
+      ],
+      "rules": [
+        "Sportschießen ist ein Präzisionswettbewerb auf zugelassenen Anlagen unter strenger Aufsicht und Sicherheitsvorschriften. Olympische Disziplinen umfassen Gewehr-, Pistolen- und Flintenwettbewerbe mit unterschiedlichen Wertungssystemen."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Neuzeit"
+        ],
+        [
+          "1907",
+          "Gründung des internationalen Verbands"
         ]
       ],
       "sources": [
