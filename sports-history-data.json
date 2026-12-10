@@ -26589,6 +26589,60 @@
           "https://iwuf.org/en/sport-wushu/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Wushu",
+      "date": "Starożytne chińskie korzenie; 1990 (federacja międzynarodowa)",
+      "place": "Chiny",
+      "overview": [
+        "Wushu obejmuje różnorodne chińskie sztuki walki o długiej historii treningu fizycznego, praktyk kulturowych i pokazów. W XX wieku rozwinęły się ujednolicone formy sportowe. W 1985 roku w Xi’an odbył się międzynarodowy turniej na zaproszenie, a w 1990 roku założono IWUF."
+      ],
+      "rules": [
+        "Współczesne wushu sportowe obejmuje taolu, czyli oceniane układy, oraz sanda, czyli regulowaną walkę sportową. Wymagania techniczne, punktacja i przepisy bezpieczeństwa różnią się między dyscyplinami."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Międzynarodowy turniej na zaproszenie w Xi’an"
+        ],
+        [
+          "1990",
+          "Założenie IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Wushu",
+      "date": "Alte chinesische Wurzeln; 1990 (internationaler Verband)",
+      "place": "China",
+      "overview": [
+        "Wushu umfasst vielfältige chinesische Kampfkünste mit langer Geschichte körperlichen Trainings, kultureller Praxis und Darbietung. Im 20. Jahrhundert entstanden standardisierte Wettkampfformen. 1985 fand in Xi’an ein internationales Einladungsturnier statt, 1990 wurde die IWUF gegründet."
+      ],
+      "rules": [
+        "Modernes Sport-Wushu umfasst Taolu, bewertete Formen, und Sanda, reglementierte Kampfwettbewerbe. Technische Anforderungen, Wertung und Sicherheitsregeln unterscheiden sich zwischen diesen Disziplinen."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Internationales Einladungsturnier in Xi’an"
+        ],
+        [
+          "1990",
+          "Gründung der IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
     }
   },
   "Savate": {
@@ -26693,6 +26747,52 @@
         [
           "1985",
           "تأسيس الاتحاد الدولي"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Savate (boks francuski)",
+      "date": "XIX wiek",
+      "place": "Francja",
+      "overview": [
+        "Boks francuski wyewoluował z popularnych francuskich tradycji walki i XIX-wiecznych szkół bokserskich. Organizacja międzynarodowa nastąpiła wraz z utworzeniem federacji w 1985 roku."
+      ],
+      "rules": [
+        "Walki sportowe wykorzystują regulowane ciosy i kopnięcia, wyposażenie ochronne oraz kategorie wagowe. Assaut kładzie nacisk na kontrolowany kontakt, a combat dopuszcza silniejszy kontakt zgodnie z przepisami."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Założenie federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Savate (französisches Boxen)",
+      "date": "19. Jahrhundert",
+      "place": "Frankreich",
+      "overview": [
+        "Französisches Boxen entwickelte sich aus populären französischen Kampftraditionen und Boxschulen des 19. Jahrhunderts. Die internationale Organisation folgte mit der Gründung eines Verbands 1985."
+      ],
+      "rules": [
+        "Sportkämpfe verwenden reglementierte Schläge und Tritte, Schutzausrüstung und Gewichtsklassen. Assaut betont kontrollierten Kontakt; Combat erlaubt stärkeren Kontakt innerhalb der Regeln."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Gründung des internationalen Verbands"
         ]
       ],
       "sources": [
@@ -26813,6 +26913,52 @@
           "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
         ]
       ]
+    },
+    "pl": {
+      "title": "Capoeira",
+      "date": "Epoka kolonialna; 2014 (uznanie UNESCO)",
+      "place": "Brazylia",
+      "overview": [
+        "Capoeira rozwinęła się w społecznościach afro-brazylijskich, łącząc ekspresję walki, muzykę, ruch i tożsamość kulturową. Dokładna data jej powstania jest niepewna. W 2014 roku UNESCO wpisało krąg capoeiry na listę dziedzictwa."
+      ],
+      "rules": [
+        "Uczestnicy współdziałają w kręgu zwanym roda przy muzyce i śpiewie. Style i formaty zawodów różnią się; praktyka kulturowa nie ogranicza się do sportu."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Wpis kręgu capoeiry na listę UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Capoeira",
+      "date": "Kolonialzeit; 2014 (UNESCO-Anerkennung)",
+      "place": "Brasilien",
+      "overview": [
+        "Capoeira entwickelte sich in afrobrasilianischen Gemeinschaften und verbindet kämpferischen Ausdruck, Musik, Bewegung und kulturelle Identität. Das genaue Ursprungsdatum ist ungewiss. 2014 nahm die UNESCO den Capoeira-Kreis in ihre Kulturerbeliste auf."
+      ],
+      "rules": [
+        "Teilnehmende interagieren in einem Roda genannten Kreis, begleitet von Musik und Gesang. Stile und Wettkampfformate unterscheiden sich; die kulturelle Praxis beschränkt sich nicht auf Sport."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Aufnahme des Capoeira-Kreises in die UNESCO-Liste"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
     }
   },
   "Pankration": {
@@ -26917,6 +27063,52 @@
         [
           "648 قبل الميلاد",
           "الظهور الأول في الألعاب الأولمبية القديمة"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Pankration",
+      "date": "648 p.n.e.",
+      "place": "Olimpia, starożytna Grecja",
+      "overview": [
+        "Starożytny pankration łączył zapasy i boks, a do programu igrzysk olimpijskich wszedł w 648 roku p.n.e. Współczesne odmiany sportowe różnią się od starożytnej rywalizacji i stosują dzisiejsze przepisy bezpieczeństwa."
+      ],
+      "rules": [
+        "Współczesne formaty łączą regulowane techniki uderzane i chwytane. Przepisy zależą od organizacji; starożytne praktyki nie są współczesnymi standardami bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "648 BCE",
+          "Debiut na starożytnych igrzyskach"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Pankration",
+      "date": "648 v. Chr.",
+      "place": "Olympia, antikes Griechenland",
+      "overview": [
+        "Das antike Pankration verband Ringen und Boxen und wurde 648 v. Chr. in das olympische Festprogramm aufgenommen. Moderne sportliche Wiederbelebungen unterscheiden sich vom antiken Wettkampf und verwenden heutige Sicherheitsvorschriften."
+      ],
+      "rules": [
+        "Moderne Formate verbinden reglementierte Schlag- und Grifftechniken. Die Regeln variieren je nach Verband; antike Praktiken sind keine modernen Sicherheitsstandards."
+      ],
+      "timeline": [
+        [
+          "648 BCE",
+          "Antikes olympisches Debüt"
         ]
       ],
       "sources": [
@@ -27037,6 +27229,52 @@
           "https://aikikai.or.jp/eng/aikido/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Aikido",
+      "date": "XX wiek",
+      "place": "Japonia",
+      "overview": [
+        "Morihei Ueshiba rozwinął aikido na podstawie japońskich tradycji walki i własnej filozofii harmonii. Dojo Kobukan otwarto w 1931 roku. Sztuka ta rozpowszechniła się później na świecie dzięki szkołom i stowarzyszeniom."
+      ],
+      "rules": [
+        "Wiele szkół kładzie nacisk na współpracę podczas treningu, równowagę, kontrolowany ruch i etykietę zamiast rywalizacji. Niektóre style mają formaty zawodów."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Powstanie dojo Kobukan"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Aikidō",
+      "date": "20. Jahrhundert",
+      "place": "Japan",
+      "overview": [
+        "Morihei Ueshiba entwickelte Aikidō aus japanischen Kampftraditionen und seiner Philosophie der Harmonie. Das Kobukan-Dōjō wurde 1931 eröffnet. Die Kunst verbreitete sich später durch Schulen und Verbände international."
+      ],
+      "rules": [
+        "Viele Schulen betonen partnerschaftliches Üben, Gleichgewicht, kontrollierte Bewegung und Etikette statt Wettkampf. Einige Stile haben Wettkampfformate."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Gründung des Kobukan-Dōjō"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
     }
   },
   "Krav maga": {
@@ -27141,6 +27379,52 @@
         [
           "ستينيات القرن العشرين",
           "التوسع في التدريب المدني"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Krav maga",
+      "date": "Połowa XX wieku",
+      "place": "Europa Środkowa i Izrael",
+      "overview": [
+        "Imi Lichtenfeld odegrał kluczową rolę w rozwoju krav magi, czerpiąc ze swojego doświadczenia w treningu fizycznym i samoobronie. System rozwinął się w Izraelu, a następnie rozszerzył na szkolenia cywilne."
+      ],
+      "rules": [
+        "Krav maga to przede wszystkim system samoobrony, a nie ujednolicony sport wyczynowy. Programy szkół różnią się; nadzorowany trening kładzie nacisk na bezpieczeństwo i unikanie niepotrzebnych konfliktów."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Rozszerzenie na szkolenia cywilne"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Krav Maga",
+      "date": "Mitte des 20. Jahrhunderts",
+      "place": "Mitteleuropa und Israel",
+      "overview": [
+        "Imi Lichtenfeld spielte bei der Entwicklung von Krav Maga eine zentrale Rolle und schöpfte aus seiner Erfahrung mit Körpertraining und Selbstverteidigung. Das System entwickelte sich in Israel und wurde später auf zivile Ausbildung ausgeweitet."
+      ],
+      "rules": [
+        "Krav Maga ist in erster Linie ein Selbstverteidigungssystem, keine standardisierte Wettkampfsportart. Lehrpläne unterscheiden sich; beaufsichtigtes Training betont Sicherheit und die Vermeidung unnötiger Konflikte."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Ausweitung auf zivile Ausbildung"
         ]
       ],
       "sources": [
@@ -27281,6 +27565,60 @@
           "https://www.swisscheer.ch/history"
         ]
       ]
+    },
+    "pl": {
+      "title": "Cheerleading",
+      "date": "1898 (wczesny etap organizacji)",
+      "place": "Minnesota, USA",
+      "overview": [
+        "Zorganizowany cheerleading rozwinął się wokół sportu na amerykańskich uczelniach. Uniwersytet Minnesoty wiąże się z ważnym wczesnym wydarzeniem w 1898 roku. Układy konkursowe rozwinęły się później w samodzielny sport; ICU założono w 2004 roku."
+      ],
+      "rules": [
+        "Drużyny wykonują skoordynowane układy obejmujące skoki, taniec, akrobatykę i regulowane elementy grupowe. Kryteria sędziowania i wymagania bezpieczeństwa różnią się zależnie od kategorii."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Ważne wydarzenie w Minnesocie"
+        ],
+        [
+          "2004",
+          "Założenie ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Cheerleading",
+      "date": "1898 (früher organisatorischer Meilenstein)",
+      "place": "Minnesota, USA",
+      "overview": [
+        "Organisiertes Cheerleading entwickelte sich rund um den amerikanischen Hochschulsport. Mit der University of Minnesota ist ein wichtiges frühes Ereignis von 1898 verbunden. Wettkampfübungen entwickelten sich später zu einer eigenständigen Sportart; die ICU wurde 2004 gegründet."
+      ],
+      "rules": [
+        "Teams zeigen koordinierte Übungen mit Sprüngen, Tanz, Bodenturnen und reglementierten Gruppenelementen. Wertungs- und Sicherheitsanforderungen variieren nach Kategorie."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Meilenstein in Minnesota"
+        ],
+        [
+          "2004",
+          "Gründung der ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
     }
   },
   "Open water swimming": {
@@ -27405,6 +27743,60 @@
         [
           "2008",
           "الظهور الأولمبي الأول لماراثون السباحة"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Pływanie na wodach otwartych",
+      "date": "1991 (etap mistrzostw świata)",
+      "place": "Rozwój międzynarodowy",
+      "overview": [
+        "Wyścigi pływackie w rzekach, jeziorach i morzach mają długą historię. Pływanie na wodach otwartych dołączyło do mistrzostw świata w sportach wodnych w 1991 roku. Olimpijski maraton pływacki na 10 km zadebiutował w Pekinie w 2008 roku."
+      ],
+      "rules": [
+        "Pływacy pokonują oznaczone trasy na naturalnych akwenach. Nawigacja, wytrzymałość i warunki wpływają na wyniki; zorganizowane zabezpieczenie ratownicze jest niezbędne."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Mistrzostwa świata"
+        ],
+        [
+          "2008",
+          "Debiut olimpijski maratonu pływackiego"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Freiwasserschwimmen",
+      "date": "1991 (Weltmeisterschaftsmeilenstein)",
+      "place": "Internationale Entwicklung",
+      "overview": [
+        "Schwimmrennen in Flüssen, Seen und Meeren haben eine lange Geschichte. Freiwasserschwimmen wurde 1991 Teil der Schwimmweltmeisterschaften. Das olympische 10-km-Marathonschwimmen debütierte 2008 in Peking."
+      ],
+      "rules": [
+        "Schwimmer absolvieren markierte Strecken in natürlichen Gewässern. Orientierung, Ausdauer und Bedingungen beeinflussen die Leistung; organisierte Rettungsbereitschaft ist unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Weltmeisterschaften"
+        ],
+        [
+          "2008",
+          "Olympisches Debüt des Marathonschwimmens"
         ]
       ],
       "sources": [
@@ -27557,6 +27949,68 @@
         [
           "1938",
           "أول بطولات العالم"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kajakarstwo klasyczne",
+      "date": "1936 (debiut olimpijski z medalami)",
+      "place": "Europa; Berlin, Niemcy (1936)",
+      "overview": [
+        "Sportowe wiosłowanie na spokojnej wodzie rozwinęło się ze starszych tradycji kajakowych i kanadyjkowych. Organizacja międzynarodowa rozpoczęła się w 1924 roku, rywalizacja olimpijska o medale w 1936 roku, a pierwsze mistrzostwa świata odbyły się w Szwecji w 1938 roku."
+      ],
+      "rules": [
+        "Zawodnicy ścigają się na wyznaczonych torach na spokojnej wodzie. Wiosła kajakowe mają dwa pióra, a kanadyjkowe jedno; klasy łodzi i dystanse różnią się."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Utworzenie federacji międzynarodowej"
+        ],
+        [
+          "1936",
+          "Debiut olimpijski z medalami"
+        ],
+        [
+          "1938",
+          "Pierwsze mistrzostwa świata"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kanurennsport",
+      "date": "1936 (olympisches Medaillendebüt)",
+      "place": "Europa; Berlin, Deutschland (1936)",
+      "overview": [
+        "Wettkampfpaddeln auf Flachwasser entwickelte sich aus älteren Kanu- und Kajaktraditionen. Die internationale Organisation begann 1924, olympische Medaillenwettbewerbe folgten 1936, und die ersten Weltmeisterschaften fanden 1938 in Schweden statt."
+      ],
+      "rules": [
+        "Athleten fahren auf festgelegten Bahnen auf Flachwasser. Kajakpaddel haben zwei Blätter, Canadierpaddel eines; Bootsklassen und Distanzen variieren."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Gründung des internationalen Verbands"
+        ],
+        [
+          "1936",
+          "Olympisches Medaillendebüt"
+        ],
+        [
+          "1938",
+          "Erste Weltmeisterschaften"
         ]
       ],
       "sources": [
@@ -27737,6 +28191,76 @@
           "https://www.canoeicf.com/olympic-canoe-slalom-history"
         ]
       ]
+    },
+    "pl": {
+      "title": "Kajakarstwo slalomowe",
+      "date": "1933",
+      "place": "Szwajcaria",
+      "overview": [
+        "Slalom kajakowy powstał w Szwajcarii jako letni odpowiednik slalomu narciarskiego i rozwinął się w dyscyplinę na rwącej wodzie. Mistrzostwa świata rozpoczęły się w 1949 roku. Pojawił się na igrzyskach w 1972 roku i powrócił na stałe w 1992 roku."
+      ],
+      "rules": [
+        "Zawodnicy pokonują sekwencję bramek na trasie z płynącą wodą. Wyniki określają czas i kary. Specjalne obiekty i przeszkolony personel bezpieczeństwa są ważne."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Wczesne zawody"
+        ],
+        [
+          "1949",
+          "Mistrzostwa świata"
+        ],
+        [
+          "1972",
+          "Debiut olimpijski"
+        ],
+        [
+          "1992",
+          "Stały powrót do programu olimpijskiego"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kanuslalom",
+      "date": "1933",
+      "place": "Schweiz",
+      "overview": [
+        "Kanuslalom entstand in der Schweiz als sommerliches Gegenstück zum Skislalom und entwickelte sich zur Wildwasserdisziplin. Weltmeisterschaften begannen 1949. Er war 1972 olympisch und kehrte 1992 dauerhaft ins Programm zurück."
+      ],
+      "rules": [
+        "Paddler durchfahren eine Folge von Toren auf einer Fließwasserstrecke. Zeit und Strafpunkte bestimmen das Ergebnis. Spezielle Anlagen und geschultes Sicherheitspersonal sind wichtig."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Früher Wettbewerb"
+        ],
+        [
+          "1949",
+          "Weltmeisterschaften"
+        ],
+        [
+          "1972",
+          "Olympisches Debüt"
+        ],
+        [
+          "1992",
+          "Dauerhafte olympische Rückkehr"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
     }
   },
   "Kayaking": {
@@ -27841,6 +28365,52 @@
         [
           "1866",
           "تأسيس نادي الكانوي الملكي"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kajakarstwo",
+      "date": "Tradycyjne arktyczne korzenie; 1866 (powstanie klubu)",
+      "place": "Regiony arktyczne; Londyn, Wielka Brytania (1866)",
+      "overview": [
+        "Kajaki mają głębokie korzenie wśród rdzennych ludów Arktyki, w tym społeczności inuickich. Rekreacyjne wiosłowanie w XIX-wiecznej Europie sprzyjało powstawaniu klubów; Royal Canoe Club założono w Londynie w 1866 roku. Współczesne kajakarstwo obejmuje turystykę, kajakarstwo morskie i dyscypliny sportowe."
+      ],
+      "rules": [
+        "Kajak napędza się wiosłem o dwóch piórach. Formaty rekreacyjne i sportowe znacznie się różnią; szkolenie, wyposażenie wypornościowe i odpowiednie warunki są ważne."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Założenie Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kajakfahren",
+      "date": "Traditionelle arktische Ursprünge; 1866 (Vereinsmeilenstein)",
+      "place": "Arktische Regionen; London, Vereinigtes Königreich (1866)",
+      "overview": [
+        "Kajaks haben tiefe Wurzeln bei indigenen Völkern der Arktis, darunter Inuit-Gemeinschaften. Freizeitpaddeln im Europa des 19. Jahrhunderts förderte Vereinsgründungen; 1866 entstand in London der Royal Canoe Club. Modernes Kajakfahren umfasst Wandern, Seekajakfahren und Wettkampfdisziplinen."
+      ],
+      "rules": [
+        "Ein Kajak wird mit einem Doppelpaddel angetrieben. Freizeit- und Wettkampfformate unterscheiden sich erheblich; Ausbildung, Auftriebshilfen und geeignete Bedingungen sind wichtig."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Gründung des Royal Canoe Club"
         ]
       ],
       "sources": [
@@ -27981,6 +28551,60 @@
           "https://www.sailing.org/inside-world-sailing/organisation/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Żeglarstwo",
+      "date": "1900",
+      "place": "Paryż, Francja (debiut olimpijski)",
+      "overview": [
+        "Żeglarstwo wyewoluowało z praktycznej nawigacji i rekreacyjnych wyścigów jachtów. Rywalizacja olimpijska rozpoczęła się w 1900 roku, a międzynarodowy organ zarządzający powstał w Paryżu w 1907 roku. Konstrukcje łodzi i klasy zawodów znacznie się zmieniły."
+      ],
+      "rules": [
+        "Załogi wykorzystują siłę wiatru do pokonania oznaczonej trasy. Wyścigi flotowe i meczowe mają różne systemy punktacji; pogoda i decyzje taktyczne są kluczowe."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debiut olimpijski"
+        ],
+        [
+          "1907",
+          "Utworzenie międzynarodowego organu zarządzającego"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Segeln",
+      "date": "1900",
+      "place": "Paris, Frankreich (olympisches Debüt)",
+      "overview": [
+        "Segeln entwickelte sich aus praktischer Schifffahrt und Freizeityachtregatten. Olympische Wettbewerbe begannen 1900; 1907 wurde in Paris ein internationaler Dachverband gegründet. Bootskonstruktionen und Wettkampfklassen haben sich erheblich verändert."
+      ],
+      "rules": [
+        "Besatzungen nutzen Windkraft, um einen markierten Kurs zu fahren. Flottenrennen und Match Racing haben unterschiedliche Wertungsformate; Wetter und taktische Entscheidungen sind zentral."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisches Debüt"
+        ],
+        [
+          "1907",
+          "Gründung des internationalen Dachverbands"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
     }
   },
   "Stand-up paddleboarding": {
@@ -28085,6 +28709,52 @@
         [
           "2012",
           "أول بطولة عالم للرابطة الدولية لركوب الأمواج"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Stand-up paddleboarding (SUP)",
+      "date": "2012 (etap mistrzostw świata)",
+      "place": "Hawaje i rozwój międzynarodowy",
+      "overview": [
+        "Stanie na desce i wiosłowanie ma poprzedników w kilku kulturach. Współczesny SUP stał się powszechnie kojarzony z hawajską kulturą surfingu i rozwinął się w wyścigi oraz jazdę na falach. ISA zorganizowała pierwsze mistrzostwa świata w 2012 roku."
+      ],
+      "rules": [
+        "Zawodnicy stoją na desce i używają wiosła. Wyścigi premiują szybkość ukończenia trasy, a surfing SUP ocenia jazdę na falach. Wyposażenie wypornościowe i odpowiednie warunki są ważne."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Pierwsze mistrzostwa świata ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Stand-up-Paddling (SUP)",
+      "date": "2012 (Weltmeisterschaftsmeilenstein)",
+      "place": "Hawaii und internationale Entwicklung",
+      "overview": [
+        "Stehend auf einem Brett zu paddeln hat Vorläufer in mehreren Kulturen. Modernes SUP wurde eng mit der hawaiianischen Surfkultur verbunden und entwickelte sich zu Renn- und Wellenreitdisziplinen. Die ISA veranstaltete 2012 ihre erste Weltmeisterschaft."
+      ],
+      "rules": [
+        "Athleten stehen auf einem Brett und verwenden ein Paddel. Rennen belohnen die Zielgeschwindigkeit, beim SUP-Surfen wird das Wellenreiten bewertet. Auftriebshilfen und geeignete Bedingungen sind wichtig."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Erste ISA-Weltmeisterschaft"
         ]
       ],
       "sources": [
@@ -28205,6 +28875,52 @@
           "https://www.usawaterski.org/about-us"
         ]
       ]
+    },
+    "pl": {
+      "title": "Narciarstwo wodne",
+      "date": "1922",
+      "place": "Jezioro Pepin, Minnesota, USA",
+      "overview": [
+        "Ralph Samuelson był pionierem współczesnego narciarstwa wodnego w Minnesocie w 1922 roku. Pokazy pomogły spopularyzować tę aktywność w kolejnych dekadach, a zorganizowane zawody rozwijały się obok rekreacyjnego motorowodniactwa."
+      ],
+      "rules": [
+        "Łódź holuje zawodnika na specjalnych nartach. Tradycyjne konkurencje turniejowe obejmują slalom, figury i skoki, z różnymi zasadami punktacji. Wyznaczone akweny i przeszkolony nadzór są niezbędne."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson demonstruje narciarstwo wodne"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Wasserski",
+      "date": "1922",
+      "place": "Lake Pepin, Minnesota, USA",
+      "overview": [
+        "Ralph Samuelson war 1922 in Minnesota ein Pionier des modernen Wasserskifahrens. Vorführungen machten die Aktivität in den folgenden Jahrzehnten populärer; organisierte Wettbewerbe entwickelten sich neben dem Freizeit-Motorbootsport."
+      ],
+      "rules": [
+        "Ein Boot zieht einen Athleten auf speziellen Skiern. Traditionelle Turnierdisziplinen sind Slalom, Figurenlauf und Springen mit unterschiedlichen Wertungsregeln. Ausgewiesene Gewässer und geschulte Aufsicht sind unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson demonstriert Wasserskifahren"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
     }
   },
   "Wakeboarding": {
@@ -28309,6 +29025,52 @@
         [
           "1985",
           "تطوير لوح سكيرفر"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Wakeboarding",
+      "date": "1985 (etap rozwoju)",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "Wakeboarding połączył wpływy surfingu i narciarstwa wodnego. Tony Finn opracował Skurfer w 1985 roku, co było ważnym krokiem w rozwoju współczesnych desek. Kolejne zmiany sprzętu i zawody ugruntowały dyscyplinę."
+      ],
+      "rules": [
+        "Zawodnicy jadą na desce holowani przez łódź lub system linowy. W ocenianych konkurencjach punktuje się kontrolowane triki i wykonanie. Sprzęt ochronny i nadzorowane obiekty są ważne."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Opracowanie Skurfera"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Wakeboarden",
+      "date": "1985 (Entwicklungsmeilenstein)",
+      "place": "Kalifornien, USA",
+      "overview": [
+        "Wakeboarden verband Einflüsse des Surfens und Wasserskifahrens. Tony Finn entwickelte 1985 den Skurfer, einen wichtigen Schritt in der Entwicklung moderner Bretter. Weitere Ausrüstungsänderungen und Wettbewerbe etablierten die Disziplin."
+      ],
+      "rules": [
+        "Athleten fahren auf einem Brett, gezogen von einem Boot oder einer Seilzuganlage. Bewertete Wettbewerbe beurteilen kontrollierte Tricks und Ausführung. Sicherheitsausrüstung und beaufsichtigte Anlagen sind wichtig."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Entwicklung des Skurfer"
         ]
       ],
       "sources": [
@@ -28449,6 +29211,60 @@
           "https://www.cmas.by/sport.php?id=4&lang=en"
         ]
       ]
+    },
+    "pl": {
+      "title": "Pływanie w płetwach",
+      "date": "1967 (etap mistrzostw Europy)",
+      "place": "Angera, Włochy",
+      "overview": [
+        "Pływanie w płetwach rozwijało się wraz ze sportami podwodnymi i udoskonalaniem płetw. Mistrzostwa Europy w sportach podwodnych w 1967 roku obejmowały pływanie w płetwach. Odrębne mistrzostwa Europy w tej dyscyplinie odbyły się w 1969 roku."
+      ],
+      "rules": [
+        "Zawodnicy ścigają się z użyciem płetw lub monopłetwy w basenie i na wodach otwartych. Przepisy zależą od konkurencji. Konkurencje podwodne wymagają przeszkolonego nadzoru bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Mistrzostwa Europy w sportach podwodnych"
+        ],
+        [
+          "1969",
+          "Odrębne mistrzostwa Europy w pływaniu w płetwach"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Flossenschwimmen",
+      "date": "1967 (Europameisterschaftsmeilenstein)",
+      "place": "Angera, Italien",
+      "overview": [
+        "Flossenschwimmen entwickelte sich neben dem Unterwassersport und Verbesserungen der Schwimmflossen. Die Europameisterschaft im Unterwassersport 1967 umfasste Flossenschwimmen. Eigenständige Europameisterschaften im Flossenschwimmen folgten 1969."
+      ],
+      "rules": [
+        "Athleten treten mit Flossen oder Monoflosse im Becken und Freiwasser an. Regeln unterscheiden sich je nach Disziplin. Unterwasserwettbewerbe erfordern geschulte Sicherheitsaufsicht."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Europameisterschaft im Unterwassersport"
+        ],
+        [
+          "1969",
+          "Eigenständige Europameisterschaft im Flossenschwimmen"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
     }
   },
   "Dragon boat racing": {
@@ -28553,6 +29369,52 @@
         [
           "1991",
           "تأسيس الاتحاد الدولي لقوارب التنين"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Wyścigi smoczych łodzi",
+      "date": "Starożytne chińskie tradycje; 1991 (IDBF)",
+      "place": "Chiny; Hongkong (federacja międzynarodowa)",
+      "overview": [
+        "Wyścigi smoczych łodzi mają wielowiekowe chińskie tradycje świąteczne, związane z upamiętnieniem Qu Yuana. Współczesne zawody międzynarodowe rozwinęły się w XX wieku. IDBF założono w Hongkongu w 1991 roku."
+      ],
+      "rules": [
+        "Załogi wiosłują w długich łodziach w skoordynowanym rytmie, z bębniarzem i sternikiem. Dystanse wyścigów i wielkość załóg zależą od klasy."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Założenie IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Drachenbootrennen",
+      "date": "Alte chinesische Traditionen; 1991 (IDBF)",
+      "place": "China; Hongkong (internationaler Verband)",
+      "overview": [
+        "Drachenbootrennen haben lange chinesische Festtraditionen, die mit dem Gedenken an Qu Yuan verbunden sind. Moderne internationale Wettbewerbe entwickelten sich im 20. Jahrhundert. Die IDBF wurde 1991 in Hongkong gegründet."
+      ],
+      "rules": [
+        "Besatzungen paddeln lange Boote in abgestimmtem Rhythmus mit Trommler und Steuermann. Renndistanzen und Besatzungsgrößen hängen von der Klasse ab."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Gründung der IDBF"
         ]
       ],
       "sources": [
@@ -28693,6 +29555,60 @@
           "https://internationalrafting.com/about/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Rafting",
+      "date": "Koniec lat 80. XX wieku (etap zawodów międzynarodowych)",
+      "place": "Rozwój międzynarodowy",
+      "overview": [
+        "Podróże tratwami poprzedzały rekreacyjny sport na rwącej wodzie. Współczesne pontony rozszerzyły możliwości rekreacyjnych spływów, a międzynarodowe zawody raftingowe pojawiły się pod koniec lat 80. Formalne standardy szkolenia przewodników zatwierdzono na kongresie IRF w 1998 roku."
+      ],
+      "rules": [
+        "Załogi wiosłują w nadmuchiwanych tratwach na rzekach. Formaty zawodów obejmują sprint, slalom i wyścigi w dół rzeki. Wykwalifikowani przewodnicy, odpowiedni sprzęt i planowanie bezpieczeństwa są niezbędne."
+      ],
+      "timeline": [
+        [
+          "Late 1980s",
+          "Wczesne zawody międzynarodowe"
+        ],
+        [
+          "1998",
+          "Zatwierdzenie systemu szkolenia przewodników IRF"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Rafting",
+      "date": "Späte 1980er Jahre (internationaler Wettkampfmeilenstein)",
+      "place": "Internationale Entwicklung",
+      "overview": [
+        "Floßfahrten sind älter als der Freizeit-Wildwassersport. Moderne Schlauchboote erweiterten die Möglichkeiten für Freizeitfahrten auf Flüssen; internationale Rafting-Veranstaltungen entstanden Ende der 1980er Jahre. Formelle Ausbildungsstandards für Guides wurden 1998 vom IRF-Kongress verabschiedet."
+      ],
+      "rules": [
+        "Besatzungen paddeln Schlauchboote auf Flüssen. Wettkampfformate umfassen Sprint, Slalom und Abfahrtsrennen. Qualifizierte Guides, geeignete Ausrüstung und Sicherheitsplanung sind unerlässlich."
+      ],
+      "timeline": [
+        [
+          "Late 1980s",
+          "Frühe internationale Veranstaltungen"
+        ],
+        [
+          "1998",
+          "IRF-Guide-Ausbildungssystem verabschiedet"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
     }
   },
   "Squash": {
@@ -28817,6 +29733,60 @@
         [
           "1967",
           "تأسيس الاتحاد الدولي"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Squash",
+      "date": "Około 1830 roku",
+      "place": "Harrow School, Anglia",
+      "overview": [
+        "Squash rozwinął się ze starszej gry rackets w Harrow School. Miększa piłka zapewniała inne odbicia i sprzyjała odrębnemu stylowi gry. W 1967 roku utworzono międzynarodową federację zarządzającą sportem."
+      ],
+      "rules": [
+        "Zawodnicy na zmianę odbijają piłkę od przedniej ściany w granicach kortu. Piłka może dotykać innych ścian i musi zostać odbita przed drugim kontaktem z podłogą. Współczesne przepisy przyznają punkt za każdą wygraną wymianę."
+      ],
+      "timeline": [
+        [
+          "Around 1830",
+          "Wczesny rozwój w Harrow"
+        ],
+        [
+          "1967",
+          "Utworzenie federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Squash",
+      "date": "Um 1830",
+      "place": "Harrow School, England",
+      "overview": [
+        "Squash entwickelte sich an der Harrow School aus dem älteren Spiel Rackets. Ein weicherer Ball erzeugte andere Rückpralle und förderte einen eigenen Spielstil. 1967 wurde ein internationaler Verband zur Leitung des Sports gegründet."
+      ],
+      "rules": [
+        "Spieler schlagen abwechselnd einen Ball innerhalb der Spielfeldgrenzen gegen die Vorderwand. Der Ball darf andere Wände berühren und muss vor dem zweiten Bodenkontakt zurückgespielt werden. Nach modernen Regeln bringt jeder gewonnene Ballwechsel einen Punkt."
+      ],
+      "timeline": [
+        [
+          "Around 1830",
+          "Frühe Entwicklung in Harrow"
+        ],
+        [
+          "1967",
+          "Gründung des internationalen Verbands"
         ]
       ],
       "sources": [
@@ -28957,6 +29927,60 @@
           "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
         ]
       ]
+    },
+    "pl": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Meksyk",
+      "overview": [
+        "Enrique Corcuera zbudował zamknięty kort w Acapulco w 1969 roku, wyznaczając początek współczesnego padla. Gra rozpowszechniła się w Hiszpanii i innych krajach. Zawodowy cykl światowy utworzono w 2005 roku."
+      ],
+      "rules": [
+        "W padla gra się zwykle w parach pełnymi rakietami na zamkniętym korcie. Ściany stanowią część gry według określonych zasad, a punktacja opiera się na tenisie."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera tworzy współczesny kort"
+        ],
+        [
+          "2005",
+          "Powstanie Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexiko",
+      "overview": [
+        "Enrique Corcuera baute 1969 in Acapulco einen umschlossenen Platz und markierte damit den Beginn des modernen Padels. Das Spiel verbreitete sich in Spanien und anderen Ländern. 2005 wurde eine professionelle Welttour gegründet."
+      ],
+      "rules": [
+        "Padel wird meist im Doppel mit festen, unbespannten Schlägern auf einem umschlossenen Platz gespielt. Wände sind nach bestimmten Regeln Teil des Spiels; die Wertung beruht auf Tennis."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera baut modernen Padelplatz"
+        ],
+        [
+          "2005",
+          "Gründung der Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
     }
   },
   "Pickleball": {
@@ -29061,6 +30085,52 @@
         [
           "1965",
           "ابتكار اللعبة في جزيرة بينبريدج"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Waszyngton, USA",
+      "overview": [
+        "Joel Pritchard, Bill Bell i Barney McCallum opracowali pickleball w 1965 roku jako rodzinną grę rekreacyjną. Łącząc elementy kilku sportów rakietowych, gra zyskała później ujednolicone zasady i zorganizowane turnieje."
+      ],
+      "rules": [
+        "Gracze w singlu lub deblu używają pełnych rakietek i perforowanej piłki na małym korcie. Grę wyróżnia zasada dwóch odbić i strefa zakazu gry z woleja przy siatce."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Powstanie gry na Bainbridge Island"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, USA",
+      "overview": [
+        "Joel Pritchard, Bill Bell und Barney McCallum entwickelten Pickleball 1965 als Familienspiel. Es verbindet Elemente mehrerer Rückschlagsportarten und erhielt später standardisierte Regeln und organisierte Turniere."
+      ],
+      "rules": [
+        "Einzel- oder Doppelspieler verwenden feste Schläger und einen gelochten Ball auf einem kleinen Spielfeld. Die Zwei-Aufsprung-Regel und eine Non-Volley-Zone nahe dem Netz unterscheiden das Spiel."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Entstehung des Spiels auf Bainbridge Island"
         ]
       ],
       "sources": [
@@ -29201,6 +30271,60 @@
           "https://racquetball.eu/the-game/history-of-racquetball/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, USA",
+      "overview": [
+        "Joe Sobek opracował w 1950 roku krótką rakietę z naciągiem, aby stworzyć nową halową grę na korcie. Organizacja międzynarodowa nastąpiła w 1979 roku."
+      ],
+      "rules": [
+        "Zawodnicy na zmianę odbijają piłkę od przedniej ściany, zanim po raz drugi dotknie podłogi."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Opracowanie rakiety"
+        ],
+        [
+          "1979",
+          "Założenie federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, USA",
+      "overview": [
+        "Joe Sobek entwickelte 1950 einen kurzen bespannten Schläger, um ein neues Hallenspiel zu schaffen. 1979 folgte die internationale Organisation."
+      ],
+      "rules": [
+        "Spieler schlagen den Ball abwechselnd gegen die Vorderwand zurück, bevor er zum zweiten Mal den Boden berührt."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Entwicklung des Schlägers"
+        ],
+        [
+          "1979",
+          "Gründung des internationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
     }
   },
   "Lawn bowls": {
@@ -29305,6 +30429,52 @@
         [
           "القرن التاسع عشر",
           "تنظيم الأندية الحديثة"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Bowls (gra w kule na trawie)",
+      "date": "Średniowiecze; współczesna organizacja w XIX wieku",
+      "place": "Wyspy Brytyjskie",
+      "overview": [
+        "Bowls wywodzi się z tradycyjnych europejskich gier w kule. Brytyjskie kluby pomogły zachować i ujednolicić współczesną grę na trawie w XIX wieku."
+      ],
+      "rules": [
+        "Gracze toczą asymetrycznie wyważone kule w stronę małej kuli docelowej zwanej jack. Punkty przyznaje się za bliskość celu."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Współczesna organizacja klubowa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Lawn Bowls",
+      "date": "Mittelalter; moderne Organisation im 19. Jahrhundert",
+      "place": "Britische Inseln",
+      "overview": [
+        "Lawn Bowls entwickelte sich aus traditionellen europäischen Kugelspielen. Britische Vereine halfen im 19. Jahrhundert, das moderne Rasenspiel zu bewahren und zu standardisieren."
+      ],
+      "rules": [
+        "Spieler rollen asymmetrisch geformte Kugeln zu einer kleinen Zielkugel, dem Jack. Punkte werden für die Nähe zum Jack vergeben."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Moderne Vereinsorganisation"
         ]
       ],
       "sources": [
@@ -29445,6 +30615,60 @@
           "https://www.fis-ski.com/ski-jumping"
         ]
       ]
+    },
+    "pl": {
+      "title": "Skoki narciarskie",
+      "date": "XIX wiek; 1924 (igrzyska)",
+      "place": "Norwegia; Chamonix, Francja (1924)",
+      "overview": [
+        "Skoki narciarskie rozwinęły się w Norwegii z tradycyjnego narciarstwa i zorganizowanych konkursów skoków. Weszły do programu pierwszych zimowych igrzysk w 1924 roku. Sprzęt, konstrukcja skoczni i sędziowanie ewoluowały przez cały XX wiek."
+      ],
+      "rules": [
+        "Wyniki łączą długość skoku i styl, z zastosowaniem zasad rekompensat w odpowiednich zawodach. Zawodnicy rywalizują na specjalistycznych skoczniach."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Debiut olimpijski"
+        ],
+        [
+          "2014",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Skispringen",
+      "date": "19. Jahrhundert; 1924 (Olympische Spiele)",
+      "place": "Norwegen; Chamonix, Frankreich (1924)",
+      "overview": [
+        "Skispringen entwickelte sich in Norwegen aus traditionellem Skifahren und organisierten Sprungwettbewerben. Es gehörte 1924 zu den ersten Olympischen Winterspielen. Ausrüstung, Schanzenbau und Wertung entwickelten sich im gesamten 20. Jahrhundert weiter."
+      ],
+      "rules": [
+        "Ergebnisse verbinden Sprungweite und Haltung, bei entsprechenden Wettbewerben ergänzt durch Kompensationsregeln. Athleten treten auf speziellen Schanzen an."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympisches Debüt"
+        ],
+        [
+          "2014",
+          "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
     }
   },
   "Nordic combined": {
@@ -29549,6 +30773,52 @@
         [
           "1924",
           "الظهور الأولمبي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kombinacja norweska",
+      "date": "1924 (debiut olimpijski)",
+      "place": "Norwegia; Chamonix, Francja",
+      "overview": [
+        "Kombinacja norweska wyrosła ze skandynawskich zawodów narciarskich sprawdzających zarówno skoki, jak i wytrzymałość. Znalazła się w programie pierwszych zimowych igrzysk w 1924 roku. Współczesne formaty łączą wyniki dwóch odrębnych dyscyplin."
+      ],
+      "rules": [
+        "Zawodnicy rywalizują w skokach i biegach narciarskich. W formatach pościgowych wyniki skoków wpływają na kolejność startu i różnice czasowe."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Nordische Kombination",
+      "date": "1924 (olympisches Debüt)",
+      "place": "Norwegen; Chamonix, Frankreich",
+      "overview": [
+        "Die Nordische Kombination entstand aus skandinavischen Skiwettbewerben, die Sprungvermögen und Ausdauer prüften. Sie gehörte 1924 zu den ersten Olympischen Winterspielen. Moderne Formate verbinden die Ergebnisse zweier eigenständiger Disziplinen."
+      ],
+      "rules": [
+        "Athleten treten im Skispringen und Skilanglauf an. In Verfolgungsformaten beeinflussen die Sprungergebnisse Startreihenfolge und Zeitabstände."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympisches Debüt"
         ]
       ],
       "sources": [
@@ -29681,6 +30951,60 @@
         [
           "1994",
           "الظهور الأولمبي للقفزات الهوائية"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Narciarstwo dowolne",
+      "date": "Lata 60.–70. XX wieku; 1992 (debiut olimpijski z medalami)",
+      "place": "Ameryka Północna; Albertville, Francja (1992)",
+      "overview": [
+        "Narciarstwo dowolne wyrosło z ekspresyjnej jazdy na nartach i zawodów akrobatycznych w Ameryce Północnej i Europie. Jazda po muldach stała się konkurencją medalową w 1992 roku, a skoki akrobatyczne w 1994 roku. Późniejsze formaty rozszerzyły sport."
+      ],
+      "rules": [
+        "Jazda po muldach, skoki akrobatyczne, ski cross i freeski wykorzystują różne połączenia pomiaru czasu, oceny wykonania i pozycji w wyścigu."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Debiut olimpijski z medalami w jeździe po muldach"
+        ],
+        [
+          "1994",
+          "Debiut olimpijski skoków akrobatycznych"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Freestyle-Skiing",
+      "date": "1960er–1970er Jahre; 1992 (olympisches Medaillendebüt)",
+      "place": "Nordamerika; Albertville, Frankreich (1992)",
+      "overview": [
+        "Freestyle-Skiing entstand aus ausdrucksvollem Skifahren und akrobatischen Wettbewerben in Nordamerika und Europa. Buckelpiste wurde 1992 olympische Medaillendisziplin, Springen (Aerials) folgte 1994. Spätere Formate erweiterten den Sport."
+      ],
+      "rules": [
+        "Buckelpiste, Aerials, Skicross und Freeski verbinden Zeitmessung, bewertete Darbietung und Rennplatzierung auf unterschiedliche Weise."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympisches Medaillendebüt der Buckelpiste"
+        ],
+        [
+          "1994",
+          "Olympisches Debüt der Aerials"
         ]
       ],
       "sources": [
