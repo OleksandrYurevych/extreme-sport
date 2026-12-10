@@ -95,6 +95,38 @@
           "https://theifab.com/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1863 (regulile moderne)",
+      "place": "Londra, Anglia",
+      "overview": [
+        "Jocurile cu mingea lovită cu piciorul existau în numeroase societăți cu mult înaintea fotbalului modern. Nu există un singur inventator documentat al tuturor formelor istorice ale jocului.",
+        "În Marea Britanie a secolului al XIX-lea, școlile și cluburile jucau după reguli diferite. Înființarea Asociației de Fotbal la Londra, în 1863, a stabilit un cadru comun pentru fotbal, distinct de jocurile de tip rugby.",
+        "Sportul s-a răspândit prin cluburi, școli și competiții internaționale. Obiectivul său simplu este introducerea mingii în poarta adversă, combinând tehnica individuală cu tactica de echipă."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Înființarea Asociației de Fotbal"
+        ],
+        [
+          "1970",
+          "Introducerea cartonașelor roșii și galbene la Cupa Mondială FIFA"
+        ]
+      ],
+      "rules": [
+        "Două echipe încearcă să înscrie goluri; în fotbalul standard în aer liber sunt câte unsprezece jucători. Jucătorii de câmp nu pot, în general, să atingă intenționat mingea cu mâna."
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
     }
   },
   "Basketball": {
@@ -182,6 +214,38 @@
       ],
       "rules": [
         "Команди набирають очки влучаннями в кільце. Стандартний формат — п’ять гравців з кожного боку; 3×3 є окремим змагальним форматом."
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1891",
+      "place": "Springfield, Massachusetts, SUA",
+      "overview": [
+        "James Naismith a creat baschetul în 1891 la instituția cunoscută astăzi drept Springfield College. Sarcina sa era să conceapă o activitate de interior potrivită educației fizice pe timpul iernii.",
+        "Jocul inițial folosea coșuri suspendate și un set scurt de reguli. Accentul era pus pe pase și înscrierea punctelor, nu pe contactul fizic specific unor jocuri în aer liber.",
+        "Pe măsură ce baschetul s-a răspândit, echipamentul și regulile au evoluat. Competițiile organizate au transformat activitatea școlară într-un sport internațional de echipă."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith inventează baschetul"
+        ],
+        [
+          "1892",
+          "Publicarea regulilor originale"
+        ]
+      ],
+      "rules": [
+        "Echipele înscriu puncte aruncând mingea printr-un inel suspendat. Formatul standard pe teren complet are cinci jucători în fiecare echipă; 3x3 este un format competițional distinct."
       ],
       "sources": [
         [
@@ -303,6 +367,42 @@
           "https://www.fivb.com/celebrating-126-years-of-volleyball/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, SUA",
+      "overview": [
+        "William G. Morgan a creat voleiul în 1895, când lucra în domeniul educației fizice la YMCA din Holyoke. El căuta un joc cu mai puțin contact fizic decât baschetul.",
+        "Denumită inițial Mintonette, activitatea a evoluat într-un joc competitiv cu fileu. Răspândirea internațională a favorizat adoptarea unor reguli comune.",
+        "Înființarea FIVB în 1947 și includerea voleiului de sală în Jocurile Olimpice din 1964 au reprezentat momente importante în dezvoltarea sa internațională."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan creează jocul"
+        ],
+        [
+          "1947",
+          "Înființarea FIVB"
+        ],
+        [
+          "1964",
+          "Debutul olimpic la Tokyo"
+        ]
+      ],
+      "rules": [
+        "Echipele separate de un fileu încearcă să trimită mingea pe sol în terenul advers. Voleiul de sală are de regulă șase jucători pe echipă, iar voleiul pe plajă are doi."
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
     }
   },
   "Boxing": {
@@ -390,6 +490,38 @@
       ],
       "rules": [
         "Двоє спортсменів використовують дозволені удари за встановленими правилами. Важливі суддівство й медична безпека; правила залежать від формату змагань."
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "688 î.Hr. (debutul olimpic antic)",
+      "place": "Olimpia, Grecia antică; origini mai vechi și în alte regiuni",
+      "overview": [
+        "Lupta cu pumnii este anterioară sportului modern organizat. Prima sa apariție nu poate fi atribuită unui singur an sau inventator.",
+        "Boxul a intrat în programul Jocurilor Olimpice antice în 688 î.Hr. Întrecerile antice se deosebeau considerabil de boxul contemporan reglementat.",
+        "Boxul modern a dezvoltat sisteme de reprize, categorii de greutate, mănuși și arbitraj. A apărut la Jocurile Olimpice moderne în 1904."
+      ],
+      "timeline": [
+        [
+          "688 î.Hr.",
+          "Boxul la Jocurile Olimpice antice"
+        ],
+        [
+          "1904",
+          "Debutul olimpic modern"
+        ]
+      ],
+      "rules": [
+        "Doi competitori folosesc lovituri de pumn permise de regulament. Arbitrii și măsurile de protecție medicală sunt esențiale; regulile diferă în funcție de formatul competiției."
       ],
       "sources": [
         [
@@ -499,6 +631,38 @@
           "https://worldathletics.org/heritage/history/early-origins-to-1930s"
         ]
       ]
+    },
+    "ro": {
+      "date": "1896 (Jocurile Olimpice moderne); 1912 (federația internațională)",
+      "place": "Atena, Grecia; Stockholm, Suedia",
+      "overview": [
+        "Alergarea, săriturile și aruncările sunt mișcări umane fundamentale, cu o lungă istorie a competițiilor organizate. Atletismul antic nu poate fi atribuit unui singur inventator.",
+        "Atletismul a figurat la primele Jocuri Olimpice moderne, la Atena, în 1896. Standardizarea măsurătorilor și a regulilor a făcut rezultatele tot mai comparabile.",
+        "În 1912, reprezentanții federațiilor naționale au înființat IAAF la Stockholm, organizația cunoscută astăzi drept World Athletics. Conducerea internațională a sprijinit regulile comune și recunoașterea recordurilor."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Jocurile Olimpice moderne de la Atena"
+        ],
+        [
+          "1912",
+          "Înființarea federației internaționale"
+        ]
+      ],
+      "rules": [
+        "Atletismul cuprinde curse pe pistă, sărituri, aruncări, probe combinate, alergare pe șosea și marș sportiv. Rezultatele se evaluează prin timp, distanță, înălțime sau puncte, în funcție de probă."
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
     }
   },
   "Judo": {
@@ -578,6 +742,34 @@
       ],
       "rules": [
         "У спортивному дзюдо використовують кидки та контрольовану боротьбу. Іппон приносить перемогу; небезпечні прийоми обмежені правилами."
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1882",
+      "place": "Tokyo, Japonia",
+      "overview": [
+        "Jigoro Kano a fondat judo Kodokan în 1882, dezvoltând un sistem educațional pornind de la tradițiile japoneze mai vechi de jujutsu.",
+        "În loc să trateze lupta ca pe un scop în sine, Kano a pus accentul pe dezvoltarea fizică, educația intelectuală și conduita etică. Antrenamentul combină forme structurate (kata) și practică liberă (randori).",
+        "Judo a devenit un sport competițional internațional și a debutat la Jocurile Olimpice de la Tokyo în 1964."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Înființarea Kodokan"
+        ],
+        [
+          "1964",
+          "Debutul olimpic"
+        ]
+      ],
+      "rules": [
+        "Judo competițional pune accentul pe proiectări și lupta controlată, victoria fiind posibilă prin ippon. Regulile restricționează tehnicile periculoase."
       ],
       "sources": [
         [
