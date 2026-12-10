@@ -8578,6 +8578,70 @@
           "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
         ]
       ]
+    },
+    "it": {
+      "title": "Taekwondo",
+      "date": "Metà del XX secolo",
+      "place": "Corea",
+      "overview": [
+        "Il taekwondo moderno si sviluppò nelle scuole coreane di arti marziali dopo la Seconda guerra mondiale. Diverse scuole contribuirono alla sua evoluzione tecnica e istituzionale; le antiche tradizioni coreane di combattimento fanno parte del suo contesto culturale.",
+        "La federazione internazionale fu istituita nel 1973. Dopo le dimostrazioni a Seul e Barcellona, il taekwondo divenne uno sport olimpico con medaglie a Sydney nel 2000."
+      ],
+      "rules": [
+        "Il combattimento agonistico privilegia calci e pugni controllati secondo regole di punteggio definite. Le forme, dette poomsae, costituiscono un'altra disciplina."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Istituzione della federazione internazionale"
+        ],
+        [
+          "1988",
+          "Dimostrazione olimpica"
+        ],
+        [
+          "2000",
+          "Debutto olimpico con medaglie"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Taekwondo",
+      "date": "Meados do século XX",
+      "place": "Coreia",
+      "overview": [
+        "O taekwondo moderno desenvolveu-se nas escolas coreanas de artes marciais após a Segunda Guerra Mundial. Diferentes escolas contribuíram para a sua evolução técnica e institucional; as antigas tradições coreanas de combate fazem parte do seu contexto cultural.",
+        "A federação internacional foi estabelecida em 1973. Após demonstrações em Seul e Barcelona, o taekwondo tornou-se um desporto olímpico com medalhas em Sydney, em 2000."
+      ],
+      "rules": [
+        "O combate competitivo privilegia pontapés e socos controlados segundo regras de pontuação definidas. As formas, conhecidas como poomsae, constituem outra disciplina."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Criação da federação internacional"
+        ],
+        [
+          "1988",
+          "Demonstração olímpica"
+        ],
+        [
+          "2000",
+          "Estreia olímpica com medalhas"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
     }
   },
   "Sambo": {
@@ -8863,6 +8927,70 @@
           "https://www.sambo.sport/en/fias/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Sambo",
+      "date": "16 novembre 1938 (riconoscimento ufficiale)",
+      "place": "Unione Sovietica",
+      "overview": [
+        "Il sambo nacque dallo sviluppo di sistemi di autodifesa disarmata e lotta agonistica nell'Unione Sovietica. Le sue tecniche attingevano al judo e a diverse tradizioni regionali di lotta. La federazione internazionale considera il 16 novembre 1938 la data ufficiale di fondazione.",
+        "Il primo campionato mondiale si svolse a Teheran nel 1973. Una federazione internazionale indipendente fu istituita nel 1984, favorendo lo sviluppo internazionale della disciplina."
+      ],
+      "rules": [
+        "Il sambo sportivo utilizza proiezioni, immobilizzazioni e leve articolari consentite. Il sambo da combattimento ha un regolamento diverso che comprende le percussioni; protezioni e arbitraggio sono essenziali."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Riconoscimento ufficiale"
+        ],
+        [
+          "1973",
+          "Primo campionato mondiale"
+        ],
+        [
+          "1984",
+          "Fondazione della FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Sambo",
+      "date": "16 de novembro de 1938 (reconhecimento oficial)",
+      "place": "União Soviética",
+      "overview": [
+        "O sambo surgiu do desenvolvimento de sistemas de defesa pessoal desarmada e luta competitiva na União Soviética. As suas técnicas inspiraram-se no judo e em várias tradições regionais de luta. A federação internacional considera 16 de novembro de 1938 a data oficial da sua fundação.",
+        "O primeiro campeonato mundial realizou-se em Teerão em 1973. Uma federação internacional independente foi estabelecida em 1984, apoiando o desenvolvimento internacional da disciplina."
+      ],
+      "rules": [
+        "O sambo desportivo utiliza projeções, imobilizações e chaves articulares permitidas. O sambo de combate tem um regulamento diferente que inclui golpes; as proteções e a arbitragem são essenciais."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Reconhecimento oficial"
+        ],
+        [
+          "1973",
+          "Primeiro campeonato mundial"
+        ],
+        [
+          "1984",
+          "Criação da FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
     }
   },
   "Kickboxing": {
@@ -9104,6 +9232,62 @@
         [
           "1970s",
           "Expansión del contacto pleno estadounidense y de la organización internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Kickboxing",
+      "date": "Anni 1960–1970",
+      "place": "Giappone e Stati Uniti",
+      "overview": [
+        "La kickboxing moderna nacque da varie tradizioni di competizione regolamentata con percussioni. Gli sviluppi giapponesi si ispirarono al karate e alla Muay Thai, mentre il karate americano a contatto pieno sviluppò propri formati competitivi. Non esiste una data universale di fondazione.",
+        "Le organizzazioni internazionali contribuirono a stabilire categorie, standard agonistici e discipline distinte sul ring e sul tatami. Diverse organizzazioni professionistiche e amatoriali mantengono regole proprie."
+      ],
+      "rules": [
+        "La kickboxing combina i pugni del pugilato con i calci. Le tecniche consentite, l'intensità del contatto e il punteggio variano secondo la disciplina."
+      ],
+      "timeline": [
+        [
+          "Anni 1960",
+          "Sviluppo della kickboxing giapponese"
+        ],
+        [
+          "Anni 1970",
+          "Espansione del full contact americano e dell'organizzazione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Kickboxing",
+      "date": "Décadas de 1960 e 1970",
+      "place": "Japão e Estados Unidos",
+      "overview": [
+        "O kickboxing moderno surgiu de várias tradições de competição regulamentada de golpes. O desenvolvimento japonês inspirou-se no karaté e no muay thai, enquanto o karaté americano de contacto pleno desenvolveu formatos competitivos próprios. Não existe uma data universal de fundação.",
+        "As organizações internacionais ajudaram a estabelecer categorias, normas de competição e disciplinas distintas de ringue e tatami. Diferentes organizações profissionais e amadoras mantêm regras próprias."
+      ],
+      "rules": [
+        "O kickboxing combina os socos do boxe com pontapés. As técnicas permitidas, a intensidade do contacto e a pontuação variam conforme a disciplina."
+      ],
+      "timeline": [
+        [
+          "Década de 1960",
+          "Desenvolvimento do kickboxing japonês"
+        ],
+        [
+          "Década de 1970",
+          "Expansão do contacto pleno americano e da organização internacional"
         ]
       ],
       "sources": [
@@ -9361,6 +9545,62 @@
           "https://muaythai.sport/about-muaythai/history-of-muaythai/"
         ]
       ]
+    },
+    "it": {
+      "title": "Muay Thai",
+      "date": "Tradizioni thailandesi storiche; 1993 (IFMA)",
+      "place": "Thailandia",
+      "overview": [
+        "La Muay Thai si sviluppò dalle tradizioni marziali thailandesi, storicamente legate all'addestramento militare, alle feste e alle gare locali. Non è possibile stabilire un anno preciso di invenzione. La competizione moderna si evolse con l'adozione di ring, riprese cronometrate e standard per le attrezzature.",
+        "Le gare negli stadi divennero una parte importante della cultura sportiva thailandese nel Novecento. L'IFMA fu istituita nel 1993 per coordinare la competizione e lo sviluppo internazionale."
+      ],
+      "rules": [
+        "La Muay Thai consente pugni, calci, ginocchiate, gomitate e clinch regolamentato secondo la categoria agonistica. Rituali come il Wai Kru ne riflettono il patrimonio culturale."
+      ],
+      "timeline": [
+        [
+          "XX secolo",
+          "Sviluppo delle competizioni regolamentate negli stadi"
+        ],
+        [
+          "1993",
+          "Fondazione dell'IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Muay thai",
+      "date": "Tradições tailandesas históricas; 1993 (IFMA)",
+      "place": "Tailândia",
+      "overview": [
+        "O muay thai desenvolveu-se a partir das tradições marciais tailandesas, historicamente ligadas ao treino militar, festividades e competições locais. Não é possível estabelecer um ano exato de invenção. A competição moderna evoluiu com a adoção de ringues, assaltos cronometrados e normas de equipamento.",
+        "As competições em estádios tornaram-se uma parte importante da cultura desportiva tailandesa durante o século XX. A IFMA foi criada em 1993 para coordenar a competição e o desenvolvimento internacional."
+      ],
+      "rules": [
+        "O muay thai permite socos, pontapés, joelhadas, cotoveladas e clinch regulamentado conforme a categoria competitiva. Rituais como o Wai Kru refletem o seu património cultural."
+      ],
+      "timeline": [
+        [
+          "Século XX",
+          "Desenvolvimento das competições regulamentadas em estádios"
+        ],
+        [
+          "1993",
+          "Criação da IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
     }
   },
   "Brazilian jiu-jitsu": {
@@ -9602,6 +9842,62 @@
         [
           "1910s–1920s",
           "Desarrollo de escuelas y tradiciones brasileñas"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Jiu-jitsu brasiliano",
+      "date": "Inizio del XX secolo",
+      "place": "Brasile; radici nelle arti marziali giapponesi",
+      "overview": [
+        "Il jiu-jitsu brasiliano nacque dall'adattamento in Brasile delle tradizioni giapponesi di lotta con prese. Istruttori giapponesi, tra cui Mitsuyo Maeda, contribuirono al suo sviluppo insieme ad altri insegnanti e praticanti brasiliani. Le ricerche storiche documentano attività precedenti all'arrivo di Maeda, perciò lo sport non va attribuito a un unico fondatore.",
+        "La famiglia Gracie ebbe un ruolo importante nella diffusione della disciplina. Nel Novecento scuole e tornei svilupparono una cultura agonistica distinta, che si diffuse poi a livello internazionale."
+      ],
+      "rules": [
+        "Le competizioni privilegiano il controllo posizionale e le finalizzazioni. I formati gi e no-gi differiscono per abbigliamento e prese consentite. Le regole dipendono da età, grado e organizzazione."
+      ],
+      "timeline": [
+        [
+          "Inizio del Novecento",
+          "Insegnamento delle arti marziali giapponesi in Brasile"
+        ],
+        [
+          "Anni 1910–1920",
+          "Sviluppo delle scuole e tradizioni brasiliane"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Jiu-jitsu brasileiro",
+      "date": "Início do século XX",
+      "place": "Brasil; raízes nas artes marciais japonesas",
+      "overview": [
+        "O jiu-jitsu brasileiro surgiu da adaptação no Brasil das tradições japonesas de luta de agarramento. Instrutores japoneses, incluindo Mitsuyo Maeda, contribuíram para o seu desenvolvimento juntamente com outros professores e praticantes brasileiros. A investigação histórica identifica atividade anterior à chegada de Maeda, pelo que o desporto não deve ser atribuído a um único fundador.",
+        "A família Gracie desempenhou um papel importante na popularização da disciplina. Durante o século XX, escolas e torneios desenvolveram uma cultura competitiva distinta, que posteriormente se difundiu internacionalmente."
+      ],
+      "rules": [
+        "As competições privilegiam o controlo posicional e as finalizações. Os formatos gi e no-gi diferem no vestuário e nas pegas permitidas. As regras dependem da idade, graduação e organização."
+      ],
+      "timeline": [
+        [
+          "Início do século XX",
+          "Ensino das artes marciais japonesas no Brasil"
+        ],
+        [
+          "Décadas de 1910 e 1920",
+          "Desenvolvimento das escolas e tradições brasileiras"
         ]
       ],
       "sources": [
@@ -9895,6 +10191,70 @@
           "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Sumo",
+      "date": "Origini antiche; 712 e 720 (documenti scritti)",
+      "place": "Giappone",
+      "overview": [
+        "Il sumo è radicato nella cultura religiosa, cerimoniale e fisica giapponese. Le prime cronache, tra cui Kojiki e Nihon Shoki, contengono leggendari concorsi di forza. Questi racconti attestano l'importanza culturale, non una data precisa di invenzione.",
+        "Il sumo era legato ai riti agricoli e alle cerimonie di corte. Durante il periodo Edo si svilupparono gruppi professionali organizzati, ponendo le basi del successivo sport professionistico."
+      ],
+      "rules": [
+        "Un lottatore vince costringendo l'avversario fuori dal cerchio o facendogli toccare il terreno con una parte del corpo diversa dalle piante dei piedi, secondo il regolamento. Il sumo professionistico conserva cerimonie elaborate e un sistema di classificazione."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Compilazione del Kojiki"
+        ],
+        [
+          "720",
+          "Compilazione del Nihon Shoki"
+        ],
+        [
+          "1603–1868",
+          "Sviluppo professionistico nel periodo Edo"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Sumô",
+      "date": "Origens antigas; 712 e 720 (registos escritos)",
+      "place": "Japão",
+      "overview": [
+        "O sumô está enraizado na cultura religiosa, cerimonial e física japonesa. As primeiras crónicas, incluindo Kojiki e Nihon Shoki, contêm concursos lendários de força. Estes relatos demonstram a importância cultural, não uma data exata de invenção.",
+        "O sumô estava ligado a ritos agrícolas e cerimónias da corte. Durante o período Edo desenvolveram-se grupos profissionais organizados, estabelecendo as bases do desporto profissional posterior."
+      ],
+      "rules": [
+        "Um lutador vence ao forçar o adversário a sair do círculo ou a tocar no chão com qualquer parte do corpo que não seja a planta dos pés, de acordo com as regras. O sumô profissional conserva cerimónias elaboradas e um sistema de classificação."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Compilação do Kojiki"
+        ],
+        [
+          "720",
+          "Compilação do Nihon Shoki"
+        ],
+        [
+          "1603–1868",
+          "Desenvolvimento profissional no período Edo"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
     }
   },
   "Bodybuilding": {
@@ -10091,6 +10451,52 @@
         [
           "1901",
           "The Great Competition en Londres"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Culturismo",
+      "date": "1901 (gara moderna)",
+      "place": "Londra, Regno Unito",
+      "overview": [
+        "La cultura fisica dell'Ottocento contribuì a stabilire il culturismo come disciplina incentrata sullo sviluppo muscolare e sulla presentazione. Eugen Sandow organizzò un'importante gara moderna di fisico alla Royal Albert Hall il 14 settembre 1901. Gare e organizzazioni specialistiche successive ampliarono lo sport a livello internazionale."
+      ],
+      "rules": [
+        "A differenza del sollevamento pesi, le gare di culturismo valutano sviluppo muscolare, proporzioni, simmetria e presentazione anziché il peso sollevato. I criteri di giudizio variano secondo la categoria."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition a Londra"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Culturismo",
+      "date": "1901 (competição moderna)",
+      "place": "Londres, Reino Unido",
+      "overview": [
+        "A cultura física do século XIX ajudou a estabelecer o culturismo como disciplina centrada no desenvolvimento muscular e na apresentação. Eugen Sandow organizou uma importante competição moderna de físico no Royal Albert Hall a 14 de setembro de 1901. Competições e organizações especializadas posteriores expandiram o desporto internacionalmente."
+      ],
+      "rules": [
+        "Ao contrário do halterofilismo, as competições de físico avaliam desenvolvimento muscular, proporção, simetria e apresentação em vez do peso levantado. Os critérios de avaliação variam conforme a divisão."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition em Londres"
         ]
       ],
       "sources": [
@@ -10303,6 +10709,52 @@
           "https://www.powerlifting.sport/federation/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Powerlifting",
+      "date": "1971–1973 (tappe internazionali)",
+      "place": "Stati Uniti",
+      "overview": [
+        "Il powerlifting nacque da gare di forza con alzate diverse dal sollevamento pesi olimpico. Un campionato internazionale si svolse a York, in Pennsylvania, nel 1971. L'IPF fu fondata nel 1972; il suo primo campionato mondiale ufficiale si tenne nel 1973 a Harrisburg."
+      ],
+      "rules": [
+        "Le tre alzate agonistiche sono squat, distensione su panca e stacco da terra. La somma del migliore tentativo valido in ciascuna alzata determina il risultato nella categoria applicabile."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Fondazione della International Powerlifting Federation"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Powerlifting",
+      "date": "1971–1973 (marcos internacionais)",
+      "place": "Estados Unidos",
+      "overview": [
+        "O powerlifting surgiu de competições de força com levantamentos distintos do halterofilismo olímpico. Um campeonato internacional realizou-se em York, na Pensilvânia, em 1971. A IPF foi fundada em 1972; o seu primeiro campeonato mundial oficial decorreu em Harrisburg em 1973."
+      ],
+      "rules": [
+        "Os três levantamentos competitivos são o agachamento, o supino e o levantamento terra. A soma da melhor tentativa válida em cada levantamento determina o resultado na categoria aplicável."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Fundação da International Powerlifting Federation"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
     }
   },
   "Strongman": {
@@ -10499,6 +10951,52 @@
         [
           "1977",
           "Primer concurso World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Strongman",
+      "date": "1977 (debutto del World's Strongest Man)",
+      "place": "Stati Uniti; antiche tradizioni di forza nel mondo",
+      "overview": [
+        "Le prove tradizionali di forza precedono di molto le gare organizzate di strongman. Il concorso World's Strongest Man iniziò nel 1977, con Bruce Wilhelm vincitore della prima edizione. Il formato riunì diverse prove di forza in un'unica competizione televisiva e contribuì a diffondere lo sport moderno."
+      ],
+      "rules": [
+        "Le prove possono comportare trasporto, traino, sollevamento o caricamento di attrezzi pesanti. I risultati dipendono da tempo, distanza, ripetizioni o peso; i punti vengono sommati tra le prove."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Prima gara World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Strongman",
+      "date": "1977 (estreia do World's Strongest Man)",
+      "place": "Estados Unidos; tradições de força mais antigas em todo o mundo",
+      "overview": [
+        "As proezas tradicionais de força são muito anteriores às competições organizadas de strongman. O concurso World's Strongest Man começou em 1977, com Bruce Wilhelm a vencer a primeira edição. O formato reuniu diversas provas de força numa única competição televisiva e ajudou a popularizar o desporto moderno."
+      ],
+      "rules": [
+        "As provas podem envolver transportar, puxar, elevar ou carregar objetos pesados. Os resultados dependem de tempo, distância, repetições ou peso, com pontos somados entre provas."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Primeira competição World's Strongest Man"
         ]
       ],
       "sources": [
@@ -10711,6 +11209,52 @@
           "https://www.thearmwrestlingarchives.com/golden-age-results.html"
         ]
       ]
+    },
+    "it": {
+      "title": "Braccio di ferro",
+      "date": "Anni 1970 (campionati internazionali documentati)",
+      "place": "Diversi paesi; competizione moderna organizzata in Nord America e altrove",
+      "overview": [
+        "Il braccio di ferro è una tradizionale prova di forza ampiamente diffusa, senza un unico inventore accertato. I registri dei tornei degli anni 1970 documentano la crescita dei campionati internazionali organizzati. Le federazioni specialistiche svilupparono poi tavoli standardizzati, arbitraggio e categorie."
+      ],
+      "rules": [
+        "Gli avversari si afferrano la mano attraverso un tavolo e cercano di portare quella dell'altro a contatto con il cuscinetto secondo le regole. Le gare distinguono braccio destro e sinistro e prevedono categorie di peso o età."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Tornei mondiali WAWF documentati"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Luta de braços",
+      "date": "Década de 1970 (campeonatos internacionais documentados)",
+      "place": "Vários países; competição moderna organizada na América do Norte e noutros locais",
+      "overview": [
+        "A luta de braços é uma prova tradicional de força amplamente difundida, sem um único inventor estabelecido. Os registos dos torneios da década de 1970 documentam o crescimento dos campeonatos internacionais organizados. Federações especializadas desenvolveram posteriormente mesas normalizadas, arbitragem e categorias."
+      ],
+      "rules": [
+        "Os adversários agarram as mãos sobre uma mesa e tentam levar a mão do outro até à almofada dentro das regras. As competições distinguem os braços direito e esquerdo e utilizam categorias de peso ou idade."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Torneios mundiais da WAWF documentados"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
     }
   },
   "Kettlebell sport": {
@@ -10907,6 +11451,52 @@
         [
           "1948",
           "Competición organizada de pesas rusas en Moscú"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Ghirisport",
+      "date": "1948 (tappa delle competizioni organizzate)",
+      "place": "Mosca, Unione Sovietica",
+      "overview": [
+        "Il sollevamento delle kettlebell si sviluppò da tradizioni più antiche di forza e cultura fisica. Una competizione sovietica documentata a Mosca nel 1948 segnò una tappa importante del suo sviluppo organizzato. La successiva standardizzazione introdusse serie a tempo e categorie di peso; si svilupparono competizioni internazionali."
+      ],
+      "rules": [
+        "Le discipline classiche comprendono slancio, strappo e ciclo lungo. Gli atleti eseguono alzate ripetute entro un limite di tempo; le regole variano secondo federazione e prova."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Competizione organizzata di kettlebell a Mosca"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Desporto de kettlebell",
+      "date": "1948 (marco da competição organizada)",
+      "place": "Moscovo, União Soviética",
+      "overview": [
+        "O levantamento de kettlebells desenvolveu-se a partir de tradições mais antigas de força e cultura física. Uma competição soviética documentada em Moscovo, em 1948, marcou uma etapa importante do seu desenvolvimento organizado. A normalização posterior introduziu séries cronometradas e categorias de peso, e desenvolveram-se competições internacionais."
+      ],
+      "rules": [
+        "As disciplinas clássicas incluem arremesso, arranco e ciclo longo. Os atletas realizam levantamentos repetidos dentro de um limite de tempo; as regras variam conforme a federação e a prova."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Competição organizada de kettlebell em Moscovo"
         ]
       ],
       "sources": [
@@ -11119,6 +11709,52 @@
           "https://wswcf.org/wswcf/about/"
         ]
       ]
+    },
+    "it": {
+      "title": "Street workout",
+      "date": "2011 (tappa del primo campionato mondiale)",
+      "place": "Riga, Lettonia; movimento sviluppatosi internazionalmente",
+      "overview": [
+        "Lo street workout si sviluppò attraverso comunità di allenamento a corpo libero all'aperto, utilizzando sbarre pubbliche e altri attrezzi. Non esiste una data di fondazione universalmente condivisa. Nel 2011 un campionato internazionale e un accordo tra partecipanti di nove paesi segnarono la formazione di un movimento internazionale organizzato."
+      ],
+      "rules": [
+        "I formati agonistici comprendono esercizi freestyle e prove di forza. I giudici possono valutare difficoltà tecnica, esecuzione, combinazioni e ripetizioni secondo le regole della gara."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Primo campionato mondiale WSWCF e accordo internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Street workout",
+      "date": "2011 (marco do primeiro campeonato mundial)",
+      "place": "Riga, Letónia; movimento desenvolvido internacionalmente",
+      "overview": [
+        "O street workout desenvolveu-se através de comunidades de treino com o peso corporal ao ar livre, utilizando barras públicas e outros aparelhos. Não existe uma data de fundação universalmente aceite. Em 2011, um campeonato internacional e um acordo entre participantes de nove países marcaram a formação de um movimento internacional organizado."
+      ],
+      "rules": [
+        "Os formatos competitivos incluem rotinas freestyle e provas de força. A avaliação pode considerar dificuldade técnica, execução, combinações e repetições conforme as regras da prova."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Primeiro campeonato mundial da WSWCF e acordo internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
     }
   },
   "Functional fitness": {
@@ -11323,6 +11959,52 @@
           "https://games.crossfit.com/article/original-mix"
         ]
       ]
+    },
+    "it": {
+      "title": "Fitness funzionale",
+      "date": "2007 (tappa dei CrossFit Games)",
+      "place": "California, Stati Uniti; radici più ampie nell'allenamento",
+      "overview": [
+        "L'allenamento funzionale è un approccio ampio, non uno sport con un unico inventore. Il fitness funzionale agonistico acquisì visibilità negli anni 2000, in particolare con i primi CrossFit Games nel 2007. Il formato combinava diverse prove di capacità fisica anziché specializzarsi in un solo movimento."
+      ],
+      "rules": [
+        "Le gare possono combinare sollevamento pesi, ginnastica e prove di resistenza. Gli atleti vengono classificati per tempo, ripetizioni, carico o altre misure definite; le regole differiscono tra organizzatori."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Primi CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Fitness funcional",
+      "date": "2007 (marco dos CrossFit Games)",
+      "place": "Califórnia, Estados Unidos; raízes mais amplas no treino",
+      "overview": [
+        "O treino funcional é uma abordagem ampla, e não um desporto com um único inventor. O fitness funcional competitivo ganhou visibilidade durante a década de 2000, nomeadamente com os primeiros CrossFit Games em 2007. O formato combinava diversas provas de capacidade física em vez de se especializar num único movimento."
+      ],
+      "rules": [
+        "As provas podem combinar levantamentos, ginástica e tarefas de resistência. Os atletas são classificados por tempo, repetições, carga ou outras medidas definidas; as regras diferem entre organizadores."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Primeiros CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
     }
   },
   "Parkour": {
@@ -11519,6 +12201,52 @@
         [
           "1990s",
           "Desarrollo en Lisses y Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Parkour",
+      "date": "Anni 1990",
+      "place": "Lisses ed Évry, Francia",
+      "overview": [
+        "Il parkour moderno si sviluppò nella periferia parigina negli anni 1990 attraverso gruppi di praticanti che esploravano il movimento efficiente attraverso gli ostacoli. David Belle e i membri del collettivo Yamakasi contribuirono a tradizioni di movimento affini. Film e media portarono poi la pratica a un pubblico internazionale."
+      ],
+      "rules": [
+        "Il parkour comprende corsa, salti, scavalcamenti e arrampicata sugli ostacoli. I formati agonistici possono valutare velocità o prestazioni freestyle, mentre molti praticanti si dedicano all'allenamento non competitivo del movimento."
+      ],
+      "timeline": [
+        [
+          "Anni 1990",
+          "Sviluppo a Lisses ed Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Parkour",
+      "date": "Década de 1990",
+      "place": "Lisses e Évry, França",
+      "overview": [
+        "O parkour moderno desenvolveu-se nos arredores de Paris durante a década de 1990, através de grupos de praticantes que exploravam o movimento eficiente através de obstáculos. David Belle e membros do coletivo Yamakasi contribuíram para tradições de movimento relacionadas. Filmes e meios de comunicação levaram posteriormente a prática a públicos internacionais."
+      ],
+      "rules": [
+        "O parkour envolve correr, saltar, transpor e escalar obstáculos. Os formatos competitivos podem avaliar a velocidade ou o desempenho freestyle, enquanto muitos praticantes se dedicam ao treino de movimento não competitivo."
+      ],
+      "timeline": [
+        [
+          "Década de 1990",
+          "Desenvolvimento em Lisses e Évry"
         ]
       ],
       "sources": [
@@ -11767,6 +12495,60 @@
           "https://www.isu.org/history?lang=en"
         ]
       ]
+    },
+    "it": {
+      "title": "Pattinaggio di figura",
+      "date": "1882",
+      "place": "Vienna, Austria",
+      "overview": [
+        "Il pattinaggio sul ghiaccio si evolse da mezzo di spostamento e svago a esibizione artistica. La competizione internazionale di Vienna del 1882 e la fondazione dell'ISU nel 1892 contribuirono a stabilire standard comuni. Il pattinaggio di figura figurò alle Olimpiadi estive del 1908, prima dei Giochi invernali del 1924."
+      ],
+      "rules": [
+        "Singolo, coppie e danza sul ghiaccio presentano elementi tecnici e criteri di giudizio distinti. I pattinatori combinano controllo delle lamine, passi e movimenti coreografici."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Fondazione dell'ISU"
+        ],
+        [
+          "1908",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Patinagem artística no gelo",
+      "date": "1882",
+      "place": "Viena, Áustria",
+      "overview": [
+        "A patinagem no gelo evoluiu de meio de deslocação e lazer para desempenho artístico. A competição internacional de Viena em 1882 e a fundação da ISU em 1892 ajudaram a estabelecer normas comuns. A patinagem artística esteve presente nos Jogos Olímpicos de Verão em 1908, antes dos primeiros Jogos de Inverno em 1924."
+      ],
+      "rules": [
+        "As provas individuais, de pares e de dança no gelo apresentam elementos técnicos e critérios de avaliação distintos. Os patinadores combinam controlo das lâminas, passos e movimento coreografado."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Fundação da ISU"
+        ],
+        [
+          "1908",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
     }
   },
   "Speed skating": {
@@ -11999,6 +12781,60 @@
         [
           "1924",
           "Debut olímpico de invierno"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Pattinaggio di velocità",
+      "date": "1893 (campionato mondiale ufficiale)",
+      "place": "Amsterdam, Paesi Bassi; tradizioni nord-europee più antiche",
+      "overview": [
+        "Pattinare sui corsi d'acqua ghiacciati rispondeva a esigenze pratiche da secoli. Le tradizioni olandesi del pattinaggio su lunga distanza illustrano il passaggio alle gare organizzate. Dopo l'avvio della gestione internazionale nel 1892, Amsterdam ospitò i campionati mondiali ufficiali ISU nel 1893."
+      ],
+      "rules": [
+        "Gli atleti della pista lunga gareggiano contro il tempo su un ovale, solitamente lungo 400 metri. Le gare su distanza mettono alla prova ritmo, tecnica e resistenza; la partenza in massa utilizza un formato diverso."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Campionato mondiale ufficiale ISU"
+        ],
+        [
+          "1924",
+          "Debutto olimpico invernale"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Patinagem de velocidade",
+      "date": "1893 (campeonato mundial oficial)",
+      "place": "Amesterdão, Países Baixos; tradições mais antigas do norte da Europa",
+      "overview": [
+        "Patinar em cursos de água gelados serviu necessidades práticas durante séculos. As tradições neerlandesas de patinagem de longa distância ilustram a transição para corridas organizadas. Após o início da governação internacional em 1892, Amesterdão recebeu os campeonatos mundiais oficiais da ISU em 1893."
+      ],
+      "rules": [
+        "Os atletas de pista longa competem contra o relógio num oval, geralmente com 400 metros. As provas de distância testam ritmo, técnica e resistência; a partida em massa utiliza um formato diferente."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Campeonato mundial oficial da ISU"
+        ],
+        [
+          "1924",
+          "Estreia olímpica de inverno"
         ]
       ],
       "sources": [
@@ -12283,6 +13119,68 @@
           "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
         ]
       ]
+    },
+    "it": {
+      "title": "Biathlon",
+      "date": "1960 (debutto olimpico moderno)",
+      "place": "Scandinavia (origini); Squaw Valley, Stati Uniti (debutto olimpico)",
+      "overview": [
+        "Il biathlon nacque dalle tradizioni sciistiche legate alla caccia e agli spostamenti militari nell'Europa settentrionale. La pattuglia militare alle Olimpiadi invernali del 1924 fu un precursore della competizione moderna. La prova olimpica individuale moderna debuttò nel 1960; le prove femminili seguirono nel 1992."
+      ],
+      "rules": [
+        "Gli atleti combinano sci di fondo e tiro a bersaglio. Gli errori comportano penalità di tempo o distanza secondo la prova. I formati comprendono individuale, sprint, inseguimento, partenza in massa e staffetta."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Pattuglia militare a Chamonix"
+        ],
+        [
+          "1960",
+          "Debutto olimpico moderno"
+        ],
+        [
+          "1992",
+          "Debutto olimpico femminile"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Biatlo",
+      "date": "1960 (estreia olímpica moderna)",
+      "place": "Escandinávia (raízes); Squaw Valley, Estados Unidos (estreia olímpica)",
+      "overview": [
+        "O biatlo surgiu das tradições de esqui associadas à caça e às deslocações militares no norte da Europa. A patrulha militar nos Jogos Olímpicos de Inverno de 1924 foi uma antecessora da competição moderna. A prova olímpica individual moderna estreou-se em 1960; as provas femininas seguiram-se em 1992."
+      ],
+      "rules": [
+        "Os atletas combinam esqui de fundo e tiro ao alvo. Os erros implicam penalizações de tempo ou distância conforme a prova. Os formatos incluem individual, sprint, perseguição, partida em massa e estafeta."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Patrulha militar em Chamonix"
+        ],
+        [
+          "1960",
+          "Estreia olímpica moderna"
+        ],
+        [
+          "1992",
+          "Estreia olímpica feminina"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
     }
   },
   "Cross-country skiing": {
@@ -12515,6 +13413,60 @@
         [
           "1952",
           "Pruebas olímpicas femeninas"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Sci di fondo",
+      "date": "Inizio del XIX secolo (gare organizzate)",
+      "place": "Scandinavia",
+      "overview": [
+        "Gli sci sono utilizzati per il trasporto da millenni. Le tradizioni scandinave di gara si svilupparono in competizioni organizzate entro l'inizio dell'Ottocento. La fondazione della FIS a Chamonix nel 1924 favorì la standardizzazione internazionale e lo sci di fondo figurò in quei primi Giochi invernali."
+      ],
+      "rules": [
+        "Gli atleti percorrono terreni innevati vari usando la tecnica classica o libera. Le gare comprendono sprint, prove su distanza e staffette, con diversi formati di partenza."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Primi Giochi invernali e fondazione della FIS"
+        ],
+        [
+          "1952",
+          "Prove olimpiche femminili"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Esqui de fundo",
+      "date": "Início do século XIX (corridas organizadas)",
+      "place": "Escandinávia",
+      "overview": [
+        "Os esquis são utilizados para transporte há milénios. As tradições escandinavas de corrida desenvolveram-se em competições organizadas no início do século XIX. A criação da FIS em Chamonix, em 1924, apoiou a normalização internacional e o esqui de fundo esteve presente nesses primeiros Jogos de Inverno."
+      ],
+      "rules": [
+        "Os atletas percorrem terrenos nevados variados utilizando técnica clássica ou livre. As corridas incluem sprints, provas de distância e estafetas, com diferentes formatos de partida."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Primeiros Jogos de Inverno e fundação da FIS"
+        ],
+        [
+          "1952",
+          "Provas olímpicas femininas"
         ]
       ],
       "sources": [
@@ -12799,6 +13751,68 @@
           "https://www.olympedia.org/sports/ALP"
         ]
       ]
+    },
+    "it": {
+      "title": "Sci alpino",
+      "date": "1911 (prima gara di discesa documentata)",
+      "place": "Montana, Svizzera",
+      "overview": [
+        "Le gare di sci alpino nacquero dallo sci ricreativo nelle regioni montane. Una gara di discesa documentata si svolse a Montana nel 1911, seguita da una gara di slalom a Mürren nel 1922. Lo sci alpino entrò alle Olimpiadi nel 1936 come prova di combinata."
+      ],
+      "rules": [
+        "Gli sciatori scendono su percorsi segnalati contro il tempo. Discesa libera e super-G privilegiano la velocità; slalom e slalom gigante privilegiano le curve controllate tra le porte."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Gara di discesa a Montana"
+        ],
+        [
+          "1922",
+          "Slalom a Mürren"
+        ],
+        [
+          "1936",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Esqui alpino",
+      "date": "1911 (primeira corrida de descida documentada)",
+      "place": "Montana, Suíça",
+      "overview": [
+        "As corridas de esqui alpino desenvolveram-se a partir do esqui recreativo em regiões montanhosas. Uma corrida de descida documentada realizou-se em Montana em 1911, seguida de uma competição de slalom em Mürren em 1922. O esqui alpino entrou nos Jogos Olímpicos em 1936 como prova combinada."
+      ],
+      "rules": [
+        "Os esquiadores descem percursos marcados contra o relógio. A descida e o super-G privilegiam a velocidade; o slalom e o slalom gigante privilegiam curvas controladas através de portas."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Corrida de descida em Montana"
+        ],
+        [
+          "1922",
+          "Slalom em Mürren"
+        ],
+        [
+          "1936",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
     }
   },
   "Snowboarding": {
@@ -13039,6 +14053,60 @@
           "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
         ]
       ]
+    },
+    "it": {
+      "title": "Snowboard",
+      "date": "1965 (prototipo Snurfer)",
+      "place": "Michigan, Stati Uniti",
+      "overview": [
+        "Lo snowboard si evolse da esperimenti di scivolamento laterale sulla neve. Il prototipo Snurfer di Sherman Poppen del 1965 rappresentò una tappa importante, non l'unico precursore dello snowboard moderno. Attrezzature successive e competizioni organizzate ampliarono la disciplina, che entrò alle Olimpiadi invernali nel 1998 a Nagano."
+      ],
+      "rules": [
+        "Gli atleti usano una tavola per scendere su terreni innevati. I formati agonistici comprendono gare a tempo, snowboard cross e prove freestyle giudicate, come halfpipe e slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Prototipo Snurfer"
+        ],
+        [
+          "1998",
+          "Debutto olimpico a Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Snowboard",
+      "date": "1965 (protótipo Snurfer)",
+      "place": "Michigan, Estados Unidos",
+      "overview": [
+        "O snowboard evoluiu a partir de experiências de deslize lateral sobre a neve. O protótipo Snurfer de Sherman Poppen, de 1965, foi um marco importante, não o único precursor do snowboard moderno. O equipamento posterior e as competições organizadas ampliaram a disciplina, que entrou nos Jogos de Inverno em Nagano, em 1998."
+      ],
+      "rules": [
+        "Os atletas utilizam uma prancha para descer terrenos cobertos de neve. Os formatos competitivos incluem corridas cronometradas, snowboard cross e provas freestyle avaliadas por juízes, como halfpipe e slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Protótipo Snurfer"
+        ],
+        [
+          "1998",
+          "Estreia olímpica em Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
     }
   },
   "Bobsleigh": {
@@ -13271,6 +14339,60 @@
         [
           "1924",
           "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Bob",
+      "date": "1897 (primo club)",
+      "place": "St. Moritz, Svizzera",
+      "overview": [
+        "Il bob nacque dalle discese ricreative in slitta nelle Alpi svizzere. I visitatori invernali contribuirono a istituire gare organizzate e slitte specializzate sterzanti. Lo St. Moritz Bobsleigh Club fu fondato nel 1897 e lo sport figurò ai primi Giochi olimpici invernali nel 1924."
+      ],
+      "rules": [
+        "Gli equipaggi scendono su una pista di ghiaccio appositamente costruita con una slitta sterzante. Accelerazione iniziale, guida e traiettorie fluide influenzano il tempo. I formati includono bob a due, a quattro e monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Fondazione del club di St. Moritz"
+        ],
+        [
+          "1924",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Bobsleigh",
+      "date": "1897 (primeiro clube)",
+      "place": "St. Moritz, Suíça",
+      "overview": [
+        "O bobsleigh desenvolveu-se a partir das descidas recreativas em trenó nos Alpes suíços. Os visitantes de inverno ajudaram a estabelecer corridas organizadas e trenós direcionáveis especializados. O St. Moritz Bobsleigh Club foi fundado em 1897 e o desporto esteve presente nos primeiros Jogos Olímpicos de Inverno, em 1924."
+      ],
+      "rules": [
+        "As equipas descem uma pista de gelo construída para o efeito num trenó direcionável. A aceleração inicial, a condução e as trajetórias suaves influenciam o tempo. Os formatos incluem trenós de duas e quatro pessoas e monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Fundação do clube de St. Moritz"
+        ],
+        [
+          "1924",
+          "Estreia olímpica"
         ]
       ],
       "sources": [
@@ -13555,6 +14677,68 @@
           "https://worldcurling.org/about/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Curling",
+      "date": "1838 (adozione formale delle regole)",
+      "place": "Edimburgo, Scozia; tradizioni scozzesi più antiche",
+      "overview": [
+        "Il curling si sviluppò sui corsi d'acqua ghiacciati della Scozia prima della disponibilità di ghiaccio artificiale. I club scozzesi organizzarono il gioco e i coloni lo portarono in altri paesi. Il Grand Caledonian Curling Club, istituito a Edimburgo nel 1838, adottò formalmente regole che favorirono competizioni uniformi."
+      ],
+      "rules": [
+        "Le squadre fanno scivolare pietre verso un bersaglio circolare chiamato casa. Lo spazzamento può influenzare il percorso della pietra. Alla fine di ogni mano, le squadre segnano secondo la posizione delle proprie pietre rispetto alla pietra avversaria più vicina al centro."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Fondazione del Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Competizione olimpica"
+        ],
+        [
+          "1998",
+          "Ritorno come sport con medaglie"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Curling",
+      "date": "1838 (adoção formal das regras)",
+      "place": "Edimburgo, Escócia; tradições escocesas mais antigas",
+      "overview": [
+        "O curling desenvolveu-se nos cursos de água gelados da Escócia antes de existir gelo artificial. Os clubes escoceses organizaram o jogo e os colonos levaram-no a outros países. O Grand Caledonian Curling Club, estabelecido em Edimburgo em 1838, adotou formalmente regras que permitiram competições coerentes."
+      ],
+      "rules": [
+        "As equipas deslizam pedras em direção a um alvo circular chamado casa. A varredura pode influenciar a trajetória da pedra. No final de cada parcial, as equipas pontuam conforme a posição das suas pedras relativamente à pedra adversária mais próxima do centro."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Fundação do Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Competição olímpica"
+        ],
+        [
+          "1998",
+          "Regresso como desporto com medalhas"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
     }
   },
   "Diving": {
@@ -13787,6 +14971,60 @@
         [
           "2000",
           "Entrada de los saltos sincronizados en el programa olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Tuffi",
+      "date": "1904 (debutto olimpico)",
+      "place": "Europa; St. Louis, Stati Uniti (debutto olimpico)",
+      "overview": [
+        "I tuffi agonistici moderni nacquero dal nuoto e dalle tradizioni europee di ginnastica. La prima apparizione olimpica nel 1904 segnò il passaggio a una competizione riconosciuta internazionalmente. Lo sport sviluppò poi attrezzature standardizzate, coefficienti di difficoltà e sistemi di giudizio."
+      ],
+      "rules": [
+        "I tuffatori eseguono movimenti acrobatici da trampolini o piattaforme. I giudici valutano esecuzione e difficoltà; nelle prove sincronizzate si valuta anche la coordinazione."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Debutto olimpico"
+        ],
+        [
+          "2000",
+          "I tuffi sincronizzati entrano nel programma olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Saltos para a água",
+      "date": "1904 (estreia olímpica)",
+      "place": "Europa; St. Louis, Estados Unidos (estreia olímpica)",
+      "overview": [
+        "Os saltos competitivos modernos desenvolveram-se a partir da natação e das tradições europeias de ginástica. A primeira presença olímpica em 1904 marcou a transição para uma competição reconhecida internacionalmente. O desporto desenvolveu posteriormente aparelhos normalizados, coeficientes de dificuldade e sistemas de avaliação."
+      ],
+      "rules": [
+        "Os saltadores executam movimentos acrobáticos a partir de trampolins ou plataformas. Os juízes avaliam execução e dificuldade; as provas sincronizadas avaliam adicionalmente a coordenação."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Estreia olímpica"
+        ],
+        [
+          "2000",
+          "Os saltos sincronizados entram no programa olímpico"
         ]
       ],
       "sources": [
@@ -14071,6 +15309,68 @@
           "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
         ]
       ]
+    },
+    "it": {
+      "title": "Nuoto artistico",
+      "date": "1923 (club di balletto acquatico)",
+      "place": "Chicago, Stati Uniti; radici internazionali più ampie",
+      "overview": [
+        "Il nuoto artistico nacque dal balletto acquatico e dalle esibizioni in acqua. Katherine Curtis fondò un club all'Università di Chicago nel 1923 e il suo gruppo si esibì all'Esposizione universale di Chicago del 1934. I campionati internazionali e il riconoscimento olimpico trasformarono le tradizioni di spettacolo in uno sport giudicato."
+      ],
+      "rules": [
+        "Gli atleti eseguono esercizi acquatici coreografici a ritmo di musica. Difficoltà, esecuzione e presentazione artistica vengono valutate secondo le regole della prova."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Club di balletto acquatico di Chicago"
+        ],
+        [
+          "1973",
+          "Campionati mondiali"
+        ],
+        [
+          "1984",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Natação artística",
+      "date": "1923 (clube de ballet aquático)",
+      "place": "Chicago, Estados Unidos; raízes internacionais mais amplas",
+      "overview": [
+        "A natação artística desenvolveu-se a partir do ballet aquático e de espetáculos na água. Katherine Curtis estabeleceu um clube na Universidade de Chicago em 1923 e o seu grupo atuou na Exposição Mundial de Chicago de 1934. Os campeonatos internacionais e o reconhecimento olímpico transformaram as tradições de espetáculo num desporto avaliado por juízes."
+      ],
+      "rules": [
+        "Os atletas executam rotinas aquáticas coreografadas ao som de música. A dificuldade, a execução e a apresentação artística são avaliadas de acordo com as regras da prova."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Clube de ballet aquático de Chicago"
+        ],
+        [
+          "1973",
+          "Campeonatos mundiais"
+        ],
+        [
+          "1984",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
     }
   },
   "Water polo": {
@@ -14303,6 +15603,60 @@
         [
           "2000",
           "Debut olímpico femenino"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Pallanuoto",
+      "date": "1900 (tappa olimpica)",
+      "place": "Gran Bretagna (origini moderne); Parigi, Francia (Olimpiadi)",
+      "overview": [
+        "La pallanuoto nacque dai giochi acquatici con la palla praticati in Gran Bretagna nell'Ottocento. Le prime versioni differivano dallo sport regolamentato in piscina di oggi. La competizione internazionale favorì regole comuni e la prova maschile figurò alle Olimpiadi di Parigi nel 1900. La competizione olimpica femminile seguì un secolo dopo."
+      ],
+      "rules": [
+        "Due squadre cercano di segnare lanciando la palla nella porta avversaria. Nuoto, passaggi e posizionamento difensivo sono essenziali; falli e limiti di possesso sono regolamentati."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debutto olimpico maschile"
+        ],
+        [
+          "2000",
+          "Debutto olimpico femminile"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Polo aquático",
+      "date": "1900 (marco olímpico)",
+      "place": "Grã-Bretanha (raízes modernas); Paris, França (Jogos Olímpicos)",
+      "overview": [
+        "O polo aquático desenvolveu-se a partir de jogos de bola na água praticados na Grã-Bretanha do século XIX. As primeiras versões diferiam do desporto regulamentado de piscina atual. A competição internacional incentivou regras comuns e a prova masculina esteve presente nos Jogos de Paris em 1900. A competição olímpica feminina seguiu-se um século depois."
+      ],
+      "rules": [
+        "Duas equipas procuram marcar lançando a bola para a baliza adversária. A natação, os passes e o posicionamento defensivo são essenciais; as faltas e os limites de posse são regulamentados."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Estreia olímpica masculina"
+        ],
+        [
+          "2000",
+          "Estreia olímpica feminina"
         ]
       ],
       "sources": [
