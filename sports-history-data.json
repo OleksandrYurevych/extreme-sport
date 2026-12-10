@@ -23451,6 +23451,60 @@
           "https://worldathletics.org/disciplines/throwing/shot-put"
         ]
       ]
+    },
+    "fr": {
+      "title": "Lancer du poids",
+      "date": "XIXe siècle (développement moderne) ; 1896 (JO)",
+      "place": "Écosse ; Athènes, Grèce (1896)",
+      "overview": [
+        "Les concours de lancer de pierre ont des antécédents anciens. Le lancer du poids moderne s'est développé en partie à partir des Highland Games écossais, où les concurrents lançaient des objets lourds depuis l'arrière d'une ligne. L'épreuve masculine a figuré aux Jeux de 1896 et l'épreuve féminine en 1948."
+      ],
+      "rules": [
+        "Les athlètes propulsent un engin sphérique lourd depuis l'épaule, à l'intérieur d'un cercle marqué. La plus longue distance valide l'emporte. Les engins et les règles du cercle sont normalisés par catégorie."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques masculins"
+        ],
+        [
+          "1948",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Lanzamiento de peso",
+      "date": "Siglo XIX (desarrollo moderno); 1896 (JJ. OO.)",
+      "place": "Escocia; Atenas, Grecia (1896)",
+      "overview": [
+        "Los concursos de lanzamiento de piedra tienen antecedentes antiguos. El lanzamiento de peso moderno se desarrolló en parte a partir de los Juegos de las Tierras Altas escocesas, donde los participantes lanzaban objetos pesados desde detrás de una línea. La prueba masculina apareció en los Juegos de 1896 y la femenina en 1948."
+      ],
+      "rules": [
+        "Los atletas impulsan un implemento esférico pesado desde el hombro dentro de un círculo marcado. Gana la mayor distancia válida. Los implementos y las reglas del círculo se normalizan por categoría."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico masculino"
+        ],
+        [
+          "1948",
+          "Debut olímpico femenino"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
     }
   },
   "Discus throw": {
@@ -23629,6 +23683,60 @@
         [
           "1928",
           "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Lancer du disque",
+      "date": "Grèce antique ; 1896 (jalon olympique moderne)",
+      "place": "Grèce antique ; Athènes, Grèce (1896)",
+      "overview": [
+        "Le lancer du disque figurait au pentathlon grec antique. La discipline a été réintroduite aux premiers Jeux olympiques modernes en 1896, bien que le matériel et les techniques modernes diffèrent de la pratique antique. Le disque féminin comptait parmi les premières épreuves olympiques féminines d'athlétisme en 1928."
+      ],
+      "rules": [
+        "Les athlètes lancent un engin circulaire depuis un cercle marqué dans un secteur défini. Le lancer valide le plus long détermine le résultat. La compétition se déroule dans une aire de lancer protégée."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques modernes masculins"
+        ],
+        [
+          "1928",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Lanzamiento de disco",
+      "date": "Antigua Grecia; 1896 (hito olímpico moderno)",
+      "place": "Antigua Grecia; Atenas, Grecia (1896)",
+      "overview": [
+        "El lanzamiento de disco formaba parte del pentatlón de la antigua Grecia. La disciplina se recuperó en los primeros Juegos Olímpicos modernos de 1896, aunque el material y las técnicas actuales difieren de la práctica antigua. El disco femenino estuvo entre las primeras pruebas olímpicas femeninas de atletismo en 1928."
+      ],
+      "rules": [
+        "Los atletas lanzan un implemento circular desde un círculo marcado hacia un sector definido. El lanzamiento válido más largo determina el resultado. La competición se realiza en una zona de lanzamiento protegida."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico moderno masculino"
+        ],
+        [
+          "1928",
+          "Debut olímpico femenino"
         ]
       ],
       "sources": [
@@ -23823,6 +23931,60 @@
           "https://worldathletics.org/disciplines/throws/javelin-throw"
         ]
       ]
+    },
+    "fr": {
+      "title": "Lancer du javelot",
+      "date": "1908 (débuts olympiques modernes)",
+      "place": "Grèce antique (origines historiques) ; Londres, Royaume-Uni (1908)",
+      "overview": [
+        "Le lancer du javelot trouve ses origines dans la chasse et les concours athlétiques anciens, notamment le pentathlon grec. L'épreuve olympique masculine moderne a été introduite en 1908, suivie de l'épreuve féminine en 1932. Des modifications ultérieures du matériel ont changé les caractéristiques de vol et les records."
+      ],
+      "rules": [
+        "Les athlètes lancent un javelot sportif normalisé depuis une piste d'élan vers un secteur marqué. Le lancer valide le plus long l'emporte. Des procédures de sécurité strictes régissent l'aire de compétition."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Débuts olympiques masculins"
+        ],
+        [
+          "1932",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Lanzamiento de jabalina",
+      "date": "1908 (debut olímpico moderno)",
+      "place": "Antigua Grecia (raíces históricas); Londres, Reino Unido (1908)",
+      "overview": [
+        "El lanzamiento de jabalina tiene sus raíces en la caza y los concursos atléticos antiguos, incluido el pentatlón griego. La prueba olímpica masculina moderna se introdujo en 1908 y la femenina en 1932. Los rediseños posteriores del material cambiaron las características del vuelo y los récords de competición."
+      ],
+      "rules": [
+        "Los atletas lanzan una jabalina deportiva normalizada desde una pista de impulso hacia un sector marcado. Gana el lanzamiento válido más largo. La zona de competición está sujeta a estrictos procedimientos de seguridad."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Debut olímpico masculino"
+        ],
+        [
+          "1932",
+          "Debut olímpico femenino"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
     }
   },
   "Hammer throw": {
@@ -24001,6 +24163,60 @@
         [
           "2000",
           "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Lancer du marteau",
+      "date": "1900 (débuts olympiques)",
+      "place": "Îles Britanniques (origines traditionnelles) ; Paris, France (1900)",
+      "overview": [
+        "Le lancer du marteau est issu de concours de force traditionnels des îles Britanniques. Les récits légendaires de concours de lancer beaucoup plus anciens ne doivent pas être considérés comme des dates de fondation confirmées. L'épreuve masculine moderne est entrée aux Jeux en 1900 et l'épreuve féminine en 2000."
+      ],
+      "rules": [
+        "L'engin sportif se compose d'une boule métallique, d'un câble et d'une poignée. Les athlètes concourent pour la distance depuis un cercle réglementaire entouré d'une cage de sécurité."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Débuts olympiques masculins"
+        ],
+        [
+          "2000",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Lanzamiento de martillo",
+      "date": "1900 (debut olímpico)",
+      "place": "Islas británicas (raíces tradicionales); París, Francia (1900)",
+      "overview": [
+        "El lanzamiento de martillo surgió de concursos tradicionales de fuerza en las islas británicas. Los relatos legendarios de concursos de lanzamiento mucho más antiguos no deben considerarse fechas fundacionales confirmadas. La prueba masculina moderna entró en los Juegos en 1900 y la femenina en 2000."
+      ],
+      "rules": [
+        "El implemento deportivo consta de una bola metálica, un cable y un asa. Los atletas compiten por la distancia desde un círculo reglamentario con jaula de seguridad."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debut olímpico masculino"
+        ],
+        [
+          "2000",
+          "Debut olímpico femenino"
         ]
       ],
       "sources": [
@@ -24195,6 +24411,60 @@
           "https://worldathletics.org/disciplines/combined/decathlon"
         ]
       ]
+    },
+    "fr": {
+      "title": "Décathlon",
+      "date": "1911 (format moderne) ; 1912 (débuts olympiques)",
+      "place": "Europe ; Stockholm, Suède (1912)",
+      "overview": [
+        "Les épreuves combinées ont des antécédents anciens, notamment le pentathlon grec. Le format moderne à dix épreuves a été disputé en 1911 et a intégré les Jeux de Stockholm en 1912, où Jim Thorpe s'est imposé. Les tables de cotation ont évolué afin de comparer les performances entre les différentes épreuves."
+      ],
+      "rules": [
+        "Le décathlon en plein air comprend dix épreuves de course, de saut et de lancer réparties sur deux jours. Les performances sont converties en points ; le total le plus élevé l'emporte."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Premières compétitions au format moderne"
+        ],
+        [
+          "1912",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Decatlón",
+      "date": "1911 (formato moderno); 1912 (debut olímpico)",
+      "place": "Europa; Estocolmo, Suecia (1912)",
+      "overview": [
+        "Las pruebas combinadas tienen antecedentes antiguos, especialmente el pentatlón griego. El formato moderno de diez pruebas se disputó en 1911 y entró en los Juegos de Estocolmo en 1912, donde ganó Jim Thorpe. Las tablas de puntuación evolucionaron para comparar el rendimiento entre distintas pruebas."
+      ],
+      "rules": [
+        "El decatlón al aire libre comprende diez pruebas de carrera, salto y lanzamiento durante dos días. Los resultados se convierten en puntos y gana la mayor suma."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Competición con el formato moderno"
+        ],
+        [
+          "1912",
+          "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
     }
   },
   "Heptathlon": {
@@ -24373,6 +24643,60 @@
         [
           "1984",
           "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Heptathlon",
+      "date": "1981 (premier record mondial féminin homologué) ; 1984 (JO)",
+      "place": "Athlétisme international ; Los Angeles, États-Unis (1984)",
+      "overview": [
+        "L'heptathlon féminin en plein air est issu du pentathlon antérieur. Le premier record du monde féminin homologué par l'IAAF a été établi en 1981. L'épreuve a remplacé le pentathlon féminin aux Jeux de Los Angeles en 1984. L'heptathlon masculin en salle constitue un format distinct à sept épreuves."
+      ],
+      "rules": [
+        "L'heptathlon féminin en plein air associe haies, saut en hauteur, poids, 200 m, saut en longueur, javelot et 800 m sur deux jours. Les résultats sont convertis en points puis additionnés."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Premier record mondial féminin homologué"
+        ],
+        [
+          "1984",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Heptatlón",
+      "date": "1981 (primer récord mundial femenino homologado); 1984 (JJ. OO.)",
+      "place": "Atletismo internacional; Los Ángeles, Estados Unidos (1984)",
+      "overview": [
+        "El heptatlón femenino al aire libre surgió del pentatlón anterior. El primer récord mundial femenino de heptatlón homologado por la IAAF se estableció en 1981. La prueba sustituyó al pentatlón olímpico femenino en Los Ángeles en 1984. El heptatlón masculino en pista cubierta es un formato distinto de siete pruebas."
+      ],
+      "rules": [
+        "El heptatlón femenino al aire libre combina vallas, altura, peso, 200 m, longitud, jabalina y 800 m durante dos días. Los resultados se convierten en puntos y se suman."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Primer récord mundial femenino homologado"
+        ],
+        [
+          "1984",
+          "Debut olímpico femenino"
         ]
       ],
       "sources": [
@@ -24595,6 +24919,68 @@
           "https://triathlon.org/about"
         ]
       ]
+    },
+    "fr": {
+      "title": "Triathlon",
+      "date": "1974 (jalon de la compétition moderne)",
+      "place": "San Diego, Californie, États-Unis",
+      "overview": [
+        "Des épreuves d'endurance multisports antérieures existaient dans plusieurs pays. L'épreuve de San Diego en 1974 est devenue une étape importante du triathlon moderne. L'organisation internationale a suivi en 1989 et le triathlon a intégré le programme olympique à Sydney en 2000."
+      ],
+      "rules": [
+        "Les athlètes enchaînent natation, cyclisme et course à pied. Les transitions font partie du temps de course. Les épreuves de sprint, de distance standard et de longue distance obéissent à des règlements différents."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Compétition de San Diego"
+        ],
+        [
+          "1989",
+          "Fondation de la fédération internationale"
+        ],
+        [
+          "2000",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Triatlón",
+      "date": "1974 (hito de la competición moderna)",
+      "place": "San Diego, California, Estados Unidos",
+      "overview": [
+        "En varios países existían pruebas anteriores de resistencia multideportiva. La prueba de San Diego de 1974 se convirtió en un hito importante del triatlón moderno. La organización internacional llegó en 1989 y el triatlón se incorporó al programa olímpico en Sídney en 2000."
+      ],
+      "rules": [
+        "Los atletas completan sucesivamente natación, ciclismo y carrera a pie. Las transiciones forman parte del tiempo de carrera. Las pruebas de esprint, distancia estándar y distancias mayores tienen reglamentos distintos."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Competición de San Diego"
+        ],
+        [
+          "1989",
+          "Fundación de la federación internacional"
+        ],
+        [
+          "2000",
+          "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
     }
   },
   "Duathlon": {
@@ -24773,6 +25159,60 @@
         [
           "1994",
           "Festlegung der Standard-Meisterschaftsdistanz"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Duathlon",
+      "date": "1990 (premier championnat du monde)",
+      "place": "Cathedral City, Californie, États-Unis",
+      "overview": [
+        "Le duathlon s'est développé comme un format multisport associant course à pied et cyclisme sans natation. Le premier championnat du monde en 1990 a constitué une étape institutionnelle importante ; la distance standard du championnat a été fixée en 1994."
+      ],
+      "rules": [
+        "Les athlètes courent, pédalent puis courent de nouveau. Le format standard comprend 10 km de course à pied, 40 km de cyclisme et 5 km de course à pied ; des formats plus courts et tout-terrain existent également."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Premier championnat du monde"
+        ],
+        [
+          "1994",
+          "Fixation de la distance standard du championnat"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Duatlón",
+      "date": "1990 (primer campeonato mundial)",
+      "place": "Cathedral City, California, Estados Unidos",
+      "overview": [
+        "El duatlón se desarrolló como formato multideportivo que combina carrera a pie y ciclismo sin natación. El primer campeonato mundial de 1990 fue un hito institucional importante y la distancia estándar del campeonato se estableció en 1994."
+      ],
+      "rules": [
+        "Los atletas corren, pedalean y vuelven a correr. El formato estándar consiste en 10 km de carrera, 40 km de ciclismo y 5 km de carrera; también existen formatos más cortos y todoterreno."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Primer campeonato mundial"
+        ],
+        [
+          "1994",
+          "Establecimiento de la distancia estándar del campeonato"
         ]
       ],
       "sources": [
@@ -25023,6 +25463,76 @@
           "https://www.uipmworld.org/node/197440"
         ]
       ]
+    },
+    "fr": {
+      "title": "Pentathlon moderne",
+      "date": "1912",
+      "place": "Stockholm, Suède",
+      "overview": [
+        "Pierre de Coubertin a promu une version moderne du concept antique consistant à éprouver un athlète dans plusieurs disciplines. L'épreuve olympique de 1912 comprenait l'escrime, le tir, la natation, l'équitation et la course. Après les Jeux de Paris 2024, la course d'obstacles a remplacé l'équitation ; le format révisé est entré dans les compétitions seniors de l'UIPM en 2025."
+      ],
+      "rules": [
+        "Le format actuel associe escrime, course d'obstacles, natation, course à pied et tir laser, ces deux derniers étant combinés dans le Laser Run. Les résultats des disciplines déterminent le classement général."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Débuts olympiques"
+        ],
+        [
+          "2024",
+          "Dernière édition olympique avec équitation"
+        ],
+        [
+          "2025",
+          "Adoption de la course d'obstacles en compétition senior"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Pentatlón moderno",
+      "date": "1912",
+      "place": "Estocolmo, Suecia",
+      "overview": [
+        "Pierre de Coubertin promovió una versión moderna del concepto antiguo de evaluar a un atleta en varias disciplinas. La prueba olímpica de 1912 comprendía esgrima, tiro, natación, equitación y carrera. Tras los Juegos de París 2024, la carrera de obstáculos sustituyó a la equitación; el formato revisado se incorporó a la competición sénior de la UIPM en 2025."
+      ],
+      "rules": [
+        "El formato actual combina esgrima, carrera de obstáculos, natación, carrera a pie y tiro láser, estos dos últimos unidos en el Laser Run. Los resultados de las disciplinas determinan la clasificación general."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debut olímpico"
+        ],
+        [
+          "2024",
+          "Última edición olímpica con equitación"
+        ],
+        [
+          "2025",
+          "Adopción de la carrera de obstáculos en competición sénior"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
     }
   },
   "Trail running": {
@@ -25237,6 +25747,68 @@
           "https://worldathletics.org/disciplines/trail-running/trail-running"
         ]
       ]
+    },
+    "fr": {
+      "title": "Trail",
+      "date": "2007 (premiers championnats du monde) ; traditions antérieures",
+      "place": "Développement international",
+      "overview": [
+        "La course sur sentiers naturels précède de loin le sport moderne. La discipline s'est développée grâce aux courses de montagne et d'endurance ; l'IAU a organisé ses premiers championnats du monde de trail en 2007. L'ITRA a été fondée en 2013 et le trail a reçu une reconnaissance officielle au sein de l'IAAF en 2015."
+      ],
+      "rules": [
+        "Les athlètes courent principalement sur des terrains naturels, souvent avec un dénivelé important. Les distances, le terrain, l'assistance et le matériel obligatoire varient selon le règlement."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Premiers championnats du monde de trail"
+        ],
+        [
+          "2013",
+          "Fondation de l'ITRA"
+        ],
+        [
+          "2015",
+          "Reconnaissance par l'IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carrera por montaña y senderos (trail running)",
+      "date": "2007 (primer campeonato mundial); tradiciones anteriores",
+      "place": "Desarrollo internacional",
+      "overview": [
+        "Correr por senderos naturales es muy anterior al deporte moderno. La disciplina se desarrolló mediante carreras de montaña y resistencia; la IAU organizó sus primeros campeonatos mundiales de trail en 2007. La ITRA se fundó en 2013 y el trail recibió reconocimiento formal dentro de la IAAF en 2015."
+      ],
+      "rules": [
+        "Los atletas corren principalmente por terrenos naturales, a menudo con desniveles considerables. Las distancias, el terreno, la asistencia y el material obligatorio varían según el reglamento."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Primeros campeonatos mundiales de trail"
+        ],
+        [
+          "2013",
+          "Fundación de la ITRA"
+        ],
+        [
+          "2015",
+          "Reconocimiento por la IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
     }
   },
   "Obstacle course racing": {
@@ -25387,6 +25959,52 @@
         [
           "1980s–1990s",
           "Entwicklung moderner Hindernisrennformate"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Course à obstacles (OCR)",
+      "date": "Années 1980–1990 (formats compétitifs modernes)",
+      "place": "Développement international ; pas de lieu de naissance unique",
+      "overview": [
+        "Les concours d'obstacles s'inspirent de l'entraînement physique militaire, des jeux de plein air et des courses d'endurance. Des courses d'aventure plus courtes dans les années 1980 et 1990 ont contribué à établir des parcours comportant des obstacles construits. Des séries commerciales ont ensuite élargi la participation et des organismes internationaux ont élaboré des formats compétitifs."
+      ],
+      "rules": [
+        "Les concurrents courent et franchissent des obstacles sollicitant l'équilibre, la préhension, la coordination et l'endurance. Distances, pénalités et notation varient selon l'épreuve. Des installations encadrées et une préparation adaptée sont importantes pour la sécurité."
+      ],
+      "timeline": [
+        [
+          "Années 1980–1990",
+          "Développement des formats modernes de course à obstacles"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carrera de obstáculos (OCR)",
+      "date": "Décadas de 1980 y 1990 (formatos competitivos modernos)",
+      "place": "Desarrollo internacional; sin lugar de nacimiento único",
+      "overview": [
+        "Los concursos de obstáculos se nutren del entrenamiento físico militar, los juegos al aire libre y las carreras de resistencia. Las carreras de aventura más cortas de las décadas de 1980 y 1990 ayudaron a establecer recorridos con obstáculos construidos. Las series comerciales ampliaron posteriormente la participación y los organismos internacionales desarrollaron formatos competitivos."
+      ],
+      "rules": [
+        "Los competidores corren y superan obstáculos que ponen a prueba el equilibrio, el agarre, la coordinación y la resistencia. Las distancias, penalizaciones y puntuaciones varían según la carrera. Las instalaciones supervisadas y la preparación adecuada son importantes para la seguridad."
+      ],
+      "timeline": [
+        [
+          "Décadas de 1980 y 1990",
+          "Desarrollo de los formatos modernos de carreras de obstáculos"
         ]
       ],
       "sources": [
@@ -25637,6 +26255,76 @@
           "https://orienteering.sport/iof/history-and-archives/"
         ]
       ]
+    },
+    "fr": {
+      "title": "Course d'orientation",
+      "date": "1893–1897 (premières compétitions publiques documentées)",
+      "place": "Autriche et Norvège",
+      "overview": [
+        "La navigation à l'aide de cartes possède des origines pratiques et militaires plus anciennes. Des recherches publiées par l'IOF identifient une course publique de navigation à vélo documentée à Vienne en 1893, antérieure à une épreuve publique connue d'orientation pédestre à Oslo en 1897. L'IOF a été fondée à Copenhague en 1961."
+      ],
+      "rules": [
+        "Les athlètes naviguent entre des postes de contrôle à l'aide d'une carte et, si cela est autorisé, d'une boussole. La vitesse et le choix d'itinéraire comptent dans la plupart des formats ; d'autres privilégient la précision de navigation."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Course de navigation à vélo documentée à Vienne"
+        ],
+        [
+          "1897",
+          "Compétition publique d'orientation pédestre à Oslo"
+        ],
+        [
+          "1961",
+          "Fondation de l'IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Orientación deportiva",
+      "date": "1893–1897 (primeras competiciones públicas documentadas)",
+      "place": "Austria y Noruega",
+      "overview": [
+        "La navegación mediante mapas tiene raíces prácticas y militares más antiguas. Una investigación publicada por la IOF identifica una carrera pública de navegación en bicicleta documentada en Viena en 1893, anterior a una conocida prueba pública de orientación a pie en Oslo en 1897. La IOF se fundó en Copenhague en 1961."
+      ],
+      "rules": [
+        "Los atletas navegan entre puntos de control mediante un mapa y, cuando está permitido, una brújula. La velocidad y la elección de ruta importan en la mayoría de los formatos; otros priorizan la precisión de navegación."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Carrera de navegación en bicicleta documentada en Viena"
+        ],
+        [
+          "1897",
+          "Competición pública de orientación a pie en Oslo"
+        ],
+        [
+          "1961",
+          "Fundación de la IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
     }
   },
   "Adventure racing": {
@@ -25787,6 +26475,52 @@
         [
           "1989",
           "Start des Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Raid aventure",
+      "date": "1989 (jalon des raids modernes)",
+      "place": "Nouvelle-Zélande ; origines internationales plus larges",
+      "overview": [
+        "Le raid aventure est issu des expéditions d'endurance, des concours de navigation et des épreuves multisports. Des courses en milieu sauvage existaient auparavant, mais le Raid Gauloises lancé en Nouvelle-Zélande en 1989 a contribué à établir le format moderne de raid expédition. Des séries internationales se sont ensuite développées."
+      ],
+      "rules": [
+        "Les équipes ou les individus parcourent des itinéraires combinant navigation et plusieurs activités, souvent la randonnée, le VTT et les sports de pagaie. L'esprit d'équipe, l'endurance et les décisions sûres sont importants ; chaque épreuve possède son règlement."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Lancement du Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carrera de aventura",
+      "date": "1989 (hito de las carreras modernas de expedición)",
+      "place": "Nueva Zelanda; raíces internacionales más amplias",
+      "overview": [
+        "Las carreras de aventura surgieron de las expediciones de resistencia, las pruebas de navegación y las competiciones multideportivas. Ya existían carreras en entornos naturales remotos, pero el Raid Gauloises iniciado en Nueva Zelanda en 1989 ayudó a establecer el formato moderno de carreras de expedición. Posteriormente se desarrollaron series internacionales."
+      ],
+      "rules": [
+        "Los equipos o individuos recorren itinerarios que combinan navegación y varias actividades, a menudo senderismo, bicicleta de montaña y remo con pala. El trabajo en equipo, la resistencia y la toma de decisiones seguras son importantes; cada prueba tiene reglas específicas."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Lanzamiento del Raid Gauloises"
         ]
       ],
       "sources": [
@@ -26009,6 +26743,68 @@
           "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
         ]
       ]
+    },
+    "fr": {
+      "title": "Gymnastique rythmique",
+      "date": "1963 (premier championnat du monde)",
+      "place": "Europe ; Budapest, Hongrie (1963)",
+      "overview": [
+        "La gymnastique rythmique est issue des traditions européennes d'éducation par le mouvement, de danse et de gymnastique expressive. Les premiers championnats du monde se sont déroulés à Budapest en 1963, année où la discipline a intégré la FIG. La gymnastique rythmique individuelle est entrée aux Jeux en 1984, suivie des ensembles en 1996."
+      ],
+      "rules": [
+        "Les gymnastes associent mouvements chorégraphiés et engins tels que cerceau, ballon, massues et ruban. Les juges évaluent difficulté, artistique et exécution selon le code applicable."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Premier championnat du monde"
+        ],
+        [
+          "1984",
+          "Débuts olympiques individuels"
+        ],
+        [
+          "1996",
+          "Débuts olympiques des ensembles"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Gimnasia rítmica",
+      "date": "1963 (primer campeonato mundial)",
+      "place": "Europa; Budapest, Hungría (1963)",
+      "overview": [
+        "La gimnasia rítmica surgió de las tradiciones europeas de educación mediante el movimiento, danza y gimnasia expresiva. Los primeros campeonatos mundiales se celebraron en Budapest en 1963, cuando la disciplina pasó a formar parte de la FIG. La modalidad individual entró en los Juegos en 1984 y la de conjuntos en 1996."
+      ],
+      "rules": [
+        "Las gimnastas combinan movimientos coreografiados con aparatos como aro, pelota, mazas y cinta. Los jueces evalúan dificultad, componente artístico y ejecución conforme al código aplicable."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Primer campeonato mundial"
+        ],
+        [
+          "1984",
+          "Debut olímpico individual"
+        ],
+        [
+          "1996",
+          "Debut olímpico de conjuntos"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
     }
   },
   "Trampoline": {
@@ -26195,6 +26991,60 @@
           "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
         ]
       ]
+    },
+    "fr": {
+      "title": "Trampoline",
+      "date": "XXe siècle ; 2000 (débuts olympiques)",
+      "place": "États-Unis (développement de l'appareil moderne) ; Sydney, Australie (2000)",
+      "overview": [
+        "La gymnastique moderne sur trampoline s'est développée grâce à l'amélioration des appareils de rebond et à l'entraînement acrobatique organisé au XXe siècle. La compétition internationale a établi le trampoline comme discipline gymnique distincte. Son épreuve individuelle a fait ses débuts olympiques à Sydney en 2000."
+      ],
+      "rules": [
+        "Les athlètes réalisent des enchaînements d'éléments aériens maîtrisés sur un trampoline. La notation prend en compte difficulté, exécution et autres mesures propres à l'épreuve. Le trampoline synchronisé constitue un format compétitif distinct."
+      ],
+      "timeline": [
+        [
+          "XXe siècle",
+          "Développement du trampoline de compétition"
+        ],
+        [
+          "2000",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Gimnasia en trampolín",
+      "date": "Siglo XX; 2000 (debut olímpico)",
+      "place": "Estados Unidos (desarrollo del aparato moderno); Sídney, Australia (2000)",
+      "overview": [
+        "La gimnasia moderna en trampolín se desarrolló mediante mejoras en los aparatos de rebote y el entrenamiento acrobático organizado durante el siglo XX. La competición internacional estableció el trampolín como disciplina gimnástica diferenciada. La prueba individual debutó en los Juegos de Sídney en 2000."
+      ],
+      "rules": [
+        "Los atletas realizan secuencias de elementos aéreos controlados sobre un trampolín. La puntuación considera dificultad, ejecución y otras mediciones propias de la prueba. El trampolín sincronizado es un formato competitivo distinto."
+      ],
+      "timeline": [
+        [
+          "Siglo XX",
+          "Desarrollo del trampolín competitivo"
+        ],
+        [
+          "2000",
+          "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
     }
   },
   "Aerobic gymnastics": {
@@ -26373,6 +27223,60 @@
         [
           "1996",
           "Offizielle Anerkennung durch die FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Gymnastique aérobic",
+      "date": "1995 (premier championnat du monde FIG)",
+      "place": "Développement international ; Paris, France (1995)",
+      "overview": [
+        "La gymnastique aérobic est issue des exercices en musique et de l'aérobic de compétition. La FIG a organisé ses premiers championnats du monde en 1995 et reconnu officiellement la discipline en 1996. Ce développement a établi un système international structuré de jugement et de compétition."
+      ],
+      "rules": [
+        "Les athlètes exécutent des séquences continues de mouvements de haute intensité en musique, intégrant éléments de difficulté, coordination et présentation artistique. Les formats individuels et collectifs sont évalués selon le code pertinent."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Premier championnat du monde FIG"
+        ],
+        [
+          "1996",
+          "Reconnaissance officielle de la discipline par la FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Gimnasia aeróbica",
+      "date": "1995 (primer campeonato mundial FIG)",
+      "place": "Desarrollo internacional; París, Francia (1995)",
+      "overview": [
+        "La gimnasia aeróbica surgió de las prácticas de ejercicio con música y el aeróbic competitivo. La FIG organizó sus primeros campeonatos mundiales en 1995 y reconoció formalmente la disciplina en 1996. Este desarrollo estableció un sistema internacional estructurado de evaluación y competición."
+      ],
+      "rules": [
+        "Los atletas realizan secuencias continuas de movimientos de alta intensidad con música, integrando elementos de dificultad, coordinación y presentación artística. Los formatos individuales y grupales se evalúan conforme al código pertinente."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Primer campeonato mundial FIG"
+        ],
+        [
+          "1996",
+          "Reconocimiento oficial de la disciplina por la FIG"
         ]
       ],
       "sources": [
@@ -26595,6 +27499,68 @@
           "https://www.worldarchery.sport/sport/history"
         ]
       ]
+    },
+    "fr": {
+      "title": "Tir à l'arc",
+      "date": "1900 (débuts olympiques) ; 1931 (fédération)",
+      "place": "Origines anciennes mondiales ; Paris, France (1900)",
+      "overview": [
+        "Le tir à l'arc trouve des origines anciennes dans la chasse et les traditions culturelles de nombreuses régions. Les concours de tir sur cible organisés ont évolué vers le sport moderne. Le tir à l'arc a figuré aux Jeux de Paris en 1900 ; la fédération internationale a été créée en 1931 et la discipline est revenue durablement au programme olympique en 1972."
+      ],
+      "rules": [
+        "Le tir à l'arc sportif évalue la précision sur des cibles dans des conditions réglementées. Le tir sur cible, le tir en campagne et d'autres formats ont des systèmes de notation différents. Un encadrement qualifié et des installations sportives dédiées sont indispensables."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Débuts olympiques"
+        ],
+        [
+          "1931",
+          "Création de la fédération internationale"
+        ],
+        [
+          "1972",
+          "Retour durable aux Jeux olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Tiro con arco",
+      "date": "1900 (debut olímpico); 1931 (federación)",
+      "place": "Raíces antiguas mundiales; París, Francia (1900)",
+      "overview": [
+        "El tiro con arco tiene raíces antiguas en la caza y las tradiciones culturales de muchas regiones. Las competiciones organizadas de tiro a diana evolucionaron hasta el deporte moderno. El tiro con arco apareció en los Juegos de París en 1900; la federación internacional se estableció en 1931 y la disciplina regresó permanentemente al programa olímpico en 1972."
+      ],
+      "rules": [
+        "El tiro con arco deportivo evalúa la precisión sobre dianas en condiciones reglamentadas. El tiro a diana, de campo y otros formatos tienen distintos sistemas de puntuación. Son esenciales la supervisión cualificada y las instalaciones deportivas específicas."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debut olímpico"
+        ],
+        [
+          "1931",
+          "Creación de la federación internacional"
+        ],
+        [
+          "1972",
+          "Regreso permanente a los Juegos Olímpicos"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
     }
   },
   "Sport shooting": {
@@ -26781,6 +27747,60 @@
           "https://www.issf-sports.org/issf/history"
         ]
       ]
+    },
+    "fr": {
+      "title": "Tir sportif",
+      "date": "1896 (jalon olympique) ; 1907 (fédération)",
+      "place": "Europe ; Zurich, Suisse (1907)",
+      "overview": [
+        "Le tir sur cible organisé s'est développé au sein de clubs nationaux et de compétitions avant les Jeux olympiques modernes. Le tir figurait aux Jeux d'Athènes en 1896. En 1907, des délégués réunis à Zurich ont établi la fédération internationale aujourd'hui appelée ISSF, favorisant des règles communes et des championnats internationaux."
+      ],
+      "rules": [
+        "Le tir sportif est une compétition de précision menée dans des installations autorisées, sous surveillance stricte et selon des règles de sécurité. Les disciplines olympiques comprennent les épreuves de carabine, de pistolet et de fusil de chasse, avec des systèmes de notation distincts."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques modernes"
+        ],
+        [
+          "1907",
+          "Fondation de la fédération internationale"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Tiro deportivo",
+      "date": "1896 (hito olímpico); 1907 (federación)",
+      "place": "Europa; Zúrich, Suiza (1907)",
+      "overview": [
+        "El tiro a diana organizado se desarrolló a través de clubes nacionales y competiciones antes de los Juegos Olímpicos modernos. El tiro estuvo presente en los Juegos de Atenas en 1896. En 1907, delegados reunidos en Zúrich establecieron la federación internacional conocida hoy como ISSF, favoreciendo reglas comunes y campeonatos internacionales."
+      ],
+      "rules": [
+        "El tiro deportivo es una competición de precisión que se realiza en instalaciones autorizadas bajo estricta supervisión y normas de seguridad. Las disciplinas olímpicas incluyen pruebas de rifle, pistola y escopeta con sistemas de puntuación distintos."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico moderno"
+        ],
+        [
+          "1907",
+          "Fundación de la federación internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
     }
   },
   "Darts": {
@@ -26931,6 +27951,52 @@
         [
           "1925",
           "Gründung der National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Fléchettes",
+      "date": "1925 (National Darts Association)",
+      "place": "Angleterre",
+      "overview": [
+        "Les fléchettes modernes sont issues de jeux de cible récréatifs britanniques. Les ligues de pubs et de brasseries se sont développées au début du XXe siècle, suscitant le besoin de règles uniformes. La National Darts Association a été créée en 1925 et les tournois nationaux ultérieurs ont aidé le jeu à devenir un sport de spectacle organisé."
+      ],
+      "rules": [
+        "Les joueurs lancent des fléchettes sur une cible numérotée. Dans le format courant du 501, ils réduisent leur score initial à exactement zéro, généralement en terminant par un double. Les différents formats possèdent leurs propres règles."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Création de la National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Dardos",
+      "date": "1925 (National Darts Association)",
+      "place": "Inglaterra",
+      "overview": [
+        "Los dardos modernos surgieron de juegos recreativos británicos de puntería. Las ligas de pubs y cervecerías se extendieron a principios del siglo XX, generando la necesidad de reglas uniformes. La National Darts Association se estableció en 1925 y los torneos nacionales posteriores ayudaron a convertir el juego en un deporte de espectadores organizado."
+      ],
+      "rules": [
+        "Los jugadores lanzan dardos a una diana numerada. En el formato habitual de 501, reducen su puntuación inicial hasta exactamente cero, normalmente terminando con un doble. Los distintos formatos tienen sus propias reglas."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Creación de la National Darts Association"
         ]
       ],
       "sources": [
@@ -27125,6 +28191,60 @@
           "https://www.umb-carom.org/org/history"
         ]
       ]
+    },
+    "fr": {
+      "title": "Billard français (carambole)",
+      "date": "1923 (jalon de la fédération internationale)",
+      "place": "Europe ; origines antérieures controversées",
+      "overview": [
+        "Le billard est une famille de sports de queue qui a évolué pendant des siècles en Europe. Le billard carambole moderne et les jeux à poches ont développé des tables et des systèmes de notation différents. La fédération internationale de billard amateur UIFAB a été créée en 1923 ; l'UMB, qui lui a succédé pour le billard carambole, a été fondée en 1959."
+      ],
+      "rules": [
+        "Dans les disciplines de carambole, les joueurs marquent des points en réalisant des contacts prescrits entre les billes sur une table sans poches. Le trois-bandes est l'un des principaux formats. Le billard à poches et le snooker ont des règles distinctes."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Création de l'UIFAB"
+        ],
+        [
+          "1959",
+          "Fondation de l'UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Billar de carambola",
+      "date": "1923 (hito de la federación internacional)",
+      "place": "Europa; orígenes anteriores discutidos",
+      "overview": [
+        "El billar es una familia de deportes de taco que evolucionó durante siglos en Europa. El billar de carambola moderno y los juegos con troneras desarrollaron mesas y sistemas de puntuación diferentes. La federación internacional de billar aficionado UIFAB se estableció en 1923; la UMB, su sucesora en billar de carambola, se fundó en 1959."
+      ],
+      "rules": [
+        "En las disciplinas de carambola los jugadores puntúan mediante contactos prescritos entre bolas en una mesa sin troneras. El billar a tres bandas es uno de los formatos principales. El billar con troneras y el snooker tienen reglas distintas."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Creación de la UIFAB"
+        ],
+        [
+          "1959",
+          "Fundación de la UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
     }
   },
   "Snooker": {
@@ -27303,6 +28423,60 @@
         [
           "1927",
           "Joe Davis gewinnt frühe Profimeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Snooker",
+      "date": "1875 (date traditionnelle d'origine)",
+      "place": "Jabalpur, Inde",
+      "overview": [
+        "L'origine du snooker est généralement attribuée à des officiers militaires britanniques à Jabalpur, en Inde, vers 1875, qui expérimentaient des jeux de billard existants en y ajoutant des billes de couleur. Le jeu s'est répandu en Grande-Bretagne et a évolué vers la compétition professionnelle. Joe Davis est devenu une figure centrale des premiers championnats professionnels."
+      ],
+      "rules": [
+        "Les joueurs utilisent la bille blanche pour empocher les rouges et les couleurs dans l'ordre prescrit. Chaque bille possède une valeur en points. Le score le plus élevé remporte la manche, et les matchs comportent un nombre défini de manches."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Origine traditionnellement située en Inde"
+        ],
+        [
+          "1927",
+          "Joe Davis remporte un des premiers championnats professionnels"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Snooker",
+      "date": "1875 (fecha tradicional de origen)",
+      "place": "Jabalpur, India",
+      "overview": [
+        "El origen del snooker se atribuye generalmente a oficiales militares británicos en Jabalpur, India, hacia 1875, que experimentaron con juegos de billar existentes y bolas adicionales de colores. El juego se extendió a Gran Bretaña y evolucionó hacia la competición profesional. Joe Davis se convirtió en una figura central de los primeros campeonatos profesionales."
+      ],
+      "rules": [
+        "Los jugadores utilizan la bola blanca para embocar bolas rojas y de colores en el orden prescrito. Cada bola tiene un valor en puntos. La mayor puntuación gana una partida parcial y los encuentros constan de un número definido de partidas."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Origen fechado tradicionalmente en la India"
+        ],
+        [
+          "1927",
+          "Joe Davis gana uno de los primeros campeonatos profesionales"
         ]
       ],
       "sources": [
@@ -27497,6 +28671,60 @@
           "https://bca-pool.com/page/37"
         ]
       ]
+    },
+    "fr": {
+      "title": "Billard américain (pool)",
+      "date": "XIXe siècle (développement américain moderne)",
+      "place": "États-Unis ; origines européennes des sports de billard",
+      "overview": [
+        "Le billard américain à poches s'est développé à partir de plusieurs jeux du XIXe siècle, notamment le jeu à quinze billes. L'amélioration du matériel et les normes de compétition ont favorisé son expansion. Le jeu de la huit et celui de la neuf sont apparus comme formats distincts au début du XXe siècle ; le jeu de la neuf est généralement daté d'environ 1920."
+      ],
+      "rules": [
+        "Les joueurs utilisent une queue pour diriger la bille blanche vers les autres billes et les empocher. Le jeu de la huit et celui de la neuf ont des séquences de cibles et des conditions de victoire différentes."
+      ],
+      "timeline": [
+        [
+          "XIXe siècle",
+          "Développement du billard américain à poches"
+        ],
+        [
+          "Vers 1920",
+          "Émergence du jeu de la neuf"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Billar americano (pool)",
+      "date": "Siglo XIX (desarrollo estadounidense moderno)",
+      "place": "Estados Unidos; raíces europeas de los deportes de taco",
+      "overview": [
+        "El billar americano con troneras se desarrolló a partir de varios juegos del siglo XIX, incluido el de quince bolas. Las mejoras del material y las normas competitivas favorecieron su expansión. La bola ocho y la bola nueve modernas surgieron como formatos diferenciados a principios del siglo XX; la bola nueve suele fecharse hacia 1920."
+      ],
+      "rules": [
+        "Los jugadores utilizan un taco para dirigir la bola blanca hacia las bolas objetivo y embocarlas. La bola ocho y la bola nueve tienen secuencias de objetivos y condiciones de victoria diferentes."
+      ],
+      "timeline": [
+        [
+          "Siglo XIX",
+          "Desarrollo del billar americano con troneras"
+        ],
+        [
+          "Hacia 1920",
+          "Aparición de la bola nueve"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
     }
   },
   "Bowling": {
@@ -27655,6 +28883,52 @@
           "https://bowl.com/about-us/history-of-bowling"
         ]
       ]
+    },
+    "fr": {
+      "title": "Bowling à dix quilles",
+      "date": "1895 (jalon de l'organisation du bowling à dix quilles)",
+      "place": "New York, États-Unis ; traditions européennes de quilles plus anciennes",
+      "overview": [
+        "Les jeux consistant à faire rouler des boules vers des quilles ou des cibles existaient bien avant le bowling moderne. Le bowling à dix quilles s'est développé aux États-Unis à partir de traditions antérieures. L'American Bowling Congress a été organisé à New York en 1895, favorisant la normalisation des règles et du matériel."
+      ],
+      "rules": [
+        "Au bowling à dix quilles, le joueur fait rouler une boule sur une piste pour renverser dix quilles. Une partie comprend dix frames ; les strikes et les spares rapportent des bonus. D'autres variantes utilisent des équipements et des systèmes de notation différents."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Organisation de l'American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Bolos de diez pinos",
+      "date": "1895 (hito organizativo de los bolos de diez pinos)",
+      "place": "Nueva York, Estados Unidos; tradiciones europeas de bolos anteriores",
+      "overview": [
+        "Los juegos consistentes en hacer rodar bolas hacia bolos u objetivos existían mucho antes del bowling moderno. Los bolos de diez pinos se desarrollaron en Estados Unidos a partir de tradiciones anteriores. El American Bowling Congress se organizó en Nueva York en 1895, promoviendo reglas y equipos normalizados."
+      ],
+      "rules": [
+        "En los bolos de diez pinos, el jugador hace rodar una bola por una pista para derribar diez pinos. Una partida consta de diez cuadros; los plenos y semiplenos otorgan bonificaciones. Otras variantes utilizan material y puntuaciones diferentes."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Organización del American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
     }
   },
   "Bocce": {
@@ -27805,6 +29079,52 @@
         [
           "1947",
           "Erste italienische Liga im Raum Rivoli gegründet"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Bocce (boules italiennes)",
+      "date": "1947 (jalon de la ligue italienne)",
+      "place": "Italie ; traditions de jeux de boules plus anciennes",
+      "overview": [
+        "Le bocce appartient à une vaste famille de jeux de boules traditionnels développés autour de la Méditerranée et ailleurs. Le jeu italien moderne s'est diffusé internationalement grâce aux communautés et aux migrations. En 1947, des équipes des environs de Rivoli, près de Turin, ont créé une ligue italienne, marquant une étape importante de l'organisation officielle."
+      ],
+      "rules": [
+        "Les joueurs font rouler ou lancent des boules vers une petite boule cible appelée pallino. Les points dépendent de la proximité de la cible à la fin d'une manche. Les disciplines du bocce utilisent des règles spécifiques de terrain et de lancer."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Formation de la première ligue italienne autour de Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Bochas (bocce)",
+      "date": "1947 (hito de la liga italiana)",
+      "place": "Italia; tradiciones anteriores de juegos de bolas",
+      "overview": [
+        "Las bochas pertenecen a una amplia familia de juegos tradicionales de bolas desarrollados alrededor del Mediterráneo y en otros lugares. El juego italiano moderno se difundió internacionalmente a través de comunidades y migraciones. En 1947, equipos de los alrededores de Rivoli, cerca de Turín, formaron una liga italiana, un paso importante de la organización formal."
+      ],
+      "rules": [
+        "Los jugadores ruedan o lanzan bolas hacia una bola objetivo más pequeña llamada pallino. Los puntos dependen de la proximidad al objetivo al terminar una ronda. Las distintas disciplinas de bochas utilizan reglas específicas de cancha y lanzamiento."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Formación de la primera liga italiana alrededor de Rivoli"
         ]
       ],
       "sources": [
@@ -28019,6 +29339,68 @@
         [
           "1945",
           "Gründung des nationalen Verbands"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Pétanque",
+      "date": "1907–1910 (origine traditionnelle et premier concours)",
+      "place": "La Ciotat, Provence, France",
+      "overview": [
+        "La pétanque est issue des jeux de boules provençaux du début du XXe siècle. Le récit traditionnel situe son apparition en 1907 ; l'inventaire français du patrimoine culturel identifie un premier concours à La Ciotat en 1910. Une fédération nationale a été créée en 1945."
+      ],
+      "rules": [
+        "Les joueurs lancent des boules métalliques depuis un cercle marqué vers une petite boule cible en bois. Les équipes marquent des points pour les boules plus proches du but que la boule adverse la plus proche. Précision et placement tactique sont essentiels."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Date traditionnelle d'origine"
+        ],
+        [
+          "1910",
+          "Premier concours recensé dans l'inventaire du patrimoine"
+        ],
+        [
+          "1945",
+          "Création de la fédération nationale"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Petanca",
+      "date": "1907–1910 (origen tradicional y primer concurso)",
+      "place": "La Ciotat, Provenza, Francia",
+      "overview": [
+        "La petanca surgió de los juegos de bolas provenzales a principios del siglo XX. El relato tradicional sitúa su aparición en 1907; el inventario francés del patrimonio cultural identifica un primer concurso en La Ciotat en 1910. En 1945 se estableció una federación nacional."
+      ],
+      "rules": [
+        "Los jugadores lanzan bolas metálicas desde un círculo marcado hacia una pequeña bola objetivo de madera. Los equipos puntúan por las bolas más próximas al objetivo que la bola rival más cercana. La precisión y la colocación táctica son fundamentales."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Fecha tradicional de origen"
+        ],
+        [
+          "1910",
+          "Primer concurso registrado en el inventario patrimonial"
+        ],
+        [
+          "1945",
+          "Creación de la federación nacional"
         ]
       ],
       "sources": [
