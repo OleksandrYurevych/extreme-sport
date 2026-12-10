@@ -15905,6 +15905,60 @@
           "https://www.worldrowing.com/about/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Canottaggio",
+      "date": "1829 (regata Oxford–Cambridge)",
+      "place": "Inghilterra; tradizioni remiere più antiche in tutto il mondo",
+      "overview": [
+        "Il remo è utilizzato per il trasporto e il commercio da millenni. Il canottaggio agonistico moderno si sviluppò in Inghilterra, dove nel 1829 si disputò la prima regata Oxford–Cambridge. L'organizzazione internazionale iniziò a Torino nel 1892, favorendo la standardizzazione delle gare e le regate internazionali."
+      ],
+      "rules": [
+        "Gli equipaggi spingono le imbarcazioni con i remi, rivolti in senso opposto alla direzione di marcia. Nel canottaggio di punta ciascun atleta usa un remo, in quello di coppia due. Le classi comprendono prove individuali e di equipaggio."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Prima regata Oxford–Cambridge"
+        ],
+        [
+          "1892",
+          "Fondazione della federazione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Remo",
+      "date": "1829 (regata Oxford–Cambridge)",
+      "place": "Inglaterra; tradições de remo mais antigas em todo o mundo",
+      "overview": [
+        "O remo é utilizado no transporte e no comércio há milénios. O remo competitivo moderno desenvolveu-se em Inglaterra, onde se realizou a primeira regata Oxford–Cambridge em 1829. A organização internacional começou em Turim, em 1892, favorecendo a normalização das corridas e as regatas internacionais."
+      ],
+      "rules": [
+        "As tripulações propulsionam as embarcações com remos, voltadas no sentido contrário ao da deslocação. No remo de ponta cada atleta utiliza um remo, no remo de parelhos utiliza dois. As classes incluem provas individuais e de tripulação."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Primeira regata Oxford–Cambridge"
+        ],
+        [
+          "1892",
+          "Criação da federação internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
     }
   },
   "Surfing": {
@@ -16137,6 +16191,60 @@
         [
           "2021",
           "Debut olímpico en Tokio 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Surf",
+      "date": "Tradizioni antiche; 1964 (campionati mondiali)",
+      "place": "Polinesia, soprattutto Hawaii; Manly, Australia (1964)",
+      "overview": [
+        "Cavalcare le onde ha radici profonde nella cultura polinesiana, in particolare alle Hawaii, e non può essere attribuito a un solo anno di invenzione. Tavole moderne, viaggi internazionali e gare organizzate ampliarono il surf nel Novecento. I campionati di Manly del 1964 furono una tappa della competizione internazionale."
+      ],
+      "rules": [
+        "I surfisti cavalcano le onde che si infrangono e nelle gare vengono valutati per qualità, difficoltà ed esecuzione delle manovre. Le classi di tavole e i criteri di giudizio variano secondo la disciplina."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Campionati mondiali a Manly"
+        ],
+        [
+          "2021",
+          "Debutto olimpico a Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Surf",
+      "date": "Tradições antigas; 1964 (campeonatos mundiais)",
+      "place": "Polinésia, especialmente Havai; Manly, Austrália (1964)",
+      "overview": [
+        "Deslizar nas ondas tem raízes profundas na cultura polinésia, sobretudo no Havai, e não pode ser atribuído a um único ano de invenção. Pranchas modernas, viagens internacionais e competições organizadas expandiram o surf durante o século XX. Os campeonatos de Manly de 1964 foram um marco da competição internacional."
+      ],
+      "rules": [
+        "Os surfistas deslizam em ondas que rebentam e são avaliados nas competições pela qualidade, dificuldade e execução das manobras. As classes de pranchas e os critérios de avaliação variam conforme a disciplina."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Campeonatos mundiais em Manly"
+        ],
+        [
+          "2021",
+          "Estreia olímpica em Tóquio 2020"
         ]
       ],
       "sources": [
@@ -16385,6 +16493,60 @@
           "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
         ]
       ]
+    },
+    "it": {
+      "title": "Windsurf",
+      "date": "Anni 1960 (sviluppo della tavola a vela moderna)",
+      "place": "Stati Uniti e altri primi centri di sviluppo",
+      "overview": [
+        "Il windsurf nacque da esperimenti che combinavano vela e utilizzo di una tavola. Diversi inventori contribuirono ai primi progetti, rendendo controversa l'attribuzione a una sola persona. Jim Drake e Hoyle Schweitzer presentarono una domanda di brevetto negli Stati Uniti nel 1968; la produzione commerciale favorì la diffusione internazionale."
+      ],
+      "rules": [
+        "Gli atleti governano una tavola mediante una vela mobile. Le discipline agonistiche comprendono regate su percorso, slalom, wave e freestyle. Classi di attrezzature e regole differiscono."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Domanda di brevetto di Drake e Schweitzer"
+        ],
+        [
+          "1984",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Windsurf",
+      "date": "Década de 1960 (desenvolvimento da prancha à vela moderna)",
+      "place": "Estados Unidos e outros primeiros centros de desenvolvimento",
+      "overview": [
+        "O windsurf surgiu de experiências que combinavam a vela com a utilização de uma prancha. Vários inventores contribuíram para os primeiros modelos, tornando controversa a atribuição a uma só pessoa. Jim Drake e Hoyle Schweitzer apresentaram um pedido de patente nos Estados Unidos em 1968; a produção comercial favoreceu a difusão internacional."
+      ],
+      "rules": [
+        "Os atletas dirigem uma prancha mediante uma vela móvel. As disciplinas competitivas incluem regatas em percurso, slalom, ondas e freestyle. As classes de equipamento e as regras diferem."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Pedido de patente de Drake e Schweitzer"
+        ],
+        [
+          "1984",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
     }
   },
   "Kitesurfing": {
@@ -16625,6 +16787,60 @@
           "https://windlines.org/kite/"
         ]
       ]
+    },
+    "it": {
+      "title": "Kitesurf",
+      "date": "1984 (domanda di brevetto per aquilone gonfiabile)",
+      "place": "Francia; successivo sviluppo internazionale",
+      "overview": [
+        "La navigazione trainata da aquiloni ha diversi precursori. Nel 1984 i fratelli francesi Bruno e Dominique Legaignoux presentarono una domanda di brevetto per un aquilone gonfiabile che contribuì a risolvere il problema del rilancio dall'acqua. Negli anni 1990 comparvero attrezzature commerciali e i formati competitivi si diffusero a livello internazionale."
+      ],
+      "rules": [
+        "Gli atleti utilizzano un aquilone da trazione per spostarsi sull'acqua con una tavola. Regate, freestyle e wave hanno formati distinti. L'insegnamento professionale e condizioni adeguate sono importanti per la sicurezza."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Domanda di brevetto per aquilone gonfiabile"
+        ],
+        [
+          "1997",
+          "Attrezzature commerciali Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Kitesurf",
+      "date": "1984 (pedido de patente de asa insuflável)",
+      "place": "França; desenvolvimento internacional posterior",
+      "overview": [
+        "A deslocação aquática com recurso a papagaios de tração tem vários antecedentes. Em 1984, os irmãos franceses Bruno e Dominique Legaignoux apresentaram um pedido de patente de uma asa insuflável que ajudou a resolver o problema de relançamento a partir da água. O equipamento comercial surgiu na década de 1990 e os formatos competitivos expandiram-se internacionalmente."
+      ],
+      "rules": [
+        "Os atletas utilizam uma asa de tração para se deslocarem sobre a água numa prancha. As corridas, o freestyle e as provas de ondas têm formatos distintos. A formação profissional e condições adequadas são importantes para a segurança."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Pedido de patente de asa insuflável"
+        ],
+        [
+          "1997",
+          "Equipamento comercial Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
     }
   },
   "Freediving": {
@@ -16821,6 +17037,52 @@
         [
           "1992",
           "Creación de AIDA"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Apnea",
+      "date": "Origini antiche; 1992 (fondazione dell'AIDA)",
+      "place": "Mediterraneo, Asia orientale, Pacifico e altre regioni",
+      "overview": [
+        "L'immersione in apnea è servita a lungo alla raccolta, alla pesca e ad altri scopi pratici in numerose culture. Nel Novecento i tentativi di record e le gare organizzate trasformarono parte di questa tradizione nell'apnea agonistica. L'AIDA fu istituita nel 1992 per sviluppare regole e supervisione."
+      ],
+      "rules": [
+        "Le discipline in piscina valutano durata o distanza; le prove in profondità valutano la profondità secondo regole specifiche. L'apnea comporta il rischio di perdita di coscienza e annegamento e non deve mai essere praticata da soli; è indispensabile la supervisione di personale di sicurezza qualificato."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Fondazione dell'AIDA"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Mergulho em apneia",
+      "date": "Origens antigas; 1992 (fundação da AIDA)",
+      "place": "Mediterrâneo, Ásia Oriental, Pacífico e outras regiões",
+      "overview": [
+        "O mergulho em apneia serviu durante muito tempo para a recolha, a pesca e outros fins práticos em muitas culturas. As tentativas de recordes e competições organizadas no século XX transformaram parte desta tradição em apneia competitiva. A AIDA foi estabelecida em 1992 para desenvolver regras e supervisão."
+      ],
+      "rules": [
+        "As disciplinas em piscina avaliam duração ou distância; as provas de profundidade avaliam a profundidade segundo regras específicas. A apneia implica risco de perda de consciência e afogamento e nunca deve ser praticada a sós; é essencial a supervisão por pessoal de segurança qualificado."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Criação da AIDA"
         ]
       ],
       "sources": [
@@ -17069,6 +17331,60 @@
           "https://www.si.edu/spotlight/skateboards"
         ]
       ]
+    },
+    "it": {
+      "title": "Skateboard",
+      "date": "Anni 1950",
+      "place": "California, Stati Uniti",
+      "overview": [
+        "Lo skateboard nacque da esperimenti con tavole munite di ruote e dalla cultura del surf californiana. I surfisti volevano riprodurre sulla terraferma la sensazione di cavalcare le onde. Non è stato accertato un unico inventore. Le tavole commerciali, le ruote migliorate e i parchi dedicati contribuirono alla trasformazione dell'attività in uno sport globale."
+      ],
+      "rules": [
+        "Le gare street e park premiano il controllo delle acrobazie, la difficoltà e l'esecuzione. Lo skateboard debuttò alle Olimpiadi di Tokyo 2020, disputate nel 2021."
+      ],
+      "timeline": [
+        [
+          "Anni 1950",
+          "Primo sviluppo commerciale"
+        ],
+        [
+          "2021",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Skate",
+      "date": "Década de 1950",
+      "place": "Califórnia, Estados Unidos",
+      "overview": [
+        "O skate surgiu de experiências com pranchas com rodas e da cultura do surf californiana. Os surfistas queriam reproduzir em terra a sensação de deslizar nas ondas. Não está estabelecido um único inventor. Pranchas comerciais, rodas melhoradas e parques próprios ajudaram a transformar a atividade num desporto global."
+      ],
+      "rules": [
+        "As competições de street e park valorizam o controlo das manobras, a dificuldade e a execução. O skate estreou-se nos Jogos Olímpicos de Tóquio 2020, realizados em 2021."
+      ],
+      "timeline": [
+        [
+          "Década de 1950",
+          "Primeiro desenvolvimento comercial"
+        ],
+        [
+          "2021",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
     }
   },
   "Mountaineering": {
@@ -17301,6 +17617,60 @@
         [
           "1857",
           "Fundación del Alpine Club"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Alpinismo",
+      "date": "1786 (ascensione storica)",
+      "place": "Monte Bianco, Alpi",
+      "overview": [
+        "Le persone scalavano montagne per motivi pratici e culturali molto prima dell'alpinismo ricreativo. Jacques Balmat e Michel-Gabriel Paccard raggiunsero la vetta del Monte Bianco nel 1786, una tappa dell'esplorazione alpina. Nell'Ottocento nacquero club, tra cui l'Alpine Club nel 1857, che contribuirono a diffondere la pratica."
+      ],
+      "rules": [
+        "L'alpinismo combina spostamento in terreno montano, orientamento e arrampicata. Non è disciplinato da un unico formato agonistico universale. Meteo, altitudine e terreno comportano gravi pericoli che richiedono formazione e giudizio professionale."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Prima ascensione documentata del Monte Bianco"
+        ],
+        [
+          "1857",
+          "Fondazione dell'Alpine Club"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Montanhismo",
+      "date": "1786 (ascensão histórica)",
+      "place": "Monte Branco, Alpes",
+      "overview": [
+        "As pessoas subiam montanhas por motivos práticos e culturais muito antes do montanhismo recreativo. Jacques Balmat e Michel-Gabriel Paccard alcançaram o cume do Monte Branco em 1786, um marco da exploração alpina. No século XIX foram criados clubes, incluindo o Alpine Club em 1857, que ajudaram a popularizar a atividade."
+      ],
+      "rules": [
+        "O montanhismo combina deslocação em terreno montanhoso, navegação e escalada. Não é regido por um formato competitivo universal. As condições meteorológicas, a altitude e o terreno criam perigos graves que exigem formação e julgamento profissional."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Primeira ascensão documentada do Monte Branco"
+        ],
+        [
+          "1857",
+          "Fundação do Alpine Club"
         ]
       ],
       "sources": [
@@ -17549,6 +17919,60 @@
           "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
         ]
       ]
+    },
+    "it": {
+      "title": "Arrampicata sportiva",
+      "date": "1985 (tappa agonistica)",
+      "place": "Bardonecchia, Italia",
+      "overview": [
+        "L'arrampicata sportiva si sviluppò dall'arrampicata su roccia, con crescente attenzione alle prestazioni atletiche e ai percorsi standardizzati. La gara SportRoccia del 1985 segnò una svolta nella competizione internazionale. Le pareti artificiali permisero poi gare più uniformi, indipendenti dal terreno naturale."
+      ],
+      "rules": [
+        "La lead valuta il progresso lungo una via; la speed confronta i tempi; il boulder valuta il completamento di brevi problemi. Ogni disciplina adotta criteri di punteggio e standard di sicurezza propri."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Gara SportRoccia"
+        ],
+        [
+          "2021",
+          "Debutto olimpico a Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Escalada desportiva",
+      "date": "1985 (marco competitivo)",
+      "place": "Bardonecchia, Itália",
+      "overview": [
+        "A escalada desportiva desenvolveu-se a partir da escalada em rocha, com ênfase crescente no desempenho atlético e em vias normalizadas. O evento SportRoccia de 1985 marcou uma viragem na competição internacional. As paredes artificiais permitiram posteriormente provas mais uniformes, independentes do terreno natural."
+      ],
+      "rules": [
+        "A escalada de dificuldade mede a progressão numa via; a de velocidade compara os tempos; o bloco avalia a resolução de problemas curtos. Cada disciplina utiliza critérios de pontuação e normas de segurança próprios."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Competição SportRoccia"
+        ],
+        [
+          "2021",
+          "Estreia olímpica em Tóquio 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
     }
   },
   "Bouldering": {
@@ -17781,6 +18205,60 @@
         [
           "1999",
           "Primeras pruebas de la Copa del Mundo de búlder"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Boulder",
+      "date": "1998 (riconoscimento agonistico formale)",
+      "place": "Comunità internazionale dell'arrampicata; origini precedenti in Europa e negli Stati Uniti",
+      "overview": [
+        "Il boulder nacque dall'arrampicata su brevi problemi di roccia, sia come allenamento sia come attività autonoma. Le sue origini esatte non possono essere attribuite a una sola persona. La competizione internazionale lo riconobbe come disciplina distinta nel 1998, cui seguirono le prove di Coppa del Mondo nel 1999."
+      ],
+      "rules": [
+        "Gli atleti affrontano percorsi brevi e impegnativi chiamati problemi. Il punteggio considera problemi completati, prese intermedie e tentativi secondo il formato. Materassi e supervisione adeguata riducono, ma non eliminano, il rischio di infortuni."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Riconoscimento agonistico formale"
+        ],
+        [
+          "1999",
+          "Prime prove di Coppa del Mondo di boulder"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Escalada de bloco",
+      "date": "1998 (reconhecimento competitivo formal)",
+      "place": "Comunidade internacional de escalada; raízes anteriores na Europa e nos Estados Unidos",
+      "overview": [
+        "A escalada de bloco começou com a escalada de problemas curtos em rocha, tanto como treino como atividade autónoma. As suas origens exatas não podem ser atribuídas a uma só pessoa. A competição internacional reconheceu o bloco como disciplina distinta em 1998, seguindo-se provas da Taça do Mundo em 1999."
+      ],
+      "rules": [
+        "Os atletas tentam resolver percursos curtos e exigentes chamados problemas. A pontuação considera problemas concluídos, presas intermédias e tentativas conforme o formato. Os colchões e a supervisão adequada reduzem, mas não eliminam, os riscos de lesões."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Reconhecimento competitivo formal"
+        ],
+        [
+          "1999",
+          "Primeiras provas da Taça do Mundo de bloco"
         ]
       ],
       "sources": [
@@ -18029,6 +18507,60 @@
           "https://www.fai.org/news/garnerin-1797"
         ]
       ]
+    },
+    "it": {
+      "title": "Paracadutismo sportivo",
+      "date": "1797 (tappa documentata del paracadutismo)",
+      "place": "Parigi, Francia",
+      "overview": [
+        "André-Jacques Garnerin effettuò una storica discesa in paracadute da un pallone il 22 ottobre 1797. Fu una tappa del paracadutismo, non l'inizio delle moderne competizioni. Nel Novecento l'aviazione e la tecnologia dei paracadute permisero lo sviluppo di discipline ricreative e sportive organizzate."
+      ],
+      "rules": [
+        "Le discipline agonistiche comprendono precisione di atterraggio, paracadutismo in formazione e prove artistiche. L'attività comporta rischi gravi e richiede istruzione certificata, attrezzatura adeguata e rispetto delle norme aeronautiche."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Discesa documentata di Garnerin"
+        ],
+        [
+          "XX secolo",
+          "Sviluppo del paracadutismo sportivo organizzato"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Paraquedismo desportivo",
+      "date": "1797 (marco documentado do paraquedismo)",
+      "place": "Paris, França",
+      "overview": [
+        "André-Jacques Garnerin realizou uma descida histórica de paraquedas a partir de um balão em 22 de outubro de 1797. Foi um marco do paraquedismo, não o início da competição moderna. Durante o século XX, a aviação e a tecnologia dos paraquedas permitiram o desenvolvimento de disciplinas recreativas e desportivas organizadas."
+      ],
+      "rules": [
+        "As disciplinas competitivas incluem precisão de aterragem, paraquedismo em formação e provas artísticas. A atividade envolve riscos graves e exige instrução certificada, equipamento adequado e cumprimento das normas de aviação."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Descida documentada de Garnerin"
+        ],
+        [
+          "Século XX",
+          "Desenvolvimento do paraquedismo desportivo organizado"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
     }
   },
   "Paragliding": {
@@ -18225,6 +18757,52 @@
         [
           "Década de 1970",
           "Rápido desarrollo del vuelo libre moderno"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Parapendio",
+      "date": "Anni 1970 (sviluppo moderno)",
+      "place": "Europa, soprattutto Francia; radici tecnologiche internazionali",
+      "overview": [
+        "Il parapendio si evolse dalla tecnologia dei paracadute e da esperimenti di volo libero individuale. Dagli anni 1970, ali gonfiabili migliorate permisero all'attività di svilupparsi indipendentemente dal paracadutismo tradizionale. Club e organizzazioni internazionali incoraggiarono formazione e competizione."
+      ],
+      "rules": [
+        "I piloti volano con ali flessibili e leggere prive di motore. I formati agonistici comprendono voli di distanza e prove di precisione. Valutazione meteorologica, formazione qualificata e uso regolamentato dello spazio aereo sono essenziali."
+      ],
+      "timeline": [
+        [
+          "Anni 1970",
+          "Rapido sviluppo del volo libero moderno"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Parapente",
+      "date": "Década de 1970 (desenvolvimento moderno)",
+      "place": "Europa, especialmente França; raízes tecnológicas internacionais",
+      "overview": [
+        "O parapente evoluiu a partir da tecnologia dos paraquedas e de experiências de voo livre individual. A partir da década de 1970, as melhorias nas asas insufláveis permitiram o desenvolvimento independente do paraquedismo convencional. Clubes e organizações internacionais incentivaram a formação e a competição."
+      ],
+      "rules": [
+        "Os pilotos voam com asas flexíveis e leves, sem motor. Os formatos competitivos incluem voos de distância e provas de precisão. A avaliação meteorológica, a formação qualificada e a utilização regulamentada do espaço aéreo são essenciais."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Rápido desenvolvimento do voo livre moderno"
         ]
       ],
       "sources": [
@@ -18473,6 +19051,60 @@
           "https://old.fai.org/civl-our-sport2"
         ]
       ]
+    },
+    "it": {
+      "title": "Deltaplano",
+      "date": "Anni 1960–1970",
+      "place": "Australia, Stati Uniti e altri centri di sviluppo",
+      "overview": [
+        "Il deltaplano affonda le radici nei primi esperimenti di aviazione. A metà del Novecento nuovi progetti di ali flessibili resero più pratici gli alianti individuali leggeri. John Dickenson fu tra i pionieri più importanti. L'attività si diffuse a livello internazionale negli anni 1970."
+      ],
+      "rules": [
+        "I deltaplani sono aeromobili senza motore, normalmente controllati mediante lo spostamento del peso del pilota. Le gare possono comprendere prove di distanza e volo di campagna. Il volo richiede formazione specialistica e condizioni ambientali appropriate."
+      ],
+      "timeline": [
+        [
+          "Anni 1960",
+          "Sviluppo dei deltaplani moderni"
+        ],
+        [
+          "Anni 1970",
+          "Espansione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Asa-delta",
+      "date": "Décadas de 1960 e 1970",
+      "place": "Austrália, Estados Unidos e outros centros de desenvolvimento",
+      "overview": [
+        "A asa-delta tem raízes nas primeiras experiências de aviação. Em meados do século XX, novos modelos de asas flexíveis tornaram mais práticos os planadores individuais leves. John Dickenson esteve entre os pioneiros importantes. A atividade difundiu-se internacionalmente durante a década de 1970."
+      ],
+      "rules": [
+        "As asas-delta são aeronaves sem motor, normalmente controladas pela deslocação do peso do piloto. As competições podem incluir provas de distância e de voo de travessia. O voo exige formação especializada e condições ambientais adequadas."
+      ],
+      "timeline": [
+        [
+          "Década de 1960",
+          "Desenvolvimento das asas-delta modernas"
+        ],
+        [
+          "Década de 1970",
+          "Expansão internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
     }
   },
   "BASE jumping": {
@@ -18669,6 +19301,52 @@
         [
           "1978",
           "Boenish documenta la disciplina emergente"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "BASE jumping",
+      "date": "1978 (diffusione moderna)",
+      "place": "California, Stati Uniti",
+      "overview": [
+        "Il BASE jumping nacque dalle discese in paracadute da oggetti fissi invece che da aeromobili. Esempi precedenti anticiparono il movimento moderno. I film di Carl Boenish che documentavano salti in California nel 1978 contribuirono a dare maggiore visibilità all'attività e a definirne l'identità."
+      ],
+      "rules": [
+        "Il nome si riferisce a edifici, antenne, ponti e formazioni naturali. A differenza del paracadutismo sportivo tradizionale, l'attività comporta rischi particolarmente gravi e restrizioni legali. Questa panoramica storica non è una guida pratica."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish documenta la disciplina emergente"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Salto BASE",
+      "date": "1978 (popularização moderna)",
+      "place": "Califórnia, Estados Unidos",
+      "overview": [
+        "O salto BASE desenvolveu-se a partir de descidas de paraquedas de objetos fixos em vez de aeronaves. Exemplos anteriores precederam o movimento moderno. Os filmes de Carl Boenish que documentaram saltos na Califórnia em 1978 ajudaram a dar maior visibilidade à atividade e contribuíram para a definição da sua identidade."
+      ],
+      "rules": [
+        "O nome refere-se a edifícios, antenas, pontes e formações naturais. Ao contrário do paraquedismo desportivo convencional, a atividade envolve riscos particularmente graves e restrições legais. Esta apresentação histórica não é um guia prático."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish documenta a disciplina emergente"
         ]
       ],
       "sources": [
@@ -18881,6 +19559,52 @@
           "https://www.rei.com/blog/?p=48913"
         ]
       ]
+    },
+    "it": {
+      "title": "Sandboard",
+      "date": "Metà e fine del XX secolo (sviluppo moderno)",
+      "place": "Stati Uniti, Sud America e altre regioni",
+      "overview": [
+        "Lo scivolamento su pendii sabbiosi ha origini storiche incerte. Le affermazioni sull'esistenza del sandboard nell'antichità non sono solidamente documentate. L'uso moderno di tavole sulle dune si sviluppò nel Novecento in varie regioni, compresi gli Stati Uniti sudoccidentali, acquisendo poi popolarità in Sud America e altrove."
+      ],
+      "rules": [
+        "Gli atleti scendono pendii sabbiosi su tavole appositamente progettate. Le gare organizzate possono valutare velocità o manovre secondo regole locali. Calore, terreno e cadute rappresentano pericoli importanti."
+      ],
+      "timeline": [
+        [
+          "Anni 1960–1970",
+          "Crescita della pratica ricreativa moderna"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Sandboard",
+      "date": "Meados e finais do século XX (desenvolvimento moderno)",
+      "place": "Estados Unidos, América do Sul e outras regiões",
+      "overview": [
+        "Deslizar por encostas arenosas tem origens históricas incertas. As alegações sobre a existência de sandboard na Antiguidade não estão solidamente fundamentadas. A prática moderna com pranchas nas dunas desenvolveu-se no século XX em várias regiões, incluindo o sudoeste dos Estados Unidos, ganhando depois popularidade na América do Sul e noutros locais."
+      ],
+      "rules": [
+        "Os praticantes descem encostas de areia em pranchas especialmente concebidas. As provas organizadas podem avaliar velocidade ou manobras segundo as regras locais. O calor, o terreno e as quedas constituem perigos importantes."
+      ],
+      "timeline": [
+        [
+          "Décadas de 1960 e 1970",
+          "Crescimento da prática recreativa moderna"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
     }
   },
   "Slacklining": {
@@ -19085,6 +19809,52 @@
           "https://www.slacklineinternational.org/what-is-slacklining/"
         ]
       ]
+    },
+    "it": {
+      "title": "Slackline",
+      "date": "Inizio degli anni 1980",
+      "place": "Yosemite, California, Stati Uniti",
+      "overview": [
+        "La slackline nacque nelle comunità di arrampicatori dello Yosemite come pratica distinta su una fettuccia flessibile. A differenza del funambolismo tradizionale, la fettuccia elastica si muove sotto l'atleta. L'uso ricreativo si estese a parchi, contesti educativi e formati agonistici specialistici."
+      ],
+      "rules": [
+        "Le discipline comprendono equilibrio e trickline, con prove di distanza o prestazioni giudicate secondo il formato. La highline è una variante distinta ad alto rischio che richiede competenze specialistiche e sistemi di sicurezza."
+      ],
+      "timeline": [
+        [
+          "Inizio degli anni 1980",
+          "Nascita della slackline come pratica autonoma"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Slackline",
+      "date": "Início da década de 1980",
+      "place": "Yosemite, Califórnia, Estados Unidos",
+      "overview": [
+        "O slackline surgiu nas comunidades de escaladores de Yosemite como prática distinta sobre uma fita flexível. Ao contrário do funambulismo tradicional, a fita elástica move-se sob o atleta. A utilização recreativa expandiu-se para parques, contextos educativos e formatos competitivos especializados."
+      ],
+      "rules": [
+        "As disciplinas incluem equilíbrio e trickline, com provas de distância ou desempenho avaliado conforme o formato. O highline é uma variante distinta de alto risco que exige conhecimentos especializados e sistemas de segurança."
+      ],
+      "timeline": [
+        [
+          "Início da década de 1980",
+          "Aparecimento do slackline como prática autónoma"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
     }
   },
   "Formula racing": {
@@ -19281,6 +20051,52 @@
         [
           "1950",
           "Primer campeonato mundial de Fórmula 1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Gare di monoposto",
+      "date": "1950",
+      "place": "Silverstone, Regno Unito (prima prova del campionato di F1)",
+      "overview": [
+        "Le gare di monoposto si evolsero dalle prime competizioni di Gran Premio e utilizzano regolamenti tecnici che definiscono le vetture ammesse. La FIA lanciò il campionato mondiale di Formula 1 nel 1950. Altre formule offrirono successivamente diversi livelli agonistici e percorsi di formazione dei piloti."
+      ],
+      "rules": [
+        "I piloti gareggiano con monoposto appositamente costruite su circuiti regolamentati. I risultati dipendono dalla posizione all'arrivo; ogni serie è disciplinata da regolamenti tecnici e sportivi."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Primo campionato mondiale di Formula 1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Corridas de monolugares",
+      "date": "1950",
+      "place": "Silverstone, Reino Unido (primeira prova do campeonato de F1)",
+      "overview": [
+        "As corridas de monolugares evoluíram a partir das primeiras competições de Grande Prémio e utilizam regulamentos técnicos que definem os automóveis elegíveis. A FIA lançou o campeonato mundial de Fórmula 1 em 1950. Outras fórmulas proporcionaram posteriormente diferentes níveis competitivos e percursos de formação de pilotos."
+      ],
+      "rules": [
+        "Os pilotos competem em monolugares construídos para o efeito em circuitos regulamentados. Os resultados dependem da posição final; cada série é regida por regulamentos técnicos e desportivos."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Primeiro campeonato mundial de Fórmula 1"
         ]
       ],
       "sources": [
@@ -19529,6 +20345,60 @@
           "https://www.fia.com/news/blink-eye-40-years-disappeared"
         ]
       ]
+    },
+    "it": {
+      "title": "Rally",
+      "date": "1911 (tappa di Monte Carlo)",
+      "place": "Monaco ed Europa",
+      "overview": [
+        "I primi rally combinavano navigazione e spostamenti tra punti di controllo. Il primo Rally di Monte Carlo del 1911 divenne una tappa fondamentale della disciplina. Le prove speciali cronometrate introdotte nei decenni successivi orientarono le competizioni verso la velocità su strade controllate, e si svilupparono campionati internazionali."
+      ],
+      "rules": [
+        "Pilota e copilota collaborano durante le prove speciali cronometrate. Di norma vince chi ottiene il tempo complessivo più basso, comprese le penalità. La guida agonistica deve svolgersi su percorsi autorizzati."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Primo Rally di Monte Carlo"
+        ],
+        [
+          "1953",
+          "Primo campionato internazionale FIA di rally"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Rali",
+      "date": "1911 (marco de Monte Carlo)",
+      "place": "Mónaco e Europa",
+      "overview": [
+        "Os primeiros ralis combinavam navegação e deslocação entre pontos de controlo. O primeiro Rali de Monte Carlo, em 1911, tornou-se um marco da disciplina. As provas especiais cronometradas introduzidas nas décadas seguintes orientaram a competição para a velocidade em estradas controladas, e desenvolveram-se campeonatos internacionais."
+      ],
+      "rules": [
+        "Piloto e copiloto trabalham em conjunto nas provas cronometradas. O menor tempo acumulado, incluindo penalizações, determina normalmente o vencedor. A condução competitiva deve decorrer em percursos autorizados."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Primeiro Rali de Monte Carlo"
+        ],
+        [
+          "1953",
+          "Primeiro campeonato internacional de ralis da FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
     }
   },
   "Karting": {
@@ -19725,6 +20595,52 @@
         [
           "Década de 1950",
           "Desarrollo de los karts modernos"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Karting",
+      "date": "Anni 1950",
+      "place": "Stati Uniti",
+      "overview": [
+        "Il karting moderno nacque da piccoli veicoli a motore costruiti da appassionati negli Stati Uniti negli anni 1950. Circuiti specializzati e categorie organizzate resero poi il karting una forma accessibile di automobilismo agonistico. Divenne un importante ambiente di formazione per molti piloti di circuito."
+      ],
+      "rules": [
+        "I piloti gareggiano con veicoli leggeri e aperti su circuiti dedicati. Le categorie differiscono per età, motore e specifiche tecniche; le gare si svolgono secondo regolamenti sportivi e di sicurezza."
+      ],
+      "timeline": [
+        [
+          "Anni 1950",
+          "Sviluppo dei kart moderni"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Karting",
+      "date": "Década de 1950",
+      "place": "Estados Unidos",
+      "overview": [
+        "O karting moderno desenvolveu-se a partir de veículos motorizados compactos construídos por entusiastas nos Estados Unidos durante a década de 1950. Circuitos especializados e classes organizadas tornaram depois o karting uma forma acessível de automobilismo competitivo. Tornou-se um importante ambiente de formação para muitos pilotos de circuito."
+      ],
+      "rules": [
+        "Os pilotos competem em veículos leves e abertos em circuitos próprios. As classes diferem por idade, motor e especificações técnicas; as corridas decorrem segundo regulamentos desportivos e de segurança."
+      ],
+      "timeline": [
+        [
+          "Década de 1950",
+          "Desenvolvimento dos karts modernos"
         ]
       ],
       "sources": [
@@ -19973,6 +20889,60 @@
           "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
         ]
       ]
+    },
+    "it": {
+      "title": "Drifting",
+      "date": "Anni 1970 (radici giapponesi); 2017 (tappa FIA)",
+      "place": "Giappone",
+      "overview": [
+        "Il drifting nacque dalla cultura automobilistica giapponese e si sviluppò in una competizione valutata da giudici. Le gare professionistiche trasferirono la pratica in luoghi controllati e le serie internazionali ampliarono il pubblico. Nel 2017 la FIA introdusse regolamenti unificati e la prima Coppa intercontinentale di drifting a Tokyo."
+      ],
+      "rules": [
+        "I giudici valutano la guida in derapata controllata secondo criteri quali traiettoria, angolo ed esecuzione. Le gare individuali e in tandem seguono regole definite; l'attività non deve svolgersi sulle strade pubbliche."
+      ],
+      "timeline": [
+        [
+          "Anni 1970",
+          "Radici giapponesi"
+        ],
+        [
+          "2017",
+          "Prima Coppa intercontinentale FIA di drifting"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Drifting",
+      "date": "Década de 1970 (raízes japonesas); 2017 (marco da FIA)",
+      "place": "Japão",
+      "overview": [
+        "O drifting surgiu da cultura automóvel japonesa e desenvolveu-se numa competição avaliada por juízes. As provas profissionais transferiram a prática para recintos controlados e as séries internacionais ampliaram o público. Em 2017, a FIA introduziu regulamentos unificados e a sua primeira Taça Intercontinental de Drifting em Tóquio."
+      ],
+      "rules": [
+        "Os juízes avaliam a condução em derrapagem controlada por critérios como trajetória, ângulo e execução. As competições individuais e em tandem utilizam regras definidas; a atividade não deve ser praticada em vias públicas."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Raízes japonesas"
+        ],
+        [
+          "2017",
+          "Primeira Taça Intercontinental de Drifting da FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
     }
   },
   "Motocross": {
@@ -20213,6 +21183,60 @@
           "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
         ]
       ]
+    },
+    "it": {
+      "title": "Motocross",
+      "date": "1957 (campionato mondiale)",
+      "place": "Europa",
+      "overview": [
+        "Il motocross nacque dalle prime gare motociclistiche fuoristrada. Le gare internazionali a squadre contribuirono alla diffusione della disciplina dopo la Seconda guerra mondiale. Il campionato europeo della classe 500 cm³ acquisì lo status di mondiale nel 1957, seguito dalla classe 250 cm³ nel 1962."
+      ],
+      "rules": [
+        "I piloti gareggiano su circuiti fuoristrada chiusi con terreno irregolare e ostacoli. I risultati dipendono dai piazzamenti in gara e dai punti di campionato. Attrezzature protettive e sedi regolamentate sono essenziali."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Campionato mondiale 500 cm³"
+        ],
+        [
+          "1962",
+          "Campionato mondiale 250 cm³"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Motocross",
+      "date": "1957 (campeonato mundial)",
+      "place": "Europa",
+      "overview": [
+        "O motocross desenvolveu-se a partir das primeiras competições de motociclismo fora de estrada. As provas internacionais por equipas ajudaram a difundir a disciplina após a Segunda Guerra Mundial. O campeonato europeu de 500 cm³ adquiriu o estatuto de mundial em 1957, seguindo-se a categoria de 250 cm³ em 1962."
+      ],
+      "rules": [
+        "Os pilotos competem em circuitos fechados fora de estrada com terrenos irregulares e obstáculos. Os resultados dependem das classificações nas corridas e dos pontos do campeonato. O equipamento de proteção e os recintos regulamentados são essenciais."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Campeonato mundial de 500 cm³"
+        ],
+        [
+          "1962",
+          "Campeonato mundial de 250 cm³"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
     }
   },
   "Motorcycle road racing": {
@@ -20409,6 +21433,52 @@
         [
           "1949",
           "Inicio del campeonato mundial de velocidad de Grandes Premios"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Motociclismo di velocità",
+      "date": "1949 (campionato mondiale Grand Prix)",
+      "place": "Europa",
+      "overview": [
+        "Le gare di velocità nacquero insieme ai primi sviluppi dell'ingegneria motociclistica. Gli eventi organizzati si evolsero in Gran Premi internazionali e la FIM lanciò il campionato mondiale nel 1949. Le classi tecniche e i circuiti dedicati plasmarono poi il motociclismo di velocità moderno."
+      ],
+      "rules": [
+        "I piloti gareggiano su un numero definito di giri o una distanza prestabilita. Categorie tecniche, qualifiche e regole di sicurezza disciplinano le gare. I Gran Premi moderni e i campionati di moto derivate dalla serie sono formati distinti."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Lancio del campionato mondiale Grand Prix di velocità"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Motociclismo de velocidade",
+      "date": "1949 (campeonato mundial de Grandes Prémios)",
+      "place": "Europa",
+      "overview": [
+        "As corridas de velocidade surgiram a par dos primeiros desenvolvimentos da engenharia de motociclos. As provas organizadas evoluíram para Grandes Prémios internacionais e a FIM lançou o seu campeonato mundial em 1949. As classes técnicas e os circuitos próprios moldaram posteriormente as corridas modernas de motociclos."
+      ],
+      "rules": [
+        "Os pilotos competem durante um número definido de voltas ou uma distância estabelecida. As categorias técnicas, a qualificação e as normas de segurança regem a competição. Os Grandes Prémios modernos e os campeonatos de motos derivadas de série são formatos distintos."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Lançamento do campeonato mundial de velocidade de Grandes Prémios"
         ]
       ],
       "sources": [
@@ -20621,6 +21691,52 @@
           "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
         ]
       ]
+    },
+    "it": {
+      "title": "Speedway motociclistico",
+      "date": "1936 (prima finale mondiale)",
+      "place": "Wembley, Londra, Regno Unito; origini internazionali precedenti",
+      "overview": [
+        "Lo speedway motociclistico nacque dalle gare su terra battuta in diversi paesi all'inizio del Novecento. Le competizioni organizzate negli stadi si diffusero ampiamente e Wembley ospitò la prima finale mondiale ufficiale nel 1936. I campionati internazionali si svilupparono attorno a moto specializzate e brevi gare su pista ovale."
+      ],
+      "rules": [
+        "I piloti disputano brevi manche su piste ovali a fondo incoerente. I punti sono assegnati secondo l'ordine di arrivo; i campionati combinano più manche."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Prima finale mondiale ufficiale a Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Speedway de motociclismo",
+      "date": "1936 (primeira final mundial)",
+      "place": "Wembley, Londres, Reino Unido; raízes internacionais anteriores",
+      "overview": [
+        "O speedway de motociclismo surgiu de corridas em pistas de terra em vários países no início do século XX. As competições organizadas em estádios difundiram-se amplamente e Wembley recebeu a primeira final mundial oficial em 1936. Os campeonatos internacionais desenvolveram-se em torno de motos especializadas e corridas curtas em pistas ovais."
+      ],
+      "rules": [
+        "Os pilotos competem em mangas curtas em pistas ovais de superfície solta. Os pontos são atribuídos conforme a ordem de chegada; os formatos de campeonato combinam várias mangas."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Primeira final mundial oficial em Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
     }
   },
   "Drag racing": {
@@ -20825,6 +21941,52 @@
           "https://www.nhra.com/nhra-101/nhra-history"
         ]
       ]
+    },
+    "it": {
+      "title": "Gare di accelerazione (drag racing)",
+      "date": "1951 (fondazione della NHRA)",
+      "place": "Stati Uniti",
+      "overview": [
+        "Le gare di accelerazione nacquero dalle prove statunitensi di accelerazione e dalla cultura hot rod. Wally Parks fondò la NHRA nel 1951 per organizzare competizioni regolamentate e promuovere standard di sicurezza. Piste dedicate e categorie tecniche contribuirono a trasformare gare informali in uno sport riconosciuto."
+      ],
+      "rules": [
+        "I veicoli competono in accelerazione rettilinea su una distanza prestabilita. I sistemi di cronometraggio registrano le prestazioni e determinano i risultati secondo le regole della categoria. Le gare devono svolgersi su piste di accelerazione autorizzate."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Fondazione della NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Corridas de aceleração (drag racing)",
+      "date": "1951 (fundação da NHRA)",
+      "place": "Estados Unidos",
+      "overview": [
+        "As corridas de aceleração desenvolveram-se a partir de concursos americanos de aceleração e da cultura hot rod. Wally Parks estabeleceu a NHRA em 1951 para organizar competições regulamentadas e promover normas de segurança. Pistas próprias e classes técnicas ajudaram a transformar concursos informais num desporto reconhecido."
+      ],
+      "rules": [
+        "Os veículos competem em aceleração em linha reta sobre uma distância especificada. Os sistemas de cronometragem registam o desempenho e determinam os resultados segundo as regras da categoria. As corridas devem decorrer em pistas de aceleração autorizadas."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Fundação da NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
     }
   },
   "Endurance racing": {
@@ -21021,6 +22183,52 @@
         [
           "1923",
           "Primeras 24 Horas de Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Automobilismo di durata",
+      "date": "1923 (tappa di Le Mans)",
+      "place": "Le Mans, Francia",
+      "overview": [
+        "Le gare di durata mettono alla prova prestazioni prolungate e affidabilità meccanica, non soltanto la velocità. La prima 24 Ore di Le Mans si svolse il 26 e 27 maggio 1923. Nel tempo la gara e i campionati affini favorirono sviluppi nella durata dei veicoli, nell'efficienza e nella strategia di squadra."
+      ],
+      "rules": [
+        "Le squadre cercano di percorrere la massima distanza entro un tempo stabilito, secondo le regole della classe. Cambi di pilota, soste ai box, affidabilità e gestione della gara influenzano i risultati."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Prima 24 Ore di Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Automobilismo de resistência",
+      "date": "1923 (marco de Le Mans)",
+      "place": "Le Mans, França",
+      "overview": [
+        "As corridas de resistência testam o desempenho sustentado e a fiabilidade mecânica, e não apenas a velocidade. As primeiras 24 Horas de Le Mans realizaram-se a 26 e 27 de maio de 1923. Ao longo do tempo, a prova e os campeonatos relacionados incentivaram progressos na durabilidade dos veículos, eficiência e estratégia de equipa."
+      ],
+      "rules": [
+        "As equipas procuram percorrer a maior distância num tempo determinado, de acordo com as regras da classe. As trocas de piloto, as paragens nas boxes, a fiabilidade e a gestão da corrida influenciam os resultados."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Primeiras 24 Horas de Le Mans"
         ]
       ],
       "sources": [
@@ -21261,6 +22469,60 @@
         [
           "1975",
           "Campeonato mundial de la FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Trial motociclistico",
+      "date": "1964 (sfida internazionale); 1975 (campionato mondiale)",
+      "place": "Europa, soprattutto Gran Bretagna",
+      "overview": [
+        "Il trial motociclistico nacque dalle prime prove di affidabilità dei veicoli e di controllo del pilota su terreni difficili. Nel 1964 fu istituita una sfida internazionale che in seguito divenne un campionato europeo. Lo status di campionato mondiale arrivò nel 1975."
+      ],
+      "rules": [
+        "I piloti affrontano sezioni di ostacoli segnalate privilegiando equilibrio e controllo anziché velocità. Gli errori, come appoggiare un piede a terra, comportano punti di penalità secondo le regole applicabili."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Istituzione della sfida internazionale"
+        ],
+        [
+          "1975",
+          "Campionato mondiale FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Trial de motociclismo",
+      "date": "1964 (desafio internacional); 1975 (campeonato mundial)",
+      "place": "Europa, nomeadamente Grã-Bretanha",
+      "overview": [
+        "O trial de motociclismo desenvolveu-se a partir das primeiras provas de fiabilidade das máquinas e de controlo do piloto em terrenos difíceis. Em 1964 foi estabelecido um desafio internacional que mais tarde se tornou um campeonato europeu. O estatuto de campeonato mundial surgiu em 1975."
+      ],
+      "rules": [
+        "Os pilotos percorrem secções de obstáculos assinaladas, privilegiando o equilíbrio e o controlo em vez da velocidade. Os erros, como tocar no chão com um pé, são penalizados com pontos segundo as regras aplicáveis."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Criação do desafio internacional"
+        ],
+        [
+          "1975",
+          "Campeonato mundial da FIM"
         ]
       ],
       "sources": [
@@ -21545,6 +22807,68 @@
           "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
         ]
       ]
+    },
+    "it": {
+      "title": "Ciclismo su strada",
+      "date": "1896 (tappa olimpica)",
+      "place": "Europa; Atene, Grecia (Olimpiadi)",
+      "overview": [
+        "Il ciclismo su strada nacque dalle gare ciclistiche dell'Ottocento. Con il miglioramento delle biciclette e delle strade, le gare di lunga distanza divennero sempre più popolari. Il ciclismo su strada figurò ai primi Giochi olimpici moderni del 1896 e le strutture dei campionati internazionali si svilupparono dopo la fondazione dell'UCI nel 1900."
+      ],
+      "rules": [
+        "Le gare su strada premiano resistenza, tattica e posizione nel gruppo. Le cronometro confrontano invece i tempi individuali o di squadra su un percorso definito. Le corse a tappe combinano risultati di più giorni."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutto olimpico"
+        ],
+        [
+          "1900",
+          "Fondazione dell'UCI"
+        ],
+        [
+          "1921",
+          "Primi campionati mondiali UCI su strada dilettanti"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Ciclismo de estrada",
+      "date": "1896 (marco olímpico)",
+      "place": "Europa; Atenas, Grécia (Jogos Olímpicos)",
+      "overview": [
+        "O ciclismo de estrada surgiu das corridas de bicicleta do século XIX. À medida que o desenho das bicicletas e as estradas melhoraram, as provas de longa distância tornaram-se cada vez mais populares. O ciclismo de estrada esteve presente nos primeiros Jogos Olímpicos modernos em 1896 e as estruturas de campeonatos internacionais desenvolveram-se após a fundação da UCI em 1900."
+      ],
+      "rules": [
+        "As corridas de estrada valorizam resistência, tática e posicionamento no grupo. Os contrarrelógios comparam tempos individuais ou coletivos num percurso definido. As corridas por etapas combinam resultados de vários dias."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Estreia olímpica"
+        ],
+        [
+          "1900",
+          "Fundação da UCI"
+        ],
+        [
+          "1921",
+          "Primeiros campeonatos mundiais UCI de estrada para amadores"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
     }
   },
   "Track cycling": {
@@ -21777,6 +23101,60 @@
         [
           "1896",
           "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Ciclismo su pista",
+      "date": "1893 (tappa dei campionati mondiali)",
+      "place": "Chicago, Stati Uniti; radici europee e americane precedenti",
+      "overview": [
+        "Il ciclismo su pista nacque dalle gare di biciclette su piste ovali appositamente costruite. I campionati mondiali di Chicago del 1893 segnarono un'importante tappa internazionale. Il ciclismo su pista entrò nel programma olimpico moderno nel 1896 e sviluppò discipline di velocità e resistenza."
+      ],
+      "rules": [
+        "I ciclisti competono su un velodromo inclinato utilizzando biciclette specializzate. Velocità, inseguimento, corsa a punti e altre prove richiedono diverse combinazioni di rapidità, resistenza e tattica."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Campionati mondiali su pista a Chicago"
+        ],
+        [
+          "1896",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Ciclismo de pista",
+      "date": "1893 (marco dos campeonatos mundiais)",
+      "place": "Chicago, Estados Unidos; raízes europeias e americanas anteriores",
+      "overview": [
+        "O ciclismo de pista surgiu de corridas de bicicleta em pistas ovais construídas para o efeito. Os campeonatos mundiais de Chicago de 1893 marcaram uma importante etapa internacional. O ciclismo de pista entrou no programa olímpico moderno em 1896 e desenvolveu disciplinas de velocidade e resistência."
+      ],
+      "rules": [
+        "Os ciclistas competem num velódromo inclinado com bicicletas especializadas. Velocidade, perseguição, corrida por pontos e outras provas testam diferentes combinações de rapidez, resistência e tática."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Campeonatos mundiais de pista em Chicago"
+        ],
+        [
+          "1896",
+          "Estreia olímpica"
         ]
       ],
       "sources": [
@@ -22061,6 +23439,68 @@
           "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
         ]
       ]
+    },
+    "it": {
+      "title": "Mountain bike",
+      "date": "Anni 1970 (sviluppo moderno); 1990 (Mondiali UCI)",
+      "place": "California, Stati Uniti; più ampie tradizioni fuoristrada",
+      "overview": [
+        "Il ciclismo fuoristrada precede la moderna mountain bike. Negli anni 1970 le comunità ciclistiche californiane contribuirono allo sviluppo di biciclette specializzate per terreni accidentati. La competizione internazionale si ampliò con i primi campionati mondiali UCI di mountain bike a Durango nel 1990 e il debutto olimpico nel 1996."
+      ],
+      "rules": [
+        "Il cross-country combina salite e discese su terreni vari. Il downhill privilegia discese cronometrate, mentre altri formati come l'enduro combinano più sezioni secondo regole distinte."
+      ],
+      "timeline": [
+        [
+          "Anni 1970",
+          "Sviluppo delle mountain bike moderne"
+        ],
+        [
+          "1990",
+          "Campionati mondiali UCI a Durango"
+        ],
+        [
+          "1996",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "BTT (ciclismo de montanha)",
+      "date": "Década de 1970 (desenvolvimento moderno); 1990 (Mundiais UCI)",
+      "place": "Califórnia, Estados Unidos; tradições fora de estrada mais amplas",
+      "overview": [
+        "O ciclismo fora de estrada é anterior à bicicleta de montanha moderna. Na década de 1970, comunidades de ciclistas californianos ajudaram a desenvolver bicicletas especializadas para terrenos acidentados. A competição internacional expandiu-se com os primeiros campeonatos mundiais UCI de BTT em Durango, em 1990, e a estreia olímpica em 1996."
+      ],
+      "rules": [
+        "O cross-country combina subidas e descidas em terrenos variados. O downhill privilegia descidas cronometradas, enquanto outros formatos como o enduro combinam várias secções segundo regras distintas."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Desenvolvimento das bicicletas de montanha modernas"
+        ],
+        [
+          "1990",
+          "Campeonatos mundiais UCI em Durango"
+        ],
+        [
+          "1996",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
     }
   },
   "BMX racing": {
@@ -22301,6 +23741,60 @@
           "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
         ]
       ]
+    },
+    "it": {
+      "title": "BMX race",
+      "date": "Anni 1970; 2008 (debutto olimpico)",
+      "place": "California, Stati Uniti",
+      "overview": [
+        "Il motocross in bicicletta nacque quando giovani ciclisti imitarono le gare motociclistiche su piste di terra. Club organizzati e biciclette compatte specializzate contribuirono a stabilire la BMX come disciplina agonistica indipendente. Entrò nel programma olimpico a Pechino nel 2008."
+      ],
+      "rules": [
+        "I ciclisti gareggiano insieme su brevi percorsi con curve paraboliche e salti. Accelerazione, equilibrio e controllo della bicicletta influenzano la posizione all'arrivo. Il regolamento richiede attrezzature protettive."
+      ],
+      "timeline": [
+        [
+          "Anni 1970",
+          "Sviluppo delle gare BMX organizzate"
+        ],
+        [
+          "2008",
+          "Debutto olimpico a Pechino"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "BMX racing",
+      "date": "Década de 1970; 2008 (estreia olímpica)",
+      "place": "Califórnia, Estados Unidos",
+      "overview": [
+        "O motocross de bicicleta surgiu quando jovens ciclistas imitaram as corridas de motociclos em pistas de terra. Clubes organizados e bicicletas compactas especializadas ajudaram a estabelecer o BMX como disciplina competitiva independente. Entrou no programa olímpico em Pequim, em 2008."
+      ],
+      "rules": [
+        "Os ciclistas competem em conjunto em percursos curtos com curvas inclinadas e saltos. A aceleração, o equilíbrio e o controlo da bicicleta influenciam a posição final. O regulamento exige equipamento de proteção."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Desenvolvimento das corridas organizadas de BMX"
+        ],
+        [
+          "2008",
+          "Estreia olímpica em Pequim"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
     }
   },
   "BMX freestyle": {
@@ -22533,6 +24027,60 @@
         [
           "2021",
           "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "it": {
+      "title": "BMX freestyle",
+      "date": "Fine anni 1970–anni 1980; 2017 (Mondiali UCI)",
+      "place": "Stati Uniti",
+      "overview": [
+        "La BMX freestyle nacque quando i ciclisti esplorarono acrobazie al di là delle gare di BMX. La pratica urbana, le rampe e i parchi appositamente costruiti favorirono nuovi stili. L'UCI introdusse campionati internazionali nel 2017; il formato park debuttò alle Olimpiadi di Tokyo 2020, disputate nel 2021."
+      ],
+      "rules": [
+        "Le gare freestyle valutano le sequenze secondo criteri quali difficoltà, esecuzione e originalità. Il park utilizza rampe e ostacoli, mentre altre forme comprendono il flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Tappa dei campionati mondiali UCI"
+        ],
+        [
+          "2021",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "BMX freestyle",
+      "date": "Finais da década de 1970 e década de 1980; 2017 (Mundiais UCI)",
+      "place": "Estados Unidos",
+      "overview": [
+        "O BMX freestyle surgiu quando os ciclistas exploraram manobras para além das corridas de BMX. A prática urbana, as rampas e os parques construídos para o efeito favoreceram novos estilos. A UCI introduziu campeonatos internacionais em 2017; o formato park estreou-se nos Jogos Olímpicos de Tóquio 2020, realizados em 2021."
+      ],
+      "rules": [
+        "As competições de freestyle avaliam as rotinas segundo critérios como dificuldade, execução e originalidade. O park utiliza rampas e obstáculos, enquanto outras formas incluem o flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Marco dos campeonatos mundiais UCI"
+        ],
+        [
+          "2021",
+          "Estreia olímpica"
         ]
       ],
       "sources": [
