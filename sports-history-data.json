@@ -1692,6 +1692,76 @@
           "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
         ]
       ]
+    },
+    "ro": {
+      "date": "1871 (primul meci internațional)",
+      "place": "Marea Britanie",
+      "overview": [
+        "Rugbyul s-a dezvoltat din jocurile de fotbal ale școlilor britanice. Povestea potrivit căreia William Webb Ellis a luat mingea în mâini în 1823 este o legendă fondatoare, nu o invenție documentată cu certitudine. Cluburile au adoptat treptat reguli comune, permițând competiții organizate.",
+        "În 1871, Scoția și Anglia au disputat primul meci internațional de rugby în XV. După separarea din 1895, rugbyul în XV a evoluat distinct de rugbyul în XIII. Competițiile internaționale au contribuit la răspândirea jocului dincolo de Marea Britanie."
+      ],
+      "rules": [
+        "Echipele de cincisprezece jucători avansează cu mingea prin alergare, lovituri cu piciorul și pase înapoi. Eseurile, transformările, loviturile de pedeapsă și loviturile de picior căzute contribuie la scor."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Legenda fondatoare tradițională"
+        ],
+        [
+          "1871",
+          "Primul meci internațional"
+        ],
+        [
+          "1895",
+          "Separarea rugbyului în XV de cel în XIII"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1871 (أول مباراة دولية)",
+      "place": "بريطانيا",
+      "overview": [
+        "تطورت رياضة الرغبي من ألعاب كرة القدم في المدارس البريطانية. وقصة حمل ويليام ويب إليس الكرة عام 1823 أسطورة تأسيسية وليست اختراعًا موثقًا بصورة مؤكدة. واعتمدت الأندية تدريجيًا قواعد مشتركة أتاحت المنافسات المنظمة.",
+        "خاضت اسكتلندا وإنجلترا أول مباراة دولية في الرغبي بخمسة عشر لاعبًا عام 1871. وتطور هذا النوع بصورة منفصلة عن الرغبي بثلاثة عشر لاعبًا بعد الانقسام عام 1895. وساعدت المنافسات الدولية على انتشار اللعبة خارج بريطانيا."
+      ],
+      "rules": [
+        "يتقدم فريقان يضم كل منهما خمسة عشر لاعبًا بالكرة عبر الجري والركل والتمرير إلى الخلف. وتحتسب النقاط من المحاولات والتحويلات وركلات الجزاء والركلات الساقطة."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "الأسطورة التأسيسية التقليدية"
+        ],
+        [
+          "1871",
+          "أول مباراة دولية"
+        ],
+        [
+          "1895",
+          "الانقسام بين نوعي الرغبي"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
     }
   },
   "Baseball": {
@@ -1767,6 +1837,60 @@
         [
           "1846",
           "Документований матч на Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1845 (regulile Knickerbocker)",
+      "place": "New York, SUA",
+      "overview": [
+        "Baseballul a evoluat din jocuri mai vechi cu bâtă și minge. Nu poate fi identificat un singur inventator. Clubul New York Knickerbocker a adoptat reguli scrise în septembrie 1845, o etapă importantă în dezvoltarea jocului modern.",
+        "Documentele despre meciurile din 1845 arată de ce celebra întrecere din 1846 nu trebuie considerată primul meci de baseball din istorie. Cluburile, ligile profesioniste și regulile standardizate au modelat ulterior sportul."
+      ],
+      "rules": [
+        "Două echipe alternează între atacul cu bâta și apărarea pe teren. Jucătorii la bătaie încearcă să ajungă la baze și să înscrie puncte, iar apărătorii urmăresc eliminările. Un meci profesionist standard are nouă reprize."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Adoptarea regulilor Knickerbocker"
+        ],
+        [
+          "1846",
+          "Meci documentat la Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1845 (قواعد نيكربوكر)",
+      "place": "نيويورك، الولايات المتحدة",
+      "overview": [
+        "نشأت البيسبول من ألعاب أقدم تستخدم المضرب والكرة. ولا يمكن تحديد مخترع واحد لها. واعتمد نادي نيويورك نيكربوكر قواعد مكتوبة في سبتمبر 1845، وهي محطة مهمة في تطور اللعبة الحديثة.",
+        "توضح سجلات مباريات عام 1845 سبب عدم اعتبار المباراة الشهيرة عام 1846 أول مباراة بيسبول على الإطلاق. وشكلت الأندية والدوريات الاحترافية والقواعد الموحدة الرياضة لاحقًا."
+      ],
+      "rules": [
+        "يتناوب فريقان على ضرب الكرة والدفاع في الملعب. ويحاول الضاربون الوصول إلى القواعد وتسجيل النقاط، بينما يسعى المدافعون إلى إخراج اللاعبين. وتتكون المباراة الاحترافية القياسية من تسعة أشواط."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "اعتماد قواعد نيكربوكر"
+        ],
+        [
+          "1846",
+          "مباراة موثقة في إليسيان فيلدز"
         ]
       ],
       "sources": [
@@ -1882,6 +2006,76 @@
           "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
         ]
       ]
+    },
+    "ro": {
+      "date": "1744 (reguli scrise timpurii)",
+      "place": "Anglia",
+      "overview": [
+        "Cricketul a apărut în Anglia înainte de redactarea primelor reguli formale. Codul din 1744 și revizuirile ulterioare au stabilit o bază pentru competiții uniforme.",
+        "Jocul s-a răspândit internațional prin călătorii, comerț și expansiune colonială. În 1844, Statele Unite și Canada au disputat un meci internațional, iar întâlnirile Anglia–Australia din 1877 sunt recunoscute drept primele meciuri Test."
+      ],
+      "rules": [
+        "Echipele de unsprezece jucători alternează între lovirea mingii cu bâta și apărarea pe teren. Punctele se înscriu prin alergare între wicketuri sau lovituri până la limita terenului. Formatele Test, de o zi și Twenty20 diferă ca durată și structură."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Redactarea regulilor timpurii"
+        ],
+        [
+          "1844",
+          "Meci internațional SUA–Canada"
+        ],
+        [
+          "1877",
+          "Primele meciuri Test recunoscute"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1744 (قوانين مكتوبة مبكرة)",
+      "place": "إنجلترا",
+      "overview": [
+        "نشأ الكريكيت في إنجلترا قبل كتابة قوانينه الرسمية الأولى. ووضع قانون عام 1744 والتعديلات اللاحقة أساسًا للمنافسة الموحدة.",
+        "انتشرت اللعبة دوليًا عبر السفر والتجارة والتوسع الاستعماري. وفي عام 1844 لعبت الولايات المتحدة وكندا مباراة دولية، وتعد مواجهات إنجلترا وأستراليا عام 1877 أول مباريات الاختبار المعترف بها."
+      ],
+      "rules": [
+        "يتناوب فريقان يضم كل منهما أحد عشر لاعبًا على الضرب والدفاع. وتسجل النقاط بالجري بين الويكيت أو بضرب الكرة إلى حدود الملعب. وتختلف مباريات الاختبار واليوم الواحد وتوينتي 20 في المدة والشكل."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "كتابة القوانين المبكرة"
+        ],
+        [
+          "1844",
+          "مباراة دولية بين الولايات المتحدة وكندا"
+        ],
+        [
+          "1877",
+          "أول مباريات الاختبار المعترف بها"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
     }
   },
   "Ice hockey": {
@@ -1965,6 +2159,68 @@
         [
           "1908",
           "Створення міжнародної федерації"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1875 (meci organizat în sală)",
+      "place": "Montréal, Canada",
+      "overview": [
+        "Hocheiul pe gheață a evoluat din jocuri mai vechi cu crosă și minge practicate pe gheață. Dezvoltarea sa nu poate fi atribuită unei singure invenții. Un meci organizat în sală a avut loc la Victoria Skating Rink din Montréal la 3 martie 1875.",
+        "Regulile și cluburile s-au dezvoltat în Canada la sfârșitul secolului al XIX-lea. Federația internațională a fost înființată în 1908, oferind o bază instituțională competițiilor internaționale."
+      ],
+      "rules": [
+        "Echipele folosesc crose pentru a trimite pucul în poarta adversă. Jocul standard are cinci patinatori și un portar de fiecare parte, cu schimbări, penalizări și trei reprize."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Meci organizat la Montréal"
+        ],
+        [
+          "1908",
+          "Înființarea federației internaționale"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1875 (مباراة منظمة داخل صالة)",
+      "place": "مونتريال، كندا",
+      "overview": [
+        "تطور هوكي الجليد من ألعاب أقدم بالعصا والكرة على الجليد. ولا يمكن نسب تطوره إلى اختراع واحد. وأقيمت مباراة منظمة داخل صالة في حلبة فيكتوريا للتزلج بمونتريال في 3 مارس 1875.",
+        "تطورت القواعد والأندية في كندا أواخر القرن التاسع عشر. وتأسس الاتحاد الدولي عام 1908، موفرًا أساسًا مؤسسيًا للمنافسات الدولية."
+      ],
+      "rules": [
+        "تستخدم الفرق العصي لتوجيه القرص إلى مرمى الخصم. ويضم اللعب القياسي خمسة متزلجين وحارس مرمى لكل فريق، مع تبديلات وعقوبات وثلاث فترات لعب."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "مباراة منظمة في مونتريال"
+        ],
+        [
+          "1908",
+          "تأسيس الاتحاد الدولي"
         ]
       ],
       "sources": [
@@ -2084,6 +2340,76 @@
           "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
         ]
       ]
+    },
+    "ro": {
+      "date": "Începutul secolului XX; debut olimpic în 1936",
+      "place": "Europa de Nord și Centrală",
+      "overview": [
+        "Handbalul modern s-a dezvoltat din jocurile europene cu mingea și din tradițiile educației fizice. Au apărut atât variante în aer liber, cât și în sală; nicio dată unică nu reflectă întreaga evoluție.",
+        "Handbalul pe teren a fost prezent la Berlin în 1936. Federația internațională a fost înființată în 1946. Handbalul masculin de sală a intrat în programul olimpic la München în 1972, iar cel feminin în 1976."
+      ],
+      "rules": [
+        "Echipele de sală au șapte jucători, inclusiv portarul. Jucătorii pasează, driblează și aruncă mingea spre poarta adversă."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Handbalul pe teren la Jocurile Olimpice"
+        ],
+        [
+          "1946",
+          "Înființarea IHF"
+        ],
+        [
+          "1972",
+          "Debutul olimpic masculin în sală"
+        ],
+        [
+          "1976",
+          "Debutul olimpic feminin"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "أوائل القرن العشرين؛ الظهور الأولمبي الأول عام 1936",
+      "place": "شمال أوروبا ووسطها",
+      "overview": [
+        "تطورت كرة اليد الحديثة من ألعاب الكرة الأوروبية وتقاليد التربية البدنية. وظهرت أشكال خارجية وداخلية، ولا يمكن اختزال تطورها كله في تاريخ واحد.",
+        "ظهرت كرة اليد على الملاعب المفتوحة في برلين عام 1936. وتأسس الاتحاد الدولي عام 1946. وأدرجت كرة اليد للرجال داخل الصالات في البرنامج الأولمبي في ميونيخ عام 1972، ثم منافسات السيدات عام 1976."
+      ],
+      "rules": [
+        "يتكون كل فريق داخل الصالات من سبعة لاعبين بمن فيهم حارس المرمى. ويمرر اللاعبون الكرة وينططونها ويسددونها نحو مرمى الخصم."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "كرة اليد على الملاعب المفتوحة في الألعاب الأولمبية"
+        ],
+        [
+          "1946",
+          "تأسيس الاتحاد الدولي لكرة اليد"
+        ],
+        [
+          "1972",
+          "الظهور الأولمبي الأول للرجال داخل الصالات"
+        ],
+        [
+          "1976",
+          "الظهور الأولمبي الأول للسيدات"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
     }
   },
   "American football": {
@@ -2171,6 +2497,68 @@
         [
           "1892",
           "Рання документована оплата гравцеві"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Anii 1880 (regulile moderne)",
+      "place": "Statele Unite ale Americii",
+      "overview": [
+        "Fotbalul american s-a dezvoltat din tradițiile fotbalului și rugbyului în universitățile americane. Întrecerea Rutgers–Princeton din 1869 semăna mai mult cu fotbalul european decât cu jocul american actual.",
+        "Walter Camp a contribuit la transformarea jocului de tip rugby în anii 1880, introducând un sistem distinct de posesie și încercări. Competițiile profesioniste s-au dezvoltat ulterior din cluburile sportive."
+      ],
+      "rules": [
+        "Echipele avansează mingea prin alergare și pase, urmărind să înscrie touchdownuri sau goluri de câmp. Numărul de încercări limitează posibilitățile de avansare."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Întrecerea universitară Rutgers–Princeton"
+        ],
+        [
+          "1880s",
+          "Reformele regulamentului realizate de Camp"
+        ],
+        [
+          "1892",
+          "Plată profesionistă documentată timpuriu"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "ثمانينيات القرن التاسع عشر (القواعد الحديثة)",
+      "place": "الولايات المتحدة",
+      "overview": [
+        "تطورت كرة القدم الأمريكية من تقاليد كرة القدم والرغبي في الكليات الأمريكية. وكانت مباراة روتجرز وبرينستون عام 1869 أقرب إلى كرة القدم التقليدية منها إلى اللعبة الأمريكية الحالية.",
+        "ساهم والتر كامب في إعادة تشكيل اللعب الشبيه بالرغبي خلال ثمانينيات القرن التاسع عشر، فأدخل نظامًا مميزًا للاستحواذ والمحاولات. وتطورت المنافسات الاحترافية لاحقًا من الأندية الرياضية."
+      ],
+      "rules": [
+        "تتقدم الفرق بالكرة عبر الجري والتمرير بهدف تسجيل الهبوط أو الأهداف الميدانية. وتحدد سلسلة من المحاولات فرص التقدم."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "مباراة كليتي روتجرز وبرينستون"
+        ],
+        [
+          "1880s",
+          "إصلاحات كامب للقواعد"
+        ],
+        [
+          "1892",
+          "دفعة مالية احترافية مبكرة موثقة"
         ]
       ],
       "sources": [
@@ -4545,6 +4933,58 @@
         [
           "2000",
           "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1900 (etapă olimpică)",
+      "place": "Marea Britanie (origini moderne); Paris, Franța (Jocurile Olimpice)",
+      "overview": [
+        "Polo pe apă s-a dezvoltat din jocuri acvatice cu mingea practicate în Marea Britanie în secolul al XIX-lea. Variantele timpurii diferă de sportul de bazin reglementat de astăzi. Competițiile internaționale au favorizat reguli comune, iar proba masculină a apărut la Jocurile Olimpice de la Paris în 1900. Competiția olimpică feminină a urmat un secol mai târziu."
+      ],
+      "rules": [
+        "Două echipe încearcă să înscrie aruncând mingea în poarta adversă. Înotul, pasele și poziționarea defensivă sunt esențiale; faulturile și limitele posesiei sunt reglementate."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debutul olimpic masculin"
+        ],
+        [
+          "2000",
+          "Debutul olimpic feminin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1900 (محطة أولمبية)",
+      "place": "بريطانيا العظمى (الجذور الحديثة)؛ باريس، فرنسا (الألعاب الأولمبية)",
+      "overview": [
+        "تطورت كرة الماء من ألعاب الكرة المائية في بريطانيا خلال القرن التاسع عشر. واختلفت أشكالها المبكرة عن الرياضة المنظمة في المسابح اليوم. وشجعت المنافسات الدولية وضع قواعد مشتركة، وظهرت منافسات الرجال في أولمبياد باريس عام 1900، ثم منافسات السيدات بعد قرن."
+      ],
+      "rules": [
+        "يسعى فريقان إلى التسجيل برمي الكرة في مرمى الخصم. وتعد السباحة والتمرير والتمركز الدفاعي أساسية، وتخضع الأخطاء وحدود الاستحواذ للقواعد."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "الظهور الأولمبي الأول للرجال"
+        ],
+        [
+          "2000",
+          "الظهور الأولمبي الأول للسيدات"
         ]
       ],
       "sources": [
@@ -10241,6 +10681,50 @@
           "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
         ]
       ]
+    },
+    "ro": {
+      "date": "1895",
+      "place": "Huddersfield, Anglia",
+      "overview": [
+        "Cluburile de rugby din nordul Angliei au format Northern Rugby Football Union la 29 august 1895, în urma neînțelegerilor privind compensarea jucătorilor pentru timpul absent de la muncă. Noul cod a dezvoltat treptat reguli distincte și s-a răspândit internațional."
+      ],
+      "rules": [
+        "Echipele de treisprezece jucători urmăresc să înscrie eseuri și goluri. Posesia este limitată prin numărul de placaje."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Înființarea Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1895",
+      "place": "هدرسفيلد، إنجلترا",
+      "overview": [
+        "أسست أندية الرغبي في شمال إنجلترا الاتحاد الشمالي لكرة الرغبي في 29 أغسطس 1895 بعد خلافات بشأن تعويض اللاعبين عن التغيب عن العمل. وطوّر النوع الجديد تدريجيًا قواعد مميزة وانتشر دوليًا."
+      ],
+      "rules": [
+        "يسعى فريقان يضم كل منهما ثلاثة عشر لاعبًا إلى تسجيل المحاولات والأهداف. ويحدد عدد مرات إيقاف حامل الكرة مدة الاستحواذ."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "تأسيس الاتحاد الشمالي"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
     }
   },
   "Canadian football": {
@@ -10301,6 +10785,50 @@
         [
           "1958",
           "Створення CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea; 1958 (CFL)",
+      "place": "Canada",
+      "overview": [
+        "Fotbalul canadian a evoluat din jocuri de tip rugby practicate în școlile și cluburile canadiene. Competițiile regionale au dezvoltat convenții proprii. În 1958, ligile fondatoare din est și vest s-au unit în Liga Canadiană de Fotbal (CFL)."
+      ],
+      "rules": [
+        "Jocul canadian convențional are doisprezece jucători pe echipă și trei încercări pentru a avansa zece yarzi. Scorul include touchdownuri și goluri de câmp."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Înființarea CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "القرن التاسع عشر؛ 1958 (الدوري الكندي)",
+      "place": "كندا",
+      "overview": [
+        "تطورت كرة القدم الكندية من ألعاب شبيهة بالرغبي في المدارس والأندية الكندية. ووضعت المنافسات الإقليمية أعرافًا مختلفة. وفي عام 1958 اتحد الدوريان المؤسسان في الشرق والغرب لتشكيل الدوري الكندي لكرة القدم."
+      ],
+      "rules": [
+        "تضم اللعبة الكندية التقليدية اثني عشر لاعبًا في كل فريق، وثلاث محاولات للتقدم عشر ياردات. ويشمل التسجيل الهبوط والأهداف الميدانية."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "تأسيس الدوري الكندي لكرة القدم"
         ]
       ],
       "sources": [
@@ -10389,6 +10917,58 @@
           "https://www.wbsc.org/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1887 (originea tradițională)",
+      "place": "Chicago, SUA",
+      "overview": [
+        "Originea softballului este atribuită în mod tradițional unui joc de baseball în sală organizat de George Hancock la Chicago în 1887. Ulterior s-au dezvoltat variante în aer liber și echipamente standardizate. Softballul cu aruncare rapidă a devenit sport olimpic în 1996."
+      ],
+      "rules": [
+        "Echipele alternează între atacul cu bâta și apărarea pe teren. Aruncarea mingii de jos în sus deosebește softballul de baseball; variantele fastpitch și slowpitch au reguli diferite."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Originea tradițională la Chicago"
+        ],
+        [
+          "1996",
+          "Debutul olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1887 (النشأة التقليدية)",
+      "place": "شيكاغو، الولايات المتحدة",
+      "overview": [
+        "ترجع نشأة الكرة اللينة تقليديًا إلى مباراة بيسبول داخلية نظمها جورج هانكوك في شيكاغو عام 1887. وتطورت لاحقًا أشكال خارجية ومعدات موحدة. وأصبحت الكرة اللينة ذات الرمي السريع رياضة أولمبية عام 1996."
+      ],
+      "rules": [
+        "يتناوب الفريقان على ضرب الكرة والدفاع. ويميز الرمي من أسفل اليد الكرة اللينة عن البيسبول؛ وتختلف قواعد الرمي السريع والبطيء."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "النشأة التقليدية في شيكاغو"
+        ],
+        [
+          "1996",
+          "الظهور الأولمبي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
     }
   },
   "Field hockey": {
@@ -10469,6 +11049,58 @@
           "https://www.fih.hockey/about-fih/history"
         ]
       ]
+    },
+    "ro": {
+      "date": "1876 (regulile moderne)",
+      "place": "Regatul Unit",
+      "overview": [
+        "Jocurile cu crosă și minge au antecedente antice. Hocheiul modern pe iarbă s-a dezvoltat în cluburile britanice, cu reguli scrise în 1876. Organizarea internațională a urmat odată cu înființarea FIH în 1924."
+      ],
+      "rules": [
+        "Echipele folosesc crose pentru a deplasa mingea și a înscrie goluri. Hocheiul standard în aer liber are unsprezece jucători pe echipă; hocheiul de sală este distinct."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Redactarea regulilor moderne"
+        ],
+        [
+          "1924",
+          "Înființarea FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1876 (القواعد الحديثة)",
+      "place": "المملكة المتحدة",
+      "overview": [
+        "لألعاب العصا والكرة جذور قديمة. وتطور هوكي الميدان الحديث في الأندية البريطانية، مع وضع قواعد مكتوبة عام 1876. ثم جاء التنظيم الدولي بتأسيس الاتحاد الدولي للهوكي عام 1924."
+      ],
+      "rules": [
+        "تستخدم الفرق العصي لتحريك الكرة وتسجيل الأهداف. ويضم الهوكي الخارجي القياسي أحد عشر لاعبًا لكل فريق، بينما يختلف عنه هوكي الصالات."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "صياغة القواعد الحديثة"
+        ],
+        [
+          "1924",
+          "تأسيس الاتحاد الدولي للهوكي"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
     }
   },
   "Lacrosse": {
@@ -10541,6 +11173,58 @@
         [
           "1967",
           "Чоловічий чемпіонат світу"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Cu secole înaintea contactului european; anii 1860 (codificare)",
+      "place": "America de Nord indigenă; Montréal, Canada",
+      "overview": [
+        "Lacrosse își are originea în rândul popoarelor indigene din America de Nord, având semnificație culturală și ceremonială. William George Beers a contribuit ulterior la codificarea unei variante competitive moderne în Canada. Primul campionat mondial masculin a avut loc la Toronto în 1967."
+      ],
+      "rules": [
+        "Jucătorii transportă, pasează și prind mingea cu crose prevăzute cu plasă și încearcă să înscrie în poarta adversă. Formatele field, box și sixes sunt diferite."
+      ],
+      "timeline": [
+        [
+          "1860s",
+          "Dezvoltarea regulilor moderne"
+        ],
+        [
+          "1967",
+          "Campionatul mondial masculin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "قبل الاتصال بالأوروبيين بقرون؛ ستينيات القرن التاسع عشر (تقنين القواعد)",
+      "place": "السكان الأصليون في أمريكا الشمالية؛ مونتريال، كندا",
+      "overview": [
+        "نشأت اللاكروس لدى الشعوب الأصلية في أمريكا الشمالية وكانت لها أهمية ثقافية واحتفالية. وساهم ويليام جورج بيرز لاحقًا في تقنين شكل تنافسي حديث في كندا. وأقيمت أول بطولة عالم للرجال في تورونتو عام 1967."
+      ],
+      "rules": [
+        "يحمل اللاعبون الكرة ويمررونها ويلتقطونها بعصي ذات شباك ويحاولون التسجيل في مرمى الخصم. وتختلف أشكال اللعب الميداني والداخلي والسداسي."
+      ],
+      "timeline": [
+        [
+          "1860s",
+          "تطوير القواعد الحديثة"
+        ],
+        [
+          "1967",
+          "بطولة العالم للرجال"
         ]
       ],
       "sources": [
