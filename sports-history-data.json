@@ -2333,6 +2333,52 @@
           "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Kalistenika",
+      "date": "Początek XIX wieku (udokumentowany ruch edukacyjny)",
+      "place": "Wielka Brytania i Europa; starsze tradycje ćwiczeń na całym świecie",
+      "overview": [
+        "Ćwiczenia z masą własnego ciała nie mają jednego wynalazcy. W XIX-wiecznej Wielkiej Brytanii kalistenika stała się rozpoznawalną metodą wychowania fizycznego, nauczaną między innymi przez Marian Mason. Starszych tradycji ćwiczeń nie należy utożsamiać z powstaniem współczesnej dyscypliny sportowej."
+      ],
+      "rules": [
+        "Obecnie termin obejmuje ćwiczenia z masą ciała, w tym pompki, podciąganie i kontrolowane pozycje statyczne. Zawodniczy street workout jest pokrewnym, lecz odrębnym zjawiskiem."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Kalistenika rozwija się jako system wychowania fizycznego."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Calisthenics",
+      "date": "Frühes 19. Jahrhundert (belegte Bildungsbewegung)",
+      "place": "Großbritannien und Europa; ältere Übungstraditionen weltweit",
+      "overview": [
+        "Eigengewichtsübungen haben keinen einzelnen Erfinder. Im Großbritannien des 19. Jahrhunderts wurde Calisthenics zu einer erkennbaren Form der Leibeserziehung, unter anderem durch den Unterricht von Marian Mason. Ältere Übungstraditionen sind nicht mit der Gründung einer modernen Wettkampfdisziplin gleichzusetzen."
+      ],
+      "rules": [
+        "Heute umfasst der Begriff Eigengewichtsübungen wie Liegestütze, Klimmzüge und kontrollierte Haltepositionen. Wettkampf-Street-Workout ist eine verwandte, aber eigenständige Entwicklung."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Calisthenics entwickelt sich zu einem System der Leibeserziehung."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
     }
   },
   "Acrobatics": {
@@ -2437,6 +2483,52 @@
         [
           "1999",
           "أول بطولة عالم للألعاب البهلوانية تحت إشراف الاتحاد الدولي للجمباز."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Akrobatyka",
+      "date": "Epoka brązu (wczesne świadectwa artystyczne); 1999 (mistrzostwa FIG)",
+      "place": "Starożytne kultury; Gandawa, Belgia (1999)",
+      "overview": [
+        "Ruch akrobatyczny ma głębokie korzenie w sztukach widowiskowych i kulturze fizycznej. Wizerunki z epoki brązu przedstawiają m.in. przeskakiwanie byków, ale nie wskazują jednego miejsca narodzin akrobatyki. Występy cyrkowe, ćwiczenia równoważne w parach i skoki akrobatyczne rozwinęły się później w odrębne tradycje."
+      ],
+      "rules": [
+        "Akrobatyka sportowa obejmuje pary i grupy wykonujące przy muzyce układy równoważne, dynamiczne i łączone. Sędziowie oceniają wykonanie, trudność i artyzm. W 1999 roku Gandawa gościła pierwsze mistrzostwa świata ery FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Pierwsze mistrzostwa świata w akrobatyce pod egidą FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Akrobatik",
+      "date": "Bronzezeit (frühe Bildzeugnisse); 1999 (FIG-Meisterschaft)",
+      "place": "Antike Kulturen; Gent, Belgien (1999)",
+      "overview": [
+        "Akrobatische Bewegung ist tief in Darbietungskunst und Körperkultur verwurzelt. Bronzezeitliche Bilder zeigen Kunststücke wie Stiersprünge, belegen aber keinen einzelnen Ursprungsort der Akrobatik. Zirkuskunst, Partnerbalance und Bodensprünge entwickelten sich später zu unterschiedlichen Traditionen."
+      ],
+      "rules": [
+        "Sportakrobatik umfasst Paare und Gruppen, die Balance-, Dynamik- und Kombinationsübungen zu Musik zeigen. Bewertet werden Ausführung, Schwierigkeit und Ausdruck. 1999 fanden in Gent die ersten Weltmeisterschaften der FIG-Ära statt."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Erste Akrobatik-Weltmeisterschaften unter der FIG."
         ]
       ],
       "sources": [
@@ -2557,6 +2649,52 @@
           "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
         ]
       ]
+    },
+    "pl": {
+      "title": "Gimnastyka sportowa",
+      "date": "1881 (powstanie federacji); 1896 (igrzyska olimpijskie)",
+      "place": "Europa; Ateny, Grecja (1896)",
+      "overview": [
+        "Nowoczesna gimnastyka wyrosła z europejskich tradycji wychowania fizycznego, mając starsze odpowiedniki w wielu kulturach. W 1881 roku powstała federacja międzynarodowa, a gimnastyka sportowa znalazła się w programie pierwszych nowożytnych igrzysk w 1896 roku. Z czasem ujednolicono przyrządy i systemy sędziowania."
+      ],
+      "rules": [
+        "Zawodnicy wykonują układy na przyrządach, łącząc siłę, równowagę, gibkość i precyzję. Programy kobiet i mężczyzn różnią się przyrządami; punktuje się trudność i wykonanie."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Gimnastyka sportowa na pierwszych nowożytnych igrzyskach."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Gerätturnen",
+      "date": "1881 (Verbandsgründung); 1896 (Olympische Spiele)",
+      "place": "Europa; Athen, Griechenland (1896)",
+      "overview": [
+        "Das moderne Turnen entstand aus europäischen Traditionen der Leibeserziehung mit älteren Vorläufern in zahlreichen Kulturen. 1881 wurde ein internationaler Verband gegründet; Gerätturnen gehörte 1896 zum Programm der ersten Olympischen Spiele der Neuzeit. Geräte und Wertungssysteme wurden im Laufe der Zeit vereinheitlicht."
+      ],
+      "rules": [
+        "Die Athleten zeigen Übungen an Geräten und verbinden Kraft, Gleichgewicht, Beweglichkeit und Präzision. Die Geräteprogramme der Frauen und Männer unterscheiden sich; Schwierigkeit und Ausführung werden bewertet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Gerätturnen bei den ersten Olympischen Spielen der Neuzeit."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
     }
   },
   "Karate": {
@@ -2669,6 +2807,52 @@
           "https://www.jka.or.jp/en/about-jka/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Karate",
+      "date": "Początek XX wieku (współczesne upowszechnienie)",
+      "place": "Okinawa i główne wyspy Japonii",
+      "overview": [
+        "Karate wyewoluowało z tradycji walki Okinawy, w tym praktyki zwanej Te. Nie można wskazać dokładnego roku jego powstania. Gichin Funakoshi pomógł wprowadzić tę dyscyplinę na główne wyspy Japonii, a zorganizowane nauczanie rozprzestrzeniło się później na świecie."
+      ],
+      "rules": [
+        "Karate sportowe obejmuje kata, czyli oceniane ustalone sekwencje, oraz kumite, czyli kontrolowaną walkę sportową. Przepisy i punktacja zależą od organizacji."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA zaczyna wysyłać instruktorów za granicę."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Karate",
+      "date": "Frühes 20. Jahrhundert (moderne Verbreitung)",
+      "place": "Okinawa und japanisches Festland",
+      "overview": [
+        "Karate entwickelte sich aus Kampfkunsttraditionen Okinawas, darunter der als Te bekannten Praxis. Seine genauen Anfänge lassen sich keinem einzelnen Jahr zuordnen. Gichin Funakoshi trug zur Einführung der Disziplin auf dem japanischen Festland bei; der organisierte Unterricht verbreitete sich später international."
+      ],
+      "rules": [
+        "Sportkarate umfasst Kata, bei denen festgelegte Bewegungsfolgen bewertet werden, und Kumite, den kontrollierten Wettkampf. Regeln und Wertung hängen von der Organisation ab."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Die JKA beginnt, Lehrkräfte ins Ausland zu entsenden."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
     }
   },
   "Mixed martial arts (MMA)": {
@@ -2773,6 +2957,52 @@
         [
           "1993",
           "إطلاق UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Mieszane sztuki walki (MMA)",
+      "date": "1993 (powstanie UFC, współczesna popularyzacja)",
+      "place": "USA; wcześniejsze tradycje walk mieszanych na świecie",
+      "overview": [
+        "MMA łączy techniki wielu dyscyplin walki. Wcześniejsze zawody odbywały się w różnych krajach, więc rok 1993 nie oznacza wynalezienia samej walki mieszanej. Powstanie UFC w 1993 roku zwróciło międzynarodową uwagę na współczesny format. Zmiany regulaminowe w kolejnej dekadzie pomogły ujednolicić sport."
+      ],
+      "rules": [
+        "MMA łączy techniki uderzane i chwytane w ramach określonych przepisów. Kategorie wagowe, sędziowie i zabezpieczenie medyczne odróżniają regulowaną rywalizację od niekontrolowanej walki."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Powstanie UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Mixed Martial Arts (MMA)",
+      "date": "1993 (Start der UFC, moderne Popularisierung)",
+      "place": "USA; ältere gemischte Kampftraditionen weltweit",
+      "overview": [
+        "Mixed Martial Arts verbindet Techniken verschiedener Kampfsportarten. Frühere Wettbewerbe existierten in mehreren Ländern; 1993 war daher nicht das Erfindungsjahr des gemischten Kampfes selbst. Der Start der UFC 1993 machte das moderne Format international bekannter. Regeländerungen im folgenden Jahrzehnt halfen bei der Standardisierung."
+      ],
+      "rules": [
+        "MMA verbindet Schlagtechniken und Grappling innerhalb eines festgelegten Regelwerks. Gewichtsklassen, Kampfrichter und medizinische Schutzmaßnahmen unterscheiden den regulierten Wettkampf vom unkontrollierten Kampf."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Start der UFC."
         ]
       ],
       "sources": [
@@ -2958,6 +3188,78 @@
           "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
         ]
       ]
+    },
+    "pl": {
+      "title": "Rugby union",
+      "date": "1871 (pierwszy mecz międzynarodowy)",
+      "place": "Wielka Brytania",
+      "overview": [
+        "Rugby wyrosło z brytyjskich szkolnych gier piłkarskich. Opowieść o Williamie Webbie Ellisie, który w 1823 roku podniósł piłkę, jest legendą założycielską, a nie pewnie udokumentowanym wynalazkiem. Kluby stopniowo przyjmowały wspólne zasady, umożliwiając zorganizowaną rywalizację.",
+        "W 1871 roku Szkocja i Anglia rozegrały pierwszy międzynarodowy mecz rugby union. Po rozłamie w 1895 roku rugby union rozwijało się odrębnie od rugby league. Rozgrywki międzynarodowe pomogły rozpowszechnić grę poza Wielką Brytanią."
+      ],
+      "rules": [
+        "Drużyny piętnastoosobowe przemieszczają piłkę, biegnąc, kopiąc ją i podając do tyłu. Punkty zdobywa się przez przyłożenia, podwyższenia, rzuty karne i drop gole."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Tradycyjna legenda o powstaniu"
+        ],
+        [
+          "1871",
+          "Pierwszy mecz międzynarodowy"
+        ],
+        [
+          "1895",
+          "Rozłam na union i league"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Rugby Union",
+      "date": "1871 (erstes Länderspiel)",
+      "place": "Großbritannien",
+      "overview": [
+        "Rugby entstand aus britischen Schulfußballspielen. Die Geschichte, William Webb Ellis habe 1823 den Ball aufgehoben, ist eine Gründungslegende und keine sicher belegte Erfindung. Vereine übernahmen nach und nach gemeinsame Regeln, die organisierte Wettbewerbe ermöglichten.",
+        "1871 bestritten Schottland und England das erste Rugby-Union-Länderspiel. Nach der Spaltung von 1895 entwickelte sich Rugby Union getrennt von Rugby League. Internationale Wettbewerbe verbreiteten das Spiel über Großbritannien hinaus."
+      ],
+      "rules": [
+        "Mannschaften mit fünfzehn Spielern bringen den Ball durch Laufen, Kicken und Rückwärtspässe voran. Versuche, Erhöhungen, Straftritte und Dropgoals tragen zum Punktestand bei."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Traditionelle Gründungslegende"
+        ],
+        [
+          "1871",
+          "Erstes Länderspiel"
+        ],
+        [
+          "1895",
+          "Spaltung in Union und League"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
     }
   },
   "Baseball": {
@@ -3087,6 +3389,62 @@
         [
           "1846",
           "مباراة موثقة في إليسيان فيلدز"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Baseball",
+      "date": "1845 (przepisy Knickerbocker)",
+      "place": "Nowy Jork, USA",
+      "overview": [
+        "Baseball wyłonił się ze starszych gier z kijem i piłką. Nie można ustalić jednego wynalazcy. Nowojorski klub Knickerbocker przyjął pisemne zasady we wrześniu 1845 roku, co było ważnym etapem rozwoju współczesnej gry.",
+        "Zapisy meczów z 1845 roku pokazują, dlaczego słynnego spotkania z 1846 roku nie należy nazywać pierwszym meczem baseballowym w historii. Kluby, ligi zawodowe i ujednolicone przepisy ukształtowały później ten sport."
+      ],
+      "rules": [
+        "Dwie drużyny na zmianę odbijają piłkę i grają w polu. Odbijający próbują zdobywać bazy i obiegi, a obrońcy dążą do wyautowania przeciwników. Standardowy mecz zawodowy ma dziewięć inningów."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Przyjęcie przepisów Knickerbocker"
+        ],
+        [
+          "1846",
+          "Udokumentowany mecz na Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Baseball",
+      "date": "1845 (Knickerbocker-Regeln)",
+      "place": "New York, USA",
+      "overview": [
+        "Baseball ging aus älteren Schlagballspielen hervor. Ein einzelner Erfinder ist nicht feststellbar. Der New Yorker Knickerbocker Club verabschiedete im September 1845 schriftliche Regeln, einen wichtigen Meilenstein des modernen Spiels.",
+        "Aufzeichnungen von Spielen aus dem Jahr 1845 zeigen, weshalb die berühmte Begegnung von 1846 nicht als erstes Baseballspiel überhaupt gelten sollte. Vereine, Profiligen und standardisierte Regeln prägten anschließend den Sport."
+      ],
+      "rules": [
+        "Zwei Teams wechseln zwischen Schlag- und Feldspiel. Schlagleute versuchen, Bases zu erreichen und Runs zu erzielen; die Feldmannschaft strebt Outs an. Ein reguläres Profispiel hat neun Innings."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Verabschiedung der Knickerbocker-Regeln"
+        ],
+        [
+          "1846",
+          "Belegtes Spiel auf den Elysian Fields"
         ]
       ],
       "sources": [
@@ -3272,6 +3630,78 @@
           "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
         ]
       ]
+    },
+    "pl": {
+      "title": "Krykiet",
+      "date": "1744 (wczesne pisemne przepisy)",
+      "place": "Anglia",
+      "overview": [
+        "Krykiet powstał w Anglii przed spisaniem pierwszych formalnych przepisów. Kodeks z 1744 roku i późniejsze zmiany stworzyły podstawy spójnej rywalizacji.",
+        "Gra rozpowszechniła się międzynarodowo poprzez podróże, handel i ekspansję kolonialną. W 1844 roku USA i Kanada rozegrały mecz międzynarodowy, a spotkania Anglii z Australią w 1877 roku uznaje się za pierwsze mecze testowe."
+      ],
+      "rules": [
+        "Drużyny jedenastoosobowe na zmianę odbijają i grają w polu. Obiegi zdobywa się przez bieganie między bramkami lub uderzenia poza granicę boiska. Krykiet testowy, jednodniowy i Twenty20 różnią się czasem i formatem."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Spisanie wczesnych przepisów"
+        ],
+        [
+          "1844",
+          "Mecz międzynarodowy USA–Kanada"
+        ],
+        [
+          "1877",
+          "Pierwsze uznane mecze testowe"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Cricket",
+      "date": "1744 (frühe schriftliche Regeln)",
+      "place": "England",
+      "overview": [
+        "Cricket entstand in England vor der Niederschrift seiner ersten formellen Regeln. Das Regelwerk von 1744 und spätere Überarbeitungen schufen eine Grundlage für einheitliche Wettbewerbe.",
+        "Das Spiel verbreitete sich durch Reisen, Handel und koloniale Expansion international. 1844 spielten die USA gegen Kanada; die Begegnungen zwischen England und Australien 1877 gelten als erste Test Matches."
+      ],
+      "rules": [
+        "Mannschaften mit elf Spielern wechseln zwischen Schlag- und Feldspiel. Runs entstehen durch Läufe zwischen den Wickets oder Schläge über die Spielfeldgrenze. Test-, One-Day- und Twenty20-Cricket unterscheiden sich in Dauer und Format."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Niederschrift früher Regeln"
+        ],
+        [
+          "1844",
+          "Länderspiel USA–Kanada"
+        ],
+        [
+          "1877",
+          "Erste anerkannte Test Matches"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
     }
   },
   "Ice hockey": {
@@ -3417,6 +3847,70 @@
         [
           "1908",
           "تأسيس الاتحاد الدولي"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Hokej na lodzie",
+      "date": "1875 (zorganizowany mecz halowy)",
+      "place": "Montreal, Kanada",
+      "overview": [
+        "Hokej na lodzie wyewoluował ze starszych gier z kijem i piłką na lodzie. Jego rozwoju nie można przypisać jednemu wynalazkowi. Zorganizowany mecz halowy odbył się 3 marca 1875 roku na lodowisku Victoria w Montrealu.",
+        "Przepisy i kluby rozwijały się w Kanadzie pod koniec XIX wieku. Federacja międzynarodowa powstała w 1908 roku, tworząc instytucjonalne podstawy międzynarodowych rozgrywek."
+      ],
+      "rules": [
+        "Drużyny używają kijów, by skierować krążek do bramki przeciwnika. Standardowo gra po pięciu zawodników z pola i bramkarzu, z możliwością zmian, karami i trzema tercjami."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Zorganizowany mecz w Montrealu"
+        ],
+        [
+          "1908",
+          "Założenie federacji międzynarodowej"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Eishockey",
+      "date": "1875 (organisiertes Hallenspiel)",
+      "place": "Montreal, Kanada",
+      "overview": [
+        "Eishockey entwickelte sich aus älteren Stock- und Ballspielen auf Eis. Seine Entstehung lässt sich keiner einzelnen Erfindung zuschreiben. Am 3. März 1875 fand ein organisiertes Hallenspiel im Victoria Skating Rink in Montreal statt.",
+        "Regeln und Vereine entwickelten sich im Kanada des späten 19. Jahrhunderts. 1908 wurde der internationale Verband gegründet und schuf eine institutionelle Grundlage für internationale Wettbewerbe."
+      ],
+      "rules": [
+        "Mannschaften befördern den Puck mit Schlägern ins gegnerische Tor. Üblicherweise spielen je fünf Feldspieler und ein Torhüter, mit Auswechslungen, Strafen und drei Dritteln."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Organisiertes Spiel in Montreal"
+        ],
+        [
+          "1908",
+          "Gründung des internationalen Verbands"
         ]
       ],
       "sources": [
@@ -3606,6 +4100,78 @@
           "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
         ]
       ]
+    },
+    "pl": {
+      "title": "Piłka ręczna",
+      "date": "Początek XX wieku; debiut olimpijski 1936",
+      "place": "Europa Północna i Środkowa",
+      "overview": [
+        "Współczesna piłka ręczna rozwinęła się z europejskich gier piłkarskich i tradycji wychowania fizycznego. Powstały odmiany boiskowa i halowa; jedna data nie oddaje całego procesu.",
+        "Piłka ręczna na boisku pojawiła się na igrzyskach w Berlinie w 1936 roku. Federacja międzynarodowa powstała w 1946 roku. Halowa piłka ręczna mężczyzn weszła do programu olimpijskiego w Monachium w 1972 roku, a kobiet w 1976 roku."
+      ],
+      "rules": [
+        "Drużyny halowe liczą siedmiu zawodników wraz z bramkarzem. Gracze podają piłkę, kozłują i rzucają na bramkę przeciwnika."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Piłka ręczna boiskowa na igrzyskach"
+        ],
+        [
+          "1946",
+          "Założenie IHF"
+        ],
+        [
+          "1972",
+          "Debiut olimpijski halowej piłki ręcznej mężczyzn"
+        ],
+        [
+          "1976",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Handball",
+      "date": "Frühes 20. Jahrhundert; olympisches Debüt 1936",
+      "place": "Nord- und Mitteleuropa",
+      "overview": [
+        "Moderner Handball entstand aus europäischen Ballspielen und Traditionen der Leibeserziehung. Feld- und Hallenformen entwickelten sich; kein einzelnes Datum erfasst die gesamte Entwicklung.",
+        "Feldhandball war 1936 in Berlin olympisch. Der internationale Verband wurde 1946 gegründet. Hallenhandball der Männer wurde 1972 in München olympisch, der Frauen 1976."
+      ],
+      "rules": [
+        "Hallenmannschaften haben sieben Spieler einschließlich Torwart. Spieler passen, prellen und werfen auf das gegnerische Tor."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Feldhandball bei den Olympischen Spielen"
+        ],
+        [
+          "1946",
+          "Gründung der IHF"
+        ],
+        [
+          "1972",
+          "Olympisches Debüt des Männer-Hallenhandballs"
+        ],
+        [
+          "1976",
+          "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
     }
   },
   "American football": {
@@ -3763,6 +4329,70 @@
           "https://www.profootballhof.com/football-history/birth-of-pro-football"
         ]
       ]
+    },
+    "pl": {
+      "title": "Futbol amerykański",
+      "date": "Lata 80. XIX wieku (współczesne zasady)",
+      "place": "Stany Zjednoczone",
+      "overview": [
+        "Futbol amerykański rozwinął się z tradycji piłki nożnej i rugby w amerykańskich uczelniach. Mecz Rutgers–Princeton z 1869 roku przypominał bardziej piłkę nożną niż dzisiejszy futbol amerykański.",
+        "Walter Camp pomógł przekształcić grę typu rugby w latach 80. XIX wieku, wprowadzając odrębny system posiadania piłki i prób. Rywalizacja zawodowa rozwinęła się następnie z klubów sportowych."
+      ],
+      "rules": [
+        "Drużyny przemieszczają piłkę biegiem i podaniami, dążąc do przyłożeń lub kopnięć na bramkę. Seria prób ogranicza liczbę szans na zdobycie terenu."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Mecz uczelni Rutgers–Princeton"
+        ],
+        [
+          "1880s",
+          "Reformy przepisów Campa"
+        ],
+        [
+          "1892",
+          "Wczesna udokumentowana zapłata zawodowemu graczowi"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    },
+    "de": {
+      "title": "American Football",
+      "date": "1880er Jahre (moderne Regeln)",
+      "place": "USA",
+      "overview": [
+        "American Football entstand aus Fußball- und Rugbytraditionen an amerikanischen Hochschulen. Die Begegnung Rutgers–Princeton 1869 ähnelte eher Fußball als dem heutigen American Football.",
+        "Walter Camp gestaltete in den 1880er Jahren das rugbyartige Spiel um und führte ein eigenes System von Ballbesitz und Downs ein. Der Profisport entwickelte sich anschließend aus Sportvereinen."
+      ],
+      "rules": [
+        "Mannschaften bringen den Ball durch Läufe und Pässe voran und streben Touchdowns oder Field Goals an. Eine Reihe von Downs begrenzt die Möglichkeiten zum Raumgewinn."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Hochschulspiel Rutgers–Princeton"
+        ],
+        [
+          "1880s",
+          "Camps Regelreformen"
+        ],
+        [
+          "1892",
+          "Frühe belegte Bezahlung eines Profispielers"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
     }
   },
   "Table tennis": {
@@ -3912,6 +4542,70 @@
         [
           "1988",
           "الظهور الأولمبي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Tenis stołowy",
+      "date": "Koniec XIX wieku; 1926 (powstanie federacji)",
+      "place": "Anglia; Berlin i Londyn (1926)",
+      "overview": [
+        "Tenis stołowy wyewoluował jako halowa odmiana gier rakietowych po wzroście popularności tenisa ziemnego pod koniec XIX wieku. Wczesny sprzęt był bardzo zróżnicowany.",
+        "Międzynarodowa organizacja w 1926 roku ustanowiła wspólne struktury zawodów i pierwsze mistrzostwa świata w Londynie. Tenis stołowy wszedł do programu olimpijskiego w 1988 roku."
+      ],
+      "rules": [
+        "Zawodnicy w grze pojedynczej i podwójnej odbijają lekką piłeczkę nad siatką na stole. Rotacja, umiejscowienie piłki i szybkość reakcji kształtują taktykę."
+      ],
+      "timeline": [
+        [
+          "1880s",
+          "Popularność tenisa ziemnego pobudza rozwój odmian halowych"
+        ],
+        [
+          "1926",
+          "ITTF i pierwsze mistrzostwa świata"
+        ],
+        [
+          "1988",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Tischtennis",
+      "date": "Spätes 19. Jahrhundert; 1926 (Verbandsmeilenstein)",
+      "place": "England; Berlin und London (1926)",
+      "overview": [
+        "Tischtennis entwickelte sich als Hallenvariante von Rückschlagspielen, nachdem Rasentennis im späten 19. Jahrhundert populär geworden war. Die frühe Ausrüstung war sehr unterschiedlich.",
+        "Die internationale Organisation 1926 schuf gemeinsame Wettkampfstrukturen und die ersten Weltmeisterschaften in London. 1988 wurde Tischtennis olympisch."
+      ],
+      "rules": [
+        "Im Einzel und Doppel schlagen Spieler einen leichten Ball über ein Netz auf einem Tisch. Rotation, Platzierung und Reaktionsgeschwindigkeit prägen die Taktik."
+      ],
+      "timeline": [
+        [
+          "1880s",
+          "Beliebtheit des Rasentennis fördert Hallenvarianten"
+        ],
+        [
+          "1926",
+          "ITTF und erste Weltmeisterschaften"
+        ],
+        [
+          "1988",
+          "Olympisches Debüt"
         ]
       ],
       "sources": [
@@ -4097,6 +4791,78 @@
           "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
         ]
       ]
+    },
+    "pl": {
+      "title": "Badminton",
+      "date": "XIX wiek; 1934 (powstanie federacji)",
+      "place": "Indie Brytyjskie i Wielka Brytania",
+      "overview": [
+        "Starsze gry z lotką istniały w różnych kulturach. Współczesny badminton rozwinął się z XIX-wiecznej gry w Indiach Brytyjskich i Wielkiej Brytanii, a nie z jednego pewnie ustalonego wynalazku.",
+        "Federację międzynarodową założono w Londynie 5 lipca 1934 roku. Badminton stał się dyscypliną medalową na igrzyskach w 1992 roku, a federacja przyjęła nazwę BWF w 2006 roku."
+      ],
+      "rules": [
+        "Gracze używają rakiet do przebijania lotki nad siatką. Gra pojedyncza i podwójna wymagają zwinności, precyzyjnego umieszczania lotki i szybkich zmian kierunku."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Rozwój współczesnej gry"
+        ],
+        [
+          "1934",
+          "Założenie federacji międzynarodowej"
+        ],
+        [
+          "1992",
+          "Debiut olimpijski z medalami"
+        ],
+        [
+          "2006",
+          "Przyjęcie nazwy BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Badminton",
+      "date": "19. Jahrhundert; 1934 (Verbandsgründung)",
+      "place": "Britisch-Indien und Großbritannien",
+      "overview": [
+        "Frühere Federballspiele gab es in mehreren Kulturen. Modernes Badminton entwickelte sich aus Spielen des 19. Jahrhunderts in Britisch-Indien und Großbritannien, nicht aus einem einzelnen sicher belegten Erfindungsdatum.",
+        "Der internationale Verband wurde am 5. Juli 1934 in London gegründet. Badminton wurde 1992 olympische Medaillensportart; 2006 nahm der Verband den Namen BWF an."
+      ],
+      "rules": [
+        "Spieler schlagen einen Federball mit Schlägern über ein Netz. Einzel und Doppel erfordern Gewandtheit, genaue Platzierung und schnelle Richtungswechsel."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Entwicklung des modernen Spiels"
+        ],
+        [
+          "1934",
+          "Gründung des internationalen Verbands"
+        ],
+        [
+          "1992",
+          "Olympisches Medaillendebüt"
+        ],
+        [
+          "2006",
+          "Annahme des Namens BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
     }
   },
   "Golf": {
@@ -4234,6 +5000,62 @@
           "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Golf",
+      "date": "1457 (świadectwo dokumentalne); 1744 (pisemne przepisy)",
+      "place": "Szkocja",
+      "overview": [
+        "Dokładne pochodzenie golfa jest niepewne. Szkocki akt parlamentarny z 1457 roku zakazujący golfa i piłki nożnej dowodzi, że golf był już wówczas znany.",
+        "Pisemne przepisy zawodów pojawiły się w Edynburgu w 1744 roku. Kluby i pola golfowe wypracowały później wspólne konwencje, w tym znaną rundę osiemnastodołkową."
+      ],
+      "rules": [
+        "Gracze starają się pokonać pole w jak najmniejszej liczbie uderzeń. Stroke play i match play to odrębne formaty punktacji."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Szkocki zapis parlamentarny"
+        ],
+        [
+          "1744",
+          "Pisemne przepisy zawodów"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Golf",
+      "date": "1457 (schriftlicher Beleg); 1744 (schriftliche Regeln)",
+      "place": "Schottland",
+      "overview": [
+        "Die genaue Erfindung des Golfsports ist ungewiss. Ein schottischer Parlamentsbeschluss von 1457, der Golf und Fußball verbot, zeigt, dass Golf damals bereits bekannt war.",
+        "Schriftliche Wettkampfregeln erschienen 1744 in Edinburgh. Vereine und Golfplätze entwickelten später gemeinsame Konventionen, darunter die bekannte Runde mit achtzehn Löchern."
+      ],
+      "rules": [
+        "Spieler versuchen, einen Platz mit möglichst wenigen Schlägen zu absolvieren. Zählspiel und Lochspiel sind unterschiedliche Wertungsformen."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Schottischer Parlamentsbeleg"
+        ],
+        [
+          "1744",
+          "Schriftliche Wettkampfregeln"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
     }
   },
   "Fencing": {
@@ -4363,6 +5185,62 @@
         [
           "1913",
           "تأسيس الاتحاد الدولي للمبارزة"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Szermierka",
+      "date": "1896 (etap nowożytnych igrzysk)",
+      "place": "Europa; Ateny, Grecja (igrzyska)",
+      "overview": [
+        "Współczesna szermierka sportowa wyrosła z historycznej walki bronią białą i europejskich tradycji nauczania. Przejściu od praktycznej walki do regulowanej rywalizacji towarzyszyły zmiany sprzętu i punktacji.",
+        "Szermierka znalazła się w programie pierwszych nowożytnych igrzysk w 1896 roku. Założenie federacji międzynarodowej w 1913 roku pomogło skoordynować przepisy i zawody międzynarodowe."
+      ],
+      "rules": [
+        "Szermierka sportowa obejmuje floret, szpadę i szablę. Różnią się one polami trafień i zasadami punktacji; sprzęt ochronny jest niezbędny."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debiut na nowożytnych igrzyskach"
+        ],
+        [
+          "1913",
+          "Założenie FIE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Fechten",
+      "date": "1896 (olympischer Meilenstein der Neuzeit)",
+      "place": "Europa; Athen, Griechenland (Olympische Spiele)",
+      "overview": [
+        "Modernes Sportfechten entstand aus historischer Fechtkunst und europäischen Lehrtraditionen. Der Übergang vom praktischen Kampf zum reglementierten Wettkampf ging mit Änderungen bei Ausrüstung und Wertung einher.",
+        "Fechten gehörte 1896 zu den ersten Olympischen Spielen der Neuzeit. Die Gründung des internationalen Verbands 1913 half, Regeln und internationale Wettbewerbe zu koordinieren."
+      ],
+      "rules": [
+        "Sportfechten umfasst Florett, Degen und Säbel. Gültige Trefferflächen und Wertungsregeln unterscheiden sich; Schutzausrüstung ist unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt der Neuzeit"
+        ],
+        [
+          "1913",
+          "Gründung der FIE"
         ]
       ],
       "sources": [
@@ -4528,6 +5406,70 @@
           "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
         ]
       ]
+    },
+    "pl": {
+      "title": "Taekwondo",
+      "date": "Połowa XX wieku",
+      "place": "Korea",
+      "overview": [
+        "Współczesne taekwondo rozwinęło się w koreańskich szkołach sztuk walki po II wojnie światowej. Różne szkoły przyczyniły się do jego rozwoju technicznego i instytucjonalnego; starsze koreańskie tradycje walki stanowią część tła kulturowego.",
+        "Federacja międzynarodowa powstała w 1973 roku. Po występach pokazowych w Seulu i Barcelonie taekwondo stało się dyscypliną medalową na igrzyskach w Sydney w 2000 roku."
+      ],
+      "rules": [
+        "Walka sportowa kładzie nacisk na kontrolowane kopnięcia i uderzenia pięścią według określonych zasad punktacji. Formy zwane poomsae są odrębną konkurencją."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Założenie federacji międzynarodowej"
+        ],
+        [
+          "1988",
+          "Pokaz olimpijski"
+        ],
+        [
+          "2000",
+          "Debiut olimpijski z medalami"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Taekwondo",
+      "date": "Mitte des 20. Jahrhunderts",
+      "place": "Korea",
+      "overview": [
+        "Modernes Taekwondo entstand nach dem Zweiten Weltkrieg in koreanischen Kampfkunstschulen. Verschiedene Schulen trugen zur technischen und institutionellen Entwicklung bei; ältere koreanische Kampftraditionen bilden einen Teil des kulturellen Hintergrunds.",
+        "1973 wurde der internationale Verband gegründet. Nach Demonstrationsauftritten in Seoul und Barcelona wurde Taekwondo 2000 in Sydney olympische Medaillensportart."
+      ],
+      "rules": [
+        "Im Wettkampf stehen kontrollierte Fuß- und Fausttechniken nach festgelegten Wertungsregeln im Vordergrund. Formen, Poomsae genannt, sind eine weitere Disziplin."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Gründung des internationalen Verbands"
+        ],
+        [
+          "1988",
+          "Olympische Demonstration"
+        ],
+        [
+          "2000",
+          "Olympisches Medaillendebüt"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
     }
   },
   "Sambo": {
@@ -4685,6 +5627,70 @@
           "https://www.sambo.sport/en/fias/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Sambo",
+      "date": "16 listopada 1938 (oficjalne uznanie)",
+      "place": "Związek Radziecki",
+      "overview": [
+        "Sambo powstało w wyniku rozwoju systemów samoobrony bez broni i zapasów sportowych w Związku Radzieckim. Techniki czerpały z judo i różnych regionalnych tradycji zapaśniczych. Federacja międzynarodowa uznaje 16 listopada 1938 roku za oficjalny moment powstania.",
+        "Pierwsze mistrzostwa świata odbyły się w Teheranie w 1973 roku. Niezależną federację międzynarodową utworzono w 1984 roku, wspierając światowy rozwój dyscypliny."
+      ],
+      "rules": [
+        "Sambo sportowe wykorzystuje rzuty, trzymania i dozwolone dźwignie. Sambo bojowe ma inny regulamin, dopuszczający uderzenia; sprzęt ochronny i sędziowanie są niezbędne."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Oficjalne uznanie"
+        ],
+        [
+          "1973",
+          "Pierwsze mistrzostwa świata"
+        ],
+        [
+          "1984",
+          "Założenie FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Sambo",
+      "date": "16. November 1938 (offizielle Anerkennung)",
+      "place": "Sowjetunion",
+      "overview": [
+        "Sambo entstand aus der Entwicklung waffenloser Selbstverteidigungssysteme und des Wettkampfringens in der Sowjetunion. Seine Techniken schöpften aus Judo und regionalen Ringtraditionen. Der internationale Verband betrachtet den 16. November 1938 als offiziellen Gründungsmeilenstein.",
+        "Die erste Weltmeisterschaft fand 1973 in Teheran statt. 1984 wurde ein unabhängiger internationaler Verband gegründet, der die weltweite Entwicklung förderte."
+      ],
+      "rules": [
+        "Sport-Sambo verwendet Würfe, Haltegriffe und erlaubte Gelenkhebel. Combat-Sambo hat ein anderes Regelwerk einschließlich Schlagtechniken; Schutzausrüstung und Kampfrichter sind unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Offizielle Anerkennung"
+        ],
+        [
+          "1973",
+          "Erste Weltmeisterschaft"
+        ],
+        [
+          "1984",
+          "Gründung der FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
     }
   },
   "Kickboxing": {
@@ -4814,6 +5820,62 @@
         [
           "سبعينيات القرن العشرين",
           "توسع المنافسات الأمريكية كاملة الاحتكاك والتنظيم الدولي"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kickboxing",
+      "date": "Lata 60.–70. XX wieku",
+      "place": "Japonia i Stany Zjednoczone",
+      "overview": [
+        "Współczesny kickboxing wyłonił się z kilku tradycji regulowanej rywalizacji uderzanej. Japoński rozwój czerpał z karate i muay thai, natomiast amerykańskie full-contact karate wypracowało własne formaty zawodów. Nie istnieje jedna uniwersalna data powstania.",
+        "Organizacje międzynarodowe pomogły ustanowić kategorie, standardy zawodów i odrębne dyscypliny ringowe oraz na tatami. Różne organizacje zawodowe i amatorskie zachowują własne przepisy."
+      ],
+      "rules": [
+        "Kickboxing łączy ciosy bokserskie z kopnięciami. Dozwolone techniki, intensywność kontaktu i punktacja zależą od dyscypliny."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Rozwój japońskiego kickboxingu"
+        ],
+        [
+          "1970s",
+          "Rozwój amerykańskiego full contact i organizacji międzynarodowych"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kickboxen",
+      "date": "1960er–1970er Jahre",
+      "place": "Japan und USA",
+      "overview": [
+        "Modernes Kickboxen entstand aus mehreren Traditionen reglementierter Schlagwettkämpfe. Die japanische Entwicklung schöpfte aus Karate und Muay Thai, während amerikanisches Vollkontaktkarate eigene Wettkampfformen entwickelte. Ein allgemeingültiges Gründungsdatum gibt es nicht.",
+        "Internationale Organisationen halfen, Kategorien, Wettkampfstandards und getrennte Ring- und Tatamidisziplinen einzurichten. Profi- und Amateurorganisationen behalten unterschiedliche Regeln bei."
+      ],
+      "rules": [
+        "Kickboxen verbindet Boxschläge mit Tritten. Erlaubte Techniken, Kontaktintensität und Wertung variieren je nach Disziplin."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Entwicklung des japanischen Kickboxens"
+        ],
+        [
+          "1970s",
+          "Ausbreitung amerikanischer Vollkontaktwettkämpfe und internationaler Organisation"
         ]
       ],
       "sources": [
@@ -4959,6 +6021,62 @@
           "https://muaythai.sport/about-muaythai/history-of-muaythai/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Muay Thai",
+      "date": "Historyczne tradycje tajskie; 1993 (IFMA)",
+      "place": "Tajlandia",
+      "overview": [
+        "Muay Thai rozwinęło się z tajskich tradycji walki, historycznie związanych ze szkoleniem wojskowym, festiwalami i lokalnymi zawodami. Nie można ustalić dokładnego roku powstania. Współczesna rywalizacja sportowa ewoluowała wraz z przyjęciem ringów, rund czasowych i norm sprzętowych.",
+        "Zawody stadionowe stały się ważnym elementem tajskiej kultury sportowej w XX wieku. IFMA powstała w 1993 roku, by koordynować międzynarodowe zawody i rozwój."
+      ],
+      "rules": [
+        "Muay Thai dopuszcza ciosy pięścią, kopnięcia, uderzenia kolanami i łokciami oraz regulowany klincz zależnie od kategorii zawodów. Rytuały takie jak Wai Kru odzwierciedlają dziedzictwo kulturowe."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Rozwój regulowanych zawodów stadionowych"
+        ],
+        [
+          "1993",
+          "Założenie IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Muay Thai",
+      "date": "Historische thailändische Traditionen; 1993 (IFMA)",
+      "place": "Thailand",
+      "overview": [
+        "Muay Thai entwickelte sich aus thailändischen Kampftraditionen mit historischen Verbindungen zu militärischer Ausbildung, Festen und lokalen Wettkämpfen. Ein genaues Erfindungsjahr ist nicht feststellbar. Der moderne Sportwettkampf entwickelte sich durch die Einführung von Ringen, zeitlich begrenzten Runden und Ausrüstungsstandards.",
+        "Stadionwettkämpfe wurden im 20. Jahrhundert ein wichtiger Bestandteil der thailändischen Sportkultur. 1993 wurde die IFMA zur Koordination internationaler Wettkämpfe und der Entwicklung gegründet."
+      ],
+      "rules": [
+        "Muay Thai erlaubt je nach Wettkampfkategorie Faustschläge, Tritte, Knie- und Ellenbogentechniken sowie reglementierte Clincharbeit. Rituale wie Wai Kru spiegeln das kulturelle Erbe wider."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Entwicklung reglementierter Stadionwettkämpfe"
+        ],
+        [
+          "1993",
+          "Gründung der IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
     }
   },
   "Brazilian jiu-jitsu": {
@@ -5088,6 +6206,62 @@
         [
           "عقدا 1910 و1920",
           "تطور المدارس والتقاليد البرازيلية"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Brazylijskie jiu-jitsu",
+      "date": "Początek XX wieku",
+      "place": "Brazylia; korzenie w japońskich sztukach walki",
+      "overview": [
+        "Brazylijskie jiu-jitsu powstało w wyniku adaptacji japońskich tradycji walki chwytanej w Brazylii. Japońscy instruktorzy, w tym Mitsuyo Maeda, przyczynili się do jego rozwoju wraz z innymi nauczycielami i brazylijskimi praktykami. Badania historyczne wskazują na działalność sprzed przyjazdu Maedy, dlatego nie należy przypisywać sportu jednemu założycielowi.",
+        "Rodzina Gracie odegrała znaczącą rolę w popularyzacji dyscypliny. W XX wieku szkoły i turnieje wykształciły odrębną kulturę rywalizacji, która później rozpowszechniła się międzynarodowo."
+      ],
+      "rules": [
+        "Zawody kładą nacisk na kontrolę pozycji i techniki poddania. Formaty gi i no-gi różnią się strojem i dozwolonymi chwytami. Przepisy zależą od wieku, stopnia i organizacji."
+      ],
+      "timeline": [
+        [
+          "Early 1900s",
+          "Nauczanie japońskich sztuk walki w Brazylii"
+        ],
+        [
+          "1910s–1920s",
+          "Rozwój brazylijskich szkół i tradycji"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Brasilianisches Jiu-Jitsu",
+      "date": "Frühes 20. Jahrhundert",
+      "place": "Brasilien; Wurzeln in japanischen Kampfkünsten",
+      "overview": [
+        "Brasilianisches Jiu-Jitsu entstand durch die Anpassung japanischer Grappling-Traditionen in Brasilien. Japanische Lehrer wie Mitsuyo Maeda trugen neben anderen Lehrern und brasilianischen Praktizierenden zur Entwicklung bei. Historische Forschung belegt Aktivitäten vor Maedas Ankunft; der Sport sollte daher nicht einem einzelnen Gründer zugeschrieben werden.",
+        "Die Familie Gracie spielte bei der Popularisierung eine bedeutende Rolle. Im 20. Jahrhundert entwickelten Schulen und Turniere eine eigene Wettkampfkultur, die sich später international verbreitete."
+      ],
+      "rules": [
+        "Wettkämpfe betonen Positionskontrolle und Aufgabegriffe. Gi- und No-Gi-Formate unterscheiden sich in Kleidung und erlaubten Griffen. Regeln hängen von Alter, Graduierung und Organisation ab."
+      ],
+      "timeline": [
+        [
+          "Early 1900s",
+          "Japanische Kampfkünste werden in Brasilien unterrichtet"
+        ],
+        [
+          "1910s–1920s",
+          "Entwicklung brasilianischer Schulen und Traditionen"
         ]
       ],
       "sources": [
@@ -5253,6 +6427,70 @@
           "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Sumo",
+      "date": "Starożytne korzenie; 712 i 720 (zapisy pisemne)",
+      "place": "Japonia",
+      "overview": [
+        "Sumo jest zakorzenione w japońskiej kulturze religijnej, ceremonialnej i fizycznej. Wczesne kroniki, w tym Kojiki i Nihon Shoki, zawierają legendarne pojedynki siłowe. Relacje te ukazują znaczenie kulturowe, a nie dokładną datę wynalezienia.",
+        "Sumo wiązało się z obrzędami rolniczymi i ceremoniami dworskimi. W okresie Edo powstały zorganizowane grupy zawodowe, tworząc podstawy późniejszego sportu profesjonalnego."
+      ],
+      "rules": [
+        "Zapaśnik wygrywa, wypychając przeciwnika poza ring lub sprawiając, że dotknie on podłoża częścią ciała inną niż podeszwy stóp, zgodnie z przepisami. Zawodowe sumo zachowuje rozbudowane ceremonie i system rang."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Spisanie Kojiki"
+        ],
+        [
+          "720",
+          "Spisanie Nihon Shoki"
+        ],
+        [
+          "1603–1868",
+          "Rozwój zawodowy w okresie Edo"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Sumō",
+      "date": "Antike Wurzeln; 712 und 720 (schriftliche Zeugnisse)",
+      "place": "Japan",
+      "overview": [
+        "Sumō wurzelt in Japans religiöser, zeremonieller und körperlicher Kultur. Frühe Chroniken wie Kojiki und Nihon Shoki enthalten legendäre Kraftwettkämpfe. Diese Berichte belegen kulturelle Bedeutung, aber kein genaues Erfindungsdatum.",
+        "Sumō war mit landwirtschaftlichen Riten und Hofzeremonien verbunden. In der Edo-Zeit entstanden organisierte Berufsgruppen, die den Grundstein für den späteren Profisport legten."
+      ],
+      "rules": [
+        "Ein Ringer gewinnt regelkonform, indem er den Gegner aus dem Ring drängt oder ihn mit einem anderen Körperteil als den Fußsohlen den Boden berühren lässt. Profi-Sumō bewahrt aufwendige Zeremonien und ein Rangsystem."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Zusammenstellung des Kojiki"
+        ],
+        [
+          "720",
+          "Zusammenstellung des Nihon Shoki"
+        ],
+        [
+          "1603–1868",
+          "Berufliche Entwicklung in der Edo-Zeit"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
     }
   },
   "Bodybuilding": {
@@ -5357,6 +6595,52 @@
         [
           "1901",
           "المسابقة الكبرى في لندن"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kulturystyka",
+      "date": "1901 (współczesne zawody)",
+      "place": "Londyn, Wielka Brytania",
+      "overview": [
+        "Kultura fizyczna XIX wieku pomogła ukształtować kulturystykę jako dyscyplinę skupioną na rozwoju i prezentacji umięśnienia. Eugen Sandow zorganizował duży współczesny konkurs sylwetkowy w Royal Albert Hall 14 września 1901 roku. Późniejsze zawody i wyspecjalizowane organizacje rozszerzyły sport na świat."
+      ],
+      "rules": [
+        "W odróżnieniu od podnoszenia ciężarów zawody sylwetkowe oceniają rozwój mięśni, proporcje, symetrię i prezentację, a nie podniesiony ciężar. Kryteria sędziowania różnią się zależnie od kategorii."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition w Londynie"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Bodybuilding",
+      "date": "1901 (moderner Wettkampf)",
+      "place": "London, Vereinigtes Königreich",
+      "overview": [
+        "Die Körperkultur des 19. Jahrhunderts förderte Bodybuilding als Disziplin, die auf Muskelentwicklung und Präsentation ausgerichtet ist. Eugen Sandow veranstaltete am 14. September 1901 in der Royal Albert Hall einen bedeutenden modernen Körperbauwettbewerb. Spätere Wettkämpfe und Fachorganisationen verbreiteten den Sport international."
+      ],
+      "rules": [
+        "Anders als beim Gewichtheben beurteilen Körperbauwettbewerbe Muskelentwicklung, Proportionen, Symmetrie und Präsentation statt des gehobenen Gewichts. Wertungskriterien variieren nach Kategorie."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition in London"
         ]
       ],
       "sources": [
@@ -5477,6 +6761,52 @@
           "https://www.powerlifting.sport/federation/history/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Trójbój siłowy",
+      "date": "1971–1973 (międzynarodowe etapy rozwoju)",
+      "place": "Stany Zjednoczone",
+      "overview": [
+        "Trójbój siłowy wywodzi się z zawodów siłowych obejmujących boje inne niż w olimpijskim podnoszeniu ciężarów. Międzynarodowe mistrzostwa odbyły się w Yorku w Pensylwanii w 1971 roku. IPF powstała w 1972 roku; jej pierwsze oficjalne mistrzostwa świata odbyły się w Harrisburgu w 1973 roku."
+      ],
+      "rules": [
+        "Trzy boje to przysiad, wyciskanie leżąc i martwy ciąg. Suma najlepszej udanej próby w każdym boju określa wynik w danej kategorii."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Założenie Międzynarodowej Federacji Trójboju Siłowego"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kraftdreikampf",
+      "date": "1971–1973 (internationale Meilensteine)",
+      "place": "USA",
+      "overview": [
+        "Kraftdreikampf entstand aus Kraftwettbewerben mit Hebeübungen, die sich vom olympischen Gewichtheben unterschieden. 1971 fand in York, Pennsylvania, eine internationale Meisterschaft statt. 1972 wurde die IPF gegründet; ihre erste offizielle Weltmeisterschaft fand 1973 in Harrisburg statt."
+      ],
+      "rules": [
+        "Die drei Wettkampfdisziplinen sind Kniebeuge, Bankdrücken und Kreuzheben. Die Summe des besten gültigen Versuchs jeder Disziplin bestimmt das Ergebnis in der jeweiligen Kategorie."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Gründung der International Powerlifting Federation"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
     }
   },
   "Strongman": {
@@ -5581,6 +6911,52 @@
         [
           "1977",
           "أول مسابقة لأقوى رجل في العالم"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Strongman",
+      "date": "1977 (debiut World's Strongest Man)",
+      "place": "USA; starsze tradycje siłowe na świecie",
+      "overview": [
+        "Tradycyjne pokazy siły istniały na długo przed zorganizowanymi zawodami strongman. Konkurs World's Strongest Man rozpoczął się w 1977 roku, a pierwszą edycję wygrał Bruce Wilhelm. Format połączył różnorodne zadania siłowe w jednym telewizyjnym konkursie i pomógł spopularyzować współczesny sport."
+      ],
+      "rules": [
+        "Konkurencje mogą obejmować noszenie, ciągnięcie, wyciskanie lub załadunek ciężkich przedmiotów. Wyniki zależą od czasu, dystansu, powtórzeń lub ciężaru, a punkty sumuje się z poszczególnych konkurencji."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Pierwszy konkurs World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Strongman",
+      "date": "1977 (Debüt von World's Strongest Man)",
+      "place": "USA; ältere Krafttraditionen weltweit",
+      "overview": [
+        "Traditionelle Kraftakte sind wesentlich älter als organisierte Strongman-Wettkämpfe. World's Strongest Man begann 1977; Bruce Wilhelm gewann die erste Ausgabe. Das Format vereinte unterschiedliche Kraftaufgaben in einem Fernseh-Wettbewerb und trug zur Popularisierung des modernen Sports bei."
+      ],
+      "rules": [
+        "Disziplinen können das Tragen, Ziehen, Drücken oder Verladen schwerer Gegenstände umfassen. Ergebnisse hängen von Zeit, Strecke, Wiederholungen oder Gewicht ab; Punkte werden über die Disziplinen summiert."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Erster World's-Strongest-Man-Wettkampf"
         ]
       ],
       "sources": [
@@ -5701,6 +7077,52 @@
           "https://www.thearmwrestlingarchives.com/golden-age-results.html"
         ]
       ]
+    },
+    "pl": {
+      "title": "Siłowanie na rękę",
+      "date": "Lata 70. XX wieku (udokumentowane mistrzostwa międzynarodowe)",
+      "place": "Wiele krajów; współczesna rywalizacja w Ameryce Północnej i innych regionach",
+      "overview": [
+        "Siłowanie na rękę jest rozpowszechnioną tradycyjną próbą siły bez ustalonego jednego wynalazcy. Zapisy turniejów z lat 70. XX wieku dokumentują rozwój zorganizowanych mistrzostw międzynarodowych. Wyspecjalizowane federacje opracowały później standardy stołów, sędziowania i kategorii."
+      ],
+      "rules": [
+        "Przeciwnicy chwytają się za dłonie przy stole i próbują docisnąć dłoń drugiego zgodnie z przepisami. Zawody rozróżniają prawą i lewą rękę oraz kategorie wagowe lub wiekowe."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Udokumentowane turnieje światowe WAWF"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Armdrücken",
+      "date": "1970er Jahre (belegte internationale Meisterschaften)",
+      "place": "Mehrere Länder; moderner organisierter Wettkampf in Nordamerika und anderswo",
+      "overview": [
+        "Armdrücken ist ein verbreiteter traditioneller Kraftwettkampf ohne feststehenden einzelnen Erfinder. Turnieraufzeichnungen der 1970er Jahre belegen das Wachstum organisierter internationaler Meisterschaften. Fachverbände entwickelten anschließend standardisierte Tische, Kampfrichterregeln und Kategorien."
+      ],
+      "rules": [
+        "Gegner greifen sich an einem Tisch an den Händen und versuchen, die Hand des anderen regelkonform niederzudrücken. Wettkämpfe unterscheiden rechten und linken Arm sowie Gewichts- oder Altersklassen."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Belegte WAWF-Weltturniere"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
     }
   },
   "Kettlebell sport": {
@@ -5805,6 +7227,52 @@
         [
           "1948",
           "مسابقة منظمة لرفع الأثقال الكروية في موسكو"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Sport odważnikowy",
+      "date": "1948 (etap zorganizowanych zawodów)",
+      "place": "Moskwa, Związek Radziecki",
+      "overview": [
+        "Podnoszenie odważników kulowych wyrosło ze starszych tradycji siłowych i kultury fizycznej. Udokumentowane radzieckie zawody w Moskwie w 1948 roku stanowiły ważny etap zorganizowanego rozwoju. Późniejsze ujednolicenie wprowadziło serie na czas i kategorie wagowe; rozwinęły się zawody międzynarodowe."
+      ],
+      "rules": [
+        "Klasyczne konkurencje obejmują podrzut, rwanie i długi cykl. Zawodnicy wykonują powtarzane podniesienia w określonym czasie; zasady zależą od federacji i zawodów."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Zorganizowane zawody odważnikowe w Moskwie"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kettlebell-Sport",
+      "date": "1948 (Meilenstein des organisierten Wettkampfs)",
+      "place": "Moskau, Sowjetunion",
+      "overview": [
+        "Kettlebell-Heben entwickelte sich aus älteren Kraft- und Körperkulturtraditionen. Ein belegter sowjetischer Wettkampf 1948 in Moskau markierte eine wichtige Etappe der organisierten Entwicklung. Spätere Standardisierung führte zeitlich begrenzte Serien und Gewichtsklassen ein; internationale Wettbewerbe entstanden."
+      ],
+      "rules": [
+        "Klassische Disziplinen sind Stoßen, Reißen und langer Zyklus. Athleten führen wiederholte Hebungen innerhalb eines Zeitlimits aus; Regeln variieren nach Verband und Veranstaltung."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Organisierter Kettlebell-Wettkampf in Moskau"
         ]
       ],
       "sources": [
@@ -5925,6 +7393,52 @@
           "https://wswcf.org/wswcf/about/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Street workout",
+      "date": "2011 (pierwsze mistrzostwa świata)",
+      "place": "Ryga, Łotwa; ruch rozwijany międzynarodowo",
+      "overview": [
+        "Street workout rozwinął się dzięki społecznościom trenującym na świeżym powietrzu z masą własnego ciała, na publicznych drążkach i innych przyrządach. Nie ma powszechnie uznanej daty powstania. W 2011 roku międzynarodowe mistrzostwa i porozumienie uczestników z dziewięciu państw wyznaczyły powstanie zorganizowanego ruchu międzynarodowego."
+      ],
+      "rules": [
+        "Formaty zawodów obejmują układy freestyle i konkurencje siłowe. Sędziowanie może uwzględniać trudność techniczną, wykonanie, kombinacje i powtórzenia według regulaminu."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Pierwsze mistrzostwa świata WSWCF i porozumienie międzynarodowe"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Street Workout",
+      "date": "2011 (Meilenstein der ersten Weltmeisterschaft)",
+      "place": "Riga, Lettland; international entwickelte Bewegung",
+      "overview": [
+        "Street Workout entwickelte sich in Gemeinschaften, die im Freien mit dem eigenen Körpergewicht an öffentlichen Stangen und anderen Geräten trainierten. Ein allgemein anerkanntes Gründungsdatum gibt es nicht. 2011 markierten eine internationale Meisterschaft und eine Vereinbarung unter Teilnehmern aus neun Ländern die Bildung einer organisierten internationalen Bewegung."
+      ],
+      "rules": [
+        "Wettkampfformate umfassen Freestyle-Übungen und kraftbasierte Disziplinen. Je nach Regelwerk können technische Schwierigkeit, Ausführung, Kombinationen und Wiederholungen bewertet werden."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Erste WSWCF-Weltmeisterschaft und internationale Vereinbarung"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
     }
   },
   "Functional fitness": {
@@ -6029,6 +7543,52 @@
         [
           "2007",
           "أول ألعاب كروس فيت"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Fitness funkcjonalny",
+      "date": "2007 (etap CrossFit Games)",
+      "place": "Kalifornia, USA; szersze korzenie treningowe",
+      "overview": [
+        "Trening funkcjonalny jest szerokim podejściem, a nie sportem z jednym wynalazcą. Fitness funkcjonalny jako rywalizacja zyskał rozgłos w pierwszej dekadzie XXI wieku, szczególnie dzięki pierwszym CrossFit Games w 2007 roku. Format łączył zróżnicowane próby sprawności fizycznej zamiast specjalizacji w jednym ruchu."
+      ],
+      "rules": [
+        "Konkurencje mogą łączyć podnoszenie ciężarów, gimnastykę i zadania wytrzymałościowe. Zawodnicy są klasyfikowani według czasu, powtórzeń, obciążenia lub innych określonych miar; przepisy zależą od organizatora."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Pierwsze CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Funktionelle Fitness",
+      "date": "2007 (Meilenstein der CrossFit Games)",
+      "place": "Kalifornien, USA; breitere Trainingswurzeln",
+      "overview": [
+        "Funktionelles Training ist ein breiter Ansatz und kein Sport mit einem einzelnen Erfinder. Wettkampforientierte funktionelle Fitness wurde in den 2000er Jahren bekannter, insbesondere durch die ersten CrossFit Games 2007. Das Format vereinte unterschiedliche Tests körperlicher Leistungsfähigkeit statt der Spezialisierung auf eine einzelne Bewegung."
+      ],
+      "rules": [
+        "Wettkämpfe können Hebe-, Turn- und Ausdaueraufgaben verbinden. Athleten werden nach Zeit, Wiederholungen, Last oder anderen festgelegten Messgrößen eingestuft; Regeln unterscheiden sich je nach Veranstalter."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Erste CrossFit Games"
         ]
       ],
       "sources": [
