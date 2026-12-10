@@ -23449,6 +23449,50 @@
           "https://www.fei.org/stories/sport/eventing/history-eventing"
         ]
       ]
+    },
+    "ro": {
+      "date": "1912",
+      "place": "Stockholm, Suedia",
+      "overview": [
+        "Concursul complet de echitație provine din testele militare de versatilitate și rezistență ale cailor și călăreților. Debutul olimpic a avut loc în 1912. Competiția modernă s-a dezvoltat în trei faze complementare."
+      ],
+      "rules": [
+        "Dresajul, proba de teren și săriturile peste obstacole testează abilități diferite. Penalizările se cumulează, iar controalele veterinare și regulile de bunăstare protejează caii."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1912",
+      "place": "ستوكهولم، السويد",
+      "overview": [
+        "نشأت الفروسية الثلاثية من الاختبارات العسكرية لتعدد مهارات الخيول والفرسان وقدرتهم على التحمل. ظهرت أولمبياً عام 1912 وتطورت المنافسة الحديثة إلى ثلاث مراحل متكاملة."
+      ],
+      "rules": [
+        "يختبر الترويض وسباق اختراق الضاحية وقفز الحواجز مهارات مختلفة. تجمع العقوبات عبر المراحل، وتحمي الفحوص البيطرية وقواعد الرفاه الخيول."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "الظهور الأولمبي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
     }
   },
   "Polo": {
@@ -23517,6 +23561,50 @@
           "https://polomuseum.org/history-of-polo/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Origini antice; data exactă incertă",
+      "place": "Asia; dezvoltare internațională ulterioară",
+      "overview": [
+        "Polo provine din jocurile antice asiatice cu minge practicate călare. Originea exactă este incertă. Polo modern de club s-a răspândit prin India și Marea Britanie în secolul al XIX-lea, apoi la nivel internațional."
+      ],
+      "rules": [
+        "În polo în aer liber, două echipe de câte patru călăreți folosesc crose pentru a trimite mingea în poarta adversă. Meciurile sunt împărțite în perioade numite chukka."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Extinderea polo-ului modern de club"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "جذور قديمة؛ التاريخ الدقيق غير مؤكد",
+      "place": "آسيا؛ تطور دولي لاحق",
+      "overview": [
+        "نشأ البولو من ألعاب الكرة القديمة على ظهور الخيل في آسيا. وأصله الدقيق غير مؤكد. انتشر البولو الحديث في الأندية عبر الهند وبريطانيا خلال القرن التاسع عشر ثم تطور دولياً."
+      ],
+      "rules": [
+        "في البولو في الهواء الطلق يستخدم فريقان من أربعة فرسان مطارق لإدخال الكرة في مرمى الخصم. تقسم المباريات إلى فترات تسمى تشوكا."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "انتشار البولو الحديث في الأندية"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
     }
   },
   "Horse racing": {
@@ -23577,6 +23665,50 @@
         [
           "XVIII століття",
           "Поширення організованих британських перегонів"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Origini antice; secolul al XVIII-lea (dezvoltare britanică)",
+      "place": "Tradiții antice mondiale; Marea Britanie",
+      "overview": [
+        "Cursele de cai au antecedente antice în multe societăți. Cursele organizate au devenit o parte importantă a culturii sportive britanice în secolul al XVIII-lea, cu reguli și reuniuni din ce în ce mai formalizate."
+      ],
+      "rules": [
+        "Caii concurează pe o distanță stabilită, ordinea sosirii determinând rezultatul. Cursele pe plat și cele cu obstacole au regulamente separate. Supravegherea veterinară și bunăstarea animalelor sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "18th century",
+          "Extinderea curselor britanice organizate"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "جذور قديمة؛ القرن الثامن عشر (التطور البريطاني)",
+      "place": "تقاليد قديمة عالمية؛ بريطانيا العظمى",
+      "overview": [
+        "لسباقات الخيل سوابق قديمة في مجتمعات عديدة. وأصبحت السباقات المنظمة جزءاً مهماً من الثقافة الرياضية البريطانية في القرن الثامن عشر، مع تزايد تنظيم القواعد والفعاليات."
+      ],
+      "rules": [
+        "تتنافس الخيول على مسافة محددة ويحدد ترتيب الوصول النتيجة. وللسباقات المسطحة وسباقات الحواجز قواعد منفصلة. الإشراف البيطري ورفاه الحيوانات ضروريان."
+      ],
+      "timeline": [
+        [
+          "18th century",
+          "انتشار سباقات الخيل البريطانية المنظمة"
         ]
       ],
       "sources": [
@@ -23665,6 +23797,58 @@
           "https://academic.oup.com/edited-volume/63510/chapter/580711980"
         ]
       ]
+    },
+    "ro": {
+      "date": "1920 (reper olimpic); 1983 (recunoaștere FEI)",
+      "place": "Europa; Anvers, Belgia (1920)",
+      "overview": [
+        "Voltișa ecvestră s-a dezvoltat din exercițiile de gimnastică pe cal și tradițiile călăriei. O probă înrudită a figurat la Jocurile Olimpice de la Anvers din 1920. FEI a recunoscut voltișa modernă în 1983."
+      ],
+      "rules": [
+        "Sportivii individuali sau echipele execută exerciții de gimnastică pe un cal care se deplasează în cerc sub controlul unui lonjor. Arbitrajul ia în considerare execuția, prezentarea artistică și mișcarea calului."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Concurs olimpic de voltișă"
+        ],
+        [
+          "1983",
+          "Recunoașterea disciplinei de către FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1920 (محطة أولمبية)؛ 1983 (اعتراف FEI)",
+      "place": "أوروبا؛ أنتويرب، بلجيكا (1920)",
+      "overview": [
+        "تطور الجمباز على ظهور الخيل من التمارين الجمبازية على الخيل وتقاليد الفروسية. ظهرت منافسة ذات صلة في أولمبياد أنتويرب عام 1920. واعترف الاتحاد الدولي للفروسية بالاختصاص الحديث عام 1983."
+      ],
+      "rules": [
+        "يؤدي الأفراد أو الفرق تمارين جمبازية على حصان يتحرك في دائرة تحت إشراف مدرب يتحكم به بحبل. ويشمل التحكيم التنفيذ والأداء الفني وحركة الحصان."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "منافسة الجمباز على الخيل الأولمبية"
+        ],
+        [
+          "1983",
+          "اعتراف FEI بالاختصاص"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
     }
   },
   "Endurance riding": {
@@ -23725,6 +23909,50 @@
         [
           "1982",
           "Визнання дисципліни FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1982 (recunoaștere FEI)",
+      "place": "Dezvoltare internațională",
+      "overview": [
+        "Călăria pe distanțe lungi își are rădăcinile în transport și deplasări militare. Competițiile moderne de anduranță s-au dezvoltat ca teste reglementate ale rezistenței. FEI a recunoscut disciplina în 1982."
+      ],
+      "rules": [
+        "Calul și călărețul parcurg un traseu lung stabilit. Inspecțiile veterinare evaluează capacitatea calului de a continua. Timpul final contează numai împreună cu respectarea regulilor de concurs și bunăstare."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Recunoașterea disciplinei de către FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1982 (اعتراف FEI)",
+      "place": "تطور دولي",
+      "overview": [
+        "تعود جذور ركوب الخيل لمسافات طويلة إلى النقل والتنقل العسكري. وتطورت منافسات التحمل الحديثة بوصفها اختبارات منظمة للقدرة على التحمل. واعترف الاتحاد الدولي للفروسية بهذا الاختصاص عام 1982."
+      ],
+      "rules": [
+        "يقطع الحصان والفارس مساراً طويلاً محدداً. وتقيّم الفحوص البيطرية قدرة الحصان على الاستمرار. ولا يعتد بزمن الوصول إلا مع الالتزام بقواعد المنافسة والرفاه."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "اعتراف FEI بالاختصاص"
         ]
       ],
       "sources": [
@@ -23801,6 +24029,50 @@
           "https://www.fide.com/about-fide/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1924 (fondarea FIDE)",
+      "place": "India și Asia (origini timpurii); Paris, Franța (1924)",
+      "overview": [
+        "Șahul a evoluat din jocuri asiatice de societate mai vechi și a dobândit o mare parte din forma modernă în Europa până la sfârșitul secolului al XV-lea. Federația internațională FIDE a fost fondată la Paris în 1924."
+      ],
+      "rules": [
+        "Doi jucători mută piesele după reguli distincte pe o tablă cu 64 de pătrate. Obiectivul este șah-matul; partidele se pot termina și la egalitate."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Fondarea FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1924 (تأسيس FIDE)",
+      "place": "الهند وآسيا (الجذور المبكرة)؛ باريس، فرنسا (1924)",
+      "overview": [
+        "تطور الشطرنج من ألعاب لوحية آسيوية أقدم واكتسب كثيراً من شكله الحديث في أوروبا بحلول نهاية القرن الخامس عشر. تأسس الاتحاد الدولي للشطرنج في باريس عام 1924."
+      ],
+      "rules": [
+        "يحرك لاعبان القطع وفق قواعد مختلفة على رقعة من 64 مربعاً. الهدف هو كش مات، وقد تنتهي المباراة أيضاً بالتعادل."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "تأسيس الاتحاد الدولي للشطرنج"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
     }
   },
   "Go": {
@@ -23869,6 +24141,50 @@
           "https://intergofed.org/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Origini antice; 1982 (IGF)",
+      "place": "China; ulterior Japonia, Coreea și întreaga lume",
+      "overview": [
+        "Jocul Go a apărut în China antică și a dezvoltat tradiții distincte în Asia de Est. Data exactă a inventării nu este cunoscută. Federația Internațională de Go a fost formată la Tokyo în 1982."
+      ],
+      "rules": [
+        "Jucătorii plasează alternativ pietre negre și albe pe o grilă, de obicei de 19 pe 19. Obiectivul este controlul teritoriului și capturarea pietrelor adverse conform regulilor de punctaj aplicabile."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Formarea IGF la Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "جذور قديمة؛ 1982 (IGF)",
+      "place": "الصين؛ ثم اليابان وكوريا والعالم",
+      "overview": [
+        "نشأت لعبة غو في الصين القديمة وتطورت لها تقاليد مميزة في شرق آسيا. لا يعرف تاريخ اختراعها بدقة. تأسس الاتحاد الدولي للغو في طوكيو عام 1982."
+      ],
+      "rules": [
+        "يتناوب اللاعبان وضع الحجارة السوداء والبيضاء على شبكة تكون عادة 19 في 19. الهدف السيطرة على المساحة وأسر حجارة الخصم وفق قواعد احتساب النقاط المعمول بها."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "تأسيس الاتحاد الدولي للغو في طوكيو"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
     }
   },
   "Esports": {
@@ -23929,6 +24245,50 @@
         [
           "1972",
           "Турнір Spacewar у Стенфорді"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1972 (turneu timpuriu documentat)",
+      "place": "Universitatea Stanford, California, SUA",
+      "overview": [
+        "Un turneu timpuriu documentat de jocuri video a avut loc la Stanford la 19 octombrie 1972, având ca joc Spacewar! Ulterior, concursurile arcade, calculatoarele conectate în rețea și jocurile online multiplayer au susținut dezvoltarea ligilor profesionale și competițiilor internaționale."
+      ],
+      "rules": [
+        "Persoanele sau echipele concurează în jocuri video conform regulilor specifice fiecărui titlu. Fair-play-ul, măsurile împotriva trișării, formatele turneelor și bunăstarea jucătorilor sunt importante."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Turneul Spacewar de la Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1972 (بطولة مبكرة موثقة)",
+      "place": "جامعة ستانفورد، كاليفورنيا، الولايات المتحدة",
+      "overview": [
+        "أقيمت بطولة مبكرة موثقة لألعاب الفيديو في ستانفورد يوم 19 أكتوبر 1972 وشملت لعبة Spacewar! ثم ساهمت مسابقات الآركيد والحواسيب المتصلة بالشبكات والألعاب الجماعية عبر الإنترنت في تطوير الدوريات الاحترافية والمنافسات الدولية."
+      ],
+      "rules": [
+        "يتنافس أفراد أو فرق في ألعاب الفيديو وفق قواعد كل لعبة. ويعد اللعب النزيه ومكافحة الغش وصيغ البطولات ورفاه اللاعبين أموراً مهمة."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "بطولة Spacewar في ستانفورد"
         ]
       ],
       "sources": [
@@ -24017,6 +24377,58 @@
           "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
         ]
       ]
+    },
+    "ro": {
+      "date": "Anii 1970",
+      "place": "Bronx, New York, SUA",
+      "overview": [
+        "Breaking-ul s-a dezvoltat în Bronx ca parte a culturii hip-hop, modelat de muzică, comunitățile de dans și confruntările creative. Au urmat competiții internaționale organizate. Debutul olimpic a avut loc la Paris în 2024."
+      ],
+      "rules": [
+        "Dansatorii concurează în confruntări, improvizând pe muzică și demonstrând tehnică, originalitate, muzicalitate și execuție. Sistemele de arbitraj diferă în funcție de eveniment."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Apariția breaking-ului"
+        ],
+        [
+          "2024",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "سبعينيات القرن العشرين",
+      "place": "برونكس، نيويورك، الولايات المتحدة",
+      "overview": [
+        "تطور البريكنغ في برونكس بوصفه جزءاً من ثقافة الهيب هوب، وتأثر بالموسيقى ومجتمعات الرقص والمواجهات الإبداعية. ثم ظهرت منافسات دولية منظمة. وكان ظهوره الأولمبي الأول في باريس عام 2024."
+      ],
+      "rules": [
+        "يتنافس الراقصون في مواجهات يرتجلون فيها على الموسيقى ويظهرون التقنية والأصالة والموسيقية وجودة التنفيذ. تختلف أنظمة التحكيم بحسب الفعالية."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "نشأة البريكنغ"
+        ],
+        [
+          "2024",
+          "الظهور الأولمبي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
     }
   },
   "DanceSport": {
@@ -24097,6 +24509,58 @@
           "https://www.worlddancesport.org/WDSF/History/History"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul XX",
+      "place": "Europa; dezvoltare internațională",
+      "overview": [
+        "Dansul sportiv de perechi s-a dezvoltat prin școli de dans, cluburi și evenimente internaționale în secolul XX. Organizațiile internaționale au consolidat regulile și arbitrajul, evoluând în cele din urmă spre Federația Mondială de Dans Sportiv."
+      ],
+      "rules": [
+        "Perechile sau grupurile execută dansuri pe muzică. Disciplinele standard și latino au stiluri distincte; arbitrii evaluează ritmul, tehnica, coordonarea și prezentarea."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Competiție televizată timpurie în Germania"
+        ],
+        [
+          "2012",
+          "Adoptarea denumirii WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "القرن العشرون",
+      "place": "أوروبا؛ تطور دولي",
+      "overview": [
+        "تطور الرقص التنافسي للأزواج عبر مدارس الرقص والأندية والفعاليات الدولية في القرن العشرين. ووحدت المنظمات الدولية القواعد والتحكيم وتطورت في النهاية إلى الاتحاد العالمي للرقص الرياضي."
+      ],
+      "rules": [
+        "يؤدي الأزواج أو المجموعات رقصات على الموسيقى. وللرقصات القياسية واللاتينية أساليب مميزة؛ ويقيم الحكام التوقيت والتقنية والتنسيق والعرض."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "منافسة مبكرة متلفزة في ألمانيا"
+        ],
+        [
+          "2012",
+          "اعتماد اسم WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
     }
   },
   "Sport aerobatics": {
@@ -24157,6 +24621,50 @@
         [
           "1960",
           "Перший чемпіонат світу FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1960 (primul campionat mondial)",
+      "place": "Bratislava, Cehoslovacia (1960)",
+      "overview": [
+        "Acrobația aeriană s-a dezvoltat din demonstrațiile aviatice timpurii și zborul de precizie organizat. FAI a organizat primul campionat mondial de acrobație la Bratislava în 1960. Acrobația cu aeronave motorizate și cea cu planoare au dezvoltat categorii competitive separate."
+      ],
+      "rules": [
+        "Piloții execută secvențe prescrise sau liber compuse de figuri aeriene în spațiu aerian reglementat. Arbitrii evaluează precizia și execuția. Pregătirea profesională și cerințele de siguranță aeronautică sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Primul campionat mondial FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1960 (أول بطولة عالمية)",
+      "place": "براتيسلافا، تشيكوسلوفاكيا (1960)",
+      "overview": [
+        "تطور الطيران الاستعراضي من العروض الجوية المبكرة والطيران الدقيق المنظم. أقام الاتحاد الدولي للطيران أول بطولة عالمية للاستعراض الجوي في براتيسلافا عام 1960. وتطورت فئات تنافسية منفصلة للطائرات الآلية والطائرات الشراعية."
+      ],
+      "rules": [
+        "يؤدي الطيارون تسلسلات محددة أو حرة التأليف من الحركات الجوية في مجال جوي منظم. ويقيم الحكام الدقة والتنفيذ. التدريب المهني ومتطلبات سلامة الطيران ضرورية."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "أول بطولة عالمية تحت إشراف FAI"
         ]
       ],
       "sources": [
@@ -24233,6 +24741,50 @@
           "https://airandspace.si.edu/explore/stories/air-racing"
         ]
       ]
+    },
+    "ro": {
+      "date": "1909 (reper internațional timpuriu)",
+      "place": "Reims, Franța",
+      "overview": [
+        "Cursele aeriene au apărut la scurt timp după aviația motorizată. Marele miting aviatic de lângă Reims din 1909 a inclus concursuri de viteză. Evenimentele ulterioare au încurajat îmbunătățirea performanțelor aeronavelor și dezvoltarea modelelor specializate pentru curse."
+      ],
+      "rules": [
+        "Aeronavele concurează pe trasee stabilite sau contra cronometru, după reguli specifice evenimentului. Licențierea aeronautică, spațiul aerian controlat și supravegherea siguranței sunt fundamentale."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Mitingul aviatic de la Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1909 (محطة دولية مبكرة)",
+      "place": "ريمس، فرنسا",
+      "overview": [
+        "ظهرت سباقات الطائرات بعد فترة وجيزة من ظهور الطيران الآلي. وشمل ملتقى الطيران الكبير قرب ريمس عام 1909 منافسات سرعة. وشجعت الفعاليات اللاحقة تحسين أداء الطائرات وتطوير تصاميم متخصصة للسباقات."
+      ],
+      "rules": [
+        "تتنافس الطائرات على مسارات محددة أو ضد الساعة وفق قواعد كل فعالية. تراخيص الطيران والمجال الجوي المراقب والإشراف على السلامة أمور أساسية."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "ملتقى الطيران في ريمس"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
     }
   },
   "Disc golf": {
@@ -24293,6 +24845,50 @@
         [
           "1976",
           "Створення PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1976 (fondarea PDGA)",
+      "place": "Statele Unite ale Americii",
+      "overview": [
+        "Discul de golf s-a dezvoltat din jocurile recreative de aruncare a discurilor zburătoare spre ținte. Turneele organizate au apărut în anii 1970, alături de ținte și trasee specializate. Asociația Profesională de Disc Golf a fost înființată în 1976."
+      ],
+      "rules": [
+        "Jucătorii aruncă discuri spre coșuri desemnate, urmărind să termine fiecare segment în cât mai puține aruncări. De obicei câștigă scorul total cel mai mic."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Fondarea PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1976 (تأسيس PDGA)",
+      "place": "الولايات المتحدة",
+      "overview": [
+        "تطور ديسك غولف من ألعاب الأقراص الطائرة الترفيهية التي تستهدف أهدافاً محددة. ظهرت البطولات المنظمة في السبعينيات إلى جانب الأهداف والمسارات المتخصصة. تأسست رابطة ديسك غولف الاحترافية عام 1976."
+      ],
+      "rules": [
+        "يرمي اللاعبون الأقراص نحو سلال محددة بهدف إكمال كل حفرة بأقل عدد ممكن من الرميات. ويفوز عادة صاحب أقل مجموع."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "تأسيس رابطة ديسك غولف الاحترافية"
         ]
       ],
       "sources": [
@@ -24393,6 +24989,66 @@
           "https://www.olympedia.org/sports/TOW"
         ]
       ]
+    },
+    "ro": {
+      "date": "1900 (debut olimpic)",
+      "place": "Tradiții mondiale; Paris, Franța (1900)",
+      "overview": [
+        "Tragerea frânghiei are tradiții îndelungate în numeroase culturi. A figurat în programul olimpic din 1900 până în 1920. Federația internațională TWIF a fost fondată la Londra în 1960."
+      ],
+      "rules": [
+        "Echipele trag de capetele opuse ale unei frânghii pentru a deplasa un marcaj dincolo de o linie stabilită. Competițiile folosesc categorii de greutate, dimensiuni definite ale echipelor și reguli de siguranță."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debut olimpic"
+        ],
+        [
+          "1920",
+          "Ultima apariție olimpică"
+        ],
+        [
+          "1960",
+          "Fondarea TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1900 (الظهور الأولمبي الأول)",
+      "place": "تقاليد عالمية؛ باريس، فرنسا (1900)",
+      "overview": [
+        "لشد الحبل تقاليد عريقة في ثقافات عديدة. وأدرج في البرنامج الأولمبي من 1900 حتى 1920. تأسس الاتحاد الدولي لشد الحبل في لندن عام 1960."
+      ],
+      "rules": [
+        "يسحب فريقان طرفي الحبل المتقابلين لنقل علامة إلى ما بعد خط محدد. وتستخدم المنافسات فئات الوزن وأعداداً محددة لأعضاء الفرق وقواعد السلامة."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "الظهور الأولمبي الأول"
+        ],
+        [
+          "1920",
+          "آخر ظهور أولمبي"
+        ],
+        [
+          "1960",
+          "تأسيس الاتحاد الدولي لشد الحبل"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
     }
   },
   "Trampolining": {
@@ -24477,6 +25133,66 @@
         [
           "2000",
           "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1964 (primele campionate mondiale)",
+      "place": "Londra, Regatul Unit (1964)",
+      "overview": [
+        "Trampolining este o altă denumire a gimnasticii la trambulină, nu un sport distinct de intrarea Trampoline din catalog. Primele campionate mondiale au avut loc la Londra în 1964. Administrarea internațională a fost integrată în FIG în 1998, urmată de competiția olimpică din 2000."
+      ],
+      "rules": [
+        "Sportivii execută exerciții aeriene controlate pe trambulină. Familia competițională mai largă include trambulina individuală și sincronizată, dubla mini-trambulină și tumbling. Supravegherea specializată este esențială."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Primele campionate mondiale"
+        ],
+        [
+          "1998",
+          "Integrarea în FIG"
+        ],
+        [
+          "2000",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    },
+    "ar": {
+      "date": "1964 (أول بطولات العالم)",
+      "place": "لندن، المملكة المتحدة (1964)",
+      "overview": [
+        "الترامبولين تسمية أخرى للجمباز على الترامبولين، وليس رياضة مستقلة عن مدخل Trampoline في الدليل. أقيمت أول بطولات العالم في لندن عام 1964. ودمجت الإدارة الدولية في الاتحاد الدولي للجمباز عام 1998، ثم جاءت المنافسة الأولمبية عام 2000."
+      ],
+      "rules": [
+        "يؤدي الرياضيون تمارين هوائية مضبوطة على الترامبولين. وتشمل العائلة التنافسية الأوسع الترامبولين الفردي والمتزامن والترامبولين المزدوج الصغير والتَمبْلِنغ (الحركات الأرضية البهلوانية). الإشراف المتخصص ضروري."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "أول بطولات العالم"
+        ],
+        [
+          "1998",
+          "الاندماج في الاتحاد الدولي للجمباز"
+        ],
+        [
+          "2000",
+          "الظهور الأولمبي الأول"
         ]
       ],
       "sources": [
