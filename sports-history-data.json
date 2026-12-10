@@ -12359,6 +12359,52 @@
           "https://www.rei.com/blog/?p=48913"
         ]
       ]
+    },
+    "pl": {
+      "title": "Sandboarding",
+      "date": "Od połowy do końca XX wieku (współczesny rozwój)",
+      "place": "USA, Ameryka Południowa i inne regiony",
+      "overview": [
+        "Historyczne początki zjeżdżania po piaszczystych zboczach są niepewne. Twierdzenia o starożytnym sandboardingu nie są dobrze udokumentowane. Współczesna jazda na desce po wydmach rozwijała się w XX wieku w kilku regionach, m.in. na południowym zachodzie USA, a później zyskała popularność w Ameryce Południowej i innych miejscach."
+      ],
+      "rules": [
+        "Zawodnicy zjeżdżają po piaszczystych zboczach na specjalnych deskach. Zawody mogą oceniać prędkość lub manewry zgodnie z lokalnymi zasadami. Upał, ukształtowanie terenu i upadki stanowią istotne zagrożenia."
+      ],
+      "timeline": [
+        [
+          "1960s–1970s",
+          "Rosnąca popularność współczesnej rekreacji"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Sandboarding",
+      "date": "Mitte bis Ende des 20. Jahrhunderts (moderne Entwicklung)",
+      "place": "USA, Südamerika und andere Regionen",
+      "overview": [
+        "Die historischen Ursprünge des Gleitens auf Sandhängen sind ungewiss. Behauptungen über antikes Sandboarding sind nicht sicher belegt. Das moderne Fahren auf Dünen entwickelte sich im 20. Jahrhundert in mehreren Regionen, darunter im Südwesten der USA, und wurde später in Südamerika und anderswo beliebt."
+      ],
+      "rules": [
+        "Fahrer gleiten auf speziell konstruierten Brettern Sandhänge hinab. Organisierte Wettbewerbe können Geschwindigkeit oder Manöver nach örtlichen Regeln bewerten. Hitze, Gelände und Stürze sind wichtige Gefahren."
+      ],
+      "timeline": [
+        [
+          "1960s–1970s",
+          "Zunehmende moderne Freizeitpraxis"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
     }
   },
   "Slacklining": {
@@ -12471,6 +12517,52 @@
           "https://www.slacklineinternational.org/what-is-slacklining/"
         ]
       ]
+    },
+    "pl": {
+      "title": "Slackline",
+      "date": "Początek lat 80. XX wieku",
+      "place": "Yosemite, Kalifornia, USA",
+      "overview": [
+        "Slackline wyłonił się ze społeczności wspinaczkowych Yosemite jako odrębna praktyka na elastycznej taśmie. W przeciwieństwie do tradycyjnego chodzenia po linie elastyczna taśma porusza się pod zawodnikiem. Rekreacja rozszerzyła się na parki, edukację i specjalistyczne formaty zawodów."
+      ],
+      "rules": [
+        "Dyscypliny obejmują balansowanie i trickline; zależnie od formatu ocenia się dystans lub wykonanie. Highline to odrębna odmiana wysokiego ryzyka wymagająca specjalistycznej wiedzy i systemów bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "Early 1980s",
+          "Powstanie samodzielnej praktyki slackline"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Slacklinen",
+      "date": "Frühe 1980er Jahre",
+      "place": "Yosemite, Kalifornien, USA",
+      "overview": [
+        "Slacklinen entstand in der Klettergemeinschaft von Yosemite als eigenständige Praxis auf flexiblem Bandmaterial. Anders als beim traditionellen Seiltanz bewegt sich das elastische Band unter dem Athleten. Die Freizeitpraxis verbreitete sich in Parks, Bildungseinrichtungen und speziellen Wettkampfformaten."
+      ],
+      "rules": [
+        "Disziplinen umfassen Balancieren und Tricklinen; je nach Format werden Strecke oder Darbietung bewertet. Highlinen ist eine eigenständige, besonders riskante Variante, die Fachkenntnisse und Sicherheitssysteme erfordert."
+      ],
+      "timeline": [
+        [
+          "Early 1980s",
+          "Entstehung des eigenständigen Slacklinens"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
     }
   },
   "Formula racing": {
@@ -12575,6 +12667,52 @@
         [
           "1950",
           "أول بطولة عالم للفورمولا 1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Wyścigi samochodów jednomiejscowych",
+      "date": "1950",
+      "place": "Silverstone, Wielka Brytania (pierwsza runda mistrzostw F1)",
+      "overview": [
+        "Wyścigi formuł wyewoluowały z wczesnych zawodów Grand Prix i stosują przepisy techniczne określające dopuszczone samochody. FIA uruchomiła mistrzostwa świata Formuły 1 w 1950 roku. Kolejne formuły zapewniły różne poziomy rywalizacji i ścieżki rozwoju kierowców."
+      ],
+      "rules": [
+        "Kierowcy ścigają się specjalnie skonstruowanymi samochodami jednomiejscowymi na regulaminowych torach. Wyniki zależą od kolejności na mecie, a każdą serię regulują przepisy techniczne i sportowe."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Pierwsze mistrzostwa świata Formuły 1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Formelsport",
+      "date": "1950",
+      "place": "Silverstone, Vereinigtes Königreich (erster F1-WM-Lauf)",
+      "overview": [
+        "Der Formelsport entwickelte sich aus frühen Grand-Prix-Rennen und verwendet technische Vorschriften zur Zulassung von Fahrzeugen. Die FIA startete 1950 die Formel-1-Weltmeisterschaft. Weitere Formeln boten anschließend unterschiedliche Wettbewerbsstufen und Entwicklungsmöglichkeiten für Fahrer."
+      ],
+      "rules": [
+        "Fahrer treten in eigens konstruierten Einsitzern auf reglementierten Rennstrecken an. Die Ergebnisse richten sich nach der Zielplatzierung; technische und sportliche Vorschriften regeln jede Serie."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Erste Formel-1-Weltmeisterschaft"
         ]
       ],
       "sources": [
@@ -12715,6 +12853,60 @@
           "https://www.fia.com/news/blink-eye-40-years-disappeared"
         ]
       ]
+    },
+    "pl": {
+      "title": "Rajdy samochodowe",
+      "date": "1911 (przełomowy Rajd Monte Carlo)",
+      "place": "Monako i Europa",
+      "overview": [
+        "Wczesne rajdy łączyły nawigację i podróż między punktami kontrolnymi. Pierwszy Rajd Monte Carlo w 1911 roku stał się ważnym wydarzeniem w historii dyscypliny. Wprowadzone w kolejnych dekadach odcinki specjalne na czas przesunęły rywalizację w kierunku prędkości na kontrolowanych drogach; rozwinęły się międzynarodowe mistrzostwa."
+      ],
+      "rules": [
+        "Kierowca i pilot współpracują na odcinkach mierzonych czasowo. Zwykle wygrywa najniższy łączny czas z karami. Jazda sportowa odbywa się na zatwierdzonych trasach."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Pierwszy Rajd Monte Carlo"
+        ],
+        [
+          "1953",
+          "Wczesne międzynarodowe mistrzostwa rajdowe FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Rallyesport",
+      "date": "1911 (Meilenstein Rallye Monte Carlo)",
+      "place": "Monaco und Europa",
+      "overview": [
+        "Frühe Rallyes verbanden Navigation und Fahrten zwischen Kontrollpunkten. Die erste Rallye Monte Carlo 1911 wurde zu einem Meilenstein. In späteren Jahrzehnten eingeführte gezeitete Wertungsprüfungen verlagerten den Wettbewerb auf Geschwindigkeit auf kontrollierten Straßen; internationale Meisterschaften entstanden."
+      ],
+      "rules": [
+        "Fahrer und Beifahrer arbeiten auf gezeiteten Etappen zusammen. Die niedrigste Gesamtzeit einschließlich Strafen bestimmt normalerweise den Sieger. Wettbewerbsfahrten gehören auf zugelassene Strecken."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Erste Rallye Monte Carlo"
+        ],
+        [
+          "1953",
+          "Frühe internationale FIA-Rallyemeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
     }
   },
   "Karting": {
@@ -12819,6 +13011,52 @@
         [
           "خمسينيات القرن العشرين",
           "تطوير مركبات الكارت الحديثة"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Karting",
+      "date": "Lata 50. XX wieku",
+      "place": "Stany Zjednoczone",
+      "overview": [
+        "Współczesny karting rozwinął się z niewielkich pojazdów silnikowych budowanych przez entuzjastów w USA w latach 50. Specjalistyczne tory i zorganizowane klasy uczyniły karting dostępną formą sportu motorowego. Stał się ważnym środowiskiem szkoleniowym wielu kierowców wyścigowych."
+      ],
+      "rules": [
+        "Kierowcy rywalizują w lekkich otwartych pojazdach na specjalnych torach. Klasy różnią się wiekiem zawodników, silnikiem i specyfikacją techniczną; zawody odbywają się zgodnie z przepisami sportowymi i bezpieczeństwa."
+      ],
+      "timeline": [
+        [
+          "1950s",
+          "Rozwój współczesnych gokartów"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kartsport",
+      "date": "1950er Jahre",
+      "place": "USA",
+      "overview": [
+        "Moderner Kartsport entwickelte sich aus kompakten Motorfahrzeugen, die Enthusiasten in den USA in den 1950er Jahren bauten. Spezielle Strecken und organisierte Klassen machten Kartfahren zu einer zugänglichen Form des Motorsports. Es wurde zu einem wichtigen Trainingsumfeld vieler Rundstreckenfahrer."
+      ],
+      "rules": [
+        "Fahrer treten in leichten offenen Fahrzeugen auf speziellen Strecken an. Klassen unterscheiden sich nach Alter, Motor und technischen Spezifikationen; Rennen unterliegen Sport- und Sicherheitsregeln."
+      ],
+      "timeline": [
+        [
+          "1950s",
+          "Entwicklung moderner Karts"
         ]
       ],
       "sources": [
@@ -12959,6 +13197,60 @@
           "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
         ]
       ]
+    },
+    "pl": {
+      "title": "Drifting",
+      "date": "Lata 70. XX wieku (japońskie korzenie); 2017 (etap FIA)",
+      "place": "Japonia",
+      "overview": [
+        "Drifting wyrósł z japońskiej kultury motoryzacyjnej i rozwinął się w ocenianą rywalizację. Profesjonalne zawody przeniosły praktykę do kontrolowanych obiektów, a międzynarodowe serie poszerzyły publiczność. W 2017 roku FIA wprowadziła jednolite przepisy i pierwszy Intercontinental Drifting Cup w Tokio."
+      ],
+      "rules": [
+        "Sędziowie oceniają kontrolowany poślizg według takich kryteriów jak linia, kąt i wykonanie. Zawody pojedyncze i w parach mają określone przepisy; nie wolno wykonywać tej aktywności na drogach publicznych."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Japońskie korzenie"
+        ],
+        [
+          "2017",
+          "Pierwszy FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Driftsport",
+      "date": "1970er Jahre (japanische Wurzeln); 2017 (FIA-Meilenstein)",
+      "place": "Japan",
+      "overview": [
+        "Driften entstand aus der japanischen Autokultur und entwickelte sich zu einem bewerteten Wettbewerb. Professionelle Veranstaltungen verlagerten die Praxis auf kontrollierte Anlagen, internationale Serien erweiterten das Publikum. 2017 führte die FIA einheitliche Regeln ein und veranstaltete ihren ersten Intercontinental Drifting Cup in Tokio."
+      ],
+      "rules": [
+        "Kampfrichter bewerten kontrolliertes Querfahren anhand von Linie, Winkel und Ausführung. Einzel- und Tandemwettbewerbe folgen festgelegten Regeln; die Aktivität darf nicht auf öffentlichen Straßen ausgeübt werden."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Japanische Wurzeln"
+        ],
+        [
+          "2017",
+          "Erster FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
     }
   },
   "Motocross": {
@@ -13091,6 +13383,60 @@
           "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
         ]
       ]
+    },
+    "pl": {
+      "title": "Motocross",
+      "date": "1957 (mistrzostwa świata)",
+      "place": "Europa",
+      "overview": [
+        "Motocross wywodzi się z wczesnych terenowych zawodów motocyklowych. Międzynarodowe zawody drużynowe pomogły rozpowszechnić dyscyplinę po II wojnie światowej. Europejskie mistrzostwa klasy 500 cm³ uzyskały status mistrzostw świata w 1957 roku, a klasa 250 cm³ w 1962 roku."
+      ],
+      "rules": [
+        "Motocykliści rywalizują na zamkniętych torach terenowych z nierównościami i przeszkodami. Wyniki zależą od pozycji na mecie i punktów mistrzostw. Sprzęt ochronny i regulaminowe obiekty są niezbędne."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Mistrzostwa świata 500 cm³"
+        ],
+        [
+          "1962",
+          "Mistrzostwa świata 250 cm³"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Motocross",
+      "date": "1957 (Weltmeisterschaft)",
+      "place": "Europa",
+      "overview": [
+        "Motocross entwickelte sich aus frühen Motorrad-Geländewettbewerben. Internationale Mannschaftswettbewerbe förderten die Verbreitung nach dem Zweiten Weltkrieg. Die europäische 500-cm³-Meisterschaft erhielt 1957 WM-Status, die 250-cm³-Klasse folgte 1962."
+      ],
+      "rules": [
+        "Fahrer treten auf geschlossenen Geländestrecken mit Unebenheiten und Hindernissen an. Ergebnisse richten sich nach Rennplatzierungen und Meisterschaftspunkten. Schutzausrüstung und reglementierte Anlagen sind unerlässlich."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "500-cm³-Weltmeisterschaft"
+        ],
+        [
+          "1962",
+          "250-cm³-Weltmeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
     }
   },
   "Motorcycle road racing": {
@@ -13195,6 +13541,52 @@
         [
           "1949",
           "إطلاق بطولة العالم لسباقات الدراجات النارية على الطرق (الجائزة الكبرى)"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Wyścigi motocyklowe na torze",
+      "date": "1949 (mistrzostwa świata Grand Prix)",
+      "place": "Europa",
+      "overview": [
+        "Wyścigi szosowe powstały równolegle z wczesnym rozwojem motocykli. Zorganizowane zawody przekształciły się w międzynarodowe Grand Prix, a FIM uruchomiła mistrzostwa świata w 1949 roku. Klasy techniczne i specjalne tory ukształtowały później współczesne wyścigi motocyklowe."
+      ],
+      "rules": [
+        "Zawodnicy rywalizują na określonej liczbie okrążeń lub dystansie. Zawody regulują kategorie techniczne, kwalifikacje i zasady bezpieczeństwa. Współczesne Grand Prix i mistrzostwa motocykli produkcyjnych to odrębne formaty."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Uruchomienie mistrzostw świata Grand Prix w wyścigach szosowych"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Motorrad-Straßenrennsport",
+      "date": "1949 (Grand-Prix-Weltmeisterschaft)",
+      "place": "Europa",
+      "overview": [
+        "Straßenrennen entstanden parallel zur frühen Motorradtechnik. Organisierte Veranstaltungen entwickelten sich zu internationalen Grand-Prix-Wettbewerben, und die FIM startete 1949 ihre Weltmeisterschaft. Technische Klassen und spezielle Rennstrecken prägten anschließend den modernen Motorradrennsport."
+      ],
+      "rules": [
+        "Fahrer treten über eine bestimmte Rundenzahl oder Renndistanz an. Technische Kategorien, Qualifikation und Sicherheitsregeln bestimmen den Wettbewerb. Moderne Grand-Prix-Rennen und serienbasierte Meisterschaften sind unterschiedliche Formate."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Start der Straßenrennsport-Weltmeisterschaft Grand Prix"
         ]
       ],
       "sources": [
@@ -13315,6 +13707,52 @@
           "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
         ]
       ]
+    },
+    "pl": {
+      "title": "Żużel",
+      "date": "1936 (pierwszy finał światowy)",
+      "place": "Wembley, Londyn, Wielka Brytania; wcześniejsze korzenie międzynarodowe",
+      "overview": [
+        "Żużel motocyklowy wyrósł z wyścigów na ziemnych torach w kilku krajach na początku XX wieku. Zorganizowana rywalizacja stadionowa rozpowszechniła się, a Wembley gościło pierwszy oficjalny finał światowy w 1936 roku. Międzynarodowe mistrzostwa rozwijały się wokół specjalistycznych motocykli i krótkich wyścigów na owalu."
+      ],
+      "rules": [
+        "Zawodnicy rywalizują w krótkich biegach na owalnych torach o luźnej nawierzchni. Punkty przyznaje się według kolejności na mecie, a formaty mistrzostw łączą wiele biegów."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Pierwszy oficjalny finał światowy na Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Speedway",
+      "date": "1936 (erstes Weltfinale)",
+      "place": "Wembley, London, Vereinigtes Königreich; frühere internationale Wurzeln",
+      "overview": [
+        "Motorrad-Speedway entwickelte sich aus Dirt-Track-Rennen in mehreren Ländern im frühen 20. Jahrhundert. Organisierte Stadionwettbewerbe verbreiteten sich, und Wembley war 1936 Gastgeber des ersten offiziellen Weltfinales. Internationale Meisterschaften entwickelten sich um spezialisierte Motorräder und kurze Ovalrennen."
+      ],
+      "rules": [
+        "Fahrer treten in kurzen Läufen auf ovalen Bahnen mit losem Belag an. Punkte werden nach Zielreihenfolge vergeben; Meisterschaftsformate verbinden mehrere Läufe."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Erstes offizielles Weltfinale in Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
     }
   },
   "Drag racing": {
@@ -13427,6 +13865,52 @@
           "https://www.nhra.com/nhra-101/nhra-history"
         ]
       ]
+    },
+    "pl": {
+      "title": "Wyścigi równoległe",
+      "date": "1951 (założenie NHRA)",
+      "place": "Stany Zjednoczone",
+      "overview": [
+        "Wyścigi równoległe wywodzą się z amerykańskich prób przyspieszenia i kultury hot rodów. Wally Parks założył NHRA w 1951 roku, by organizować regulowane zawody i promować standardy bezpieczeństwa. Specjalne tory i klasy techniczne pomogły przekształcić nieformalne wyścigi w uznany sport."
+      ],
+      "rules": [
+        "Pojazdy rywalizują w przyspieszaniu po prostej na określonym dystansie. Systemy pomiaru czasu rejestrują wyniki i ustalają rezultat zgodnie z zasadami kategorii. Wyścigi muszą odbywać się na zatwierdzonych torach."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Założenie NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Drag Racing",
+      "date": "1951 (Gründung der NHRA)",
+      "place": "USA",
+      "overview": [
+        "Drag Racing entstand aus amerikanischen Beschleunigungswettbewerben und der Hot-Rod-Kultur. Wally Parks gründete 1951 die NHRA, um reglementierte Wettbewerbe zu organisieren und Sicherheitsstandards zu fördern. Spezielle Dragstrips und technische Klassen machten aus informellen Rennen einen anerkannten Sport."
+      ],
+      "rules": [
+        "Fahrzeuge beschleunigen auf gerader Strecke über eine festgelegte Distanz. Zeitmesssysteme erfassen Leistungen und bestimmen Ergebnisse nach den Regeln der jeweiligen Kategorie. Rennen müssen auf zugelassenen Dragstrips stattfinden."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Gründung der NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
     }
   },
   "Endurance racing": {
@@ -13531,6 +14015,52 @@
         [
           "1923",
           "أول سباق لومان لمدة 24 ساعة"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Wyścigi długodystansowe",
+      "date": "1923 (etap Le Mans)",
+      "place": "Le Mans, Francja",
+      "overview": [
+        "Wyścigi długodystansowe sprawdzają długotrwałą wydajność i niezawodność mechaniczną, a nie tylko prędkość. Pierwszy 24-godzinny wyścig Le Mans odbył się 26–27 maja 1923 roku. Z czasem wydarzenie i pokrewne mistrzostwa sprzyjały rozwojowi trwałości pojazdów, wydajności i strategii zespołów."
+      ],
+      "rules": [
+        "Zespoły dążą do pokonania największego dystansu w określonym czasie zgodnie z zasadami klasy. Zmiany kierowców, postoje w boksach, niezawodność i zarządzanie wyścigiem wpływają na wynik."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Pierwsze 24 godziny Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Langstreckenrennsport",
+      "date": "1923 (Meilenstein Le Mans)",
+      "place": "Le Mans, Frankreich",
+      "overview": [
+        "Langstreckenrennen prüfen dauerhafte Leistung und mechanische Zuverlässigkeit statt allein Geschwindigkeit. Die ersten 24 Stunden von Le Mans fanden am 26.–27. Mai 1923 statt. Im Laufe der Zeit förderten die Veranstaltung und verwandte Meisterschaften Entwicklungen bei Haltbarkeit, Effizienz und Teamstrategie."
+      ],
+      "rules": [
+        "Teams versuchen, innerhalb einer vorgegebenen Zeit die größte Distanz gemäß den Klassenregeln zurückzulegen. Fahrerwechsel, Boxenstopps, Zuverlässigkeit und Rennmanagement beeinflussen die Ergebnisse."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Erste 24 Stunden von Le Mans"
         ]
       ],
       "sources": [
@@ -13663,6 +14193,60 @@
         [
           "1975",
           "بطولة العالم للاتحاد الدولي للدراجات النارية"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Trial motocyklowy",
+      "date": "1964 (międzynarodowe zawody); 1975 (mistrzostwa świata)",
+      "place": "Europa, zwłaszcza Wielka Brytania",
+      "overview": [
+        "Trial motocyklowy rozwinął się z wczesnych prób niezawodności maszyn i kontroli motocykla w trudnym terenie. W 1964 roku utworzono międzynarodowe zawody, które później stały się mistrzostwami Europy. Status mistrzostw świata uzyskano w 1975 roku."
+      ],
+      "rules": [
+        "Zawodnicy pokonują oznaczone odcinki z przeszkodami, kładąc nacisk na równowagę i kontrolę zamiast prędkości. Za błędy, np. dotknięcie podłoża stopą, przyznaje się punkty karne według przepisów."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Utworzenie międzynarodowych zawodów"
+        ],
+        [
+          "1975",
+          "Mistrzostwa świata FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Motorradtrial",
+      "date": "1964 (internationaler Wettbewerb); 1975 (Weltmeisterschaft)",
+      "place": "Europa, besonders Großbritannien",
+      "overview": [
+        "Motorradtrial entwickelte sich aus frühen Prüfungen der Maschinenzuverlässigkeit und Fahrzeugbeherrschung in schwierigem Gelände. 1964 wurde ein internationaler Wettbewerb eingerichtet, der später zur Europameisterschaft wurde. 1975 folgte der Weltmeisterschaftsstatus."
+      ],
+      "rules": [
+        "Fahrer bewältigen markierte Hindernissektionen, wobei Gleichgewicht und Kontrolle statt Geschwindigkeit im Vordergrund stehen. Fehler wie das Aufsetzen eines Fußes werden gemäß den geltenden Regeln mit Strafpunkten belegt."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Einrichtung des internationalen Wettbewerbs"
+        ],
+        [
+          "1975",
+          "FIM-Weltmeisterschaft"
         ]
       ],
       "sources": [
@@ -13823,6 +14407,68 @@
           "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
         ]
       ]
+    },
+    "pl": {
+      "title": "Kolarstwo szosowe",
+      "date": "1896 (etap olimpijski)",
+      "place": "Europa; Ateny, Grecja (igrzyska)",
+      "overview": [
+        "Kolarstwo szosowe wyrosło z XIX-wiecznych wyścigów rowerowych. Wraz z ulepszaniem rowerów i dróg zawody długodystansowe zyskiwały popularność. Kolarstwo szosowe pojawiło się na pierwszych nowożytnych igrzyskach w 1896 roku, a struktury międzynarodowych mistrzostw rozwinęły się po założeniu UCI w 1900 roku."
+      ],
+      "rules": [
+        "Wyścigi szosowe premiują wytrzymałość, taktykę i pozycjonowanie w grupie. Jazda na czas porównuje czasy indywidualne lub zespołowe na określonej trasie. Wyścigi etapowe łączą wyniki z kilku dni."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debiut olimpijski"
+        ],
+        [
+          "1900",
+          "Założenie UCI"
+        ],
+        [
+          "1921",
+          "Pierwsze amatorskie mistrzostwa świata UCI na szosie"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Straßenradsport",
+      "date": "1896 (olympischer Meilenstein)",
+      "place": "Europa; Athen, Griechenland (Olympische Spiele)",
+      "overview": [
+        "Straßenradsport entstand aus Radrennen des 19. Jahrhunderts. Mit Verbesserungen der Fahrräder und Straßen wurden Langstreckenrennen zunehmend beliebt. Straßenradsport war 1896 bei den ersten Olympischen Spielen der Neuzeit vertreten; nach der Gründung der UCI 1900 entwickelten sich internationale Meisterschaftsstrukturen."
+      ],
+      "rules": [
+        "Straßenrennen belohnen Ausdauer, Taktik und Positionierung in der Gruppe. Zeitfahren vergleichen Einzel- oder Mannschaftszeiten auf festgelegten Strecken. Etappenrennen kombinieren Ergebnisse mehrerer Tage."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisches Debüt"
+        ],
+        [
+          "1900",
+          "Gründung der UCI"
+        ],
+        [
+          "1921",
+          "Erste UCI-Amateur-Straßenweltmeisterschaften"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
     }
   },
   "Track cycling": {
@@ -13947,6 +14593,60 @@
         [
           "1896",
           "الظهور الأولمبي الأول"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kolarstwo torowe",
+      "date": "1893 (etap mistrzostw świata)",
+      "place": "Chicago, USA; wcześniejsze korzenie europejskie i amerykańskie",
+      "overview": [
+        "Kolarstwo torowe wyrosło z wyścigów rowerowych na specjalnie zbudowanych owalnych torach. Mistrzostwa świata w Chicago w 1893 roku były ważnym etapem międzynarodowym. Kolarstwo torowe weszło do programu nowożytnych igrzysk w 1896 roku i rozwinęło konkurencje sprinterskie oraz wytrzymałościowe."
+      ],
+      "rules": [
+        "Zawodnicy rywalizują na profilowanym welodromie, używając specjalnych rowerów. Sprint, wyścig na dochodzenie, wyścig punktowy i inne konkurencje sprawdzają różne połączenia szybkości, wytrzymałości i taktyki."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Mistrzostwa świata na torze w Chicago"
+        ],
+        [
+          "1896",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Bahnradsport",
+      "date": "1893 (Weltmeisterschaftsmeilenstein)",
+      "place": "Chicago, USA; frühere europäische und amerikanische Wurzeln",
+      "overview": [
+        "Bahnradsport entstand aus Radrennen auf eigens gebauten Ovalbahnen. Die Weltmeisterschaften 1893 in Chicago waren ein bedeutender internationaler Meilenstein. Bahnradsport wurde 1896 olympisch und entwickelte Sprint- und Ausdauerdisziplinen."
+      ],
+      "rules": [
+        "Fahrer treten auf einer überhöhten Radrennbahn mit speziellen Fahrrädern an. Sprint, Verfolgung, Punktefahren und weitere Disziplinen prüfen unterschiedliche Kombinationen aus Geschwindigkeit, Ausdauer und Taktik."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Bahnweltmeisterschaften in Chicago"
+        ],
+        [
+          "1896",
+          "Olympisches Debüt"
         ]
       ],
       "sources": [
@@ -14107,6 +14807,68 @@
           "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
         ]
       ]
+    },
+    "pl": {
+      "title": "Kolarstwo górskie",
+      "date": "Lata 70. XX wieku (współczesny rozwój); 1990 (mistrzostwa UCI)",
+      "place": "Kalifornia, USA; szersze tradycje terenowe",
+      "overview": [
+        "Jazda terenowa na rowerze poprzedza współczesny rower górski. W latach 70. kalifornijskie społeczności rowerowe pomagały rozwijać specjalistyczne rowery na trudny teren. Rywalizacja międzynarodowa rozszerzyła się, a pierwsze mistrzostwa świata UCI w kolarstwie górskim odbyły się w Durango w 1990 roku; debiut olimpijski nastąpił w 1996 roku."
+      ],
+      "rules": [
+        "Cross-country łączy podjazdy i zjazdy w zróżnicowanym terenie. Downhill skupia się na zjazdach na czas, a inne formaty, np. enduro, łączą kilka odcinków według odrębnych zasad."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Rozwój współczesnych rowerów górskich"
+        ],
+        [
+          "1990",
+          "Mistrzostwa świata UCI w Durango"
+        ],
+        [
+          "1996",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Mountainbike-Sport",
+      "date": "1970er Jahre (moderne Entwicklung); 1990 (UCI-WM)",
+      "place": "Kalifornien, USA; weitere Geländeradtraditionen",
+      "overview": [
+        "Geländeradfahren ist älter als das moderne Mountainbike. In den 1970er Jahren halfen kalifornische Fahrgemeinschaften bei der Entwicklung spezieller Fahrräder für unwegsames Gelände. Der internationale Wettbewerb wuchs; 1990 fanden in Durango die ersten UCI-Mountainbike-Weltmeisterschaften statt, 1996 folgte das olympische Debüt."
+      ],
+      "rules": [
+        "Cross-Country verbindet Anstiege und Abfahrten in unterschiedlichem Gelände. Downhill betont gezeitete Abfahrten, während andere Formate wie Enduro mehrere Abschnitte nach eigenen Regeln kombinieren."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Entwicklung moderner Mountainbikes"
+        ],
+        [
+          "1990",
+          "UCI-Weltmeisterschaften in Durango"
+        ],
+        [
+          "1996",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
     }
   },
   "BMX racing": {
@@ -14231,6 +14993,60 @@
         [
           "2008",
           "الظهور الأولمبي الأول في بكين"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Wyścigi BMX",
+      "date": "Lata 70. XX wieku; 2008 (debiut olimpijski)",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "Bicycle motocross powstał, gdy młodzi rowerzyści naśladowali wyścigi motocyklowe na ziemnych torach. Zorganizowane kluby i specjalne kompaktowe rowery pomogły ustanowić BMX jako samodzielną dyscyplinę sportową. Dołączył do programu olimpijskiego w Pekinie w 2008 roku."
+      ],
+      "rules": [
+        "Zawodnicy ścigają się razem na krótkich trasach z profilowanymi zakrętami i skoczniami. Przyspieszenie, równowaga i panowanie nad rowerem wpływają na pozycję na mecie. Regulamin wymaga sprzętu ochronnego."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Rozwój zorganizowanych wyścigów BMX"
+        ],
+        [
+          "2008",
+          "Debiut olimpijski w Pekinie"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    },
+    "de": {
+      "title": "BMX-Racing",
+      "date": "1970er Jahre; 2008 (olympisches Debüt)",
+      "place": "Kalifornien, USA",
+      "overview": [
+        "Bicycle Motocross entstand, als junge Radfahrer Motorradrennen auf Erdstrecken nachahmten. Organisierte Vereine und spezielle kompakte Fahrräder etablierten BMX als eigenständige Wettkampfdisziplin. 2008 wurde es in Peking olympisch."
+      ],
+      "rules": [
+        "Fahrer treten gemeinsam auf kurzen Strecken mit Steilkurven und Sprüngen an. Beschleunigung, Gleichgewicht und Radbeherrschung beeinflussen die Zielplatzierung. Schutzausrüstung ist nach Wettkampfregeln vorgeschrieben."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Entwicklung organisierter BMX-Rennen"
+        ],
+        [
+          "2008",
+          "Olympisches Debüt in Peking"
         ]
       ],
       "sources": [
@@ -14371,6 +15187,60 @@
           "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
         ]
       ]
+    },
+    "pl": {
+      "title": "BMX freestyle",
+      "date": "Koniec lat 70. i lata 80. XX wieku; 2017 (mistrzostwa UCI)",
+      "place": "Stany Zjednoczone",
+      "overview": [
+        "BMX freestyle rozwinął się dzięki zawodnikom odkrywającym triki poza wyścigami BMX. Jazda uliczna, rampy i specjalnie budowane parki sprzyjały powstawaniu nowych stylów. UCI wprowadziła międzynarodowe mistrzostwa w 2017 roku; format park zadebiutował olimpijsko na Tokio 2020, rozegranym w 2021 roku."
+      ],
+      "rules": [
+        "Zawody freestyle oceniają układy według kryteriów takich jak trudność, wykonanie i oryginalność. Park wykorzystuje rampy i przeszkody, a inne odmiany obejmują flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Etap mistrzostw świata UCI"
+        ],
+        [
+          "2021",
+          "Debiut olimpijski"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "de": {
+      "title": "BMX-Freestyle",
+      "date": "Späte 1970er–1980er Jahre; 2017 (UCI-WM)",
+      "place": "USA",
+      "overview": [
+        "BMX-Freestyle entstand durch Fahrer, die Tricks jenseits des BMX-Rennsports erkundeten. Street-Fahren, Rampen und speziell gebaute Parks förderten neue Stile. Die UCI führte 2017 internationale Meisterschaften ein; das Park-Format debütierte olympisch bei Tokio 2020, das 2021 stattfand."
+      ],
+      "rules": [
+        "Freestyle-Wettbewerbe bewerten Übungen nach Kriterien wie Schwierigkeit, Ausführung und Originalität. Park-Fahren nutzt Rampen und Hindernisse, weitere Formen umfassen Flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Meilenstein der UCI-Weltmeisterschaften"
+        ],
+        [
+          "2021",
+          "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
     }
   },
   "Cyclocross": {
@@ -14495,6 +15365,60 @@
         [
           "1950",
           "أول بطولات العالم للاتحاد الدولي للدراجات"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Kolarstwo przełajowe",
+      "date": "Początek XX wieku; 1950 (mistrzostwa UCI)",
+      "place": "Francja i Europa Zachodnia",
+      "overview": [
+        "Kolarstwo przełajowe rozwinęło się w Europie z pozasezonowych wyścigów po polach i mieszanym terenie. Dyscyplina wymagała dostosowania się do błota, trawy i przeszkód zamiast polegania na asfaltowych drogach. Międzynarodowa organizacja doprowadziła do pierwszych mistrzostw świata UCI w Paryżu w 1950 roku."
+      ],
+      "rules": [
+        "Zawodnicy pokonują kolejne okrążenia trasy o mieszanej nawierzchni i mogą zsiadać z roweru, aby pokonać przeszkody. Wynik zależy od pozycji w wyścigu; ważne są panowanie nad rowerem i powtarzane wysiłki."
+      ],
+      "timeline": [
+        [
+          "Early 20th century",
+          "Rozwój kolarstwa przełajowego"
+        ],
+        [
+          "1950",
+          "Pierwsze mistrzostwa świata UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Cyclocross",
+      "date": "Frühes 20. Jahrhundert; 1950 (UCI-WM)",
+      "place": "Frankreich und Westeuropa",
+      "overview": [
+        "Cyclocross entwickelte sich in Europa aus Radrennen außerhalb der Hauptsaison über Felder und gemischtes Gelände. Fahrer mussten sich an Schlamm, Gras und Hindernisse anpassen, statt auf befestigte Straßen zu vertrauen. Die internationale Organisation führte 1950 zu den ersten UCI-Weltmeisterschaften in Paris."
+      ],
+      "rules": [
+        "Fahrer absolvieren mehrere Runden auf einem Kurs mit wechselndem Untergrund und können zur Hindernisüberwindung absteigen. Die Rennplatzierung bestimmt das Ergebnis; Radbeherrschung und wiederholte Belastungen sind wichtig."
+      ],
+      "timeline": [
+        [
+          "Early 20th century",
+          "Entwicklung des Cyclocross"
+        ],
+        [
+          "1950",
+          "Erste UCI-Weltmeisterschaften"
         ]
       ],
       "sources": [
@@ -14635,6 +15559,60 @@
           "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
         ]
       ]
+    },
+    "pl": {
+      "title": "Kolarstwo gravelowe",
+      "date": "XXI wiek (współczesna rywalizacja); 2022 (mistrzostwa UCI)",
+      "place": "USA i rozwój międzynarodowy; Wenecja Euganejska, Włochy (2022)",
+      "overview": [
+        "Jazda po nieutwardzonych drogach jest tak stara jak samo kolarstwo szosowe. Współczesna rywalizacja gravelowa wyłoniła się jako osobny format poprzez zawody wytrzymałościowe na mieszanych drogach i rozwój specjalistycznych rowerów. Pierwsze mistrzostwa świata UCI w gravelu odbyły się we Włoszech w 2022 roku."
+      ],
+      "rules": [
+        "Wyścigi gravelowe łączą nieutwardzone drogi, gładsze nawierzchnie i różnorodne dystanse. Dobór sprzętu równoważy wydajność, komfort i prowadzenie; zawody mogą różnić się zasadami pomocy i rywalizacji."
+      ],
+      "timeline": [
+        [
+          "21st century",
+          "Rozwój współczesnych zawodów gravelowych"
+        ],
+        [
+          "2022",
+          "Pierwsze mistrzostwa świata UCI w gravelu"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Gravel-Radsport",
+      "date": "21. Jahrhundert (moderner Wettbewerb); 2022 (UCI-WM)",
+      "place": "USA und internationale Entwicklung; Venetien, Italien (2022)",
+      "overview": [
+        "Das Radfahren auf unbefestigten Straßen ist so alt wie der Straßenradsport selbst. Moderne Gravel-Wettbewerbe entstanden als eigenes Format durch Ausdauerveranstaltungen auf gemischten Straßen und die Entwicklung spezieller Fahrräder. Die ersten UCI-Gravel-Weltmeisterschaften fanden 2022 in Italien statt."
+      ],
+      "rules": [
+        "Gravel-Rennen verbinden unbefestigte Straßen, glattere Untergründe und unterschiedliche Distanzen. Die Ausrüstung verbindet Effizienz, Komfort und Fahrverhalten; Veranstaltungen können unterschiedliche Unterstützungs- und Rennregeln haben."
+      ],
+      "timeline": [
+        [
+          "21st century",
+          "Ausbreitung moderner Gravel-Veranstaltungen"
+        ],
+        [
+          "2022",
+          "Erste UCI-Gravel-Weltmeisterschaften"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
     }
   },
   "Cycle speedway": {
@@ -14747,6 +15725,52 @@
           "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
         ]
       ]
+    },
+    "pl": {
+      "title": "Speedrower",
+      "date": "Lata 40.–50. XX wieku (współczesny zorganizowany rozwój)",
+      "place": "Wielka Brytania",
+      "overview": [
+        "Speedrower wywodzi się z wyścigów rowerowych inspirowanych żużlem motocyklowym. Szczególnie związał się z brytyjskimi klubami lokalnymi w trakcie i po II wojnie światowej. Specjalne tory i zorganizowane ligi pomogły przekształcić nieformalne wyścigi w regulowany sport."
+      ],
+      "rules": [
+        "Zawodnicy rywalizują w krótkich biegach na małych owalnych torach o luźnej nawierzchni. Specjalne rowery mają zwykle jedno przełożenie i nie mają hamulców. Pozycje na mecie dają punkty zgodnie z przepisami."
+      ],
+      "timeline": [
+        [
+          "1940s–1950s",
+          "Rozwój brytyjskich klubów i zorganizowanych wyścigów"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Fahrrad-Speedway",
+      "date": "1940er–1950er Jahre (moderne organisierte Entwicklung)",
+      "place": "Großbritannien",
+      "overview": [
+        "Fahrrad-Speedway entwickelte sich aus Radrennen nach dem Vorbild des Motorrad-Speedways. Während und nach dem Zweiten Weltkrieg wurde es besonders mit britischen Gemeinschaftsvereinen verbunden. Speziell gebaute Bahnen und organisierte Ligen machten aus informellen Rennen einen reglementierten Sport."
+      ],
+      "rules": [
+        "Fahrer treten in kurzen Läufen auf kompakten Ovalbahnen mit losem Belag an. Spezielle Fahrräder haben üblicherweise einen Gang und keine Bremsen. Zielplatzierungen ergeben Punkte nach den jeweiligen Wettkampfregeln."
+      ],
+      "timeline": [
+        [
+          "1940s–1950s",
+          "Entwicklung britischer Vereine und organisierter Rennen"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
     }
   },
   "Sprinting": {
@@ -14851,6 +15875,52 @@
         [
           "1896",
           "سباقا 100 متر و400 متر في الألعاب الأولمبية الحديثة"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Biegi sprinterskie",
+      "date": "1896 (etap nowożytnych igrzysk)",
+      "place": "Ateny, Grecja; starożytne korzenie na całym świecie",
+      "overview": [
+        "Krótkie biegi istniały od starożytności. Konkurencje 100 m i 400 m rozegrano na pierwszych nowożytnych igrzyskach w 1896 roku. Ujednolicone bieżnie, procedury startowe i elektroniczny pomiar czasu poprawiły później porównywalność wyników."
+      ],
+      "rules": [
+        "Zawodnicy ścigają się na krótkich dystansach, zwykle 100, 200 lub 400 metrów na stadionie otwartym. Czas na mecie określa wynik."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 m i 400 m na nowożytnych igrzyskach"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Sprint",
+      "date": "1896 (olympischer Meilenstein der Neuzeit)",
+      "place": "Athen, Griechenland; antike Wurzeln weltweit",
+      "overview": [
+        "Kurze Laufwettbewerbe gibt es seit der Antike. 100 und 400 Meter wurden bei den ersten Olympischen Spielen der Neuzeit 1896 ausgetragen. Standardisierte Bahnen, Startverfahren und elektronische Zeitmessung verbesserten anschließend die Vergleichbarkeit der Ergebnisse."
+      ],
+      "rules": [
+        "Athleten laufen kurze Strecken, im Freien gewöhnlich 100, 200 oder 400 Meter. Die Zielzeit bestimmt das Ergebnis."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 und 400 Meter bei den Olympischen Spielen der Neuzeit"
         ]
       ],
       "sources": [
@@ -14991,6 +16061,60 @@
           "https://worldathletics.org/disciplines/middlelong/800-metres"
         ]
       ]
+    },
+    "pl": {
+      "title": "Biegi średniodystansowe",
+      "date": "1896 (etap olimpijski)",
+      "place": "Ateny, Grecja; współczesne tradycje wyścigowe w Wielkiej Brytanii i innych regionach",
+      "overview": [
+        "Biegi średniodystansowe rozwinęły się dzięki zorganizowanym wyścigom pieszym, w tym brytyjskim biegom na dystansach mierzonych w jednostkach imperialnych. 800 m i 1500 m znalazły się w programie olimpijskim w 1896 roku. Bieg kobiet na 800 m wszedł do programu w 1928 roku i powrócił w 1960 roku."
+      ],
+      "rules": [
+        "Biegi takie jak 800 m i 1500 m łączą szybkość, wytrzymałość i taktyczne pozycjonowanie. Wygrywa pierwszy zawodnik, który zgodnie z przepisami przekroczy metę."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpijskie biegi mężczyzn na 800 m i 1500 m"
+        ],
+        [
+          "1928",
+          "Debiut olimpijski kobiet na 800 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Mittelstreckenlauf",
+      "date": "1896 (olympischer Meilenstein)",
+      "place": "Athen, Griechenland; moderne Lauftraditionen in Großbritannien und anderswo",
+      "overview": [
+        "Der Mittelstreckenlauf entwickelte sich aus organisierten Laufwettbewerben, darunter britischen Rennen über imperiale Distanzen. 800 und 1500 Meter gehörten 1896 zum olympischen Programm. Der 800-Meter-Lauf der Frauen wurde 1928 olympisch und kehrte 1960 zurück."
+      ],
+      "rules": [
+        "Rennen wie 800 und 1500 Meter verbinden Geschwindigkeit, Ausdauer und taktische Positionierung. Sieger ist, wer als Erster regelkonform das Ziel erreicht."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "800 und 1500 Meter der Männer bei Olympia"
+        ],
+        [
+          "1928",
+          "Olympisches Debüt der Frauen über 800 Meter"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
     }
   },
   "Long-distance running": {
@@ -15095,6 +16219,52 @@
         [
           "1912",
           "الظهور الأولمبي الأول لسباقي 5000 متر و10000 متر"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Biegi długodystansowe",
+      "date": "1912 (olimpijski etap 5000 m i 10000 m)",
+      "place": "Sztokholm, Szwecja; wcześniejsze korzenie na całym świecie",
+      "overview": [
+        "Biegi długodystansowe wyłoniły się z wielu tradycji rywalizacji wytrzymałościowej. Biegi na 5000 m i 10000 m stały się olimpijskimi konkurencjami stadionowymi w Sztokholmie w 1912 roku. Międzynarodowe mistrzostwa i ujednolicone bieżnie wspierały rozwój współczesnych biegów dystansowych."
+      ],
+      "rules": [
+        "Zawodnicy utrzymują tempo na długich dystansach, łącząc wytrzymałość z taktycznymi zmianami prędkości. Biegi stadionowe i uliczne stanowią odrębne środowiska rywalizacji."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debiut olimpijski 5000 m i 10000 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Langstreckenlauf",
+      "date": "1912 (olympischer Meilenstein über 5000 und 10000 Meter)",
+      "place": "Stockholm, Schweden; frühere Wurzeln weltweit",
+      "overview": [
+        "Langstreckenläufe entstanden aus zahlreichen Traditionen des Ausdauerwettkampfs. 5000 und 10000 Meter wurden 1912 in Stockholm olympische Bahndisziplinen. Internationale Meisterschaften und standardisierte Bahnen förderten die Entwicklung des modernen Distanzlaufs."
+      ],
+      "rules": [
+        "Athleten halten über längere Distanzen ihr Tempo und verbinden Ausdauer mit taktischen Tempowechseln. Bahn- und Straßenläufe sind unterschiedliche Wettkampfumgebungen."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisches Debüt über 5000 und 10000 Meter"
         ]
       ],
       "sources": [
@@ -15255,6 +16425,68 @@
           "https://worldathletics.org/heritage/history/the-21st-century"
         ]
       ]
+    },
+    "pl": {
+      "title": "Maraton",
+      "date": "1896 (współczesny maraton)",
+      "place": "Ateny, Grecja",
+      "overview": [
+        "Współczesny maraton został zainspirowany legendą związaną ze starożytnym Maratonem, a nie starożytnym biegiem olimpijskim. Pierwszy nowożytny maraton olimpijski odbył się w 1896 roku. Dystans zastosowany w Londynie w 1908 roku stał się podstawą ujednoliconego dystansu 42,195 km w 1921 roku."
+      ],
+      "rules": [
+        "Maratony to biegi wytrzymałościowe na dystansie 42,195 km po zmierzonych trasach. Ważne są tempo, przygotowanie i odpowiednie nawodnienie. Maraton olimpijski kobiet zadebiutował w 1984 roku."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Pierwszy maraton olimpijski"
+        ],
+        [
+          "1921",
+          "Ujednolicenie dystansu"
+        ],
+        [
+          "1984",
+          "Debiut olimpijski kobiet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Marathonlauf",
+      "date": "1896 (moderner Marathon)",
+      "place": "Athen, Griechenland",
+      "overview": [
+        "Der moderne Marathon wurde von einer Legende um das antike Marathon inspiriert, nicht von einem antiken olympischen Rennen. Der erste olympische Marathon der Neuzeit fand 1896 statt. Die 1908 in London verwendete Distanz wurde 1921 zur Grundlage der standardisierten 42,195 Kilometer."
+      ],
+      "rules": [
+        "Marathons sind Ausdauerläufe über 42,195 Kilometer auf vermessenen Strecken. Tempoeinteilung, Vorbereitung und angemessene Flüssigkeitszufuhr sind wichtig. Der olympische Frauenmarathon debütierte 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Erster olympischer Marathon"
+        ],
+        [
+          "1921",
+          "Standardisierung der Distanz"
+        ],
+        [
+          "1984",
+          "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
     }
   },
   "Race walking": {
@@ -15379,6 +16611,60 @@
         [
           "1908",
           "مسابقات مشي أولمبية مستقلة"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Chód sportowy",
+      "date": "XIX wiek (zorganizowane zawody piesze)",
+      "place": "Wielka Brytania; późniejszy rozwój międzynarodowy",
+      "overview": [
+        "Chód sportowy wyewoluował z zawodów pieszych, popularnych w XIX-wiecznej Wielkiej Brytanii i innych regionach. Chód znalazł się w programie nowożytnych igrzysk jako osobne konkurencje w 1908 roku. Międzynarodowe przepisy odróżniły go później od biegania."
+      ],
+      "rules": [
+        "Sędziowie oceniają, czy zawodnicy zachowują widoczny dla ludzkiego oka kontakt z podłożem i prostują nogę wykroczną zgodnie z przepisami. Za naruszenia stosuje się kary."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Rozwój zawodów pieszych"
+        ],
+        [
+          "1908",
+          "Odrębne olimpijskie konkurencje chodu"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    },
+    "de": {
+      "title": "Sportliches Gehen",
+      "date": "19. Jahrhundert (organisierte Fußwettbewerbe)",
+      "place": "Großbritannien; spätere internationale Entwicklung",
+      "overview": [
+        "Wettkampfgehen entwickelte sich aus Fußwettbewerben, die im Großbritannien des 19. Jahrhunderts und anderswo beliebt waren. 1908 wurde Gehen mit eigenen Wettbewerben in das olympische Programm der Neuzeit aufgenommen. Internationale Regeln grenzten es anschließend vom Laufen ab."
+      ],
+      "rules": [
+        "Kampfrichter beurteilen, ob die Teilnehmer den für das menschliche Auge sichtbaren Bodenkontakt halten und das vorschwingende Bein vorschriftsgemäß strecken. Verstöße werden bestraft."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Verbreitung der Fußwettbewerbe"
+        ],
+        [
+          "1908",
+          "Eigenständige olympische Gehwettbewerbe"
         ]
       ],
       "sources": [
