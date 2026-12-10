@@ -11261,6 +11261,28 @@
           "https://worldathletics.org/our-sport"
         ]
       ]
+    },
+    "ro": {
+      "date": "1896 (reper olimpic modern)",
+      "place": "Atena, Grecia; rădăcini antice în întreaga lume",
+      "overview": [
+        "Cursele de alergare pe distanțe scurte există din Antichitate. Probele de 100 m și 400 m s-au disputat la primele Jocuri Olimpice moderne, în 1896. Standardizarea pistelor, a procedurilor de start și cronometrarea electronică au îmbunătățit ulterior comparabilitatea rezultatelor."
+      ],
+      "rules": [
+        "Atleții aleargă pe distanțe scurte, de obicei 100, 200 sau 400 m în aer liber. Timpul la sosire determină rezultatul."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 m și 400 m la Jocurile Olimpice moderne"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
     }
   },
   "Middle-distance running": {
@@ -11341,6 +11363,32 @@
           "https://worldathletics.org/disciplines/middlelong/800-metres"
         ]
       ]
+    },
+    "ro": {
+      "date": "1896 (reper olimpic)",
+      "place": "Atena, Grecia; tradiții moderne de alergare în Marea Britanie și în alte regiuni",
+      "overview": [
+        "Alergarea de semifond s-a dezvoltat prin curse organizate, inclusiv curse britanice pe distanțe exprimate în unități imperiale. Probele de 800 m și 1500 m au fost incluse în programul olimpic din 1896. Proba feminină de 800 m a intrat în program în 1928 și a revenit în 1960."
+      ],
+      "rules": [
+        "Cursele de 800 m și 1500 m combină viteza, rezistența și poziționarea tactică. Câștigă primul atlet care trece regulamentar linia de sosire."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "800 m și 1500 m masculin la Jocurile Olimpice"
+        ],
+        [
+          "1928",
+          "Debutul olimpic al probei feminine de 800 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
     }
   },
   "Long-distance running": {
@@ -11401,6 +11449,28 @@
         [
           "1912",
           "Олімпійський дебют 5000 і 10000 метрів"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1912 (reper olimpic pentru 5000 m și 10000 m)",
+      "place": "Stockholm, Suedia; rădăcini mai vechi în întreaga lume",
+      "overview": [
+        "Alergarea de fond provine din numeroase tradiții ale întrecerilor de anduranță. Probele de 5000 m și 10000 m au devenit probe olimpice pe pistă la Stockholm, în 1912. Campionatele internaționale și pistele standardizate au sprijinit dezvoltarea curselor moderne de fond."
+      ],
+      "rules": [
+        "Atleții își mențin ritmul pe distanțe lungi, echilibrând rezistența și schimbările tactice de viteză. Cursele pe pistă și cele pe șosea sunt medii competiționale distincte."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debutul olimpic al probelor de 5000 m și 10000 m"
         ]
       ],
       "sources": [
@@ -11501,6 +11571,36 @@
           "https://worldathletics.org/heritage/history/the-21st-century"
         ]
       ]
+    },
+    "ro": {
+      "date": "1896 (maratonul modern)",
+      "place": "Atena, Grecia",
+      "overview": [
+        "Maratonul modern a fost inspirat de o legendă asociată localității antice Marathon, nu de o cursă olimpică antică. Primul maraton olimpic modern a avut loc în 1896. Distanța folosită la Londra în 1908 a devenit baza standardizării la 42,195 km în 1921."
+      ],
+      "rules": [
+        "Maratoanele sunt curse de anduranță de 42,195 km pe trasee măsurate. Ritmul, pregătirea și hidratarea adecvată sunt importante. Maratonul olimpic feminin a debutat în 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Primul maraton olimpic"
+        ],
+        [
+          "1921",
+          "Standardizarea distanței"
+        ],
+        [
+          "1984",
+          "Debutul olimpic feminin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
     }
   },
   "Race walking": {
@@ -11573,6 +11673,32 @@
         [
           "1908",
           "Окремі олімпійські дисципліни ходьби"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea (întreceri organizate de mers)",
+      "place": "Marea Britanie; dezvoltare internațională ulterioară",
+      "overview": [
+        "Marșul sportiv s-a dezvoltat din întrecerile de mers pe jos, populare în Marea Britanie și în alte regiuni în secolul al XIX-lea. A intrat în programul olimpic modern ca probe separate în 1908. Regulile internaționale l-au diferențiat ulterior de alergare."
+      ],
+      "rules": [
+        "Arbitrii verifică dacă sportivii mențin contactul cu solul, fără pierderea vizibilă cu ochiul liber a acestuia, și dacă îndreaptă piciorul care avansează conform regulamentului. Încălcările sunt penalizate."
+      ],
+      "timeline": [
+        [
+          "Secolul al XIX-lea",
+          "Dezvoltarea întrecerilor de mers pe jos"
+        ],
+        [
+          "1908",
+          "Probe olimpice separate de marș"
         ]
       ],
       "sources": [
@@ -11661,6 +11787,32 @@
           "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
         ]
       ]
+    },
+    "ro": {
+      "date": "1896 (reper olimpic pentru 110 m)",
+      "place": "Marea Britanie (rădăcini moderne); Atena, Grecia (Jocurile Olimpice)",
+      "overview": [
+        "Alergarea de garduri s-a dezvoltat în atletismul britanic din secolul al XIX-lea. Proba masculină de 110 m garduri a figurat la primele Jocuri Olimpice moderne din 1896. Standardizarea înălțimii gardurilor, a distanțelor dintre ele și a regulilor de culoar a sprijinit ulterior competițiile internaționale."
+      ],
+      "rules": [
+        "Alergătorii trec peste o succesiune de garduri în timp ce concurează cu adversarii. Distanțele includ 100, 110 și 400 m, cu specificații diferite după probă."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutul olimpic al probei masculine de 110 m garduri"
+        ],
+        [
+          "1900",
+          "Debutul olimpic al probei masculine de 400 m garduri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
     }
   },
   "Steeplechase": {
@@ -11733,6 +11885,32 @@
         [
           "2008",
           "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1920 (reper olimpic pentru 3000 m)",
+      "place": "Marea Britanie (origini); Anvers, Belgia (Jocurile Olimpice)",
+      "overview": [
+        "Alergarea cu obstacole își datorează denumirea engleză curselor prin zone rurale între turlele bisericilor. Proba modernă pe pistă s-a dezvoltat din cursele cu obstacole, formatul masculin de 3000 m apărând la Jocurile Olimpice din 1920. Proba olimpică feminină a debutat în 2008."
+      ],
+      "rules": [
+        "Proba de 3000 m combină alergarea de anduranță cu bariere fixe și obstacole cu apă. Diferă de alergarea de garduri obișnuită prin faptul că barierele sunt rigide."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Formatul olimpic de 3000 m"
+        ],
+        [
+          "2008",
+          "Debutul olimpic feminin"
         ]
       ],
       "sources": [
@@ -11821,6 +11999,32 @@
           "https://worldathletics.org/our-sport"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea (competiție modernă organizată)",
+      "place": "Marea Britanie",
+      "overview": [
+        "Crosul s-a dezvoltat din jocuri de urmărire în aer liber și curse ale cluburilor britanice. Competițiile internaționale s-au extins în secolul XX; primele campionate mondiale IAAF de cros au avut loc în 1973. Terenul natural rămâne o caracteristică esențială a traseelor."
+      ],
+      "rules": [
+        "Alergătorii concurează pe suprafețe naturale variate, adesea în clasamente individuale și pe echipe. Distanțele și condițiile traseului diferă între competiții."
+      ],
+      "timeline": [
+        [
+          "Secolul al XIX-lea",
+          "Dezvoltarea curselor de club"
+        ],
+        [
+          "1973",
+          "Primele campionate mondiale IAAF de cros"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
     }
   },
   "Long jump": {
@@ -11893,6 +12097,32 @@
         [
           "1948",
           "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1896 (reper olimpic modern)",
+      "place": "Grecia antică; Atena, Grecia (1896)",
+      "overview": [
+        "Săritura în lungime făcea parte din pentatlonul grecesc antic, în care atleții foloseau greutăți ținute în mâini. Săritura modernă a dezvoltat tehnici diferite și a intrat în programul olimpic masculin în 1896. Competiția olimpică feminină a început în 1948."
+      ],
+      "rules": [
+        "Atleții se desprind înaintea liniei de bătaie și aterizează într-o groapă cu nisip. Distanța de la linia de bătaie până la cea mai apropiată urmă de aterizare determină rezultatul."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutul olimpic masculin"
+        ],
+        [
+          "1948",
+          "Debutul olimpic feminin"
         ]
       ],
       "sources": [
@@ -11993,6 +12223,36 @@
           "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
         ]
       ]
+    },
+    "ro": {
+      "date": "Începutul secolului al XIX-lea; 1896 (Jocurile Olimpice)",
+      "place": "Scoția; Atena, Grecia (1896)",
+      "overview": [
+        "Întrecerile de săritură în înălțime erau populare în Scoția la începutul secolului al XIX-lea. Proba masculină a intrat în programul olimpic modern în 1896, iar cea feminină în 1928. Tehnica Fosbury flop a atras atenția mondială la Jocurile Olimpice din 1968 și a transformat tehnica disciplinei."
+      ],
+      "rules": [
+        "Atleții se desprind de pe un singur picior pentru a trece peste o ștachetă orizontală. Trei încercări nereușite consecutive elimină concurentul; cea mai mare înălțime validă constituie rezultatul principal."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutul olimpic masculin"
+        ],
+        [
+          "1928",
+          "Debutul olimpic feminin"
+        ],
+        [
+          "1968",
+          "Tehnica Fosbury flop devine cunoscută internațional"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
     }
   },
   "Triple jump": {
@@ -12085,6 +12345,36 @@
           "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
         ]
       ]
+    },
+    "ro": {
+      "date": "1896 (debut olimpic)",
+      "place": "Atena, Grecia; tradiții europene mai vechi de sărituri",
+      "overview": [
+        "Triplusaltul își are rădăcinile în întrecerile tradiționale de sărituri. La Jocurile Olimpice din 1896, succesiunea mișcărilor era diferită de cea modernă. Succesiunea salt, pas și săritură a fost standardizată în 1908. Triplusaltul feminin a devenit probă olimpică în 1996."
+      ],
+      "rules": [
+        "Atleții execută succesiv un salt pe același picior, un pas sărit și o săritură, apoi aterizează în nisip. Cea mai bună distanță validă determină rezultatul."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olimpic"
+        ],
+        [
+          "1908",
+          "Standardizarea succesiunii moderne"
+        ],
+        [
+          "1996",
+          "Debutul olimpic feminin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
     }
   },
   "Pole vault": {
@@ -12157,6 +12447,32 @@
         [
           "2000",
           "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1896 (reper olimpic modern)",
+      "place": "Europa și America de Nord; Atena, Grecia (1896)",
+      "overview": [
+        "Prăjinile au fost folosite istoric pentru traversarea obstacolelor naturale. Săritura în înălțime cu prăjina s-a dezvoltat ca probă modernă de atletism și a apărut la Jocurile Olimpice din 1896. Trecerea de la prăjini rigide la prăjini flexibile din materiale compozite a transformat sportul. Proba olimpică feminină a început în 2000."
+      ],
+      "rules": [
+        "Atleții folosesc o prăjină specializată pentru a trece peste o ștachetă orizontală și aterizează pe o saltea de protecție. Cea mai mare înălțime validă constituie rezultatul principal. Antrenorii specializați și instalațiile adecvate sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutul olimpic masculin"
+        ],
+        [
+          "2000",
+          "Debutul olimpic feminin"
         ]
       ],
       "sources": [
@@ -12245,6 +12561,32 @@
           "https://worldathletics.org/disciplines/throwing/shot-put"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea (dezvoltare modernă); 1896 (Jocurile Olimpice)",
+      "place": "Scoția; Atena, Grecia (1896)",
+      "overview": [
+        "Întrecerile de aruncare a pietrelor au antecedente antice. Aruncarea modernă a greutății s-a dezvoltat parțial din jocurile tradiționale scoțiene Highland Games, în care concurenții împingeau obiecte grele din spatele unei linii. Proba masculină a apărut la Jocurile Olimpice din 1896, iar cea feminină în 1948."
+      ],
+      "rules": [
+        "Atleții împing un obiect sferic greu de la umăr, din interiorul unui cerc marcat. Câștigă cea mai lungă aruncare validă. Obiectele și regulile cercului sunt standardizate în funcție de categorie."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutul olimpic masculin"
+        ],
+        [
+          "1948",
+          "Debutul olimpic feminin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
     }
   },
   "Discus throw": {
@@ -12317,6 +12659,32 @@
         [
           "1928",
           "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Grecia antică; 1896 (reper olimpic modern)",
+      "place": "Grecia antică; Atena, Grecia (1896)",
+      "overview": [
+        "Aruncarea discului făcea parte din pentatlonul grecesc antic. Disciplina a fost reluată la primele Jocuri Olimpice moderne din 1896, deși echipamentul și tehnicile moderne diferă de practica antică. Aruncarea discului feminin s-a numărat printre primele probe olimpice feminine de atletism în 1928."
+      ],
+      "rules": [
+        "Atleții aruncă un obiect circular dintr-un cerc marcat într-un sector delimitat. Cea mai lungă aruncare regulamentară determină rezultatul. Competiția se desfășoară într-o zonă de aruncare protejată."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutul olimpic modern masculin"
+        ],
+        [
+          "1928",
+          "Debutul olimpic feminin"
         ]
       ],
       "sources": [
@@ -12405,6 +12773,32 @@
           "https://worldathletics.org/disciplines/throws/javelin-throw"
         ]
       ]
+    },
+    "ro": {
+      "date": "1908 (debut olimpic modern)",
+      "place": "Grecia antică (rădăcini istorice); Londra, Regatul Unit (1908)",
+      "overview": [
+        "Aruncarea suliței își are rădăcinile în vânătoare și întrecerile atletice antice, inclusiv pentatlonul grecesc. Proba olimpică masculină modernă a fost introdusă în 1908, iar cea feminină în 1932. Modificările ulterioare ale echipamentului au schimbat caracteristicile de zbor și recordurile competiționale."
+      ],
+      "rules": [
+        "Atleții aruncă o suliță sportivă standardizată de pe o pistă de elan într-un sector marcat. Câștigă cea mai lungă aruncare validă. Zona de concurs este supusă unor proceduri stricte de siguranță."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Debutul olimpic masculin"
+        ],
+        [
+          "1932",
+          "Debutul olimpic feminin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
     }
   },
   "Hammer throw": {
@@ -12477,6 +12871,32 @@
         [
           "2000",
           "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1900 (debut olimpic)",
+      "place": "Insulele Britanice (rădăcini tradiționale); Paris, Franța (1900)",
+      "overview": [
+        "Aruncarea ciocanului s-a dezvoltat din întrecerile tradiționale de forță din Insulele Britanice. Relatările legendare despre întreceri de aruncare mult mai vechi nu trebuie considerate date de fondare confirmate. Proba masculină modernă a intrat în programul olimpic în 1900, iar cea feminină în 2000."
+      ],
+      "rules": [
+        "Obiectul sportiv este alcătuit dintr-o bilă metalică, un cablu și un mâner. Atleții concurează pentru distanță dintr-un cerc de aruncare reglementat, prevăzut cu o cușcă de protecție."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debutul olimpic masculin"
+        ],
+        [
+          "2000",
+          "Debutul olimpic feminin"
         ]
       ],
       "sources": [
@@ -12565,6 +12985,32 @@
           "https://worldathletics.org/disciplines/combined/decathlon"
         ]
       ]
+    },
+    "ro": {
+      "date": "1911 (format modern); 1912 (debut olimpic)",
+      "place": "Europa; Stockholm, Suedia (1912)",
+      "overview": [
+        "Întrecerile atletice combinate au antecedente antice, în special pentatlonul grecesc. Formatul modern cu zece probe a fost disputat în 1911 și a intrat în programul olimpic la Stockholm în 1912, unde a câștigat Jim Thorpe. Tabelele de punctaj au evoluat pentru a compara performanțele între probe diferite."
+      ],
+      "rules": [
+        "Decatlonul în aer liber cuprinde zece probe de alergare, sărituri și aruncări, desfășurate în două zile. Performanțele sunt convertite în puncte, iar cel mai mare total câștigă."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Desfășurarea formatului modern"
+        ],
+        [
+          "1912",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
     }
   },
   "Heptathlon": {
@@ -12637,6 +13083,32 @@
         [
           "1984",
           "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1981 (primul record mondial feminin omologat); 1984 (Jocurile Olimpice)",
+      "place": "Atletism internațional; Los Angeles, SUA (1984)",
+      "overview": [
+        "Heptatlonul feminin în aer liber s-a dezvoltat din pentatlonul anterior. Primul record mondial feminin de heptatlon omologat de IAAF a fost stabilit în 1981. Proba a înlocuit pentatlonul olimpic feminin la Los Angeles în 1984. Heptatlonul masculin în sală este un format distinct cu șapte probe."
+      ],
+      "rules": [
+        "Heptatlonul feminin în aer liber combină alergarea de garduri, săritura în înălțime, aruncarea greutății, 200 m, săritura în lungime, aruncarea suliței și 800 m, în două zile. Rezultatele sunt convertite în puncte și însumate."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Primul record mondial feminin omologat"
+        ],
+        [
+          "1984",
+          "Debutul olimpic feminin"
         ]
       ],
       "sources": [
@@ -12737,6 +13209,36 @@
           "https://triathlon.org/about"
         ]
       ]
+    },
+    "ro": {
+      "date": "1974 (reper al competiției moderne)",
+      "place": "San Diego, California, SUA",
+      "overview": [
+        "Întreceri de anduranță cu mai multe discipline existau anterior în mai multe țări. Evenimentul de la San Diego din 1974 a devenit un reper important al triatlonului modern. Organizarea internațională a urmat în 1989, iar triatlonul a intrat în programul olimpic la Sydney în 2000."
+      ],
+      "rules": [
+        "Atleții parcurg succesiv probe de înot, ciclism și alergare. Tranzițiile fac parte din timpul cursei. Probele de sprint, standard și pe distanțe mai lungi au regulamente diferite."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Competiția de la San Diego"
+        ],
+        [
+          "1989",
+          "Înființarea federației internaționale"
+        ],
+        [
+          "2000",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
     }
   },
   "Duathlon": {
@@ -12809,6 +13311,32 @@
         [
           "1994",
           "Встановлення стандартної дистанції"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1990 (primul campionat mondial)",
+      "place": "Cathedral City, California, SUA",
+      "overview": [
+        "Duatlonul s-a dezvoltat ca format multisport care combină alergarea și ciclismul fără o probă de înot. Primul campionat mondial din 1990 a fost un reper instituțional important, iar distanța standard de campionat a fost stabilită în 1994."
+      ],
+      "rules": [
+        "Atleții aleargă, pedalează și aleargă din nou. Formatul standard cuprinde 10 km de alergare, 40 km de ciclism și 5 km de alergare; există și formate mai scurte și pe teren accidentat."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Primul campionat mondial"
+        ],
+        [
+          "1994",
+          "Stabilirea distanței standard de campionat"
         ]
       ],
       "sources": [
@@ -12921,6 +13449,40 @@
           "https://www.uipmworld.org/node/197440"
         ]
       ]
+    },
+    "ro": {
+      "date": "1912",
+      "place": "Stockholm, Suedia",
+      "overview": [
+        "Pierre de Coubertin a promovat o versiune modernă a conceptului antic de testare a atletului în mai multe discipline. Proba olimpică din 1912 cuprindea scrimă, tir, înot, echitație și alergare. După Jocurile de la Paris 2024, cursa cu obstacole a înlocuit echitația; formatul revizuit a intrat în competițiile UIPM de seniori în 2025."
+      ],
+      "rules": [
+        "Formatul actual combină scrima, cursa cu obstacole, înotul, alergarea și tirul cu laser, ultimele două reunite în Laser Run. Rezultatele tuturor disciplinelor determină clasamentul general."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debut olimpic"
+        ],
+        [
+          "2024",
+          "Ultima ediție olimpică cu echitație"
+        ],
+        [
+          "2025",
+          "Competițiile de seniori adoptă cursa cu obstacole"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
     }
   },
   "Trail running": {
@@ -13013,6 +13575,36 @@
           "https://worldathletics.org/disciplines/trail-running/trail-running"
         ]
       ]
+    },
+    "ro": {
+      "date": "2007 (primul campionat mondial); tradiții mai vechi",
+      "place": "Dezvoltare internațională",
+      "overview": [
+        "Alergarea pe poteci naturale este mult mai veche decât sportul modern. Disciplina s-a dezvoltat prin curse montane și de anduranță; IAU a organizat primele sale campionate mondiale de trail în 2007. ITRA a fost înființată în 2013, iar alergarea de trail a primit recunoaștere oficială în cadrul IAAF în 2015."
+      ],
+      "rules": [
+        "Atleții aleargă pe teren predominant natural, adesea cu diferențe mari de altitudine. Distanțele, terenul, asistența și echipamentul obligatoriu variază în funcție de regulamentul cursei."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Primele campionate mondiale de trail"
+        ],
+        [
+          "2013",
+          "Înființarea ITRA"
+        ],
+        [
+          "2015",
+          "Recunoașterea de către IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
     }
   },
   "Obstacle course racing": {
@@ -13073,6 +13665,28 @@
         [
           "1980–1990-ті",
           "Розвиток сучасних форматів перегонів із перешкодами"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Anii 1980–1990 (formate competiționale moderne)",
+      "place": "Dezvoltare internațională; fără un loc unic de origine",
+      "overview": [
+        "Întrecerile cu obstacole se inspiră din pregătirea fizică militară, jocurile în aer liber și cursele de anduranță. Cursele de aventură mai scurte din anii 1980 și 1990 au contribuit la consacrarea traseelor cu obstacole construite. Seriile comerciale au extins ulterior participarea, iar organismele internaționale au dezvoltat formate competiționale."
+      ],
+      "rules": [
+        "Concurenții aleargă și depășesc obstacole care testează echilibrul, forța de prindere, coordonarea și rezistența. Distanțele, penalizările și punctajul diferă între curse. Instalațiile supravegheate și pregătirea adecvată sunt importante pentru siguranță."
+      ],
+      "timeline": [
+        [
+          "Anii 1980–1990",
+          "Dezvoltarea formatelor moderne de curse cu obstacole"
         ]
       ],
       "sources": [
@@ -13173,6 +13787,40 @@
         [
           "1961",
           "Створення IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1893–1897 (primele competiții publice documentate)",
+      "place": "Austria și Norvegia",
+      "overview": [
+        "Orientarea cu ajutorul hărților are rădăcini practice și militare mai vechi. Cercetările publicate de IOF identifică o cursă publică documentată de orientare pe bicicletă la Viena în 1893, anterioară unui concurs public cunoscut de orientare în alergare la Oslo în 1897. IOF a fost înființată la Copenhaga în 1961."
+      ],
+      "rules": [
+        "Atleții se deplasează între puncte de control folosind o hartă și, unde este permis, o busolă. Viteza și alegerea traseului contează în majoritatea formatelor; altele pun accent pe precizia orientării."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Cursă documentată de orientare pe bicicletă la Viena"
+        ],
+        [
+          "1897",
+          "Competiție publică de orientare în alergare la Oslo"
+        ],
+        [
+          "1961",
+          "Înființarea IOF"
         ]
       ],
       "sources": [
