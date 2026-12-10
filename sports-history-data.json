@@ -6001,6 +6001,32 @@
           "https://www.olympedia.org/sports/CCS"
         ]
       ]
+    },
+    "ro": {
+      "date": "Începutul secolului al XIX-lea (curse organizate)",
+      "place": "Scandinavia",
+      "overview": [
+        "Schiurile sunt folosite pentru deplasare de milenii. Tradițiile scandinave de întrecere s-au transformat în competiții organizate până la începutul secolului al XIX-lea. Înființarea FIS la Chamonix în 1924 a sprijinit standardizarea internațională, iar schiul fond a figurat la acele prime Jocuri Olimpice de iarnă."
+      ],
+      "rules": [
+        "Sportivii parcurg terenuri înzăpezite variate, folosind tehnica clasică sau liberă. Cursele includ sprinturi, probe de distanță și ștafete, cu diferite tipuri de start."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Primele Jocuri Olimpice de iarnă și înființarea FIS"
+        ],
+        [
+          "1952",
+          "Probe olimpice feminine"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
     }
   },
   "Alpine skiing": {
@@ -6093,6 +6119,36 @@
           "https://www.olympedia.org/sports/ALP"
         ]
       ]
+    },
+    "ro": {
+      "date": "1911 (cursă timpurie de coborâre documentată)",
+      "place": "Montana, Elveția",
+      "overview": [
+        "Cursele alpine s-au dezvoltat din schiul recreativ în regiunile montane. O cursă de coborâre documentată a avut loc la Montana în 1911, urmată de o competiție de slalom la Mürren în 1922. Schiul alpin a intrat în programul olimpic în 1936, prin proba combinată."
+      ],
+      "rules": [
+        "Schiorii coboară pe trasee marcate contra cronometru. Coborârea și super-G pun accent pe viteză; slalomul și slalomul uriaș pe virajele controlate printre porți."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Cursă de coborâre la Montana"
+        ],
+        [
+          "1922",
+          "Slalom la Mürren"
+        ],
+        [
+          "1936",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
     }
   },
   "Snowboarding": {
@@ -6173,6 +6229,32 @@
           "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
         ]
       ]
+    },
+    "ro": {
+      "date": "1965 (prototipul Snurfer)",
+      "place": "Michigan, SUA",
+      "overview": [
+        "Snowboardingul a evoluat din experimentele de deplasare laterală pe zăpadă. Prototipul Snurfer al lui Sherman Poppen din 1965 a fost un reper important, nu singurul precursor al plăcii moderne. Echipamentele ulterioare și competițiile organizate au extins disciplina, care a intrat în programul Jocurilor Olimpice de iarnă din 1998, la Nagano."
+      ],
+      "rules": [
+        "Sportivii folosesc o singură placă pentru a coborî pe teren înzăpezit. Formatele competiționale includ curse cronometrate, snowboard cross și probe freestyle arbitrate, precum halfpipe și slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Prototipul Snurfer"
+        ],
+        [
+          "1998",
+          "Debut olimpic la Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
     }
   },
   "Bobsleigh": {
@@ -6245,6 +6327,32 @@
         [
           "1924",
           "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1897 (primul club)",
+      "place": "St. Moritz, Elveția",
+      "overview": [
+        "Bobul s-a dezvoltat din săniușul recreativ în Alpii elvețieni. Vizitatorii din sezonul de iarnă au contribuit la organizarea curselor și la apariția săniilor specializate, dirijabile. Clubul de bob din St. Moritz a fost înființat în 1897, iar sportul a figurat la primele Jocuri Olimpice de iarnă din 1924."
+      ],
+      "rules": [
+        "Echipajele coboară pe o pistă de gheață special amenajată, într-un bob dirijabil. Accelerația la start, direcția și fluiditatea traiectoriei influențează timpul. Există probe de bob cu două și patru persoane, precum și monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Înființarea clubului din St. Moritz"
+        ],
+        [
+          "1924",
+          "Debut olimpic"
         ]
       ],
       "sources": [
@@ -6345,6 +6453,36 @@
           "https://worldcurling.org/about/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1838 (adoptarea oficială a regulilor)",
+      "place": "Edinburgh, Scoția; tradiții scoțiene mai vechi",
+      "overview": [
+        "Curlingul s-a dezvoltat pe apele înghețate ale Scoției înainte de apariția gheții artificiale. Cluburile scoțiene au organizat jocul, iar emigranții l-au răspândit în alte țări. Grand Caledonian Curling Club, înființat la Edinburgh în 1838, a adoptat oficial reguli care au permis competiții uniforme."
+      ],
+      "rules": [
+        "Echipele glisează pietre spre o țintă circulară numită casă. Măturarea gheții poate influența deplasarea pietrei. La finalul fiecărei manșe, punctajul depinde de poziția pietrelor proprii față de cea mai apropiată piatră a adversarului."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Înființarea Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Competiție olimpică"
+        ],
+        [
+          "1998",
+          "Revenirea ca sport olimpic cu medalii"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
     }
   },
   "Diving": {
@@ -6417,6 +6555,32 @@
         [
           "2000",
           "Синхронні стрибки включено до олімпійської програми"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1904 (debut olimpic)",
+      "place": "Europa; St. Louis, SUA (debut olimpic)",
+      "overview": [
+        "Săriturile în apă de concurs s-au dezvoltat din înot și tradițiile europene de gimnastică. Prima apariție olimpică în 1904 a marcat trecerea către competiția recunoscută internațional. Ulterior au fost standardizate aparatele, coeficienții de dificultate și arbitrajul."
+      ],
+      "rules": [
+        "Sportivii execută mișcări acrobatice de pe trambuline sau platforme. Arbitrii evaluează execuția și dificultatea; în probele sincron se evaluează și coordonarea."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Debut olimpic"
+        ],
+        [
+          "2000",
+          "Săriturile sincron intră în programul olimpic"
         ]
       ],
       "sources": [
@@ -6509,6 +6673,36 @@
         [
           "1984",
           "Олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1923 (club de balet acvatic)",
+      "place": "Chicago, SUA; rădăcini internaționale mai largi",
+      "overview": [
+        "Înotul artistic s-a dezvoltat din baletul acvatic și spectacolele în apă. Katherine Curtis a înființat un club la Universitatea din Chicago în 1923, iar grupul ei a evoluat la Expoziția Mondială din Chicago în 1934. Campionatele internaționale și recunoașterea olimpică au transformat tradițiile de spectacol într-un sport arbitrat."
+      ],
+      "rules": [
+        "Sportivii execută exerciții acvatice coregrafice pe muzică. Dificultatea, execuția și prezentarea artistică sunt evaluate conform regulamentului probei."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Clubul de balet acvatic din Chicago"
+        ],
+        [
+          "1973",
+          "Campionate mondiale"
+        ],
+        [
+          "1984",
+          "Debut olimpic"
         ]
       ],
       "sources": [
@@ -6729,6 +6923,32 @@
           "https://www.worldrowing.com/about/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1829 (cursa Oxford–Cambridge)",
+      "place": "Anglia; tradiții mai vechi de canotaj în întreaga lume",
+      "overview": [
+        "Vâslitul este folosit pentru transport și comerț de milenii. Canotajul competițional modern s-a dezvoltat în Anglia, unde prima cursă Oxford–Cambridge a avut loc în 1829. Organizarea internațională a început la Torino în 1892, sprijinind standardizarea curselor și regatele internaționale."
+      ],
+      "rules": [
+        "Echipajele propulsează bărcile cu vâsle, cu spatele la direcția de deplasare. Canotajul de ramă folosește o vâslă per sportiv, iar cel de cuplu două. Clasele de bărci includ probe individuale și de echipaj."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Prima cursă Oxford–Cambridge"
+        ],
+        [
+          "1892",
+          "Înființarea federației internaționale"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
     }
   },
   "Surfing": {
@@ -6801,6 +7021,32 @@
         [
           "2021",
           "Олімпійський дебют на Іграх Токіо-2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Tradiții antice; 1964 (campionate mondiale)",
+      "place": "Polinezia, în special Hawaii; Manly, Australia (1964)",
+      "overview": [
+        "Deplasarea pe valuri are rădăcini adânci în cultura polineziană, în special în Hawaii, și nu poate fi atribuită unui singur an de inventare. Plăcile moderne, călătoriile internaționale și concursurile organizate au extins surfingul în secolul XX. Campionatele din 1964 de la Manly au fost un reper al competiției internaționale."
+      ],
+      "rules": [
+        "Surferii se deplasează pe valuri care se sparg și sunt evaluați în concurs după calitatea, dificultatea și execuția manevrelor. Clasele de plăci și criteriile de arbitraj diferă după disciplină."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Campionate mondiale la Manly"
+        ],
+        [
+          "2021",
+          "Debut olimpic la Tokyo 2020"
         ]
       ],
       "sources": [
@@ -6889,6 +7135,32 @@
           "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Anii 1960 (dezvoltarea plăcii moderne cu velă)",
+      "place": "Statele Unite și alte centre de dezvoltare timpurie",
+      "overview": [
+        "Windsurfingul a apărut din experimente care combinau navigația cu vela și deplasarea pe placă. Mai mulți inventatori au contribuit cu modele timpurii, astfel încât atribuirea unui singur inventator este controversată. Jim Drake și Hoyle Schweitzer au depus o cerere de brevet în SUA în 1968; producția comercială a favorizat răspândirea internațională."
+      ],
+      "rules": [
+        "Sportivii dirijează o placă folosind o velă mobilă. Disciplinele competiționale includ curse pe traseu, slalom, deplasare pe valuri și freestyle. Clasele de echipament și regulile diferă."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Cererea de brevet Drake și Schweitzer"
+        ],
+        [
+          "1984",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
     }
   },
   "Kitesurfing": {
@@ -6969,6 +7241,32 @@
           "https://windlines.org/kite/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1984 (cererea de brevet pentru zmeul gonflabil)",
+      "place": "Franța; dezvoltare internațională ulterioară",
+      "overview": [
+        "Deplasarea pe apă cu ajutorul zmeului are mai mulți precursori. În 1984, frații francezi Bruno și Dominique Legaignoux au depus o cerere de brevet pentru un zmeu gonflabil care a contribuit la rezolvarea problemei relansării de pe apă. Echipamentele comerciale au apărut în anii 1990, iar formatele competiționale s-au extins internațional."
+      ],
+      "rules": [
+        "Sportivii folosesc un zmeu de tracțiune pentru a se deplasa pe apă cu o placă. Cursele, freestyle-ul și deplasarea pe valuri au formate distincte. Instruirea profesională și condițiile adecvate sunt importante pentru siguranță."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Cererea de brevet pentru zmeul gonflabil"
+        ],
+        [
+          "1997",
+          "Echipamente comerciale Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
     }
   },
   "Freediving": {
@@ -7029,6 +7327,28 @@
         [
           "1992",
           "Створення AIDA"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Origini antice; 1992 (înființarea AIDA)",
+      "place": "Mediterana, Asia de Est, Pacific și alte regiuni",
+      "overview": [
+        "Scufundarea în apnee a servit mult timp recoltării, pescuitului și altor scopuri practice în numeroase culturi. Încercările de record și competițiile organizate din secolul XX au transformat o parte a acestei tradiții în apnee competițională. AIDA a fost înființată în 1992 pentru dezvoltarea regulilor și a supravegherii."
+      ],
+      "rules": [
+        "Probele în bazin măsoară durata sau distanța, iar cele de adâncime măsoară adâncimea conform unor reguli precise. Scufundarea în apnee prezintă risc de pierdere a cunoștinței și înec și nu trebuie practicată niciodată singur; supravegherea de siguranță calificată este esențială."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Înființarea AIDA"
         ]
       ],
       "sources": [
@@ -7117,6 +7437,32 @@
           "https://www.si.edu/spotlight/skateboards"
         ]
       ]
+    },
+    "ro": {
+      "date": "Anii 1950",
+      "place": "California, SUA",
+      "overview": [
+        "Skateboardingul s-a dezvoltat din experimentele cu plăci pe roți și cultura surfingului din California. Surferii doreau să reproducă pe uscat senzația deplasării pe valuri. Nu există un singur inventator stabilit cu certitudine. Plăcile comerciale, roțile îmbunătățite și parcurile dedicate au contribuit la transformarea activității într-un sport mondial."
+      ],
+      "rules": [
+        "Competițiile street și park recompensează trucurile controlate, dificultatea și execuția. Skateboardingul a debutat olimpic la Tokyo 2020, ediție desfășurată în 2021."
+      ],
+      "timeline": [
+        [
+          "Anii 1950",
+          "Dezvoltare comercială timpurie"
+        ],
+        [
+          "2021",
+          "Debut olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
     }
   },
   "Mountaineering": {
@@ -7189,6 +7535,32 @@
         [
           "1857",
           "Заснування Alpine Club"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1786 (ascensiune istorică)",
+      "place": "Mont Blanc, Alpi",
+      "overview": [
+        "Oamenii au urcat munții în scopuri practice și culturale cu mult înaintea alpinismului recreativ. Jacques Balmat și Michel-Gabriel Paccard au atins vârful Mont Blanc în 1786, un reper al explorării alpine. În secolul al XIX-lea au fost înființate cluburi, inclusiv Alpine Club în 1857, care au contribuit la popularizarea activității."
+      ],
+      "rules": [
+        "Alpinismul combină deplasarea pe teren montan, orientarea și cățărarea. Nu este reglementat de un singur format competițional universal. Vremea, altitudinea și terenul creează pericole serioase, care necesită pregătire și discernământ profesional."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Prima ascensiune documentată a Mont Blanc"
+        ],
+        [
+          "1857",
+          "Înființarea Alpine Club"
         ]
       ],
       "sources": [
@@ -7277,6 +7649,32 @@
           "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
         ]
       ]
+    },
+    "ro": {
+      "date": "1985 (reper competițional)",
+      "place": "Bardonecchia, Italia",
+      "overview": [
+        "Escalada sportivă s-a dezvoltat din cățărarea pe stâncă, cu un accent tot mai mare pe performanța atletică și traseele standardizate. Evenimentul SportRoccia din 1985 a marcat un moment de cotitură în competițiile internaționale. Pereții artificiali au permis ulterior desfășurarea unor concursuri mai uniforme, independente de terenul natural."
+      ],
+      "rules": [
+        "Escalada de dificultate măsoară progresul pe traseu; escalada de viteză compară timpii; boulderingul evaluează parcurgerea traseelor scurte. Fiecare disciplină are propriul punctaj și propriile standarde de siguranță."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Competiția SportRoccia"
+        ],
+        [
+          "2021",
+          "Debut olimpic la Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
     }
   },
   "Bouldering": {
@@ -7349,6 +7747,32 @@
         [
           "1999",
           "Перші етапи Кубка світу"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1998 (recunoaștere competițională oficială)",
+      "place": "Comunitatea internațională de escaladă; rădăcini mai vechi în Europa și SUA",
+      "overview": [
+        "Boulderingul a început ca escaladare a unor trasee scurte pe stâncă, atât pentru antrenament, cât și ca activitate de sine stătătoare. Originile sale exacte nu pot fi atribuite unei singure persoane. Competițiile internaționale au recunoscut boulderingul ca disciplină separată în 1998, urmată de probe de Cupă Mondială în 1999."
+      ],
+      "rules": [
+        "Sportivii încearcă trasee scurte și dificile, numite probleme. Punctajul ia în considerare traseele finalizate, prizele intermediare și încercările, în funcție de format. Saltelele și supravegherea adecvată reduc, dar nu elimină, riscul accidentărilor."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Recunoaștere competițională oficială"
+        ],
+        [
+          "1999",
+          "Primele probe de Cupă Mondială la bouldering"
         ]
       ],
       "sources": [
@@ -7437,6 +7861,32 @@
           "https://www.fai.org/news/garnerin-1797"
         ]
       ]
+    },
+    "ro": {
+      "date": "1797 (reper documentat al parașutismului)",
+      "place": "Paris, Franța",
+      "overview": [
+        "André-Jacques Garnerin a efectuat o coborâre istorică cu parașuta dintr-un balon la 22 octombrie 1797. Aceasta a fost un reper al parașutismului, nu începutul parașutismului competițional modern. În secolul XX, aviația și tehnologia parașutelor au permis organizarea disciplinelor recreative și sportive."
+      ],
+      "rules": [
+        "Disciplinele competiționale includ aterizarea la punct fix, parașutismul în formație și probele artistice. Activitatea implică riscuri serioase și necesită instruire certificată, echipament adecvat și respectarea reglementărilor aviatice."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Coborârea documentată a lui Garnerin"
+        ],
+        [
+          "Secolul XX",
+          "Dezvoltarea parașutismului sportiv organizat"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
     }
   },
   "Paragliding": {
@@ -7497,6 +7947,28 @@
         [
           "1970-ті",
           "Швидкий розвиток сучасного вільного польоту"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Anii 1970 (dezvoltarea modernă)",
+      "place": "Europa, în special Franța; rădăcini tehnologice internaționale",
+      "overview": [
+        "Zborul cu parapanta a evoluat din tehnologia parașutelor și experimentele de zbor liber individual. În anii 1970 și în deceniile ulterioare, aripile gonflabile îmbunătățite au permis dezvoltarea activității independent de parașutismul convențional. Cluburile și organizațiile internaționale au încurajat instruirea și competiția."
+      ],
+      "rules": [
+        "Piloții zboară cu aripi flexibile și ușoare, fără motor. Formatele competiționale includ zborul de distanță și probele de precizie. Evaluarea vremii, instruirea calificată și utilizarea reglementată a spațiului aerian sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "Anii 1970",
+          "Dezvoltarea rapidă a zborului liber modern"
         ]
       ],
       "sources": [
@@ -7585,6 +8057,32 @@
           "https://old.fai.org/civl-our-sport2"
         ]
       ]
+    },
+    "ro": {
+      "date": "Anii 1960–1970",
+      "place": "Australia, SUA și alte centre de dezvoltare",
+      "overview": [
+        "Zborul cu deltaplanul își are rădăcinile în experimentele aviatice timpurii. La mijlocul secolului XX, noile modele de aripi flexibile au făcut mai practice planoarele individuale ușoare. John Dickenson s-a numărat printre pionierii importanți. Activitatea s-a răspândit internațional în anii 1970."
+      ],
+      "rules": [
+        "Deltaplanele sunt aeronave fără motor, controlate de obicei prin deplasarea greutății pilotului. Competițiile pot include probe de distanță și zbor de distanță pe traseu. Zborul necesită instruire specializată și condiții de mediu adecvate."
+      ],
+      "timeline": [
+        [
+          "Anii 1960",
+          "Dezvoltarea deltaplanelor moderne"
+        ],
+        [
+          "Anii 1970",
+          "Extindere internațională"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
     }
   },
   "BASE jumping": {
@@ -7645,6 +8143,28 @@
         [
           "1978",
           "Беніш документує новий напрям"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1978 (popularizarea modernă)",
+      "place": "California, SUA",
+      "overview": [
+        "BASE jumpingul s-a dezvoltat din coborârile cu parașuta de pe obiecte fixe, nu din aeronave. Au existat exemple anterioare mișcării moderne. Filmele lui Carl Boenish, care documentau sărituri în California în 1978, au făcut activitatea mai cunoscută și au contribuit la formarea identității sale."
+      ],
+      "rules": [
+        "Denumirea se referă la clădiri, antene, poduri și formațiuni naturale. Spre deosebire de parașutismul sportiv obișnuit, activitatea implică riscuri deosebit de grave și restricții legale. Această prezentare istorică nu este un ghid practic."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish documentează disciplina în formare"
         ]
       ],
       "sources": [
