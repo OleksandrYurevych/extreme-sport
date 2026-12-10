@@ -1055,6 +1055,34 @@
           "https://uww.org/about-uww/history-wrestling-uww"
         ]
       ]
+    },
+    "ro": {
+      "date": "708 î.Hr. (etapă olimpică antică)",
+      "place": "Olimpia, Grecia antică; tradiții mai vechi în întreaga lume",
+      "overview": [
+        "Luptele sunt o formă străveche de competiție fizică, cu tradiții întâlnite în numeroase culturi. Inventarea lor nu poate fi atribuită unei singure persoane sau unui singur an.",
+        "Luptele au intrat în programul Jocurilor Olimpice antice în 708 î.Hr. Luptele moderne organizate au dezvoltat ulterior reguli standardizate și stiluri distincte.",
+        "Luptele greco-romane au figurat la Atena în 1896, la primele Jocuri Olimpice moderne. Luptele libere au devenit ulterior o altă disciplină olimpică importantă."
+      ],
+      "rules": [
+        "Luptătorii urmăresc să controleze sau să fixeze adversarul cu umerii pe saltea ori să câștige la puncte. Luptele greco-romane și cele libere diferă prin prizele permise și folosirea picioarelor."
+      ],
+      "timeline": [
+        [
+          "708 î.Hr.",
+          "Luptele la Jocurile Olimpice antice"
+        ],
+        [
+          "1896",
+          "Luptele greco-romane la Jocurile Olimpice moderne"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
     }
   },
   "Swimming": {
@@ -1146,6 +1174,38 @@
       ],
       "rules": [
         "У басейні змагаються вільним стилем, на спині, брасом, батерфляєм і комплексним плаванням. Плавання на відкритій воді — окремий формат."
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1837 (etapă a competițiilor organizate)",
+      "place": "Marea Britanie; rădăcini antice în întreaga lume",
+      "overview": [
+        "Înotul a servit supraviețuirii, deplasării și recreerii încă din Antichitate. Nu există o singură dată de apariție a înotului.",
+        "Societatea Națională de Înot a fost înființată în Marea Britanie în 1837, reflectând apariția înotului competițional organizat în secolul al XIX-lea.",
+        "Înotul a figurat la Jocurile Olimpice moderne din 1896. Organizarea internațională și regulile comune de concurs s-au dezvoltat în continuare în secolul XX."
+      ],
+      "rules": [
+        "Înotul în bazin include probe de liber, spate, bras, fluture și mixt. Înotul în ape deschise este un format competițional separat."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "Societatea Națională de Înot"
+        ],
+        [
+          "1896",
+          "Debutul olimpic modern"
+        ],
+        [
+          "1908",
+          "Înființarea federației internaționale"
+        ]
       ],
       "sources": [
         [
@@ -1251,6 +1311,38 @@
           "https://iwf.sport/weightlifting_/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1896 (etapă olimpică modernă)",
+      "place": "Atena, Grecia; tradiții de forță mai vechi în întreaga lume",
+      "overview": [
+        "Ridicarea obiectelor grele ca probă de forță există de secole în diverse culturi. Originea întrecerilor de forță este mult mai veche decât sportul modern cu haltera.",
+        "Halterele au fost incluse la primele Jocuri Olimpice moderne, la Atena în 1896, când formatele de concurs difereau de cele actuale.",
+        "Dezvoltarea organizării internaționale începând din 1905 și standardizarea ulterioară a stilurilor de ridicare și a categoriilor de greutate au transformat halterele într-un sport strict reglementat."
+      ],
+      "rules": [
+        "Halterele olimpice moderne cuprind stilurile smuls și aruncat. Sportivii concurează pe categorii de greutate, iar rezultatul este determinat de suma celor mai bune ridicări reușite."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Primele Jocuri Olimpice moderne"
+        ],
+        [
+          "1905",
+          "Originile federației internaționale"
+        ],
+        [
+          "1913",
+          "Primele categorii de greutate corporală"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
     }
   },
   "Tennis": {
@@ -1337,6 +1429,34 @@
           "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Anii 1870 (tenisul modern pe gazon)",
+      "place": "Marea Britanie; antecedente europene medievale",
+      "overview": [
+        "Tenisul modern își are rădăcinile în jocuri europene mai vechi practicate pe terenuri, inclusiv jocuri în care mingea era lovită cu mâna sau cu racheta.",
+        "Tenisul pe gazon s-a dezvoltat în Marea Britanie în secolul al XIX-lea, iar echipamentele portabile și regulile publicate au favorizat răspândirea sa în anii 1870. Turneul de la Wimbledon a început în 1877.",
+        "Turneele internaționale și regulile standardizate au contribuit la transformarea tenisului într-un sport mondial. Formatele sale competiționale includ simplu, dublu și dublu mixt."
+      ],
+      "rules": [
+        "Jucătorii lovesc mingea peste fileu în terenul advers. Sistemul de scor folosește puncte, ghemuri și seturi, iar suprafața și formatul influențează tactica."
+      ],
+      "timeline": [
+        [
+          "Anii 1870",
+          "Răspândirea tenisului pe gazon"
+        ],
+        [
+          "1877",
+          "Primul campionat de la Wimbledon"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
     }
   },
   "Calisthenics": {
@@ -1397,6 +1517,28 @@
         [
           "XIX століття",
           "Розвиток калістеніки як системи фізичного виховання."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Începutul secolului al XIX-lea (mișcare educațională documentată)",
+      "place": "Marea Britanie și Europa; tradiții de exerciții mai vechi în întreaga lume",
+      "overview": [
+        "Exercițiile cu greutatea propriului corp nu au un singur inventator. În Marea Britanie a secolului al XIX-lea, calistenia a devenit o metodă distinctă de educație fizică, inclusiv prin activitatea didactică a lui Marian Mason. Tradițiile mai vechi de exerciții nu trebuie confundate cu fondarea unei discipline competiționale moderne."
+      ],
+      "rules": [
+        "Astăzi termenul cuprinde exerciții cu greutatea corpului, inclusiv flotări, tracțiuni și mențineri controlate ale pozițiilor. Street workoutul competițional este o evoluție înrudită, dar distinctă."
+      ],
+      "timeline": [
+        [
+          "Secolul al XIX-lea",
+          "Calistenia se dezvoltă ca sistem de educație fizică."
         ]
       ],
       "sources": [
@@ -1473,6 +1615,28 @@
           "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
         ]
       ]
+    },
+    "ro": {
+      "date": "Epoca bronzului (dovezi artistice timpurii); 1999 (etapă a campionatelor FIG)",
+      "place": "Culturi antice; Gent, Belgia (1999)",
+      "overview": [
+        "Mișcările acrobatice au rădăcini adânci în arta spectacolului și cultura fizică. Imaginile din epoca bronzului înfățișează exerciții precum săriturile peste tauri, dar nu stabilesc un singur loc de origine al acrobației. Arta circului, echilibrul în perechi și seriile de salturi s-au dezvoltat ulterior în tradiții diferite."
+      ],
+      "rules": [
+        "Gimnastica acrobatică de concurs folosește perechi și grupuri care execută pe muzică exerciții de echilibru, dinamice și combinate. Arbitrii evaluează execuția, dificultatea și expresivitatea artistică. În 1999, Gent a găzduit primele campionate mondiale din era FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Primele campionate mondiale de acrobație sub egida FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
     }
   },
   "Artistic gymnastics": {
@@ -1533,6 +1697,28 @@
         [
           "1896",
           "Спортивна гімнастика на перших сучасних Олімпійських іграх."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1881 (etapă federativă); 1896 (Jocurile Olimpice)",
+      "place": "Europa; Atena, Grecia (1896)",
+      "overview": [
+        "Gimnastica modernă s-a dezvoltat din tradițiile europene de educație fizică, având antecedente mai vechi în multe culturi. O federație internațională a fost înființată în 1881, iar gimnastica artistică a fost inclusă la primele Jocuri Olimpice moderne din 1896. În timp, aparatele și sistemele de arbitraj au fost standardizate."
+      ],
+      "rules": [
+        "Sportivii execută exerciții la aparate, combinând forța, echilibrul, flexibilitatea și precizia. Programele masculine și feminine diferă prin aparate; se punctează dificultatea și execuția."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Gimnastica artistică la primele Jocuri Olimpice moderne."
         ]
       ],
       "sources": [
@@ -1609,6 +1795,28 @@
           "https://www.jka.or.jp/en/about-jka/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Începutul secolului XX (răspândirea modernă)",
+      "place": "Okinawa și Japonia continentală",
+      "overview": [
+        "Karate a evoluat din tradițiile marțiale din Okinawa, inclusiv practica numită Te. Începuturile sale exacte nu pot fi atribuite unui singur an. Gichin Funakoshi a contribuit la introducerea disciplinei în Japonia continentală, iar instruirea organizată s-a răspândit ulterior internațional."
+      ],
+      "rules": [
+        "Karate sportiv include kata, în care sunt evaluate secvențe standardizate de mișcări, și kumite, lupta competițională controlată. Regulile și punctajul depind de organizație."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA începe să trimită instructori în străinătate."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
     }
   },
   "Mixed martial arts (MMA)": {
@@ -1669,6 +1877,28 @@
         [
           "1993",
           "Запуск UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1993 (lansarea UFC, popularizarea modernă)",
+      "place": "Statele Unite; tradiții mai vechi de luptă mixtă în întreaga lume",
+      "overview": [
+        "Artele marțiale mixte combină tehnici din mai multe discipline de luptă. Întreceri mai vechi au existat în diferite țări, astfel că anul 1993 nu reprezintă inventarea luptei mixte în sine. Lansarea UFC în 1993 a atras o atenție internațională mai largă asupra formatului modern. Modificările regulamentelor din deceniul următor au contribuit la standardizarea sportului."
+      ],
+      "rules": [
+        "MMA combină loviturile și lupta corp la corp în cadrul unui regulament competițional definit. Categoriile de greutate, arbitrii și măsurile de protecție medicală deosebesc competiția reglementată de lupta necontrolată."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Lansarea UFC."
         ]
       ],
       "sources": [
@@ -2754,6 +2984,37 @@
           "https://www.ittf.com/history/documents/historyoftabletennis/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Sfârșitul secolului al XIX-lea; 1926 (etapă federativă)",
+      "place": "Anglia; Berlin și Londra (1926)",
+      "overview": [
+        "Tenisul de masă a evoluat ca adaptare în interior a jocurilor cu rachetă, după ce tenisul pe gazon a devenit popular la sfârșitul secolului al XIX-lea. Echipamentul timpuriu varia considerabil.",
+        "Organizarea internațională din 1926 a stabilit structuri competiționale comune și primele campionate mondiale la Londra. Tenisul de masă a intrat în programul olimpic în 1988."
+      ],
+      "rules": [
+        "Jucătorii de simplu și dublu lovesc o minge ușoară peste fileul unei mese. Efectul imprimat mingii, plasamentul și viteza de reacție modelează tactica."
+      ],
+      "timeline": [
+        [
+          "Anii 1880",
+          "Popularitatea tenisului pe gazon stimulează variantele de interior"
+        ],
+        [
+          "1926",
+          "ITTF și primele campionate mondiale"
+        ],
+        [
+          "1988",
+          "Debutul olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
     }
   },
   "Badminton": {
@@ -2861,6 +3122,41 @@
           "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
         ]
       ]
+    },
+    "ro": {
+      "date": "Secolul al XIX-lea; 1934 (etapă federativă)",
+      "place": "India britanică și Marea Britanie",
+      "overview": [
+        "Jocuri mai vechi cu fluturașul au existat în mai multe culturi. Badmintonul modern s-a dezvoltat prin jocurile practicate în secolul al XIX-lea în India britanică și Marea Britanie, fără o dată unică de inventare stabilită cu certitudine.",
+        "Federația internațională a fost înființată la Londra la 5 iulie 1934. Badmintonul a devenit sport olimpic cu medalii în 1992, iar federația a adoptat denumirea BWF în 2006."
+      ],
+      "rules": [
+        "Jucătorii folosesc rachete pentru a lovi fluturașul peste fileu. Probele de simplu și dublu necesită agilitate, plasament precis și schimbări rapide de direcție."
+      ],
+      "timeline": [
+        [
+          "Secolul al XIX-lea",
+          "Dezvoltarea jocului modern"
+        ],
+        [
+          "1934",
+          "Înființarea federației internaționale"
+        ],
+        [
+          "1992",
+          "Debutul olimpic cu medalii"
+        ],
+        [
+          "2006",
+          "Adoptarea denumirii BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
     }
   },
   "Golf": {
@@ -2944,6 +3240,33 @@
           "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1457 (dovadă documentară); 1744 (reguli scrise)",
+      "place": "Scoția",
+      "overview": [
+        "Inventarea exactă a golfului este incertă. Un act al Parlamentului scoțian din 1457 care interzicea golful și fotbalul demonstrează că golful era deja cunoscut în acea perioadă.",
+        "Regulile scrise de concurs au apărut la Edinburgh în 1744. Cluburile și terenurile au dezvoltat ulterior convenții comune, inclusiv cunoscuta rundă de optsprezece găuri."
+      ],
+      "rules": [
+        "Jucătorii urmăresc să parcurgă terenul cu cât mai puține lovituri. Stroke play (numărul total de lovituri) și match play (rezultatul pe fiecare gaură) sunt formate distincte de punctaj."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Document al Parlamentului scoțian"
+        ],
+        [
+          "1744",
+          "Reguli scrise de concurs"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
     }
   },
   "Fencing": {
@@ -3019,6 +3342,33 @@
         [
           "1913",
           "Створення FIE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1896 (etapă olimpică modernă)",
+      "place": "Europa; Atena, Grecia (Jocurile Olimpice)",
+      "overview": [
+        "Scrima sportivă modernă s-a dezvoltat din arta istorică a mânuirii sabiei și din tradițiile europene de instruire. Trecerea de la lupta practică la competiția reglementată a implicat modificări ale echipamentului și punctajului.",
+        "Scrima a figurat la primele Jocuri Olimpice moderne din 1896. Înființarea federației internaționale în 1913 a contribuit la coordonarea regulilor și a competițiilor internaționale."
+      ],
+      "rules": [
+        "Scrima competițională are trei arme: floretă, spadă și sabie. Zonele valide de atingere și convențiile de punctaj diferă; echipamentul de protecție este esențial."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutul olimpic modern"
+        ],
+        [
+          "1913",
+          "Înființarea FIE"
         ]
       ],
       "sources": [
@@ -3114,6 +3464,37 @@
         [
           "2000",
           "Медальний олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Mijlocul secolului XX",
+      "place": "Coreea",
+      "overview": [
+        "Taekwondo modern s-a dezvoltat în școlile coreene de arte marțiale după cel de-al Doilea Război Mondial. Diferite școli au contribuit la dezvoltarea sa tehnică și instituțională; tradițiile coreene mai vechi de luptă fac parte din contextul său cultural.",
+        "Federația internațională a fost înființată în 1973. După aparițiile demonstrative de la Seul și Barcelona, taekwondo a devenit sport olimpic cu medalii la Sydney în 2000."
+      ],
+      "rules": [
+        "Lupta competițională pune accent pe loviturile controlate cu piciorul și pumnul, conform unor reguli de punctaj definite. Formele numite poomsae constituie o altă disciplină."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Înființarea federației internaționale"
+        ],
+        [
+          "1988",
+          "Demonstrație olimpică"
+        ],
+        [
+          "2000",
+          "Debutul olimpic cu medalii"
         ]
       ],
       "sources": [
