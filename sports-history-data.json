@@ -17495,6 +17495,52 @@
           "https://www.fim-moto.com/en/fim/history-heritage"
         ]
       ]
+    },
+    "fr": {
+      "title": "Vitesse moto",
+      "date": "1949 (championnat du monde de Grand Prix)",
+      "place": "Europe",
+      "overview": [
+        "Les courses de vitesse sont apparues parallèlement aux débuts de la construction motocycliste. Les épreuves organisées ont évolué vers les Grands Prix internationaux et la FIM a lancé son championnat du monde en 1949. Les catégories techniques et les circuits spécialisés ont ensuite façonné les courses modernes."
+      ],
+      "rules": [
+        "Les pilotes parcourent un nombre défini de tours ou une distance donnée. Les catégories techniques, les qualifications et les règles de sécurité encadrent la compétition. Les Grands Prix modernes et les championnats de motos de série sont des formats distincts."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Lancement du championnat du monde de vitesse moto"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Motociclismo de velocidad",
+      "date": "1949 (campeonato mundial de Grandes Premios)",
+      "place": "Europa",
+      "overview": [
+        "Las carreras de velocidad surgieron junto con los primeros avances de la ingeniería motociclista. Las pruebas organizadas evolucionaron hacia los Grandes Premios internacionales y la FIM inauguró su campeonato mundial en 1949. Las categorías técnicas y los circuitos especializados dieron forma posteriormente a las carreras modernas."
+      ],
+      "rules": [
+        "Los pilotos compiten durante un número determinado de vueltas o una distancia definida. Las categorías técnicas, la clasificación y las normas de seguridad regulan la competición. Los Grandes Premios modernos y los campeonatos de motos de producción son formatos distintos."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Inicio del campeonato mundial de velocidad de Grandes Premios"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
     }
   },
   "Speedway": {
@@ -17645,6 +17691,52 @@
         [
           "1936",
           "Erstes offizielles Weltfinale in Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Speedway motocycliste",
+      "date": "1936 (première finale mondiale)",
+      "place": "Wembley, Londres, Royaume-Uni ; origines internationales antérieures",
+      "overview": [
+        "Le speedway motocycliste est issu des courses sur terre pratiquées dans plusieurs pays au début du XXe siècle. Les compétitions organisées en stade se sont largement répandues et Wembley a accueilli la première finale mondiale officielle en 1936. Les championnats internationaux se sont développés autour de machines spécialisées et de courtes courses sur piste ovale."
+      ],
+      "rules": [
+        "Les pilotes disputent de courtes manches sur des pistes ovales à surface meuble. Les points sont attribués selon l'ordre d'arrivée ; les championnats combinent plusieurs manches."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Première finale mondiale officielle à Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Speedway de motociclismo",
+      "date": "1936 (primera final mundial)",
+      "place": "Wembley, Londres, Reino Unido; raíces internacionales anteriores",
+      "overview": [
+        "El speedway de motociclismo surgió de las carreras sobre tierra en varios países a principios del siglo XX. Las competiciones organizadas en estadios se extendieron ampliamente y Wembley acogió la primera final mundial oficial en 1936. Los campeonatos internacionales se desarrollaron en torno a máquinas especializadas y carreras cortas en pistas ovaladas."
+      ],
+      "rules": [
+        "Los pilotos disputan mangas cortas en pistas ovaladas de superficie suelta. Los puntos se otorgan según el orden de llegada y los campeonatos combinan varias mangas."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Primera final mundial oficial en Wembley"
         ]
       ],
       "sources": [
@@ -17811,6 +17903,52 @@
           "https://www.nhra.com/nhra-101/nhra-history"
         ]
       ]
+    },
+    "fr": {
+      "title": "Courses d'accélération (dragster)",
+      "date": "1951 (fondation de la NHRA)",
+      "place": "États-Unis",
+      "overview": [
+        "Les courses d'accélération sont issues des concours américains d'accélération et de la culture des hot rods. Wally Parks a fondé la NHRA en 1951 afin d'organiser des compétitions réglementées et de promouvoir les normes de sécurité. Des pistes dédiées et des catégories techniques ont transformé des concours informels en sport reconnu."
+      ],
+      "rules": [
+        "Les véhicules s'affrontent en accélération en ligne droite sur une distance déterminée. Le chronométrage enregistre les performances et établit les résultats selon les règles de chaque catégorie. Les courses doivent se dérouler sur des pistes autorisées."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Fondation de la NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carreras de aceleración (drag racing)",
+      "date": "1951 (fundación de la NHRA)",
+      "place": "Estados Unidos",
+      "overview": [
+        "Las carreras de aceleración surgieron de los concursos estadounidenses de aceleración y la cultura de los hot rods. Wally Parks fundó la NHRA en 1951 para organizar competiciones reglamentadas y promover normas de seguridad. Las pistas específicas y las categorías técnicas transformaron concursos informales en un deporte reconocido."
+      ],
+      "rules": [
+        "Los vehículos compiten en aceleración en línea recta sobre una distancia determinada. Los sistemas de cronometraje registran el rendimiento y determinan los resultados según las reglas de cada categoría. Las carreras deben celebrarse en pistas autorizadas."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Fundación de la NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
     }
   },
   "Endurance racing": {
@@ -17961,6 +18099,52 @@
         [
           "1923",
           "Erste 24 Stunden von Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Course automobile d'endurance",
+      "date": "1923 (jalon du Mans)",
+      "place": "Le Mans, France",
+      "overview": [
+        "Les courses d'endurance éprouvent la performance soutenue et la fiabilité mécanique plutôt que la seule vitesse. Les premières 24 Heures du Mans se sont déroulées les 26 et 27 mai 1923. Au fil du temps, cette épreuve et les championnats associés ont encouragé les progrès en matière de durabilité des véhicules, d'efficacité et de stratégie d'équipe."
+      ],
+      "rules": [
+        "Les équipes cherchent à parcourir la plus grande distance dans le temps imparti, selon les règles de leur catégorie. Les changements de pilote, les arrêts aux stands, la fiabilité et la gestion de course influencent les résultats."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Premières 24 Heures du Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Automovilismo de resistencia",
+      "date": "1923 (hito de Le Mans)",
+      "place": "Le Mans, Francia",
+      "overview": [
+        "Las carreras de resistencia ponen a prueba el rendimiento sostenido y la fiabilidad mecánica, no solo la velocidad. Las primeras 24 Horas de Le Mans se celebraron los días 26 y 27 de mayo de 1923. Con el tiempo, la prueba y los campeonatos relacionados impulsaron avances en durabilidad, eficiencia y estrategia de equipo."
+      ],
+      "rules": [
+        "Los equipos buscan recorrer la mayor distancia posible dentro de un tiempo determinado, conforme al reglamento de su categoría. Los cambios de piloto, las paradas en boxes, la fiabilidad y la gestión de carrera influyen en los resultados."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Primeras 24 Horas de Le Mans"
         ]
       ],
       "sources": [
@@ -18147,6 +18331,60 @@
         [
           "1975",
           "FIM-Weltmeisterschaft"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Trial moto",
+      "date": "1964 (challenge international) ; 1975 (championnat du monde)",
+      "place": "Europe, notamment Grande-Bretagne",
+      "overview": [
+        "Le trial motocycliste est issu des premières épreuves de fiabilité des machines et de maîtrise du pilotage en terrain difficile. Un challenge international a été créé en 1964 et est ensuite devenu un championnat d'Europe. Le statut de championnat du monde a suivi en 1975."
+      ],
+      "rules": [
+        "Les pilotes franchissent des zones d'obstacles balisées en privilégiant l'équilibre et la maîtrise plutôt que la vitesse. Des points de pénalité sanctionnent les erreurs, notamment le fait de poser un pied au sol, selon le règlement applicable."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Création du challenge international"
+        ],
+        [
+          "1975",
+          "Championnat du monde FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Trial de motociclismo",
+      "date": "1964 (desafío internacional); 1975 (campeonato mundial)",
+      "place": "Europa, especialmente Gran Bretaña",
+      "overview": [
+        "El trial de motociclismo surgió de las primeras pruebas de fiabilidad de las máquinas y control del piloto en terrenos difíciles. En 1964 se estableció un desafío internacional que más tarde se convirtió en campeonato europeo. En 1975 adquirió la categoría de campeonato mundial."
+      ],
+      "rules": [
+        "Los pilotos superan zonas señalizadas de obstáculos, dando prioridad al equilibrio y al control frente a la velocidad. Los errores, como apoyar un pie en el suelo, reciben puntos de penalización conforme al reglamento aplicable."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Creación del desafío internacional"
+        ],
+        [
+          "1975",
+          "Campeonato mundial de la FIM"
         ]
       ],
       "sources": [
@@ -18369,6 +18607,68 @@
           "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
         ]
       ]
+    },
+    "fr": {
+      "title": "Cyclisme sur route",
+      "date": "1896 (jalon olympique)",
+      "place": "Europe ; Athènes, Grèce (Jeux olympiques)",
+      "overview": [
+        "Le cyclisme sur route est issu des courses de bicyclettes du XIXe siècle. Avec l'amélioration des vélos et des routes, les épreuves de longue distance sont devenues de plus en plus populaires. Le cyclisme sur route a figuré aux premiers Jeux olympiques modernes en 1896 et les championnats internationaux se sont structurés après la fondation de l'UCI en 1900."
+      ],
+      "rules": [
+        "Les courses sur route récompensent l'endurance, la tactique et le placement dans le peloton. Les contre-la-montre comparent les temps individuels ou collectifs sur un parcours défini. Les courses par étapes combinent les résultats de plusieurs journées."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques"
+        ],
+        [
+          "1900",
+          "Fondation de l'UCI"
+        ],
+        [
+          "1921",
+          "Premiers championnats du monde amateurs sur route de l'UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Ciclismo en ruta",
+      "date": "1896 (hito olímpico)",
+      "place": "Europa; Atenas, Grecia (Juegos Olímpicos)",
+      "overview": [
+        "El ciclismo en ruta surgió de las carreras de bicicletas del siglo XIX. Al mejorar el diseño de las bicicletas y las carreteras, las pruebas de larga distancia ganaron popularidad. El ciclismo en ruta estuvo presente en los primeros Juegos Olímpicos modernos de 1896 y los campeonatos internacionales se estructuraron tras la fundación de la UCI en 1900."
+      ],
+      "rules": [
+        "Las carreras en ruta premian la resistencia, la táctica y la colocación dentro del pelotón. Las contrarrelojes comparan los tiempos individuales o por equipos sobre un recorrido definido. Las carreras por etapas combinan resultados de varios días."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico"
+        ],
+        [
+          "1900",
+          "Fundación de la UCI"
+        ],
+        [
+          "1921",
+          "Primeros campeonatos mundiales amateurs de ruta de la UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
     }
   },
   "Track cycling": {
@@ -18547,6 +18847,60 @@
         [
           "1896",
           "Olympisches Debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Cyclisme sur piste",
+      "date": "1893 (jalon des championnats du monde)",
+      "place": "Chicago, États-Unis ; origines européennes et américaines antérieures",
+      "overview": [
+        "Le cyclisme sur piste est issu des courses de vélos sur des pistes ovales spécialement aménagées. Les championnats du monde de Chicago en 1893 ont constitué une étape internationale majeure. Le cyclisme sur piste a rejoint le programme olympique moderne en 1896 et a développé des disciplines de vitesse et d'endurance."
+      ],
+      "rules": [
+        "Les coureurs s'affrontent sur un vélodrome incliné avec des bicyclettes spécialisées. La vitesse, la poursuite, la course aux points et d'autres épreuves sollicitent différentes combinaisons de rapidité, d'endurance et de tactique."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Championnats du monde sur piste à Chicago"
+        ],
+        [
+          "1896",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Ciclismo en pista",
+      "date": "1893 (hito del campeonato mundial)",
+      "place": "Chicago, Estados Unidos; raíces europeas y estadounidenses anteriores",
+      "overview": [
+        "El ciclismo en pista surgió de las carreras de bicicletas en pistas ovaladas construidas expresamente. Los campeonatos mundiales de Chicago de 1893 marcaron un importante hito internacional. El ciclismo en pista se incorporó al programa olímpico moderno en 1896 y desarrolló disciplinas de velocidad y resistencia."
+      ],
+      "rules": [
+        "Los ciclistas compiten en un velódromo peraltado con bicicletas especializadas. La velocidad, la persecución, la carrera por puntos y otras pruebas exigen distintas combinaciones de rapidez, resistencia y táctica."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Campeonatos mundiales de pista en Chicago"
+        ],
+        [
+          "1896",
+          "Debut olímpico"
         ]
       ],
       "sources": [
@@ -18769,6 +19123,68 @@
           "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
         ]
       ]
+    },
+    "fr": {
+      "title": "Vélo tout-terrain (VTT)",
+      "date": "Années 1970 (développement moderne) ; 1990 (Mondiaux UCI)",
+      "place": "Californie, États-Unis ; traditions tout-terrain plus larges",
+      "overview": [
+        "Le cyclisme hors route est antérieur au VTT moderne. Dans les années 1970, les communautés de cyclistes californiens ont contribué au développement de vélos spécialisés pour les terrains accidentés. La compétition internationale s'est développée, avec les premiers championnats du monde UCI de VTT à Durango en 1990 et des débuts olympiques en 1996."
+      ],
+      "rules": [
+        "Le cross-country associe montées et descentes sur des terrains variés. La descente privilégie les parcours descendants chronométrés ; d'autres formats, comme l'enduro, combinent plusieurs sections selon des règles distinctes."
+      ],
+      "timeline": [
+        [
+          "Années 1970",
+          "Développement des VTT modernes"
+        ],
+        [
+          "1990",
+          "Championnats du monde UCI à Durango"
+        ],
+        [
+          "1996",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Ciclismo de montaña",
+      "date": "Década de 1970 (desarrollo moderno); 1990 (Mundiales UCI)",
+      "place": "California, Estados Unidos; tradiciones todoterreno más amplias",
+      "overview": [
+        "El ciclismo fuera del asfalto es anterior a la bicicleta de montaña moderna. En la década de 1970, las comunidades ciclistas californianas contribuyeron al desarrollo de bicicletas especializadas para terrenos accidentados. La competición internacional se amplió con los primeros campeonatos mundiales UCI de montaña en Durango en 1990 y el debut olímpico en 1996."
+      ],
+      "rules": [
+        "El campo a través combina ascensos y descensos en terrenos variados. El descenso prima las bajadas cronometradas, mientras que otros formatos, como el enduro, combinan varios tramos con reglas distintas."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Desarrollo de las bicicletas de montaña modernas"
+        ],
+        [
+          "1990",
+          "Campeonatos mundiales UCI en Durango"
+        ],
+        [
+          "1996",
+          "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
     }
   },
   "BMX racing": {
@@ -18947,6 +19363,60 @@
         [
           "2008",
           "Olympisches Debüt in Peking"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "BMX race",
+      "date": "Années 1970 ; 2008 (débuts olympiques)",
+      "place": "Californie, États-Unis",
+      "overview": [
+        "Le bicycle motocross est apparu lorsque de jeunes cyclistes ont imité les courses de motocross sur des pistes de terre. Les clubs organisés et les vélos compacts spécialisés ont contribué à établir le BMX comme discipline compétitive indépendante. Il a intégré le programme olympique à Pékin en 2008."
+      ],
+      "rules": [
+        "Les coureurs s'affrontent sur de courts parcours comportant des virages relevés et des sauts. L'accélération, l'équilibre et le pilotage influencent le classement à l'arrivée. Les protections sont obligatoires selon le règlement."
+      ],
+      "timeline": [
+        [
+          "Années 1970",
+          "Développement des courses organisées de BMX"
+        ],
+        [
+          "2008",
+          "Débuts olympiques à Pékin"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    },
+    "es": {
+      "title": "BMX de carreras",
+      "date": "Década de 1970; 2008 (debut olímpico)",
+      "place": "California, Estados Unidos",
+      "overview": [
+        "El motocross en bicicleta surgió cuando jóvenes ciclistas imitaron las carreras de motociclismo en pistas de tierra. Los clubes organizados y las bicicletas compactas especializadas ayudaron a establecer el BMX como disciplina competitiva independiente. Se incorporó al programa olímpico en Pekín en 2008."
+      ],
+      "rules": [
+        "Los ciclistas compiten juntos en recorridos cortos con curvas peraltadas y saltos. La aceleración, el equilibrio y el manejo influyen en la posición final. El reglamento exige equipo de protección."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Desarrollo de las carreras organizadas de BMX"
+        ],
+        [
+          "2008",
+          "Debut olímpico en Pekín"
         ]
       ],
       "sources": [
@@ -19141,6 +19611,60 @@
           "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
         ]
       ]
+    },
+    "fr": {
+      "title": "BMX freestyle",
+      "date": "Fin des années 1970–années 1980 ; 2017 (Mondiaux UCI)",
+      "place": "États-Unis",
+      "overview": [
+        "Le BMX freestyle est né lorsque les pratiquants ont exploré des figures au-delà des courses de BMX. La pratique urbaine, les rampes et les parcs spécialisés ont encouragé de nouveaux styles. L'UCI a lancé des championnats internationaux en 2017 ; le format park a fait ses débuts olympiques à Tokyo 2020, en 2021."
+      ],
+      "rules": [
+        "Les compétitions de freestyle évaluent les enchaînements selon des critères tels que la difficulté, l'exécution et l'originalité. Le park utilise des rampes et des obstacles ; d'autres formes comprennent le flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Jalon des championnats du monde UCI"
+        ],
+        [
+          "2021",
+          "Débuts olympiques"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "es": {
+      "title": "BMX estilo libre",
+      "date": "Finales de la década de 1970 y década de 1980; 2017 (Mundiales UCI)",
+      "place": "Estados Unidos",
+      "overview": [
+        "El BMX estilo libre surgió cuando los ciclistas exploraron trucos más allá de las carreras de BMX. La práctica urbana, las rampas y los parques especializados fomentaron nuevos estilos. La UCI introdujo campeonatos internacionales en 2017; el formato park debutó en los Juegos Olímpicos de Tokio 2020, celebrados en 2021."
+      ],
+      "rules": [
+        "Las competiciones de estilo libre evalúan las rutinas según criterios como dificultad, ejecución y originalidad. El park utiliza rampas y obstáculos; otras modalidades incluyen el flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Hito del campeonato mundial UCI"
+        ],
+        [
+          "2021",
+          "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
     }
   },
   "Cyclocross": {
@@ -19319,6 +19843,60 @@
         [
           "1950",
           "Erste UCI-Weltmeisterschaften"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Cyclo-cross",
+      "date": "Début du XXe siècle ; 1950 (Mondiaux UCI)",
+      "place": "France et Europe occidentale",
+      "overview": [
+        "Le cyclo-cross s'est développé en Europe à partir de courses cyclistes hors saison à travers champs et terrains mixtes. La discipline exigeait de s'adapter à la boue, à l'herbe et aux obstacles plutôt que de dépendre des routes goudronnées. L'organisation internationale a conduit aux premiers championnats du monde UCI à Paris en 1950."
+      ],
+      "rules": [
+        "Les coureurs effectuent plusieurs tours d'un circuit aux surfaces variées et peuvent descendre de vélo pour franchir les obstacles. Les résultats dépendent de la position en course ; la maîtrise du vélo et les efforts répétés sont importants."
+      ],
+      "timeline": [
+        [
+          "Début du XXe siècle",
+          "Développement du cyclo-cross"
+        ],
+        [
+          "1950",
+          "Premiers championnats du monde UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Ciclocross",
+      "date": "Principios del siglo XX; 1950 (Mundiales UCI)",
+      "place": "Francia y Europa occidental",
+      "overview": [
+        "El ciclocross se desarrolló en Europa a partir de carreras de bicicletas fuera de temporada por campos y terrenos mixtos. La disciplina exigía adaptarse al barro, la hierba y los obstáculos en vez de depender de las carreteras asfaltadas. La organización internacional dio lugar a los primeros campeonatos mundiales UCI en París en 1950."
+      ],
+      "rules": [
+        "Los ciclistas completan varias vueltas a un circuito de superficies mixtas y pueden desmontar para superar obstáculos. Los resultados dependen de la posición en carrera; el manejo y los esfuerzos repetidos son importantes."
+      ],
+      "timeline": [
+        [
+          "Principios del siglo XX",
+          "Desarrollo del ciclocross"
+        ],
+        [
+          "1950",
+          "Primeros campeonatos mundiales UCI"
         ]
       ],
       "sources": [
@@ -19513,6 +20091,60 @@
           "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
         ]
       ]
+    },
+    "fr": {
+      "title": "Cyclisme gravel",
+      "date": "XXIe siècle (compétition moderne) ; 2022 (Mondiaux UCI)",
+      "place": "États-Unis et développement international ; Vénétie, Italie (2022)",
+      "overview": [
+        "La pratique sur routes non goudronnées est aussi ancienne que le cyclisme sur route. La compétition moderne de gravel s'est constituée en format distinct grâce aux épreuves d'endurance sur routes mixtes et au développement de vélos spécialisés. Les premiers championnats du monde UCI de gravel se sont tenus en Italie en 2022."
+      ],
+      "rules": [
+        "Les courses de gravel associent routes non goudronnées, surfaces plus roulantes et distances variées. Le choix du matériel concilie efficacité, confort et maniabilité ; les épreuves peuvent différer quant à l'assistance et au règlement."
+      ],
+      "timeline": [
+        [
+          "XXIe siècle",
+          "Expansion des épreuves modernes de gravel"
+        ],
+        [
+          "2022",
+          "Premiers championnats du monde UCI de gravel"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Ciclismo gravel",
+      "date": "Siglo XXI (competición moderna); 2022 (Mundiales UCI)",
+      "place": "Estados Unidos y desarrollo internacional; Véneto, Italia (2022)",
+      "overview": [
+        "Circular por caminos sin asfaltar es tan antiguo como el ciclismo en ruta. La competición moderna de gravel surgió como formato diferenciado mediante pruebas de resistencia en vías mixtas y el desarrollo de bicicletas especializadas. Los primeros campeonatos mundiales UCI de gravel se celebraron en Italia en 2022."
+      ],
+      "rules": [
+        "Las carreras de gravel combinan caminos sin asfaltar, superficies más lisas y distancias variadas. La elección del equipo equilibra eficiencia, comodidad y manejo; las pruebas pueden diferir en asistencia y reglamento."
+      ],
+      "timeline": [
+        [
+          "Siglo XXI",
+          "Expansión de las pruebas modernas de gravel"
+        ],
+        [
+          "2022",
+          "Primeros campeonatos mundiales UCI de gravel"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
     }
   },
   "Cycle speedway": {
@@ -19671,6 +20303,52 @@
           "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
         ]
       ]
+    },
+    "fr": {
+      "title": "Speedway cycliste",
+      "date": "Années 1940–1950 (organisation moderne)",
+      "place": "Grande-Bretagne",
+      "overview": [
+        "Le speedway cycliste est issu de courses de bicyclettes inspirées du speedway motocycliste. Il est devenu particulièrement associé aux clubs locaux britanniques pendant et après la Seconde Guerre mondiale. Des pistes aménagées et des ligues organisées ont transformé les courses informelles en sport réglementé."
+      ],
+      "rules": [
+        "Les coureurs disputent de courtes manches sur des pistes ovales compactes à surface meuble. Les bicyclettes spécialisées possèdent généralement un seul rapport et aucun frein. Les places à l'arrivée rapportent des points selon le règlement."
+      ],
+      "timeline": [
+        [
+          "Années 1940–1950",
+          "Développement des clubs britanniques et des courses organisées"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Speedway ciclista",
+      "date": "Décadas de 1940 y 1950 (desarrollo organizado moderno)",
+      "place": "Gran Bretaña",
+      "overview": [
+        "El speedway ciclista surgió de carreras de bicicletas inspiradas en el speedway de motociclismo. Se asoció especialmente con los clubes comunitarios británicos durante y después de la Segunda Guerra Mundial. Las pistas específicas y las ligas organizadas ayudaron a transformar carreras informales en un deporte reglamentado."
+      ],
+      "rules": [
+        "Los ciclistas disputan mangas cortas en pistas ovaladas compactas de superficie suelta. Las bicicletas especializadas suelen tener una sola marcha y carecer de frenos. Las posiciones de llegada otorgan puntos conforme al reglamento."
+      ],
+      "timeline": [
+        [
+          "Décadas de 1940 y 1950",
+          "Desarrollo de clubes británicos y carreras organizadas"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
     }
   },
   "Sprinting": {
@@ -19821,6 +20499,52 @@
         [
           "1896",
           "100 und 400 Meter bei den Olympischen Spielen der Neuzeit"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Sprint",
+      "date": "1896 (jalon olympique moderne)",
+      "place": "Athènes, Grèce ; origines anciennes dans le monde entier",
+      "overview": [
+        "Les courses à pied de courte distance existent depuis l'Antiquité. Le 100 m et le 400 m figuraient aux premiers Jeux olympiques modernes en 1896. La normalisation des pistes, des procédures de départ et le chronométrage électronique ont ensuite amélioré la comparabilité des résultats."
+      ],
+      "rules": [
+        "Les athlètes courent sur de courtes distances, généralement 100, 200 ou 400 mètres en plein air. Le temps à l'arrivée détermine le résultat."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 m et 400 m aux Jeux olympiques modernes"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carreras de velocidad",
+      "date": "1896 (hito olímpico moderno)",
+      "place": "Atenas, Grecia; raíces antiguas en todo el mundo",
+      "overview": [
+        "Las carreras a pie de corta distancia existen desde la Antigüedad. Los 100 y 400 m se disputaron en los primeros Juegos Olímpicos modernos de 1896. La normalización de las pistas y los procedimientos de salida, así como el cronometraje electrónico, mejoraron posteriormente la comparabilidad de los resultados."
+      ],
+      "rules": [
+        "Los atletas compiten en distancias cortas, normalmente 100, 200 o 400 metros al aire libre. El tiempo de llegada determina el resultado."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 y 400 m en los Juegos Olímpicos modernos"
         ]
       ],
       "sources": [
@@ -20015,6 +20739,60 @@
           "https://worldathletics.org/disciplines/middlelong/800-metres"
         ]
       ]
+    },
+    "fr": {
+      "title": "Course de demi-fond",
+      "date": "1896 (jalon olympique)",
+      "place": "Athènes, Grèce ; traditions modernes de course en Grande-Bretagne et ailleurs",
+      "overview": [
+        "Le demi-fond s'est développé à partir de courses à pied organisées, notamment les épreuves britanniques sur des distances en unités impériales. Le 800 m et le 1 500 m figuraient au programme olympique de 1896. Le 800 m féminin est entré au programme olympique en 1928 et y est revenu en 1960."
+      ],
+      "rules": [
+        "Les courses telles que le 800 m et le 1 500 m associent vitesse, endurance et placement tactique. Le vainqueur est le premier athlète à franchir régulièrement la ligne d'arrivée."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "800 m et 1 500 m masculins aux Jeux olympiques"
+        ],
+        [
+          "1928",
+          "Débuts olympiques du 800 m féminin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carreras de medio fondo",
+      "date": "1896 (hito olímpico)",
+      "place": "Atenas, Grecia; tradiciones modernas de carreras en Gran Bretaña y otros lugares",
+      "overview": [
+        "El medio fondo se desarrolló a partir de carreras a pie organizadas, incluidas las pruebas británicas de distancias en unidades imperiales. Los 800 y 1500 m se incluyeron en el programa olímpico de 1896. Los 800 m femeninos se incorporaron al programa olímpico en 1928 y regresaron en 1960."
+      ],
+      "rules": [
+        "Las carreras de 800 y 1500 m combinan velocidad, resistencia y colocación táctica. Gana el primer atleta que cruza la meta de forma reglamentaria."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "800 y 1500 m masculinos en los Juegos Olímpicos"
+        ],
+        [
+          "1928",
+          "Debut olímpico de los 800 m femeninos"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
     }
   },
   "Long-distance running": {
@@ -20165,6 +20943,52 @@
         [
           "1912",
           "Olympisches Debüt über 5000 und 10000 Meter"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Course de fond",
+      "date": "1912 (jalon olympique du 5 000 m et du 10 000 m)",
+      "place": "Stockholm, Suède ; origines mondiales antérieures",
+      "overview": [
+        "Les courses à pied de longue distance sont issues de nombreuses traditions de compétition d'endurance. Le 5 000 m et le 10 000 m sont devenus des épreuves olympiques sur piste à Stockholm en 1912. Les championnats internationaux et la normalisation des pistes ont favorisé le développement des courses de fond modernes."
+      ],
+      "rules": [
+        "Les athlètes maintiennent leur allure sur de longues distances, en conciliant endurance et changements tactiques de vitesse. Les courses sur piste et sur route constituent des cadres compétitifs distincts."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Débuts olympiques du 5 000 m et du 10 000 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carreras de fondo",
+      "date": "1912 (hito olímpico de 5000 y 10 000 m)",
+      "place": "Estocolmo, Suecia; raíces mundiales anteriores",
+      "overview": [
+        "Las carreras a pie de larga distancia surgieron de numerosas tradiciones de competición de resistencia. Los 5000 y 10 000 m se convirtieron en pruebas olímpicas de pista en Estocolmo en 1912. Los campeonatos internacionales y las pistas normalizadas favorecieron el desarrollo de las carreras de fondo modernas."
+      ],
+      "rules": [
+        "Los atletas mantienen el ritmo durante distancias prolongadas, equilibrando la resistencia y los cambios tácticos de velocidad. Las carreras en pista y en ruta son entornos competitivos distintos."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debut olímpico de los 5000 y 10 000 m"
         ]
       ],
       "sources": [
@@ -20387,6 +21211,68 @@
           "https://worldathletics.org/heritage/history/the-21st-century"
         ]
       ]
+    },
+    "fr": {
+      "title": "Marathon",
+      "date": "1896 (marathon moderne)",
+      "place": "Athènes, Grèce",
+      "overview": [
+        "Le marathon moderne s'inspire d'une légende liée à la Marathon antique, et non d'une épreuve des Jeux olympiques antiques. Le premier marathon olympique moderne a eu lieu en 1896. La distance utilisée à Londres en 1908 est devenue la base de la distance normalisée de 42,195 km en 1921."
+      ],
+      "rules": [
+        "Les marathons sont des courses d'endurance de 42,195 kilomètres sur des parcours mesurés. La gestion de l'allure, la préparation et une hydratation adaptée sont importantes. Le marathon olympique féminin a fait ses débuts en 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Premier marathon olympique"
+        ],
+        [
+          "1921",
+          "Normalisation de la distance"
+        ],
+        [
+          "1984",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Maratón",
+      "date": "1896 (maratón moderno)",
+      "place": "Atenas, Grecia",
+      "overview": [
+        "El maratón moderno se inspiró en una leyenda vinculada a la antigua Maratón, no en una carrera de los Juegos Olímpicos antiguos. El primer maratón olímpico moderno se celebró en 1896. La distancia utilizada en Londres en 1908 sirvió de base para la distancia normalizada de 42,195 km en 1921."
+      ],
+      "rules": [
+        "Los maratones son carreras de resistencia de 42,195 kilómetros sobre recorridos medidos. El ritmo, la preparación y una hidratación adecuada son importantes. El maratón olímpico femenino debutó en 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Primer maratón olímpico"
+        ],
+        [
+          "1921",
+          "Normalización de la distancia"
+        ],
+        [
+          "1984",
+          "Debut olímpico femenino"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
     }
   },
   "Race walking": {
@@ -20565,6 +21451,60 @@
         [
           "1908",
           "Eigenständige olympische Gehwettbewerbe"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Marche athlétique",
+      "date": "XIXe siècle (concours de marche organisés)",
+      "place": "Grande-Bretagne ; développement international ultérieur",
+      "overview": [
+        "La marche de compétition est issue du pedestrianism, populaire au XIXe siècle en Grande-Bretagne et ailleurs. La marche athlétique est entrée au programme olympique moderne sous forme d'épreuves distinctes en 1908. Les règles internationales l'ont ensuite distinguée de la course à pied."
+      ],
+      "rules": [
+        "Les juges vérifient que les concurrents maintiennent un contact avec le sol visible à l'œil humain et tendent la jambe qui avance conformément au règlement. Les infractions sont sanctionnées."
+      ],
+      "timeline": [
+        [
+          "XIXe siècle",
+          "Essor des concours de marche"
+        ],
+        [
+          "1908",
+          "Épreuves olympiques distinctes de marche"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Marcha atlética",
+      "date": "Siglo XIX (concursos organizados de marcha)",
+      "place": "Gran Bretaña; desarrollo internacional posterior",
+      "overview": [
+        "La marcha competitiva surgió del pedestrianismo, popular en la Gran Bretaña del siglo XIX y en otros lugares. La marcha atlética se incorporó al programa olímpico moderno como pruebas independientes en 1908. Las reglas internacionales la distinguieron después de la carrera a pie."
+      ],
+      "rules": [
+        "Los jueces evalúan si los competidores mantienen un contacto con el suelo visible al ojo humano y estiran la pierna que avanza conforme al reglamento. Las infracciones se penalizan."
+      ],
+      "timeline": [
+        [
+          "Siglo XIX",
+          "Auge del pedestrianismo"
+        ],
+        [
+          "1908",
+          "Pruebas olímpicas independientes de marcha"
         ]
       ],
       "sources": [
@@ -20759,6 +21699,60 @@
           "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
         ]
       ]
+    },
+    "fr": {
+      "title": "Course de haies",
+      "date": "1896 (jalon olympique du 110 m)",
+      "place": "Grande-Bretagne (origines modernes) ; Athènes, Grèce (Jeux olympiques)",
+      "overview": [
+        "La course de haies s'est développée dans l'athlétisme britannique du XIXe siècle. Le 110 m haies masculin figurait aux premiers Jeux olympiques modernes en 1896. La normalisation des hauteurs des obstacles, de leur espacement et des règles de couloir a ensuite favorisé la compétition internationale."
+      ],
+      "rules": [
+        "Les coureurs franchissent une succession de haies tout en affrontant leurs adversaires. Les distances comprennent le 100 m, le 110 m et le 400 m, avec des caractéristiques propres à chaque épreuve."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques du 110 m haies masculin"
+        ],
+        [
+          "1900",
+          "Débuts olympiques du 400 m haies masculin"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carreras de vallas",
+      "date": "1896 (hito olímpico de los 110 m)",
+      "place": "Gran Bretaña (raíces modernas); Atenas, Grecia (Juegos Olímpicos)",
+      "overview": [
+        "Las carreras de vallas se desarrollaron en el atletismo británico del siglo XIX. Los 110 m vallas masculinos figuraron en los primeros Juegos Olímpicos modernos de 1896. La normalización de las alturas y separaciones de las vallas y de las reglas de carril favoreció después la competición internacional."
+      ],
+      "rules": [
+        "Los corredores superan una sucesión de vallas mientras compiten contra sus adversarios. Las distancias incluyen 100, 110 y 400 m, con especificaciones que varían según la prueba."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico de los 110 m vallas masculinos"
+        ],
+        [
+          "1900",
+          "Debut olímpico de los 400 m vallas masculinos"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
     }
   },
   "Steeplechase": {
@@ -20937,6 +21931,60 @@
         [
           "2008",
           "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Course de steeple",
+      "date": "1920 (jalon olympique du 3 000 m)",
+      "place": "Grande-Bretagne (origines) ; Anvers, Belgique (Jeux olympiques)",
+      "overview": [
+        "Le steeple tire son nom de courses à travers la campagne entre des clochers d'église. L'épreuve moderne sur piste est issue des courses d'obstacles ; le format masculin du 3 000 m est apparu aux Jeux olympiques de 1920. L'épreuve olympique féminine a fait ses débuts en 2008."
+      ],
+      "rules": [
+        "Le 3 000 m steeple associe course d'endurance, barrières fixes et franchissements de rivière. Il se distingue des courses de haies ordinaires par la rigidité des barrières."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Format olympique du 3 000 m"
+        ],
+        [
+          "2008",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Carrera de obstáculos",
+      "date": "1920 (hito olímpico de los 3000 m)",
+      "place": "Gran Bretaña (raíces); Amberes, Bélgica (Juegos Olímpicos)",
+      "overview": [
+        "El steeplechase toma su nombre de carreras a campo abierto entre campanarios de iglesias. La prueba moderna de pista evolucionó a partir de las carreras de obstáculos; el formato masculino de 3000 m apareció en los Juegos Olímpicos de 1920. La prueba olímpica femenina debutó en 2008."
+      ],
+      "rules": [
+        "Los 3000 m obstáculos combinan carrera de resistencia, barreras fijas y saltos de ría. Se diferencian de las carreras de vallas comunes porque las barreras son rígidas."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Formato olímpico de 3000 m"
+        ],
+        [
+          "2008",
+          "Debut olímpico femenino"
         ]
       ],
       "sources": [
@@ -21131,6 +22179,60 @@
           "https://worldathletics.org/our-sport"
         ]
       ]
+    },
+    "fr": {
+      "title": "Cross-country",
+      "date": "XIXe siècle (compétition moderne organisée)",
+      "place": "Grande-Bretagne",
+      "overview": [
+        "Le cross-country est issu de jeux de poursuite en plein air et de courses de clubs britanniques. Les compétitions internationales se sont développées au XXe siècle ; les premiers championnats du monde de cross-country de l'IAAF ont eu lieu en 1973. Les parcours conservent le terrain naturel comme caractéristique centrale."
+      ],
+      "rules": [
+        "Les coureurs s'affrontent sur des surfaces naturelles variées, souvent avec des classements individuels et par équipes. Les distances et les conditions du parcours varient selon les compétitions."
+      ],
+      "timeline": [
+        [
+          "XIXe siècle",
+          "Essor des courses de clubs"
+        ],
+        [
+          "1973",
+          "Premiers championnats du monde de cross-country de l'IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Campo a través",
+      "date": "Siglo XIX (competición moderna organizada)",
+      "place": "Gran Bretaña",
+      "overview": [
+        "Las carreras de campo a través surgieron de juegos de persecución al aire libre y carreras de clubes británicos. Las competiciones internacionales se ampliaron durante el siglo XX; los primeros campeonatos mundiales de campo a través de la IAAF se celebraron en 1973. Los recorridos conservan el terreno natural como elemento central."
+      ],
+      "rules": [
+        "Los corredores compiten sobre superficies naturales variadas, a menudo con clasificaciones individuales y por equipos. Las distancias y las condiciones del recorrido varían entre competiciones."
+      ],
+      "timeline": [
+        [
+          "Siglo XIX",
+          "Auge de las carreras de clubes"
+        ],
+        [
+          "1973",
+          "Primeros campeonatos mundiales de campo a través de la IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
     }
   },
   "Long jump": {
@@ -21309,6 +22411,60 @@
         [
           "1948",
           "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Saut en longueur",
+      "date": "1896 (jalon olympique moderne)",
+      "place": "Grèce antique ; Athènes, Grèce (1896)",
+      "overview": [
+        "Le saut en longueur faisait partie du pentathlon grec antique, où les athlètes utilisaient des poids tenus à la main. Le saut en longueur moderne a développé d'autres techniques et est entré au programme olympique masculin en 1896. La compétition olympique féminine a commencé en 1948."
+      ],
+      "rules": [
+        "Les athlètes prennent leur appel avant la ligne de faute et atterrissent dans une fosse de sable. La distance entre la ligne d'appel et la marque d'atterrissage la plus proche détermine le résultat."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques masculins"
+        ],
+        [
+          "1948",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Salto de longitud",
+      "date": "1896 (hito olímpico moderno)",
+      "place": "Antigua Grecia; Atenas, Grecia (1896)",
+      "overview": [
+        "El salto de longitud formaba parte del pentatlón de la antigua Grecia, donde los atletas utilizaban pesas sostenidas con las manos. El salto de longitud moderno desarrolló técnicas diferentes y entró en el programa olímpico masculino en 1896. La competición olímpica femenina comenzó en 1948."
+      ],
+      "rules": [
+        "Los atletas despegan antes de la línea de batida y aterrizan en un foso de arena. La distancia entre la línea de batida y la marca de aterrizaje más cercana determina el resultado."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico masculino"
+        ],
+        [
+          "1948",
+          "Debut olímpico femenino"
         ]
       ],
       "sources": [
@@ -21531,6 +22687,68 @@
           "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
         ]
       ]
+    },
+    "fr": {
+      "title": "Saut en hauteur",
+      "date": "Début du XIXe siècle ; 1896 (Jeux olympiques)",
+      "place": "Écosse ; Athènes, Grèce (1896)",
+      "overview": [
+        "Les concours de saut en hauteur étaient populaires en Écosse au début du XIXe siècle. L'épreuve masculine est entrée aux Jeux olympiques modernes en 1896 et l'épreuve féminine en 1928. Le Fosbury flop a attiré l'attention mondiale aux Jeux de 1968 et a transformé la technique."
+      ],
+      "rules": [
+        "Les athlètes prennent leur appel sur un pied pour franchir une barre horizontale. Trois échecs consécutifs éliminent le concurrent ; la plus grande hauteur validée constitue le résultat principal."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques masculins"
+        ],
+        [
+          "1928",
+          "Débuts olympiques féminins"
+        ],
+        [
+          "1968",
+          "Le Fosbury flop acquiert une notoriété internationale"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Salto de altura",
+      "date": "Principios del siglo XIX; 1896 (Juegos Olímpicos)",
+      "place": "Escocia; Atenas, Grecia (1896)",
+      "overview": [
+        "Los concursos de salto de altura eran populares en Escocia a principios del siglo XIX. La prueba masculina se incorporó a los Juegos Olímpicos modernos en 1896 y la femenina en 1928. El estilo Fosbury alcanzó notoriedad mundial en los Juegos de 1968 y transformó la técnica."
+      ],
+      "rules": [
+        "Los atletas despegan con un solo pie para superar un listón horizontal. Tres fallos consecutivos eliminan al participante; la mayor altura válida es el resultado principal."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico masculino"
+        ],
+        [
+          "1928",
+          "Debut olímpico femenino"
+        ],
+        [
+          "1968",
+          "El estilo Fosbury adquiere notoriedad internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
     }
   },
   "Triple jump": {
@@ -21745,6 +22963,68 @@
           "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
         ]
       ]
+    },
+    "fr": {
+      "title": "Triple saut",
+      "date": "1896 (débuts olympiques)",
+      "place": "Athènes, Grèce ; traditions européennes antérieures de saut",
+      "overview": [
+        "Le triple saut trouve ses origines dans les concours traditionnels de saut. Aux Jeux olympiques de 1896, l'enchaînement différait de celui de l'épreuve moderne. La séquence cloche-pied, foulée bondissante et saut a été normalisée en 1908. Le triple saut féminin est devenu une épreuve olympique en 1996."
+      ],
+      "rules": [
+        "Les athlètes effectuent successivement un cloche-pied, une foulée bondissante et un saut avant de retomber dans le sable. La meilleure distance valide détermine le résultat."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques"
+        ],
+        [
+          "1908",
+          "Normalisation de l'enchaînement moderne"
+        ],
+        [
+          "1996",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Triple salto",
+      "date": "1896 (debut olímpico)",
+      "place": "Atenas, Grecia; tradiciones europeas anteriores de salto",
+      "overview": [
+        "El triple salto tiene sus raíces en los concursos tradicionales de salto. En los Juegos Olímpicos de 1896, la secuencia difería de la prueba moderna. La sucesión de salto a la pata coja, paso y salto final se normalizó en 1908. El triple salto femenino se convirtió en prueba olímpica en 1996."
+      ],
+      "rules": [
+        "Los atletas realizan sucesivamente un salto a la pata coja, un paso y un salto final antes de aterrizar en la arena. La mejor distancia válida determina el resultado."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico"
+        ],
+        [
+          "1908",
+          "Normalización de la secuencia moderna"
+        ],
+        [
+          "1996",
+          "Debut olímpico femenino"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
     }
   },
   "Pole vault": {
@@ -21923,6 +23203,60 @@
         [
           "2000",
           "Olympisches Debüt der Frauen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Saut à la perche",
+      "date": "1896 (jalon olympique moderne)",
+      "place": "Europe et Amérique du Nord ; Athènes, Grèce (1896)",
+      "overview": [
+        "Les perches servaient historiquement à franchir des obstacles naturels. Le saut à la perche en hauteur s'est développé en épreuve moderne d'athlétisme et a figuré aux Jeux olympiques de 1896. Le passage de perches rigides à des perches flexibles en matériaux composites a transformé le sport. Le saut à la perche olympique féminin a débuté en 2000."
+      ],
+      "rules": [
+        "Les athlètes utilisent une perche spécialisée pour franchir une barre horizontale et retomber sur un tapis de protection. La plus grande hauteur validée constitue le résultat principal. Un encadrement et des installations spécialisés sont essentiels."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Débuts olympiques masculins"
+        ],
+        [
+          "2000",
+          "Débuts olympiques féminins"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    },
+    "es": {
+      "title": "Salto con pértiga",
+      "date": "1896 (hito olímpico moderno)",
+      "place": "Europa y Norteamérica; Atenas, Grecia (1896)",
+      "overview": [
+        "Históricamente se utilizaban pértigas para superar obstáculos naturales. El salto con pértiga en altura se desarrolló como prueba moderna de atletismo y apareció en los Juegos Olímpicos de 1896. El paso de pértigas rígidas a flexibles de materiales compuestos transformó el deporte. El salto con pértiga olímpico femenino comenzó en 2000."
+      ],
+      "rules": [
+        "Los atletas utilizan una pértiga especializada para superar un listón horizontal y aterrizar sobre una colchoneta protectora. La mayor altura válida es el resultado principal. Son esenciales el entrenamiento y las instalaciones especializados."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut olímpico masculino"
+        ],
+        [
+          "2000",
+          "Debut olímpico femenino"
         ]
       ],
       "sources": [
