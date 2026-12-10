@@ -3979,6 +3979,37 @@
           "https://www.sambo.sport/en/fias/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "16 noiembrie 1938 (recunoaștere oficială)",
+      "place": "Uniunea Sovietică",
+      "overview": [
+        "Sambo a apărut prin dezvoltarea sistemelor de autoapărare fără arme și a luptelor competiționale în Uniunea Sovietică. Tehnicile sale s-au inspirat din judo și din diverse tradiții regionale de lupte. Federația internațională consideră 16 noiembrie 1938 drept reperul oficial al fondării.",
+        "Primul campionat mondial a avut loc la Teheran în 1973. În 1984 a fost înființată o federație internațională independentă, care a sprijinit dezvoltarea disciplinei la nivel mondial."
+      ],
+      "rules": [
+        "Sambo sportiv folosește proiectări, imobilizări și tehnici articulare permise. Sambo de luptă are un regulament diferit, care include lovituri; echipamentul de protecție și arbitrajul sunt esențiale."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Recunoașterea oficială"
+        ],
+        [
+          "1973",
+          "Primul campionat mondial"
+        ],
+        [
+          "1984",
+          "Înființarea FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
     }
   },
   "Kickboxing": {
@@ -4054,6 +4085,33 @@
         [
           "1970-ті",
           "Поширення американських повноконтактних змагань та міжнародна організація"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Anii 1960–1970",
+      "place": "Japonia și Statele Unite",
+      "overview": [
+        "Kickboxingul modern a apărut din mai multe tradiții de competiții cu lovituri reglementate. Dezvoltarea japoneză s-a inspirat din karate și Muay Thai, iar karateul american full-contact a dezvoltat propriile formate de concurs. Nu există o singură dată universală a fondării.",
+        "Organizațiile internaționale au contribuit la stabilirea categoriilor, standardelor de concurs și disciplinelor distincte de ring și tatami. Diferitele organizații profesioniste și de amatori păstrează reguli proprii."
+      ],
+      "rules": [
+        "Kickboxingul combină loviturile de pumn din box cu loviturile de picior. Tehnicile permise, intensitatea contactului și punctajul diferă în funcție de disciplină."
+      ],
+      "timeline": [
+        [
+          "Anii 1960",
+          "Dezvoltarea kickboxingului japonez"
+        ],
+        [
+          "Anii 1970",
+          "Extinderea competițiilor americane full-contact și a organizării internaționale"
         ]
       ],
       "sources": [
@@ -4145,6 +4203,33 @@
           "https://muaythai.sport/about-muaythai/history-of-muaythai/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Tradiții istorice thailandeze; 1993 (IFMA)",
+      "place": "Thailanda",
+      "overview": [
+        "Muay Thai s-a dezvoltat din tradițiile marțiale thailandeze, cu legături istorice cu pregătirea militară, sărbătorile și întrecerile locale. Nu poate fi stabilit un an precis al inventării. Competiția sportivă modernă a evoluat prin adoptarea ringurilor, reprizelor cronometrate și standardelor de echipament.",
+        "Competițiile pe stadioane au devenit o parte importantă a culturii sportive thailandeze în secolul XX. IFMA a fost înființată în 1993 pentru coordonarea competițiilor și dezvoltării internaționale."
+      ],
+      "rules": [
+        "Muay Thai permite lovituri cu pumnii, picioarele, genunchii și coatele, precum și lupta reglementată în clinci, în funcție de categoria competițională. Ritualurile precum Wai Kru reflectă patrimoniul său cultural."
+      ],
+      "timeline": [
+        [
+          "Secolul XX",
+          "Dezvoltarea competițiilor reglementate pe stadioane"
+        ],
+        [
+          "1993",
+          "Înființarea IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
     }
   },
   "Brazilian jiu-jitsu": {
@@ -4220,6 +4305,33 @@
         [
           "1910–1920-ті",
           "Розвиток бразильських шкіл і традицій"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Începutul secolului XX",
+      "place": "Brazilia; rădăcini în artele marțiale japoneze",
+      "overview": [
+        "Jiu-jitsu brazilian a apărut prin adaptarea tradițiilor japoneze de luptă corp la corp în Brazilia. Instructorii japonezi, printre care Mitsuyo Maeda, au contribuit la dezvoltarea sa alături de alți profesori și practicanți brazilieni. Cercetările istorice identifică activități anterioare sosirii lui Maeda, astfel că sportul nu trebuie atribuit unui singur fondator.",
+        "Familia Gracie a avut un rol important în popularizarea disciplinei. În secolul XX, școlile și turneele au dezvoltat o cultură competițională distinctă, răspândită ulterior internațional."
+      ],
+      "rules": [
+        "Competițiile pun accent pe controlul pozițional și tehnicile de finalizare. Formatele gi și no-gi diferă prin îmbrăcăminte și prizele permise. Regulile depind de vârstă, grad și organizație."
+      ],
+      "timeline": [
+        [
+          "Începutul anilor 1900",
+          "Predarea artelor marțiale japoneze în Brazilia"
+        ],
+        [
+          "Anii 1910–1920",
+          "Dezvoltarea școlilor și tradițiilor braziliene"
         ]
       ],
       "sources": [
@@ -4323,6 +4435,37 @@
           "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "Origini antice; 712 și 720 (documente scrise)",
+      "place": "Japonia",
+      "overview": [
+        "Sumo își are rădăcinile în cultura religioasă, ceremonială și fizică japoneză. Cronicile timpurii, inclusiv Kojiki și Nihon Shoki, conțin relatări legendare despre întreceri de forță. Aceste relatări demonstrează importanța culturală, nu o dată exactă a inventării.",
+        "Sumo era legat de ritualurile agricole și ceremoniile de la curte. În perioada Edo s-au dezvoltat grupuri profesioniste organizate, punând bazele sportului profesionist ulterior."
+      ],
+      "rules": [
+        "Un luptător câștigă dacă își scoate adversarul din ring sau îl face să atingă solul cu orice parte a corpului în afară de tălpi, conform regulamentului. Sumo profesionist păstrează ceremonii elaborate și un sistem de ranguri."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Compilarea cronicii Kojiki"
+        ],
+        [
+          "720",
+          "Compilarea cronicii Nihon Shoki"
+        ],
+        [
+          "1603–1868",
+          "Dezvoltarea profesională în perioada Edo"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
     }
   },
   "Bodybuilding": {
@@ -4383,6 +4526,28 @@
         [
           "1901",
           "The Great Competition у Лондоні"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1901 (concurs modern)",
+      "place": "Londra, Regatul Unit",
+      "overview": [
+        "Cultura fizică din secolul al XIX-lea a contribuit la consacrarea culturismului ca disciplină axată pe dezvoltarea și prezentarea musculaturii. Eugen Sandow a organizat un important concurs modern de fizic la Royal Albert Hall la 14 septembrie 1901. Competițiile și organizațiile specializate ulterioare au extins sportul la nivel internațional."
+      ],
+      "rules": [
+        "Spre deosebire de haltere, concursurile de fizic evaluează dezvoltarea musculară, proporțiile, simetria și prezentarea, nu greutatea ridicată. Criteriile de arbitraj diferă în funcție de divizie."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "Marea competiție de la Londra"
         ]
       ],
       "sources": [
@@ -4459,6 +4624,28 @@
           "https://www.powerlifting.sport/federation/history/"
         ]
       ]
+    },
+    "ro": {
+      "date": "1971–1973 (repere internaționale)",
+      "place": "Statele Unite",
+      "overview": [
+        "Powerliftingul s-a dezvoltat din întreceri de forță cu ridicări diferite de cele ale halterelor olimpice. În 1971 a avut loc un campionat internațional la York, Pennsylvania. IPF a fost înființată în 1972; primul său campionat mondial oficial a avut loc în 1973 la Harrisburg."
+      ],
+      "rules": [
+        "Cele trei probe sunt genuflexiunile, împinsul din culcat și îndreptările. Suma celor mai bune încercări reușite la fiecare probă determină rezultatul în categoria respectivă."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Înființarea Federației Internaționale de Powerlifting"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
     }
   },
   "Strongman": {
@@ -4519,6 +4706,28 @@
         [
           "1977",
           "Перший турнір World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1977 (debutul concursului World's Strongest Man)",
+      "place": "Statele Unite; tradiții de forță mai vechi în întreaga lume",
+      "overview": [
+        "Demonstrațiile tradiționale de forță sunt mult mai vechi decât competițiile organizate de strongman. Concursul World's Strongest Man a început în 1977, Bruce Wilhelm câștigând ediția inaugurală. Formatul a reunit probe variate de forță într-o competiție televizată și a contribuit la popularizarea sportului modern."
+      ],
+      "rules": [
+        "Probele pot include transportarea, tragerea, împingerea deasupra capului sau încărcarea unor obiecte grele. Rezultatele depind de timp, distanță, repetări sau greutate, iar punctele se cumulează între probe."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Primul concurs World's Strongest Man"
         ]
       ],
       "sources": [
@@ -4595,6 +4804,28 @@
           "https://www.thearmwrestlingarchives.com/golden-age-results.html"
         ]
       ]
+    },
+    "ro": {
+      "date": "Anii 1970 (campionate internaționale documentate)",
+      "place": "Mai multe țări; competiții moderne organizate în America de Nord și în alte regiuni",
+      "overview": [
+        "Skandenbergul este o întrecere tradițională de forță răspândită, fără un inventator unic cunoscut. Documentele turneelor din anii 1970 atestă dezvoltarea campionatelor internaționale organizate. Federațiile specializate au standardizat ulterior mesele, arbitrajul și categoriile."
+      ],
+      "rules": [
+        "Adversarii își prind mâinile deasupra unei mese și încearcă să fixeze mâna celuilalt conform regulilor. Competițiile disting brațul drept de cel stâng și folosesc categorii de greutate sau vârstă."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Turnee mondiale WAWF documentate"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
     }
   },
   "Kettlebell sport": {
@@ -4655,6 +4886,28 @@
         [
           "1948",
           "Організовані змагання в Москві"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1948 (reper al competițiilor organizate)",
+      "place": "Moscova, Uniunea Sovietică",
+      "overview": [
+        "Ridicarea greutăților de tip kettlebell s-a dezvoltat din tradiții mai vechi de forță și cultură fizică. O competiție sovietică documentată la Moscova în 1948 a marcat o etapă importantă în dezvoltarea sa organizată. Standardizarea ulterioară a introdus serii cronometrate și categorii de greutate, iar competițiile internaționale s-au dezvoltat."
+      ],
+      "rules": [
+        "Disciplinele clasice includ aruncatul, smulsul și ciclul lung. Sportivii execută ridicări repetate într-un interval de timp limitat; regulile diferă în funcție de federație și probă."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Competiție organizată de kettlebell la Moscova"
         ]
       ],
       "sources": [
@@ -4731,6 +4984,28 @@
           "https://wswcf.org/wswcf/about/"
         ]
       ]
+    },
+    "ro": {
+      "date": "2011 (reperul primului campionat mondial)",
+      "place": "Riga, Letonia; mișcare dezvoltată internațional",
+      "overview": [
+        "Street workoutul s-a dezvoltat prin comunități de antrenament în aer liber cu greutatea corpului, folosind bare publice și alte aparate. Nu are o dată de fondare unanim acceptată. În 2011, un campionat internațional și un acord între participanți din nouă țări au marcat formarea unei mișcări internaționale organizate."
+      ],
+      "rules": [
+        "Formatele competiționale includ exerciții freestyle și probe de forță. Arbitrajul poate lua în considerare dificultatea tehnică, execuția, combinațiile și repetările, conform regulamentului probei."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Primul campionat mondial WSWCF și acordul internațional"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
     }
   },
   "Functional fitness": {
@@ -4799,6 +5074,28 @@
           "https://games.crossfit.com/article/original-mix"
         ]
       ]
+    },
+    "ro": {
+      "date": "2007 (reperul CrossFit Games)",
+      "place": "California, Statele Unite; rădăcini mai largi în antrenament",
+      "overview": [
+        "Antrenamentul funcțional este o abordare largă, nu un sport cu un singur inventator. Fitnessul funcțional competițional a câștigat vizibilitate în anii 2000, în special prin primele CrossFit Games din 2007. Acest format a combinat teste variate ale capacității fizice, fără specializare într-o singură mișcare."
+      ],
+      "rules": [
+        "Probele pot combina ridicări de greutăți, gimnastică și exerciții de rezistență. Sportivii sunt clasificați după timp, repetări, sarcină sau alte măsurători definite; regulile diferă între organizatori."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Primele CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
     }
   },
   "Parkour": {
@@ -4859,6 +5156,28 @@
         [
           "1990-ті",
           "Розвиток у Ліссі та Еврі"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "Anii 1990",
+      "place": "Lisses și Évry, Franța",
+      "overview": [
+        "Parkourul modern s-a dezvoltat în suburbiile Parisului în anii 1990, prin grupuri de practicanți care explorau deplasarea eficientă peste obstacole. David Belle și membrii colectivului Yamakasi au contribuit la tradiții de mișcare înrudite. Filmele și mass-media au făcut ulterior practica cunoscută publicului internațional."
+      ],
+      "rules": [
+        "Parkourul implică alergare, sărituri, treceri peste obstacole cu sprijin și cățărare. Formatele competiționale pot evalua viteza sau prestația freestyle, în timp ce mulți practicanți se antrenează fără scop competițional."
+      ],
+      "timeline": [
+        [
+          "Anii 1990",
+          "Dezvoltarea în Lisses și Évry"
         ]
       ],
       "sources": [
@@ -4947,6 +5266,32 @@
           "https://www.isu.org/history?lang=en"
         ]
       ]
+    },
+    "ro": {
+      "date": "1882",
+      "place": "Viena, Austria",
+      "overview": [
+        "Patinajul pe gheață a evoluat de la deplasare și recreere la interpretare artistică. Competiția internațională de la Viena din 1882 și înființarea ISU în 1892 au contribuit la stabilirea standardelor comune. Patinajul artistic a apărut la Jocurile Olimpice de vară în 1908, înaintea primelor Jocuri de iarnă din 1924."
+      ],
+      "rules": [
+        "Probele individuale, perechile și dansul pe gheață au elemente tehnice și criterii de arbitraj distincte. Patinatorii combină controlul canturilor lamelor, pașii și mișcările coregrafice."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Înființarea ISU"
+        ],
+        [
+          "1908",
+          "Debutul olimpic"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
     }
   },
   "Speed skating": {
@@ -5019,6 +5364,32 @@
         [
           "1924",
           "Зимовий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1893 (campionat mondial oficial)",
+      "place": "Amsterdam, Țările de Jos; tradiții nord-europene mai vechi",
+      "overview": [
+        "Patinajul pe căile navigabile înghețate a servit nevoilor practice timp de secole. Tradițiile neerlandeze de patinaj pe distanțe lungi ilustrează trecerea către cursele organizate. După începerea organizării internaționale în 1892, Amsterdam a găzduit campionatele mondiale oficiale ISU în 1893."
+      ],
+      "rules": [
+        "Sportivii de pe pistă lungă concurează contra cronometru pe un oval, de obicei de 400 de metri. Probele de distanță testează gestionarea ritmului, tehnica și rezistența; startul în masă folosește un format competițional diferit."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Campionatul mondial oficial ISU"
+        ],
+        [
+          "1924",
+          "Debutul la Jocurile Olimpice de iarnă"
         ]
       ],
       "sources": [
@@ -5111,6 +5482,36 @@
         [
           "1992",
           "Жіночий олімпійський дебют"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    },
+    "ro": {
+      "date": "1960 (debutul olimpic modern)",
+      "place": "Scandinavia (origini); Squaw Valley, SUA (debut olimpic)",
+      "overview": [
+        "Biatlonul s-a dezvoltat din tradițiile de schi asociate vânătorii și deplasărilor militare din nordul Europei. Patrula militară de la Jocurile Olimpice de iarnă din 1924 a fost un precursor al competiției moderne. Proba olimpică individuală modernă a debutat în 1960, iar probele olimpice feminine au urmat în 1992."
+      ],
+      "rules": [
+        "Sportivii combină schiul fond cu tirul la țintă. Rateurile atrag penalizări de timp sau distanță, în funcție de probă. Formatele includ individual, sprint, urmărire, start în masă și ștafetă."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Patrula militară la Chamonix"
+        ],
+        [
+          "1960",
+          "Debutul olimpic modern"
+        ],
+        [
+          "1992",
+          "Debutul olimpic feminin"
         ]
       ],
       "sources": [
