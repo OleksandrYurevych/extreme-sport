@@ -1026,5 +1026,905 @@
         ]
       ]
     }
+  },
+  "Powerlifting": {
+    "zh": {
+      "title": "力量举",
+      "date": "1971–1973年（国际里程碑）",
+      "place": "美国",
+      "overview": [
+        "力量举源于不同于奥运举重动作的力量竞技。1971年宾夕法尼亚州约克举办国际锦标赛。国际力量举联合会于1972年成立，1973年在哈里斯堡举行首届正式世界锦标赛。"
+      ],
+      "rules": [
+        "三个竞技动作为深蹲、卧推和硬拉。各动作最佳成功试举成绩之和决定相应组别的名次。"
+      ],
+      "timeline": [
+        [
+          "1972年",
+          "国际力量举联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "zh": {
+      "title": "大力士竞技",
+      "date": "1977年（世界最强壮男人比赛创立）",
+      "place": "美国；世界各地有更早的力量传统",
+      "overview": [
+        "传统力量展示远早于有组织的大力士比赛。世界最强壮男人比赛始于1977年，布鲁斯·威廉获得首届冠军。这种赛制将多种力量任务集中于一场电视转播的比赛，推动了现代运动的普及。"
+      ],
+      "rules": [
+        "项目可能包括搬运、拖拉、推举或装载重物。按时间、距离、次数或重量评定成绩，并汇总各项目积分。"
+      ],
+      "timeline": [
+        [
+          "1977年",
+          "首届世界最强壮男人比赛"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "zh": {
+      "title": "掰手腕",
+      "date": "20世纪70年代（有记载的国际锦标赛）",
+      "place": "多个国家；北美及其他地区的现代有组织竞赛",
+      "overview": [
+        "掰手腕是广泛流传的传统力量竞技，没有公认的唯一发明者。1970年代的赛事记录体现了有组织国际锦标赛的发展。专业联合会随后制定标准比赛桌、裁判制度和竞赛分级。"
+      ],
+      "rules": [
+        "双方隔桌握手，按规则力求将对方的手压到规定位置。比赛区分左手和右手，并设体重或年龄组别。"
+      ],
+      "timeline": [
+        [
+          "1971–1979年",
+          "有记载的WAWF世界赛事"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "zh": {
+      "title": "壶铃运动",
+      "date": "1948年（有组织竞赛里程碑）",
+      "place": "苏联莫斯科",
+      "overview": [
+        "壶铃举重源于更古老的力量和身体文化传统。1948年莫斯科举行的一场有记录的苏联比赛是组织化发展的重要阶段。随后标准化引入限时组次与体重分级，并发展出国际赛事。"
+      ],
+      "rules": [
+        "经典项目包括挺举、抓举和长循环。运动员在规定时间内反复举起壶铃，规则因联合会和项目而异。"
+      ],
+      "timeline": [
+        [
+          "1948年",
+          "莫斯科有组织的壶铃比赛"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "zh": {
+      "title": "街头健身",
+      "date": "2011年（首届世界锦标赛里程碑）",
+      "place": "拉脱维亚里加；国际性运动",
+      "overview": [
+        "街头健身由使用户外公共单杠等设施进行自重训练的群体发展而来，没有普遍认可的创立日期。2011年的国际锦标赛及九国参与者之间的协议标志着有组织国际运动的形成。"
+      ],
+      "rules": [
+        "竞赛形式包括自由式套路和力量项目。根据赛事规则，评判可能涉及技术难度、完成质量、组合及重复次数。"
+      ],
+      "timeline": [
+        [
+          "2011年",
+          "WSWCF首届世界锦标赛及国际协议"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "zh": {
+      "title": "功能性体能",
+      "date": "2007年（CrossFit运动会里程碑）",
+      "place": "美国加利福尼亚州；广泛的训练渊源",
+      "overview": [
+        "功能性训练是一种广泛的训练方法，而非由一人发明的运动。竞技功能性体能于21世纪初受到关注，尤其是2007年首届CrossFit运动会。这种赛制综合检验多方面身体能力，而非专注单一动作。"
+      ],
+      "rules": [
+        "项目可能结合举重、体操和耐力任务。按时间、次数、负重或其他规定指标排名；不同主办方规则不同。"
+      ],
+      "timeline": [
+        [
+          "2007年",
+          "首届CrossFit运动会"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "zh": {
+      "title": "跑酷",
+      "date": "20世纪90年代",
+      "place": "法国利斯和埃夫里",
+      "overview": [
+        "现代跑酷于1990年代在巴黎郊区由探索高效跨越障碍方式的练习群体发展起来。大卫·贝尔及Yamakasi团体成员对相关运动传统作出贡献。后来影视及媒体将其传播至国际受众。"
+      ],
+      "rules": [
+        "跑酷包括跑步、跳跃、腾越和攀爬障碍。竞技形式可评估速度或自由式表现，但许多练习者进行非竞技性的动作训练。"
+      ],
+      "timeline": [
+        [
+          "20世纪90年代",
+          "在利斯和埃夫里发展"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "zh": {
+      "title": "花样滑冰",
+      "date": "1882年",
+      "place": "奥地利维也纳",
+      "overview": [
+        "滑冰从交通和娱乐活动发展为艺术表演。1882年维也纳国际比赛及1892年国际滑冰联盟成立推动了统一标准的建立。花样滑冰于1908年夏季奥运会亮相，早于1924年首届冬奥会。"
+      ],
+      "rules": [
+        "单人滑、双人滑和冰舞具有不同技术要素及评判标准。运动员结合冰刀刃的控制、步法与编排动作。"
+      ],
+      "timeline": [
+        [
+          "1892年",
+          "国际滑冰联盟成立"
+        ],
+        [
+          "1908年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "zh": {
+      "title": "速度滑冰",
+      "date": "1893年（正式世界锦标赛）",
+      "place": "荷兰阿姆斯特丹；更早的北欧传统",
+      "overview": [
+        "数百年来，在冰冻水道上滑行满足了实际交通需求。荷兰长距离滑冰传统体现了向有组织竞速的转变。国际管理于1892年开始，1893年阿姆斯特丹举办国际滑联正式世界锦标赛。"
+      ],
+      "rules": [
+        "长道运动员在通常为400米的椭圆赛道上进行计时竞速。距离赛考验配速、技术和耐力；集体出发是另一种赛制。"
+      ],
+      "timeline": [
+        [
+          "1893年",
+          "国际滑联正式世界锦标赛"
+        ],
+        [
+          "1924年",
+          "冬奥会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "zh": {
+      "title": "冬季两项",
+      "date": "1960年（现代奥运会首次亮相）",
+      "place": "斯堪的纳维亚（起源）；美国斯阔谷（奥运会首次亮相）",
+      "overview": [
+        "冬季两项源于北欧狩猎及军事出行相关的滑雪传统。1924年冬奥会的军事巡逻项目是现代比赛的前身。现代个人奥运项目于1960年亮相，女子奥运项目于1992年加入。"
+      ],
+      "rules": [
+        "运动员结合越野滑雪和目标射击。脱靶按项目受到时间或距离处罚。赛制包括个人赛、短距离赛、追逐赛、集体出发和接力赛。"
+      ],
+      "timeline": [
+        [
+          "1924年",
+          "霞慕尼军事巡逻比赛"
+        ],
+        [
+          "1960年",
+          "现代奥运会首次亮相"
+        ],
+        [
+          "1992年",
+          "女子奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "zh": {
+      "title": "越野滑雪",
+      "date": "19世纪初（有组织竞速）",
+      "place": "斯堪的纳维亚",
+      "overview": [
+        "滑雪板作为交通工具已使用数千年。斯堪的纳维亚竞速传统至19世纪初发展成有组织比赛。1924年国际滑雪联合会在霞慕尼成立，推动国际标准化，越野滑雪也列入当年首届冬奥会。"
+      ],
+      "rules": [
+        "运动员使用传统式或自由式技术穿越不同雪地。比赛包括短距离、距离赛及接力，并采用不同出发形式。"
+      ],
+      "timeline": [
+        [
+          "1924年",
+          "首届冬奥会及国际滑联成立"
+        ],
+        [
+          "1952年",
+          "女子奥运项目"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "zh": {
+      "title": "高山滑雪",
+      "date": "1911年（早期有记载的滑降比赛）",
+      "place": "瑞士蒙塔纳",
+      "overview": [
+        "高山滑雪竞速源于山区休闲滑雪。1911年蒙塔纳举行有记载的滑降赛，1922年米伦举行回转赛。1936年高山滑雪以全能项目进入奥运会。"
+      ],
+      "rules": [
+        "滑雪者沿标记赛道下滑并计时。滑降和超级大回转强调速度，回转和大回转强调通过旗门时的转弯控制。"
+      ],
+      "timeline": [
+        [
+          "1911年",
+          "蒙塔纳滑降赛"
+        ],
+        [
+          "1922年",
+          "米伦回转赛"
+        ],
+        [
+          "1936年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "zh": {
+      "title": "单板滑雪",
+      "date": "1965年（Snurfer原型）",
+      "place": "美国密歇根州",
+      "overview": [
+        "单板滑雪由在雪地上侧身滑行的试验发展而来。谢尔曼·波彭于1965年制作的Snurfer原型是重要里程碑，但并非现代雪板的唯一前身。后续器材与有组织赛事扩大了该项目，1998年长野冬奥会将其纳入。"
+      ],
+      "rules": [
+        "运动员使用一块雪板滑下雪地。竞赛包括计时赛、单板障碍追逐赛以及U型场地和坡面障碍技巧等评分自由式项目。"
+      ],
+      "timeline": [
+        [
+          "1965年",
+          "Snurfer原型"
+        ],
+        [
+          "1998年",
+          "长野奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "zh": {
+      "title": "雪车",
+      "date": "1897年（首个俱乐部）",
+      "place": "瑞士圣莫里茨",
+      "overview": [
+        "雪车源于瑞士阿尔卑斯山区的休闲雪橇活动。冬季游客推动有组织竞速与专用可转向雪车的发展。1897年圣莫里茨雪车俱乐部成立，1924年首届冬奥会设有该项目。"
+      ],
+      "rules": [
+        "车组乘坐可转向雪车沿专用冰道下滑。起步加速、转向和流畅线路影响用时。赛制包括双人、四人和单人雪车。"
+      ],
+      "timeline": [
+        [
+          "1897年",
+          "圣莫里茨俱乐部成立"
+        ],
+        [
+          "1924年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "zh": {
+      "title": "冰壶",
+      "date": "1838年（正式采用规则）",
+      "place": "苏格兰爱丁堡；更早的苏格兰传统",
+      "overview": [
+        "在人工冰面出现前，冰壶已在苏格兰冰冻水道上发展。苏格兰俱乐部组织比赛，移民将其带到其他国家。1838年在爱丁堡成立的大喀里多尼亚冰壶俱乐部正式采用规则，促进了统一竞赛。"
+      ],
+      "rules": [
+        "球队将冰壶滑向称为大本营的圆形目标。扫冰可以影响冰壶运行。每局结束时，根据己方冰壶相对于对方最近冰壶的位置计分。"
+      ],
+      "timeline": [
+        [
+          "1838年",
+          "大喀里多尼亚冰壶俱乐部成立"
+        ],
+        [
+          "1924年",
+          "奥运会比赛"
+        ],
+        [
+          "1998年",
+          "作为奖牌项目回归"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "zh": {
+      "title": "跳水",
+      "date": "1904年（奥运会首次亮相）",
+      "place": "欧洲；美国圣路易斯（奥运会首次亮相）",
+      "overview": [
+        "现代竞技跳水源于游泳与欧洲体操传统。1904年首次进入奥运会，标志着向国际认可竞赛的转变。此后发展出标准器械、难度等级及评分制度。"
+      ],
+      "rules": [
+        "运动员从跳板或跳台完成空中技巧动作。裁判评估完成质量和难度，双人跳水还评估同步协调性。"
+      ],
+      "timeline": [
+        [
+          "1904年",
+          "奥运会首次亮相"
+        ],
+        [
+          "2000年",
+          "双人跳水进入奥运项目"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "zh": {
+      "title": "花样游泳",
+      "date": "1923年（水上芭蕾俱乐部）",
+      "place": "美国芝加哥；更广泛的国际渊源",
+      "overview": [
+        "花样游泳源于水上芭蕾和水中表演。凯瑟琳·柯蒂斯1923年在芝加哥大学创立俱乐部，其团队于1934年芝加哥世界博览会表演。国际锦标赛和奥运认可使表演传统转化为评分竞技。"
+      ],
+      "rules": [
+        "运动员配合音乐完成编排的水中套路。依据项目规则评估难度、完成质量及艺术表现。"
+      ],
+      "timeline": [
+        [
+          "1923年",
+          "芝加哥水上芭蕾俱乐部"
+        ],
+        [
+          "1973年",
+          "世界锦标赛"
+        ],
+        [
+          "1984年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "zh": {
+      "title": "水球",
+      "date": "1900年（奥运会里程碑）",
+      "place": "英国（现代起源）；法国巴黎（奥运会）",
+      "overview": [
+        "水球源于19世纪英国的水中球类游戏，早期形式不同于今天受规则约束的泳池运动。国际比赛推动统一规则，男子项目于1900年巴黎奥运会亮相，女子奥运比赛于一百年后加入。"
+      ],
+      "rules": [
+        "两队通过将球投进对方球门得分。游泳、传球和防守站位至关重要；犯规与控球时限均受规则约束。"
+      ],
+      "timeline": [
+        [
+          "1900年",
+          "男子奥运会首次亮相"
+        ],
+        [
+          "2000年",
+          "女子奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Rowing": {
+    "zh": {
+      "title": "赛艇",
+      "date": "1829年（牛津—剑桥赛艇赛）",
+      "place": "英格兰；世界各地有更早的划船传统",
+      "overview": [
+        "划船用于交通和贸易已有数千年。现代竞技赛艇在英格兰发展，1829年举行首届牛津—剑桥赛艇赛。1892年国际管理体系在都灵建立，促进标准化竞速与国际赛艇赛事。"
+      ],
+      "rules": [
+        "队员面向航行方向的反向，用桨推动艇前进。单桨赛艇每人一支桨，双桨赛艇每人两支。艇型包括单人及多人项目。"
+      ],
+      "timeline": [
+        [
+          "1829年",
+          "首届牛津—剑桥赛艇赛"
+        ],
+        [
+          "1892年",
+          "国际联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "zh": {
+      "title": "冲浪",
+      "date": "古老传统；1964年（世界锦标赛）",
+      "place": "波利尼西亚，尤其是夏威夷；澳大利亚曼利（1964年）",
+      "overview": [
+        "乘浪在波利尼西亚文化中根基深厚，特别是夏威夷，无法确定单一发明年份。20世纪现代冲浪板、国际旅行及有组织比赛扩大了运动的影响。1964年曼利锦标赛是国际竞赛的里程碑。"
+      ],
+      "rules": [
+        "冲浪者乘着破碎的海浪滑行，比赛评估动作的质量、难度和完成情况。板型分类和评判标准因项目而异。"
+      ],
+      "timeline": [
+        [
+          "1964年",
+          "曼利世界锦标赛"
+        ],
+        [
+          "2021年",
+          "东京2020奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "zh": {
+      "title": "帆板",
+      "date": "20世纪60年代（现代帆板发展）",
+      "place": "美国及其他早期发展中心",
+      "overview": [
+        "帆板源于结合帆船与板上滑行的试验。多位发明者参与早期设计，因此唯一发明者的说法存在争议。吉姆·德雷克和霍伊尔·施韦策于1968年在美国提交专利申请，商业生产帮助这项运动传播至国际。"
+      ],
+      "rules": [
+        "运动员利用可移动的帆操控板。竞赛包括场地竞速、回转、乘浪与自由式。器材级别和规则各不相同。"
+      ],
+      "timeline": [
+        [
+          "1968年",
+          "德雷克和施韦策提交专利申请"
+        ],
+        [
+          "1984年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "zh": {
+      "title": "风筝冲浪",
+      "date": "1984年（充气风筝专利申请）",
+      "place": "法国；后续国际发展",
+      "overview": [
+        "借助风筝动力在水上航行有多种前身。1984年法国兄弟布鲁诺和多米尼克·勒盖纽提交充气风筝设计的专利申请，有助于解决风筝从水面重新起飞的问题。1990年代商业器材出现，竞技形式在国际上扩展。"
+      ],
+      "rules": [
+        "运动员使用牵引风筝带动板在水面滑行。竞速、自由式和乘浪具有不同赛制。专业指导与适宜条件对安全十分重要。"
+      ],
+      "timeline": [
+        [
+          "1984年",
+          "充气风筝专利申请"
+        ],
+        [
+          "1997年",
+          "Wipika商业器材"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "zh": {
+      "title": "自由潜水",
+      "date": "古代起源；1992年（AIDA成立）",
+      "place": "地中海、东亚、太平洋及其他地区",
+      "overview": [
+        "闭气潜水长期用于多种文化中的采集、捕鱼等实际活动。20世纪的纪录挑战和有组织比赛将部分传统转化为竞技自由潜水。1992年国际自由潜水发展协会成立，以制定规则和监督体系。"
+      ],
+      "rules": [
+        "泳池项目评估持续时间或距离；深度项目按照规定评估深度。闭气潜水有失去意识和溺水的风险，绝不可独自练习；须由受过训练的安全人员监督。"
+      ],
+      "timeline": [
+        [
+          "1992年",
+          "国际自由潜水发展协会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "zh": {
+      "title": "滑板",
+      "date": "20世纪50年代",
+      "place": "美国加利福尼亚州",
+      "overview": [
+        "滑板源于带轮滑板的试验与加利福尼亚冲浪文化。冲浪者希望在陆地上重现乘浪感觉。没有确证的唯一发明者。商品化滑板、改进的车轮及专用滑板公园推动其成为全球性运动。"
+      ],
+      "rules": [
+        "街式和碗池比赛注重受控技巧、难度和完成质量。滑板在2021年举行的东京2020奥运会首次亮相。"
+      ],
+      "timeline": [
+        [
+          "20世纪50年代",
+          "早期商业化发展"
+        ],
+        [
+          "2021年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "zh": {
+      "title": "登山",
+      "date": "1786年（历史性登顶）",
+      "place": "阿尔卑斯山勃朗峰",
+      "overview": [
+        "在休闲登山出现前，人们早已因实际与文化需要攀登山峰。雅克·巴尔马和米歇尔-加布里埃尔·帕卡尔于1786年登顶勃朗峰，是阿尔卑斯探索的里程碑。19世纪出现多个俱乐部，包括1857年成立的阿尔卑斯俱乐部，推动了这项活动的普及。"
+      ],
+      "rules": [
+        "登山结合山区行进、导航和攀爬，没有统一的全球竞赛形式。天气、海拔及地形带来严重风险，需要训练和专业判断。"
+      ],
+      "timeline": [
+        [
+          "1786年",
+          "勃朗峰首次有记录的登顶"
+        ],
+        [
+          "1857年",
+          "阿尔卑斯俱乐部成立"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "zh": {
+      "title": "竞技攀岩",
+      "date": "1985年（竞赛里程碑）",
+      "place": "意大利巴多内基亚",
+      "overview": [
+        "竞技攀岩源于岩石攀登，越来越强调运动表现与标准化路线。1985年的SportRoccia赛事成为国际比赛的转折点。后来人工攀岩墙使比赛不依赖自然地形，更易保持一致。"
+      ],
+      "rules": [
+        "难度攀岩衡量沿路线的进度；速度攀岩比较用时；抱石评估短路线的完成情况。各项目有独立计分与安全标准。"
+      ],
+      "timeline": [
+        [
+          "1985年",
+          "SportRoccia比赛"
+        ],
+        [
+          "2021年",
+          "东京2020奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "zh": {
+      "title": "抱石",
+      "date": "1998年（正式竞赛认可）",
+      "place": "国际攀岩群体；欧洲和美国的早期渊源",
+      "overview": [
+        "抱石始于攀爬短小岩壁路线，既是训练方式也是独立活动。确切起源无法归于某个人。1998年国际竞赛认可抱石为独立项目，1999年开始举办世界杯赛事。"
+      ],
+      "rules": [
+        "运动员挑战称为难题的短路线。根据赛制，计分考虑完成路线、中间支点和尝试次数。保护垫和适当监督可降低但不能消除受伤风险。"
+      ],
+      "timeline": [
+        [
+          "1998年",
+          "正式竞赛认可"
+        ],
+        [
+          "1999年",
+          "首批抱石世界杯赛事"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "zh": {
+      "title": "高空跳伞",
+      "date": "1797年（有记载的降落伞里程碑）",
+      "place": "法国巴黎",
+      "overview": [
+        "安德烈-雅克·加纳兰于1797年10月22日完成从气球出发的历史性降落伞下降。这是降落伞发展史上的里程碑，而非现代竞技跳伞的起点。20世纪航空和降落伞技术使有组织的休闲及竞技项目成为可能。"
+      ],
+      "rules": [
+        "竞技项目包括定点跳伞、造型跳伞及艺术项目。这项活动风险严重，需要认证指导、适当装备并遵守航空规定。"
+      ],
+      "timeline": [
+        [
+          "1797年",
+          "加纳兰有记录的下降"
+        ],
+        [
+          "20世纪",
+          "有组织跳伞运动的发展"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "zh": {
+      "title": "滑翔伞",
+      "date": "20世纪70年代（现代发展）",
+      "place": "欧洲，尤其是法国；国际技术渊源",
+      "overview": [
+        "滑翔伞源于降落伞技术和个人自由飞行试验。1970年代及此后数十年，改进的充气翼使该活动得以独立于传统跳伞发展。俱乐部与国际组织推动训练和竞赛。"
+      ],
+      "rules": [
+        "飞行员驾驶轻质柔性翼无动力飞行。竞赛包括越野飞行和定点项目。天气评估、合格培训及遵守空域规定不可或缺。"
+      ],
+      "timeline": [
+        [
+          "20世纪70年代",
+          "现代自由飞行迅速发展"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "zh": {
+      "title": "悬挂式滑翔",
+      "date": "20世纪60至70年代",
+      "place": "澳大利亚、美国及其他发展中心",
+      "overview": [
+        "悬挂式滑翔源于早期航空试验。20世纪中期，新型柔性翼设计使轻型个人滑翔器更加实用。约翰·迪肯森是重要先驱之一。该活动在1970年代传播至国际。"
+      ],
+      "rules": [
+        "悬挂式滑翔器为无动力航空器，通常通过飞行员移动重心操控。竞赛可包括距离及越野任务。飞行需要专业训练和适宜环境。"
+      ],
+      "timeline": [
+        [
+          "20世纪60年代",
+          "现代悬挂式滑翔器发展"
+        ],
+        [
+          "20世纪70年代",
+          "国际扩展"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "zh": {
+      "title": "定点跳伞（BASE）",
+      "date": "1978年（现代普及）",
+      "place": "美国加利福尼亚州",
+      "overview": [
+        "定点跳伞源于从固定物体而非飞机进行的降落伞下降。现代运动出现前已有实例。卡尔·博尼什于1978年拍摄的加利福尼亚跳伞纪录影片帮助扩大了活动的知名度，并促成其独特身份的形成。"
+      ],
+      "rules": [
+        "名称指建筑物、天线、桥跨和自然地貌。与主流跳伞运动不同，该活动具有特别严重的风险和法律限制。本文仅为历史概述，并非实践指南。"
+      ],
+      "timeline": [
+        [
+          "1978年",
+          "博尼什记录新兴项目"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "zh": {
+      "title": "滑沙",
+      "date": "20世纪中后期（现代发展）",
+      "place": "美国、南美洲及其他地区",
+      "overview": [
+        "沿沙坡下滑的历史起源不明。古代滑沙的说法尚未得到确证。20世纪，现代沙丘板上滑行在包括美国西南部在内的多个地区发展，随后在南美洲及其他地方流行。"
+      ],
+      "rules": [
+        "运动员使用专门设计的板滑下沙坡。有组织的赛事可按当地规则评估速度或动作。高温、地形和摔倒是重要风险。"
+      ],
+      "timeline": [
+        [
+          "20世纪60至70年代",
+          "现代休闲活动逐渐普及"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
   }
 }
