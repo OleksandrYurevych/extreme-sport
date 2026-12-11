@@ -4400,5 +4400,682 @@
         ]
       ]
     }
+  },
+  "Kayaking": {
+    "hu": {
+      "title": "Kajakozás",
+      "date": "Hagyományos sarkvidéki eredet; 1866 (klubtörténeti mérföldkő)",
+      "place": "Sarkvidéki területek; London, Egyesült Királyság (1866)",
+      "overview": [
+        "A kajak mély gyökerekkel rendelkezik az északi-sarkvidéki őslakosok, köztük az inuitok kultúrájában. A 19. századi európai szabadidős evezés elősegítette a klubok létrejöttét; a Royal Canoe Clubot 1866-ban Londonban alapították. A modern kajakozás túrázást, tengeri kajakozást és versenyszakágakat foglal magában."
+      ],
+      "rules": [
+        "A kajakot kétlapátos evezővel hajtják. A szabadidős és versenyformák jelentősen eltérnek; fontos a képzés, a felhajtóerőt biztosító felszerelés és a megfelelő körülmények."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "A Royal Canoe Club megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "hu": {
+      "title": "Vitorlázás",
+      "date": "1900",
+      "place": "Párizs, Franciaország (olimpiai bemutatkozás)",
+      "overview": [
+        "A vitorlázás a gyakorlati hajózásból és a szabadidős vitorlásversenyekből fejlődött ki. Az olimpiai versenyek 1900-ban kezdődtek, a nemzetközi irányító szervezet pedig 1907-ben Párizsban alakult meg. A hajók konstrukciója és a versenyosztályok jelentősen fejlődtek."
+      ],
+      "rules": [
+        "A legénységek a szél erejét használják a kijelölt pályán való hajózáshoz. A flottaversenyek és páros párharcok eltérő pontozási rendszerekkel működnek; az időjárás és a taktikai döntések meghatározóak."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "1907",
+          "A nemzetközi irányító szervezet megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "hu": {
+      "title": "Állva evezés (SUP)",
+      "date": "2012 (világbajnoki mérföldkő)",
+      "place": "Hawaii és nemzetközi fejlődés",
+      "overview": [
+        "A deszkán állva evezésnek több kultúrában is vannak előzményei. A modern SUP szorosan összekapcsolódott a hawaii szörfkultúrával, és versenyszakágakká, valamint hullámlovaglássá fejlődött. Az ISA 2012-ben rendezte meg az első világbajnokságot."
+      ],
+      "rules": [
+        "A sportolók deszkán állva evezőt használnak. A futamokon a célba érkezés gyorsasága dönt, a SUP-szörfözésben a hullámlovaglást értékelik. Fontos a felhajtóerőt biztosító felszerelés és a megfelelő körülmények."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Az első ISA-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "hu": {
+      "title": "Vízisí",
+      "date": "1922",
+      "place": "Pepin-tó, Minnesota, USA",
+      "overview": [
+        "Ralph Samuelson 1922-ben Minnesotában a modern vízisí úttörője volt. A következő évtizedekben bemutatók népszerűsítették a tevékenységet, a szervezett versenyek pedig a szabadidős motorcsónakázással együtt fejlődtek."
+      ],
+      "rules": [
+        "A hajó speciális síléceken vontatja a sportolót. A hagyományos versenyszámok közé tartozik a szlalom, a trükk és az ugrás, eltérő pontozási szabályokkal. Kijelölt vízterület és képzett felügyelet nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson bemutatja a vízisízést"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "hu": {
+      "title": "Wakeboardozás",
+      "date": "1985 (fejlődési mérföldkő)",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "A wakeboardozás a szörfözés és a vízisí hatásait egyesítette. Tony Finn 1985-ben megalkotta a Skurfert, ami fontos lépés volt a modern deszkák fejlődésében. A későbbi felszerelési változások és versenyek megszilárdították a szakágat."
+      ],
+      "rules": [
+        "A sportolók hajó vagy kábelpálya által vontatott deszkán haladnak. A pontozott szakágakban a kontrollált trükköket és kivitelezésüket értékelik. Fontos a biztonsági felszerelés és a felügyelt sportlétesítmény."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "A Skurfer kifejlesztése"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "hu": {
+      "title": "Uszonyos úszás",
+      "date": "1967 (Európa-bajnoki mérföldkő)",
+      "place": "Angera, Olaszország",
+      "overview": [
+        "Az uszonyos úszás a víz alatti sportokkal és az uszonyok fejlesztésével együtt alakult ki. Az 1967-es víz alatti sportok Európa-bajnokságán uszonyos úszás is szerepelt. Az önálló Európa-bajnokság 1969-ben következett."
+      ],
+      "rules": [
+        "A sportolók uszonnyal vagy monofinnel versenyeznek medencében és nyílt vízen. A szabályok szakáganként eltérnek. A víz alatti versenyek képzett biztonsági felügyeletet igényelnek."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "A víz alatti sportok Európa-bajnoksága"
+        ],
+        [
+          "1969",
+          "Önálló uszonyosúszó-Európa-bajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "hu": {
+      "title": "Sárkányhajózás",
+      "date": "Ősi kínai hagyományok; 1991 (IDBF)",
+      "place": "Kína; Hongkong (nemzetközi szövetség)",
+      "overview": [
+        "A sárkányhajó-versenyek hosszú kínai ünnepi hagyományokra tekintenek vissza, amelyek Csü Jüan költő emlékéhez kapcsolódnak. A modern nemzetközi versenyek a 20. században fejlődtek ki. Az IDBF 1991-ben Hongkongban alakult meg."
+      ],
+      "rules": [
+        "A legénységek hosszú hajókban, dobos és kormányos közreműködésével összehangolt ritmusban eveznek. A versenytávok és a legénységek létszáma az osztálytól függ."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Az IDBF megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "hu": {
+      "title": "Vadvízi evezés (rafting)",
+      "date": "Az 1980-as évek vége (nemzetközi versenymérföldkő)",
+      "place": "Nemzetközi fejlődés",
+      "overview": [
+        "A tutajokon való utazás megelőzte a vadvízi szabadidős sportokat. A modern felfújható csónakok elterjesztették a szabadidős folyami hajózást, a nemzetközi raftingversenyek pedig az 1980-as évek végén alakultak ki. A túravezetők képzésének hivatalos előírásait az IRF kongresszusa 1998-ban fogadta el."
+      ],
+      "rules": [
+        "A legénységek felfújható raftokban eveznek a folyókon. A versenyformák között sprint, szlalom és lesiklás szerepel. Képzett vezetők, megfelelő felszerelés és biztonsági tervezés nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "Az 1980-as évek vége",
+          "Korai nemzetközi versenyek"
+        ],
+        [
+          "1998",
+          "Az IRF túravezető-képzési rendszerének jóváhagyása"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "hu": {
+      "title": "Fallabda (squash)",
+      "date": "1830 körül",
+      "place": "Harrow School, Anglia",
+      "overview": [
+        "A squash a régebbi rackets játékból alakult ki a Harrow iskolában. A puhább labda eltérő visszapattanása sajátos játékstílust eredményezett. 1967-ben nemzetközi szövetség alakult a sport irányítására."
+      ],
+      "rules": [
+        "A játékosok felváltva ütik a labdát az elülső falra a pálya határain belül. A labda más falakat is érinthet, és a második padlópattanás előtt vissza kell ütni. A modern szabályok szerint minden labdamenet pontot ér."
+      ],
+      "timeline": [
+        [
+          "1830 körül",
+          "Korai fejlődés a Harrow iskolában"
+        ],
+        [
+          "1967",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "hu": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexikó",
+      "overview": [
+        "Enrique Corcuera 1969-ben zárt pályát épített Acapulcóban, ezzel megteremtve a modern padel alapjait. A játék Spanyolországba és más országokba is eljutott. 2005-ben létrejött a profi világsorozat."
+      ],
+      "rules": [
+        "A padelt általában párosban, tömör ütőkkel, zárt pályán játsszák. A falak külön szabályok szerint a játék részét képezik, a pontozás pedig a teniszre épül."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera létrehozza a modern pályát"
+        ],
+        [
+          "2005",
+          "A Padel Pro Tour megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "hu": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge-sziget, Washington, USA",
+      "overview": [
+        "Joel Pritchard, Bill Bell és Barney McCallum 1965-ben családi szabadidős játékként alkották meg a pickleballt. Több ütős sport elemeit egyesíti, és később egységes szabályokat, valamint szervezett tornákat kapott."
+      ],
+      "rules": [
+        "Az egyéni játékosok vagy párosok tömör ütőket és perforált labdát használnak kis pályán. A játékot a két pattanás szabálya és a háló melletti, röptét tiltó zóna különbözteti meg."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "A játék létrejötte a Bainbridge-szigeten"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "hu": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, USA",
+      "overview": [
+        "Joe Sobek 1950-ben rövid, húrozott ütőt fejlesztett ki, hogy új beltéri pályajátékot hozzon létre. A nemzetközi szerveződés 1979-ben következett."
+      ],
+      "rules": [
+        "A játékosok felváltva ütik a labdát az elülső falra, mielőtt az másodszor pattanna a padlón."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Az ütő kifejlesztése"
+        ],
+        [
+          "1979",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "hu": {
+      "title": "Gyepbowls (lawn bowls)",
+      "date": "Középkor; modern szerveződés a 19. században",
+      "place": "Brit-szigetek",
+      "overview": [
+        "A lawn bowls a hagyományos európai golyójátékokból fejlődött ki. A brit klubok a 19. században segítettek megőrizni és egységesíteni a modern gyepjátékot."
+      ],
+      "rules": [
+        "A játékosok aszimmetrikus golyókat gurítanak ívelt pályán a jack nevű kis célgolyó felé. A pontokat a célgolyóhoz való közelség alapján osztják ki."
+      ],
+      "timeline": [
+        [
+          "19. század",
+          "Modern klubszerveződés"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "hu": {
+      "title": "Síugrás",
+      "date": "19. század; 1924 (olimpia)",
+      "place": "Norvégia; Chamonix, Franciaország (1924)",
+      "overview": [
+        "A síugrás Norvégiában a hagyományos síelésből és a szervezett ugróversenyekből fejlődött ki. 1924-ben bekerült az első téli olimpiai játékok programjába. A felszerelés, a sáncok kialakítása és az értékelés a 20. század során folyamatosan fejlődött."
+      ],
+      "rules": [
+        "Az eredmény az ugrás hosszát és stílusát, az érintett versenyeken pedig a kompenzációs szabályokat is figyelembe veszi. A sportolók speciális síugrósáncokon versenyeznek."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "2014",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "hu": {
+      "title": "Északi összetett",
+      "date": "1924 (olimpiai bemutatkozás)",
+      "place": "Norvégia; Chamonix, Franciaország",
+      "overview": [
+        "Az északi összetett az ugróképességet és az állóképességet egyaránt próbára tevő skandináv síversenyekből alakult ki. Az első téli olimpián, 1924-ben szerepelt. A modern formátumok két különböző szakág eredményeit kombinálják."
+      ],
+      "rules": [
+        "A sportolók síugrásban és sífutásban versenyeznek. Az üldözéses formátumokban a síugrás pontszáma befolyásolja a rajtsorrendet és az indulási időközöket."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "hu": {
+      "title": "Szabadstílusú síelés",
+      "date": "1960-as és 1970-es évek; 1992 (olimpiai érmes bemutatkozás)",
+      "place": "Észak-Amerika; Albertville, Franciaország (1992)",
+      "overview": [
+        "A szabadstílusú síelés az észak-amerikai és európai kifejező síelésből és akrobatikus versenyekből nőtt ki. A mogulsíelés 1992-ben lett olimpiai érmes versenyszám, az akrobatikus ugrás 1994-ben követte. A későbbi formátumok kibővítették a sportot."
+      ],
+      "rules": [
+        "A mogulsíelés, az akrobatikus ugrás, a sícross és a freeski szakágak az időmérés, a teljesítménypontozás és a célba érkezési sorrend különböző kombinációit alkalmazzák."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "A mogulsíelés olimpiai érmes bemutatkozása"
+        ],
+        [
+          "1994",
+          "Az akrobatikus ugrás olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "hu": {
+      "title": "Rövidpályás gyorskorcsolya (short track)",
+      "date": "1992 (olimpiai érmes bemutatkozás)",
+      "place": "Észak-Amerika; Albertville, Franciaország",
+      "overview": [
+        "A short track fedett pályás tömegrajtos korcsolyaversenyeken keresztül fejlődött, különösen Észak-Amerikában. A nemzetközi versenyek a 20. században alakultak ki. 1992-ben vált olimpiai érmes sportággá."
+      ],
+      "rules": [
+        "A korcsolyázók együtt versenyeznek egy kis jégoválon. Az egyéni versenyek és váltók gyorsaságot, megfelelő helyezkedést és az érintkezési szabályok betartását igénylik."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olimpiai érmes bemutatkozás"
+        ],
+        [
+          "2022",
+          "A vegyes váltó olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "hu": {
+      "title": "Szkeleton",
+      "date": "1928 (olimpiai bemutatkozás)",
+      "place": "St. Moritz, Svájc",
+      "overview": [
+        "A szkeleton a svájci Alpok szabadidős szánkóversenyeiből fejlődött ki. Az 1928-as és 1948-as St. Moritz-i téli olimpián szerepelt, majd 2002-ben visszatért a programba."
+      ],
+      "rules": [
+        "A sportolók speciális szánon, hason fekve, fejjel előre siklanak le a hűtött pályán. Az eredményt a futamok időeredményeinek összege határozza meg."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "2002",
+          "Visszatérés az olimpiára"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "hu": {
+      "title": "Versenyszánkózás",
+      "date": "19. század; 1964 (olimpiai bemutatkozás)",
+      "place": "Alpesi Európa; Innsbruck, Ausztria",
+      "overview": [
+        "A versenyszánkózás a hagyományos szánkózásból és a szervezett alpesi versenyekből fejlődött ki. A FIL nemzetközi szövetséget 1957-ben alapították, a sport pedig 1964-ben került a téli olimpia programjába."
+      ],
+      "rules": [
+        "A sportolók speciálisan kialakított pályán, szánon, lábbal előre siklanak le. Az eredmények az előírt futamokban elért időktől függnek."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "A FIL megalapítása"
+        ],
+        [
+          "1964",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "hu": {
+      "title": "Síalpinista versenyzés (skialpinizmus)",
+      "date": "20. század (szervezett versenyek)",
+      "place": "Európai Alpok",
+      "overview": [
+        "A skialpinizmus a hegyekben történő gyakorlati téli közlekedésből és az alpesi túrázásból fejlődött ki. A szervezett állóképességi versenyek és a nemzetközi irányítás segítették a versenyformák megszilárdulását."
+      ],
+      "rules": [
+        "A sportolók speciális sílécekkel emelkednek fel és ereszkednek le a hegyi pályákon, egyes szakaszokat gyalog teljesítenek. A versenyformák eltérnek; a lavina- és hegybiztonság alapvető fontosságú."
+      ],
+      "timeline": [
+        [
+          "20. század",
+          "A szervezett versenyek fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "hu": {
+      "title": "Jégmászás",
+      "date": "20. század",
+      "place": "Alpesi régiók; nemzetközi fejlődés",
+      "overview": [
+        "A jégmászás a gleccsereken és befagyott vízeséseken végzett hegymászásból fejlődött ki. A speciális felszerelések és mesterséges versenyszerkezetek segítettek létrehozni a sportformákat. Az UIAA nemzetközi jégmászóversenyeket rendez."
+      ],
+      "rules": [
+        "A nehézségi szakágak az útvonalon elért haladást értékelik, a gyorsasági szakágak pedig a teljesítési időket hasonlítják össze. A szakszerű képzés és az ellenőrzött biztonsági rendszerek nélkülözhetetlenek."
+      ],
+      "timeline": [
+        [
+          "20. század",
+          "A versenyszakág fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "hu": {
+      "title": "Bandy (jéglabda)",
+      "date": "1891 (angol szabályrögzítés)",
+      "place": "Anglia; Észak-Európa",
+      "overview": [
+        "A bandy régebbi, jégen játszott ütős-labdás játékokból fejlődött ki. Az angol szabályokat 1891-ben rögzítették, miközben a sport különösen az északi országokban honosodott meg. A nemzetközi szövetség 1955-ben alakult."
+      ],
+      "rules": [
+        "A tizenegy fős csapatok nagy jégpályán korcsolyáznak, és ütőikkel az ellenfél kapujába juttatják a labdát."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Az angol szabályok rögzítése"
+        ],
+        [
+          "1955",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "hu": {
+      "title": "Egysoros görkorcsolyázás",
+      "date": "1980-as évek (modern népszerűsítés)",
+      "place": "Minnesota, USA; régebbi európai konstrukciók",
+      "overview": [
+        "Az egysoros görkorcsolyák már a 20. század előtt léteztek, de modern konstrukcióik az Olson testvérek 1980-as évekbeli fejlesztéseinek köszönhetően váltak népszerűvé. A szabadidős korcsolyázás a gyorsasági és művészi szakágakkal együtt fejlődött."
+      ],
+      "rules": [
+        "A korcsolyázók egyetlen sorba rendezett kerekekkel ellátott cipőt használnak. A gyorsasági, művészi és agresszív görkorcsolyázás eltérő versenyszabályokkal rendelkezik."
+      ],
+      "timeline": [
+        [
+          "1980-as évek",
+          "A modern egysoros görkorcsolyák fejlesztése"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "hu": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, USA",
+      "overview": [
+        "A roller derby 1935-ben Leo Seltzer által népszerűsített kereskedelmi állóképességi görkorcsolya-látványosságként indult. Kontakt csapatsporttá fejlődött. A 21. század eleji alulról szerveződő újjáéledés népszerűvé tette a sík pályás versenyeket."
+      ],
+      "rules": [
+        "A csapatok ovális pályán korcsolyáznak. A kijelölt pontszerző korcsolyázók az ellenfelek szabályos megelőzésével szereznek pontokat, míg a blokkolók az érintkezési szabályokon belül támogatják társaikat."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Korai chicagói esemény"
+        ],
+        [
+          "2005",
+          "A WFTDA felveszi jelenlegi nevét"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "hu": {
+      "title": "Kanyontúrázás (canyoning)",
+      "date": "1970-es évek (szervezett szabadidős fejlődés)",
+      "place": "Spanyolország és Franciaország",
+      "overview": [
+        "A kanyonok felfedezésének régebbi gyökerei vannak a földrajzban és a hegymászásban. Az 1970-es években hegyi vezetők és barlangászoktatók szervezett szabadidős kanyontúrákat kezdtek tartani a Sierra de Guara hegységben és a déli francia Alpokban."
+      ],
+      "rules": [
+        "A résztvevők természetes szurdokokon haladnak át gyaloglással, úszással és ellenőrzött kötéltechnikákkal. Nincs általános versenyformátum. Nélkülözhetetlen a szakértői vezetés és a vízzel, valamint az időjárással kapcsolatos kockázatok felmérése."
+      ],
+      "timeline": [
+        [
+          "1970-es évek",
+          "A szervezett szabadidős kanyontúrázás fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
   }
 }
