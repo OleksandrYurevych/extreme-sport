@@ -4558,5 +4558,985 @@
         ]
       ]
     }
+  },
+  "Dragon boat racing": {
+    "az": {
+      "title": "Əjdaha qayıqları yarışı",
+      "date": "Çinin qədim ənənələri; 1991 (IDBF)",
+      "place": "Çin; Honkonq (beynəlxalq federasiya)",
+      "overview": [
+        "Əjdaha qayıqları yarışının Çində Çü Yuanın xatirəsi ilə əlaqələndirilən uzun bayram ənənələri var. Müasir beynəlxalq yarışlar XX əsrdə inkişaf etdi. IDBF 1991-ci ildə Honkonqda yaradıldı."
+      ],
+      "rules": [
+        "Komandalar təbilçi və sükançının iştirakı ilə uzun qayığın avarlarını uyğunlaşdırılmış ritmdə çəkirlər. Yarış məsafələri və iştirakçıların sayı sinifdən asılıdır."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "IDBF yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "az": {
+      "title": "Raftinq",
+      "date": "1980-ci illərin sonu (beynəlxalq yarış mərhələsi)",
+      "place": "Beynəlxalq inkişaf",
+      "overview": [
+        "Salla nəqliyyat sürətlə axan sularda istirahət idmanından əvvəl mövcud idi. Müasir şişirilən qayıqlar çaylarda istirahət səfərlərini genişləndirdi və 1980-ci illərin sonunda beynəlxalq raftinq tədbirləri yarandı. Bələdçilərin rəsmi təlim standartları 1998-ci ildə IRF konqresində təsdiqləndi."
+      ],
+      "rules": [
+        "Komandalar çaylarda şişirilən salda avar çəkirlər. Yarış formatlarına sprint, slalom və çay boyunca eniş yarışları daxildir. İxtisaslı bələdçilər, uyğun avadanlıq və təhlükəsizlik planları vacibdir."
+      ],
+      "timeline": [
+        [
+          "1980-ci illərin sonu",
+          "Erkən beynəlxalq tədbirlər"
+        ],
+        [
+          "1998",
+          "IRF-in bələdçi təlim sistemi təsdiqlənir"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "az": {
+      "title": "Skvoş",
+      "date": "Təxminən 1830-cu il",
+      "place": "Harrow məktəbi, İngiltərə",
+      "overview": [
+        "Skvoş Harrow məktəbində daha qədim rakets oyunundan inkişaf etdi. Daha yumşaq top fərqli sıçrayış yaradaraq özünəməxsus oyun üslubunu təşviq etdi. 1967-ci ildə oyunu idarə etmək üçün beynəlxalq federasiya yaradıldı."
+      ],
+      "rules": [
+        "Oyunçular növbə ilə topu meydançanın sərhədləri daxilində ön divara vururlar. Top digər divarlara toxuna bilər və döşəmədə ikinci dəfə sıçramazdan əvvəl geri qaytarılmalıdır. Müasir qaydalarda hər top mübadiləsində xal verilir."
+      ],
+      "timeline": [
+        [
+          "Təxminən 1830",
+          "Harrow məktəbində erkən inkişaf"
+        ],
+        [
+          "1967",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "az": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Akapulko, Meksika",
+      "overview": [
+        "Enrike Korkuera 1969-cu ildə Akapulkoda divarlarla əhatə edilmiş meydança tikərək müasir padelin başlanğıcını qoydu. Oyun İspaniyada və başqa ölkələrdə yayıldı. 2005-ci ildə dünya peşəkar yarış seriyası yaradıldı."
+      ],
+      "rules": [
+        "Padel adətən divarlarla əhatə olunmuş meydançada bütöv səthli raketlərlə cüt oynanılır. Divarlar xüsusi qaydalara uyğun olaraq oyunun hissəsidir; xal sistemi tennisdən götürülüb."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Korkuera müasir meydançanı yaradır"
+        ],
+        [
+          "2005",
+          "Padel Pro Tour yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "az": {
+      "title": "Piklbol",
+      "date": "1965",
+      "place": "Beynbric adası, Vaşinqton, ABŞ",
+      "overview": [
+        "Coel Priçard, Bill Bell və Barni Makkallum 1965-ci ildə piklbolu ailəvi əyləncə oyunu kimi yaratdılar. O, bir neçə raket idmanının elementlərini birləşdirir; sonralar standart qaydalar və mütəşəkkil yarışlar yarandı."
+      ],
+      "rules": [
+        "Fərdi və ya cüt oyunçular kiçik meydançada bütöv səthli raketlərdən və dəlikli topdan istifadə edirlər. İki sıçrayış qaydası və tor yaxınlığında havadan zərbəyə icazə verilməyən zona oyunu fərqləndirir."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Oyun Beynbric adasında yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "az": {
+      "title": "Raketbol",
+      "date": "1950",
+      "place": "Qrinviç, ABŞ",
+      "overview": [
+        "Co Sobek 1950-ci ildə yeni qapalı məkan oyunu yaratmaq üçün qısa, simli raket hazırladı. Beynəlxalq təşkilatlanma 1979-cu ildə başladı."
+      ],
+      "rules": [
+        "Oyunçular top döşəmədə ikinci dəfə sıçramazdan əvvəl növbə ilə onu ön divara vururlar."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Raket yaradılır"
+        ],
+        [
+          "1979",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "az": {
+      "title": "Otüstü bouls",
+      "date": "Orta əsrlər; XIX əsrdə müasir təşkilatlanma",
+      "place": "Britaniya adaları",
+      "overview": [
+        "Otüstü bouls Avropanın ənənəvi top oyunlarından inkişaf etdi. Britaniya klubları XIX əsrdə müasir otüstü oyunun qorunmasına və standartlaşdırılmasına kömək etdilər."
+      ],
+      "rules": [
+        "Oyunçular çəkisi qeyri-bərabər paylanmış topları cek (jack) adlanan kiçik hədəf topuna doğru yuvarlayırlar. Xallar hədəfə yaxınlığa görə verilir."
+      ],
+      "timeline": [
+        [
+          "XIX əsr",
+          "Klubların müasir təşkilatlanması"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "az": {
+      "title": "Tramplindən xizəklə tullanma",
+      "date": "XIX əsr; 1924 (Olimpiada)",
+      "place": "Norveç; Şamoni, Fransa (1924)",
+      "overview": [
+        "Tramplindən xizəklə tullanma Norveçdə xizək ənənələrindən və mütəşəkkil tullanma yarışlarından inkişaf etdi. 1924-cü ildə ilk Qış Olimpiya oyunlarına daxil edildi. Avadanlıq, tramplin konstruksiyaları və hakimlik XX əsrdə dəyişdi."
+      ],
+      "rules": [
+        "Nəticələr tullanma məsafəsini və üslubunu, müvafiq yarışlarda isə kompensasiya qaydalarını birləşdirir. İdmançılar xüsusi tramplinlərdə yarışırlar."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olimpiya debütü"
+        ],
+        [
+          "2014",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "az": {
+      "title": "Xizək ikinövçülüyü",
+      "date": "1924 (Olimpiya debütü)",
+      "place": "Norveç; Şamoni, Fransa",
+      "overview": [
+        "Xizək ikinövçülüyü tullanma bacarığını və dözümlülüyü ölçən Skandinaviya xizək yarışlarından yarandı. 1924-cü ildə ilk Qış Olimpiya oyunlarına daxil edildi. Müasir formatlar iki fərqli növün nəticələrini birləşdirir."
+      ],
+      "rules": [
+        "İdmançılar tramplindən xizəklə tullanma və xizək yürüşündə yarışırlar. Təqib formatlarında tullanma xalları start sırasına və vaxt fərqlərinə təsir edir."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "az": {
+      "title": "Xizək fristaylı",
+      "date": "1960–1970-ci illər; 1992 (Olimpiya medal yarışlarında debüt)",
+      "place": "Şimali Amerika; Albervil, Fransa (1992)",
+      "overview": [
+        "Xizək fristaylı Şimali Amerika və Avropada ifadəli xizəksürmə və akrobatika yarışlarından inkişaf etdi. Moqul 1992-ci ildə, xizək akrobatikası isə 1994-cü ildə Olimpiya medal növünə çevrildi. Sonrakı formatlar idmanı genişləndirdi."
+      ],
+      "rules": [
+        "Moqul, xizək akrobatikası, ski-kross və friski növlərində vaxt ölçmələrinin, hakimlər tərəfindən qiymətləndirilən çıxışların və finiş mövqelərinin müxtəlif birləşmələri tətbiq olunur."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Moqulun Olimpiya medal yarışlarında debütü"
+        ],
+        [
+          "1994",
+          "Xizək akrobatikasının Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "az": {
+      "title": "Şort-trek",
+      "date": "1992 (Olimpiya medal yarışlarında debüt)",
+      "place": "Şimali Amerika; Albervil, Fransa",
+      "overview": [
+        "Şort-trek xüsusilə Şimali Amerikada yarışçıların birlikdə start götürdüyü qapalı məkan konki yarışlarından inkişaf etdi. Beynəlxalq yarışlar XX əsrdə genişləndi. 1992-ci ildə Olimpiya medal növünə çevrildi."
+      ],
+      "rules": [
+        "İdmançılar kiçik oval buz trasında birlikdə yarışırlar. Fərdi yarışlar və estafet sürət, düzgün mövqe və fiziki təmas qaydalarına riayət tələb edir."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olimpiya medal yarışlarında debüt"
+        ],
+        [
+          "2022",
+          "Qarışıq estafetin Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "az": {
+      "title": "Skeleton",
+      "date": "1928 (Olimpiya debütü)",
+      "place": "Sankt-Morits, İsveçrə",
+      "overview": [
+        "Skeleton İsveçrə Alplarında istirahət məqsədli kirşə yarışlarından inkişaf etdi. 1928 və 1948-ci illərdə Sankt-Moritsdə keçirilən Qış Olimpiadasında yer aldı və 2002-ci ildə proqrama qayıtdı."
+      ],
+      "rules": [
+        "İdmançılar xüsusi kirşədə üzüaşağı, başı irəli vəziyyətdə soyudulan buz trasından enirlər. Enişlərin ümumi vaxtı nəticəni müəyyən edir."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Olimpiya debütü"
+        ],
+        [
+          "2002",
+          "Olimpiya proqramına qayıdış"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "az": {
+      "title": "Kirşə idmanı",
+      "date": "XIX əsr; 1964 (Olimpiya debütü)",
+      "place": "Avropanın Alp bölgələri; İnsbruk, Avstriya",
+      "overview": [
+        "Kirşə idmanı ənənəvi kirşə sürmə və Alp dağlarında mütəşəkkil yarışlardan inkişaf etdi. Beynəlxalq FIL federasiyası 1957-ci ildə yaradıldı, kirşə idmanı isə 1964-cü ildə Qış Olimpiadasına daxil edildi."
+      ],
+      "rules": [
+        "İdmançılar xüsusi hazırlanmış trasdan kirşədə ayaqları irəli vəziyyətdə enirlər. Nəticə müəyyən sayda enişin ümumi vaxtından asılıdır."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "FIL yaradılır"
+        ],
+        [
+          "1964",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "az": {
+      "title": "Xizək alpinizmi",
+      "date": "XX əsr (mütəşəkkil yarışlar)",
+      "place": "Avropanın Alp dağları",
+      "overview": [
+        "Xizək alpinizmi qışda dağlarda praktiki səfərlərdən və Alp yürüşlərindən inkişaf etdi. Mütəşəkkil dözümlülük yarışları və beynəlxalq idarəetmə yarış formatlarının yaradılmasına kömək etdi."
+      ],
+      "rules": [
+        "İdmançılar xüsusi xizəklərlə dağ marşrutlarında qalxır və enir, bəzi hissələri piyada keçirlər. Yarış formatları fərqlənir; qar uçqunlarından qorunma və dağ təhlükələrinin qiymətləndirilməsi vacibdir."
+      ],
+      "timeline": [
+        [
+          "XX əsr",
+          "Mütəşəkkil yarışların inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "az": {
+      "title": "Buza dırmanma",
+      "date": "XX əsr",
+      "place": "Alp bölgələri; beynəlxalq inkişaf",
+      "overview": [
+        "Buza dırmanma buzlaqlarda və donmuş şəlalələrdə alpinizmdən inkişaf etdi. Xüsusi avadanlıq və süni yarış konstruksiyaları idman formatlarının yaranmasına kömək etdi. UIAA beynəlxalq buza dırmanma yarışları təşkil edir."
+      ],
+      "rules": [
+        "Çətinlik növündə marşrut üzrə irəliləyiş, sürət növündə isə tamamlanma vaxtı ölçülür. Peşəkar təlim və nəzarətli təhlükəsizlik sistemləri vacibdir."
+      ],
+      "timeline": [
+        [
+          "XX əsr",
+          "Yarış növünün inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "az": {
+      "title": "Bendi (topla buzüstü xokkey)",
+      "date": "1891 (İngiltərə qaydalarının standartlaşdırılması)",
+      "place": "İngiltərə; Şimali Avropa",
+      "overview": [
+        "Bendi buz üzərində oynanılan erkən çubuq və top oyunlarından inkişaf etdi. İngiltərə qaydaları 1891-ci ildə standartlaşdırıldı; oyun əsasən Şimali Avropa ölkələrində kök saldı. Beynəlxalq federasiya 1955-ci ildə yaradıldı."
+      ],
+      "rules": [
+        "11 oyunçudan ibarət komandalar böyük buz meydançasında konki sürür və topu rəqibin qapısına yönəltmək üçün çubuqlardan istifadə edirlər."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "İngiltərə qaydaları standartlaşdırılır"
+        ],
+        [
+          "1955",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "az": {
+      "title": "Bir sıralı diyircəkli konki sürmə",
+      "date": "1980-ci illər (müasir populyarlaşma)",
+      "place": "Minnesota, ABŞ; erkən Avropa konstruksiyaları",
+      "overview": [
+        "Bir sırada təkərləri olan konkilər XX əsrdən əvvəl mövcud idi, lakin müasir konstruksiyalar 1980-ci illərdə Olson qardaşlarının təkmilləşdirmələri vasitəsilə populyarlaşdı. İstirahət məqsədli konki sürmə yarış və bədii nümayiş növləri ilə birlikdə inkişaf etdi."
+      ],
+      "rules": [
+        "İdmançılar təkərləri bir sırada yerləşdirilmiş çəkmələrdən istifadə edirlər. Sürət, bədii və aqressiv üslublu konki sürmənin fərqli yarış qaydaları var."
+      ],
+      "timeline": [
+        [
+          "1980-ci illər",
+          "Müasir bir sıralı diyircəkli konkilərin inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "az": {
+      "title": "Roller derbi",
+      "date": "1935",
+      "place": "Çikaqo, ABŞ",
+      "overview": [
+        "Roller derbi 1935-ci ildə Leo Seltserin tanıtdığı kommersiya xarakterli dözümlülük konki nümayişi kimi başladı. Sonra fiziki təmaslı komanda idmanına çevrildi. XXI əsrin əvvəllərində icmaların rəhbərlik etdiyi dirçəliş düz tras yarışlarını populyarlaşdırdı."
+      ],
+      "rules": [
+        "Komandalar oval tras boyunca konki sürürlər. Xal qazanmaq üçün təyin olunan oyunçular rəqibləri qaydalara uyğun ötərək xal toplayır, bloklayıcılar isə fiziki təmas qaydalarına riayət etməklə komanda yoldaşlarına kömək edirlər."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Çikaqoda ilk tədbir"
+        ],
+        [
+          "2005",
+          "WFTDA indiki adını qəbul edir"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "az": {
+      "title": "Kanyoninq",
+      "date": "1970-ci illər (mütəşəkkil istirahət fəaliyyətinin inkişafı)",
+      "place": "İspaniya və Fransa",
+      "overview": [
+        "Kanyonların tədqiqinin coğrafiya və alpinizmdə qədim kökləri var. 1970-ci illərdə dağ bələdçiləri və mağara tədqiqatı təlimatçıları Sierra de Guara bölgəsində və Fransa Alplarının cənub hissələrində istirahət məqsədli kanyoninq təşkil etməyə başladılar."
+      ],
+      "rules": [
+        "İştirakçılar yerimə, üzmə və nəzarətli kəndir texnikalarından istifadə edərək təbii kanyonlardan keçirlər. Dünyada vahid yarış formatı yoxdur. Peşəkar bələdçilik, su və hava risklərinin qiymətləndirilməsi vacibdir."
+      ],
+      "timeline": [
+        [
+          "1970-ci illər",
+          "Mütəşəkkil istirahət kanyoninqinin inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "az": {
+      "title": "At təlimi (dresaj)",
+      "date": "1912 (Olimpiya debütü)",
+      "place": "Avropa atçılıq ənənələri; Stokholm, İsveç",
+      "overview": [
+        "Dresaj ənənəvi at sürmə sənətindən və süvari təlimindən inkişaf etdi. 1912-ci ildə Olimpiya proqramına daxil edildi. FEI beynəlxalq atçılıq idmanını təşkil etmək üçün 1921-ci ildə yaradıldı."
+      ],
+      "rules": [
+        "At və süvari müəyyən edilmiş hərəkətləri yerinə yetirirlər. Hakimlər dəqiqliyi, tarazlığı və ahəngi qiymətləndirirlər; atın rifahı əsas şərtdir."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olimpiya debütü"
+        ],
+        [
+          "1921",
+          "FEI yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "az": {
+      "title": "Konkur (atla maneələri dəfetmə)",
+      "date": "1900 (erkən Olimpiya tullanma yarışları)",
+      "place": "Avropa; Paris, Fransa",
+      "overview": [
+        "Konkur atla maneələri aşma yarışlarından inkişaf etdi. Tullanma yarışları 1900-cü il Paris Olimpiadasında yer aldı və növ 1912-ci ildən müntəzəm Olimpiya yarışına çevrildi. FEI-nin ilk konkur dünya çempionatı 1953-cü ildə Parisdə keçirildi."
+      ],
+      "rules": [
+        "At və süvari maneəli marşrutu keçirlər. Müvafiq formata əsasən cərimələr və vaxt nəticəni müəyyən edir."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Erkən Olimpiya tullanma yarışları"
+        ],
+        [
+          "1953",
+          "FEI-nin ilk konkur dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "az": {
+      "title": "Atçılıq üçnövçülüyü",
+      "date": "1912",
+      "place": "Stokholm, İsveç",
+      "overview": [
+        "Atçılıq üçnövçülüyü atların və süvarilərin müxtəlif tapşırıqları yerinə yetirmək bacarığı və dözümlülüyü üzrə hərbi sınaqlardan yarandı. 1912-ci ildə Olimpiadada debüt etdi. Müasir yarışlar bir-birini tamamlayan üç mərhələdən ibarət oldu."
+      ],
+      "rules": [
+        "Dresaj, kross və konkur fərqli bacarıqları ölçür. Bütün mərhələlərin cərimələri toplanır; baytar müayinələri və rifah qaydaları atları qoruyur."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "az": {
+      "title": "Atüstü polo",
+      "date": "Qədim köklər; dəqiq tarix qeyri-müəyyəndir",
+      "place": "Asiya; sonrakı beynəlxalq inkişaf",
+      "overview": [
+        "Polo Asiyada at üstündə oynanılan qədim top oyunlarından inkişaf etdi. Dəqiq mənşəyi məlum deyil. Müasir klub polosu XIX əsrdə Hindistan və İngiltərə vasitəsilə yayıldı, sonra beynəlxalq miqyasda inkişaf etdi."
+      ],
+      "rules": [
+        "Açıq meydança polosunda dörd süvaridən ibarət iki komanda topu rəqib qapısına yönəltmək üçün xüsusi çəkiclərdən istifadə edir. Matçlar çukka adlanan hissələrə bölünür."
+      ],
+      "timeline": [
+        [
+          "XIX əsr",
+          "Müasir klub polosunun yayılması"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "az": {
+      "title": "At yarışı",
+      "date": "Qədim köklər; XVIII əsr (İngiltərədə inkişaf)",
+      "place": "Dünyanın qədim ənənələri; İngiltərə",
+      "overview": [
+        "At yarışlarının bir çox cəmiyyətdə qədim sələfləri var. Mütəşəkkil yarışlar XVIII əsrdə İngiltərə idman mədəniyyətinin mühüm hissəsinə çevrildi; qaydalar və yarış tədbirləri getdikcə rəsmiləşdirildi."
+      ],
+      "rules": [
+        "Atlar müəyyən məsafədə yarışırlar və finiş sırası nəticəni müəyyən edir. Hamar tras və maneəli yarışların fərqli qaydaları var. Baytar nəzarəti və heyvanların rifahı vacibdir."
+      ],
+      "timeline": [
+        [
+          "XVIII əsr",
+          "İngiltərədə mütəşəkkil at yarışlarının yayılması"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "az": {
+      "title": "Atüstü gimnastika (voltij)",
+      "date": "1920 (Olimpiya mərhələsi); 1983 (FEI tərəfindən tanınma)",
+      "place": "Avropa; Antverpen, Belçika (1920)",
+      "overview": [
+        "Atüstü gimnastika atın belində gimnastika məşqlərindən və atçılıq ənənələrindən inkişaf etdi. Əlaqəli voltij yarışı 1920-ci il Antverpen Olimpiadasında yer aldı. FEI müasir voltiji 1983-cü ildə tanıdı."
+      ],
+      "rules": [
+        "Fərdlər və ya komandalar lonja idarəçisinin nəzarəti altında dairə üzrə hərəkət edən at üzərində gimnastika hərəkətləri yerinə yetirirlər. Hakimlər icranı, artistizmi və atın hərəkətini nəzərə alırlar."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olimpiadada voltij yarışı"
+        ],
+        [
+          "1983",
+          "FEI növü tanıyır"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "az": {
+      "title": "Atçılıqda dözümlülük yarışları",
+      "date": "1982 (FEI tərəfindən tanınma)",
+      "place": "Beynəlxalq inkişaf",
+      "overview": [
+        "Uzun məsafəyə at sürmənin kökləri nəqliyyata və hərbi səfərlərə gedib çıxır. Müasir dözümlülük yarışları nəzarət olunan dözümlülük sınaqları kimi inkişaf etdi. FEI bu növü 1982-ci ildə tanıdı."
+      ],
+      "rules": [
+        "At və süvari müəyyən edilmiş uzun marşrutu keçirlər. Baytarlar atın davam etmək qabiliyyətini qiymətləndirirlər. Finiş vaxtı ilə yanaşı rifah və yarış qaydalarına riayət də əhəmiyyətlidir."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "FEI növü tanıyır"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "az": {
+      "title": "Şahmat",
+      "date": "1924 (FIDE-nin yaradılması)",
+      "place": "Hindistan və Asiya (erkən köklər); Paris, Fransa (1924)",
+      "overview": [
+        "Şahmat Asiyanın əvvəlki taxtaüstü oyunlarından inkişaf etdi və XV əsrin sonlarına doğru Avropada müasir formasının böyük hissəsini qazandı. Beynəlxalq FIDE federasiyası 1924-cü ildə Parisdə yaradıldı."
+      ],
+      "rules": [
+        "İki oyunçu 64 xanalı lövhədə fiqurları fərqli qaydalara əsasən hərəkət etdirir. Məqsəd rəqibin şahını xilas yolu olmayan vəziyyətə salmaqdır (mat); oyun heç-heçə də bitə bilər."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "FIDE yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "az": {
+      "title": "Qo",
+      "date": "Qədim köklər; 1982 (IGF)",
+      "place": "Çin; sonralar Yaponiya, Koreya və bütün dünya",
+      "overview": [
+        "Qo qədim Çində yaranıb və Şərqi Asiyada müxtəlif ənənələr inkişaf etdirib. Dəqiq ixtira tarixi məlum deyil. Beynəlxalq Qo Federasiyası 1982-ci ildə Tokioda yaradıldı."
+      ],
+      "rules": [
+        "Oyunçular adətən 19×19 ölçülü şəbəkədə növbə ilə qara və ağ daşlar yerləşdirirlər. Məqsəd əraziyə nəzarət etmək və müvafiq xal qaydalarına əsasən rəqibin daşlarını tutmaqdır."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "IGF Tokioda yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "az": {
+      "title": "Kibersport",
+      "date": "1972 (sənədləşdirilmiş erkən yarış)",
+      "place": "Stenford Universiteti, Kaliforniya, ABŞ",
+      "overview": [
+        "Sənədləşdirilmiş erkən videooyun yarışlarından biri 19 oktyabr 1972-ci ildə Stenfordda Spacewar! oyunu ilə keçirildi. Sonralar arkada yarışları, şəbəkəyə qoşulmuş kompüterlər və onlayn çoxoyunçulu oyunlar peşəkar liqalara və beynəlxalq turnirlərə imkan yaratdı."
+      ],
+      "rules": [
+        "Fərdlər və ya komandalar hər oyunun xüsusi qaydalarına əsasən videooyunlarda yarışırlar. Ədalətli oyun, fırıldaqçılığa qarşı nəzarət, yarış formatları və oyunçuların rifahı vacibdir."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Stenfordda Spacewar yarışı"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "az": {
+      "title": "Brekinq",
+      "date": "1970-ci illər",
+      "place": "Bronks, Nyu-York, ABŞ",
+      "overview": [
+        "Brekinq Bronksda hip-hop mədəniyyətinin bir hissəsi kimi musiqi, rəqqas icmaları və yaradıcı yarışların təsiri altında inkişaf etdi. Sonralar mütəşəkkil beynəlxalq yarışlar başladı. Paris 2024 Olimpiadasında debüt etdi."
+      ],
+      "rules": [
+        "Rəqqaslar batllarda yarışır, musiqiyə uyğun spontan hərəkətlər yaradaraq texnika, yaradıcılıq, musiqi duyumu və icra bacarığı nümayiş etdirirlər. Hakimlik sistemləri tədbirə görə fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1970-ci illər",
+          "Brekinq yaranır"
+        ],
+        [
+          "2024",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "az": {
+      "title": "İdman rəqsləri",
+      "date": "XX əsr",
+      "place": "Avropa; beynəlxalq inkişaf",
+      "overview": [
+        "Yarış xarakterli bal rəqsləri XX əsrdə rəqs məktəbləri, klublar və beynəlxalq tədbirlər vasitəsilə inkişaf etdi. Beynəlxalq təşkilatlar qaydaları və hakimliyi birləşdirərək nəticədə World DanceSport Federation-ın yaranmasına gətirib çıxardılar."
+      ],
+      "rules": [
+        "Cütlər və ya qruplar musiqi ilə rəqs edirlər. Standart və Latın Amerikası növləri fərqli üslublara malikdir; hakimlər ritmə uyğunluğu, texnikanı, koordinasiyanı və təqdimatı qiymətləndirirlər."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Almaniyada televiziyada nümayiş etdirilən erkən yarışlar"
+        ],
+        [
+          "2012",
+          "WDSF adı qəbul edilir"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "az": {
+      "title": "İdman aviasiya akrobatikası",
+      "date": "1960 (ilk dünya çempionatı)",
+      "place": "Bratislava, Çexoslovakiya (1960)",
+      "overview": [
+        "Aviasiya akrobatikası erkən hava nümayişləri və mütəşəkkil dəqiqlik uçuşlarından inkişaf etdi. FAI ilk akrobatika dünya çempionatını 1960-cı ildə Bratislavada başlatdı. Mühərrikli və mühərriksiz uçuş aparatlarının akrobatikası ayrı yarış sinifləri inkişaf etdirdi."
+      ],
+      "rules": [
+        "Pilotlar nəzarət olunan hava məkanında əvvəlcədən müəyyən edilmiş və ya sərbəst tərtib olunmuş hava fiqurları silsilələrini yerinə yetirirlər. Hakimlər dəqiqliyi və icranı qiymətləndirirlər. Peşəkar təlim və aviasiya təhlükəsizliyi tələbləri vacibdir."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "FAI-nin ilk dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "az": {
+      "title": "Təyyarə yarışları",
+      "date": "1909 (erkən beynəlxalq mərhələ)",
+      "place": "Reyms, Fransa",
+      "overview": [
+        "Təyyarə yarışları mühərrikli uçuşların başlanmasından az sonra yarandı. 1909-cu ildə Reyms yaxınlığında keçirilən böyük aviasiya toplantısına sürət yarışları daxil idi. Sonrakı tədbirlər təyyarələrin uçuş göstəricilərinin təkmilləşdirilməsini və xüsusi yarış formatlarını təşviq etdi."
+      ],
+      "rules": [
+        "Təyyarələr ayrılmış marşrutlarda və ya vaxta qarşı tədbirin xüsusi qaydalarına əsasən yarışırlar. Aviasiya lisenziyaları, nəzarət olunan hava məkanı və təhlükəsizlik nəzarəti əsas şərtlərdir."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Reyms aviasiya toplantısı"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "az": {
+      "title": "Disk-qolf",
+      "date": "1976 (PDGA-nın yaradılması)",
+      "place": "ABŞ",
+      "overview": [
+        "Disk-qolf uçan disklə hədəfi vurmağa yönələn istirahət oyunlarından inkişaf etdi. Mütəşəkkil yarışlar 1970-ci illərdə xüsusi hədəflər və meydançalarla birlikdə yarandı. Professional Disc Golf Association 1976-cı ildə yaradıldı."
+      ],
+      "rules": [
+        "Oyunçular diski ayrılmış səbətlərə doğru atır və meydançanın hər hissəsini mümkün qədər az atışla tamamlamağa çalışırlar. Adətən ən az ümumi xal qalib gəlir."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "PDGA yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "az": {
+      "title": "Kəndirdartma",
+      "date": "1900 (Olimpiya debütü)",
+      "place": "Dünyanın ənənəvi kökləri; Paris, Fransa (1900)",
+      "overview": [
+        "Kəndirdartmanın bir çox mədəniyyətdə uzun ənənələri var. 1900-cü ildən 1920-ci ilədək Olimpiya proqramının bir hissəsi idi. Beynəlxalq Kəndirdartma Federasiyası 1960-cı ildə Londonda yaradıldı."
+      ],
+      "rules": [
+        "Komandalar kəndirin iki ucunu əks istiqamətlərə dartaraq işarələnmiş hissəni müəyyən xəttin o biri tərəfinə keçirməyə çalışırlar. Yarışlarda çəki dərəcələri, müəyyən oyunçu sayı və təhlükəsizlik qaydaları tətbiq olunur."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olimpiya debütü"
+        ],
+        [
+          "1920",
+          "Olimpiya oyunlarında son iştirak"
+        ],
+        [
+          "1960",
+          "TWIF yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "az": {
+      "title": "Batutda tullanma",
+      "date": "1964 (ilk dünya çempionatı)",
+      "place": "London, İngiltərə (1964)",
+      "overview": [
+        "Batutda tullanma kataloqdakı Trampoline bölməsindən ayrı idman növü deyil, batut gimnastikasının başqa adıdır. İlk dünya çempionatı 1964-cü ildə Londonda keçirildi. Beynəlxalq idarəetmə 1998-ci ildə FIG ilə birləşdirildi və 2000-ci ildə Olimpiya yarışları başladı."
+      ],
+      "rules": [
+        "İdmançılar batutda nəzarətli hava hərəkətləri silsilələrini yerinə yetirirlər. Geniş yarış ailəsinə fərdi və sinxron batut, ikiqat mini-batut və tamblinq daxildir. Peşəkar nəzarət vacibdir."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "İlk dünya çempionatı"
+        ],
+        [
+          "1998",
+          "FIG ilə birləşmə"
+        ],
+        [
+          "2000",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
