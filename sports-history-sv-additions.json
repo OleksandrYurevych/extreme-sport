@@ -922,5 +922,1365 @@
         ]
       ]
     }
+  },
+  "Adventure racing": {
+    "sv": {
+      "date": "1989 (milstolpe för moderna expeditionslopp)",
+      "place": "Nya Zeeland; bredare internationella rötter",
+      "overview": [
+        "Äventyrsracing växte fram ur uthållighetsexpeditioner, navigationstävlingar och multisport. Tidigare vildmarkslopp förekom, men Raid Gauloises, som startades i Nya Zeeland 1989, bidrog till att etablera det moderna expeditionsformatet. Därefter utvecklades internationella tävlingsserier."
+      ],
+      "rules": [
+        "Lag eller individer genomför banor som kombinerar navigation och flera aktiviteter, ofta vandring, mountainbike och paddling. Samarbete, uthållighet och säkra beslut är viktiga; varje tävling har egna regler."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Raid Gauloises startas"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle – Äventyrsracing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
+  },
+  "Rhythmic gymnastics": {
+    "sv": {
+      "date": "1963 (första världsmästerskapet)",
+      "place": "Europa; Budapest, Ungern (1963)",
+      "overview": [
+        "Rytmisk gymnastik utvecklades ur europeiska traditioner inom rörelsepedagogik, dans och uttrycksfull gymnastik. Det första VM hölls i Budapest 1963, då grenen blev en del av FIG. Individuell rytmisk gymnastik infördes vid OS 1984 och grupptävling 1996."
+      ],
+      "rules": [
+        "Gymnasterna kombinerar koreograferade rörelser med redskap som tunnband, boll, käglor och band. Domarna bedömer svårighetsgrad, artistiskt uttryck och utförande enligt gällande bedömningsregler."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Första världsmästerskapet"
+        ],
+        [
+          "1984",
+          "Individuell olympisk debut"
+        ],
+        [
+          "1996",
+          "Olympisk debut för grupper"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Historia",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "sv": {
+      "date": "1900-talet; 2000 (olympisk debut)",
+      "place": "USA (utveckling av moderna redskap); Sydney, Australien (2000)",
+      "overview": [
+        "Modern trampolingymnastik utvecklades genom förbättrade studsredskap och organiserad akrobatisk träning under 1900-talet. Internationella tävlingar etablerade trampolin som en självständig gymnastikgren. Den individuella grenen debuterade vid OS i Sydney 2000."
+      ],
+      "rules": [
+        "Idrottarna utför serier av kontrollerade luftmoment på trampolin. Poängen bygger på svårighetsgrad, utförande och andra grenspecifika mått. Synkrontrampolin är ett separat tävlingsformat."
+      ],
+      "timeline": [
+        [
+          "1900-talet",
+          "Tävlingsformen trampolin utvecklas"
+        ],
+        [
+          "2000",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Olympisk trampolin",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "sv": {
+      "date": "1995 (första FIG-VM)",
+      "place": "Internationell utveckling; Paris, Frankrike (1995)",
+      "overview": [
+        "Aerobicgymnastik växte fram ur träning till musik och tävlingsaerobics. FIG organiserade sitt första VM 1995 och erkände formellt grenen 1996. Därmed etablerades ett strukturerat internationellt bedömnings- och tävlingssystem."
+      ],
+      "rules": [
+        "Idrottarna utför sammanhängande högintensiva rörelseserier till musik med svårighetsmoment, koordination och artistisk presentation. Individuella format och gruppformat bedöms enligt respektive regelverk."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Första FIG-VM"
+        ],
+        [
+          "1996",
+          "Officiellt erkännande som FIG-gren"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Historia",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
+  },
+  "Archery": {
+    "sv": {
+      "date": "1900 (olympisk debut); 1931 (förbund)",
+      "place": "Gamla rötter världen över; Paris, Frankrike (1900)",
+      "overview": [
+        "Bågskytte har gamla rötter i jakt och kulturella traditioner i många regioner. Organiserade måltävlingar utvecklades till modern idrott. Bågskytte ingick i OS i Paris 1900; det internationella förbundet bildades 1931 och grenen återkom permanent på OS-programmet 1972."
+      ],
+      "rules": [
+        "Tävlingsbågskytte bedömer precision mot mål under reglerade förhållanden. Tavelskytte, fältskytte och andra format har olika poängsystem. Kvalificerad tillsyn och avsedda idrottsanläggningar är nödvändiga."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisk debut"
+        ],
+        [
+          "1931",
+          "Internationellt förbund bildas"
+        ],
+        [
+          "1972",
+          "Permanent återkomst till OS"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery – Historia",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "sv": {
+      "date": "1896 (olympisk milstolpe); 1907 (förbund)",
+      "place": "Europa; Zürich, Schweiz (1907)",
+      "overview": [
+        "Organiserat målskytte utvecklades genom nationella klubbar och tävlingar före moderna OS. Sportskytte ingick i spelen i Aten 1896. År 1907 bildade delegater i Zürich det internationella förbund som nu heter ISSF, vilket främjade gemensamma regler och internationella mästerskap."
+      ],
+      "rules": [
+        "Sportskytte är en precisionstävling som genomförs på godkända anläggningar under strikt tillsyn och säkerhetsregler. Olympiska grenar omfattar gevärs-, pistol- och hagelskytte med skilda poängsystem."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olympisk debut"
+        ],
+        [
+          "1907",
+          "Internationellt förbund grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF – Historia",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "sv": {
+      "date": "1925 (National Darts Association)",
+      "place": "England",
+      "overview": [
+        "Modern dart växte fram ur brittiska sällskapsspel med måltavlor. Pub- och bryggeriligor växte i början av 1900-talet och skapade behov av enhetliga regler. National Darts Association bildades 1925, och senare nationella turneringar bidrog till att göra spelet till en organiserad publiksport."
+      ],
+      "rules": [
+        "Spelarna kastar pilar mot en numrerad tavla. I det vanliga 501-formatet minskas startpoängen till exakt noll, normalt med en dubbel som avslutning. Olika format har egna regler."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "National Darts Association bildas"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA – Dartens historia",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "sv": {
+      "date": "1923 (milstolpe för internationellt förbund)",
+      "place": "Europa; tidigare ursprung omtvistat",
+      "overview": [
+        "Biljard är en familj av kösporter som utvecklats under århundraden i Europa. Modern carambolebiljard och hålbiljard fick olika bord och poängsystem. Det internationella amatörbiljardförbundet UIFAB bildades 1923; dess efterföljare inom carambole, UMB, grundades 1959."
+      ],
+      "rules": [
+        "I carambolegrenarna får spelarna poäng genom föreskrivna kontakter mellan bollar på ett bord utan hål. Trevallarsbiljard är ett viktigt format. Hålbiljard och snooker har egna regler."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "UIFAB bildas"
+        ],
+        [
+          "1959",
+          "UMB grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB – Historia",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "sv": {
+      "date": "1875 (traditionell ursprungsdatering)",
+      "place": "Jabalpur, Indien",
+      "overview": [
+        "Snooker brukar härledas till brittiska officerare i Jabalpur omkring 1875, som experimenterade med befintliga biljardspel och ytterligare färgade bollar. Spelet spreds till Storbritannien och utvecklades till professionell tävling. Joe Davis blev en central person i de tidiga professionella mästerskapen."
+      ],
+      "rules": [
+        "Spelarna använder köbollen för att sänka röda och färgade bollar i föreskriven ordning. Varje boll har ett poängvärde. Högsta poäng vinner ett frame, och matcher består av ett bestämt antal frame."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Traditionellt daterat ursprung i Indien"
+        ],
+        [
+          "1927",
+          "Joe Davis vinner ett tidigt professionellt mästerskap"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA – Fullständig historia",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "sv": {
+      "date": "1800-talet (modern amerikansk utveckling)",
+      "place": "USA; europeiska biljardrötter",
+      "overview": [
+        "Amerikansk hålbiljard utvecklades ur flera spel på 1800-talet, bland annat femtonbollspool. Förbättrad utrustning och tävlingsstandarder främjade spridningen. Modern åttaboll och nioboll uppstod som skilda format i början av 1900-talet; nioboll dateras vanligen till omkring 1920."
+      ],
+      "rules": [
+        "Spelarna använder en kö för att styra köbollen mot objektbollarna och sänka dem i hålen. Åttaboll och nioboll har olika målsekvenser och vinstvillkor."
+      ],
+      "timeline": [
+        [
+          "1800-talet",
+          "Amerikansk hålbiljard utvecklas"
+        ],
+        [
+          "Omkring 1920",
+          "Nioboll växer fram"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America – Historia",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "sv": {
+      "date": "1895 (organisatorisk milstolpe för tiokäglorsbowling)",
+      "place": "New York, USA; äldre europeiska bowlingtraditioner",
+      "overview": [
+        "Spel där bollar rullas mot käglor eller mål fanns långt före modern bowling. Tiokäglorsbowling utvecklades i USA ur äldre traditioner. American Bowling Congress bildades i New York 1895 och främjade standardiserade regler och utrustning."
+      ],
+      "rules": [
+        "I tiokäglorsbowling rullar spelaren ett klot längs en bana för att slå ned tio käglor. Ett spel består av tio rutor; strike och spare ger bonuspoäng. Andra bowlingvarianter använder annan utrustning och poängräkning."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "American Bowling Congress bildas"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC – Bowlingens historia",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "sv": {
+      "date": "1947 (milstolpe för italiensk liga)",
+      "place": "Italien; äldre klotspelstraditioner",
+      "overview": [
+        "Bocce tillhör en bred familj av traditionella klotspel som utvecklats kring Medelhavet och på andra håll. Det moderna italienska spelet spreds internationellt genom samhällen och migration. År 1947 bildade lag kring Rivoli nära Turin en italiensk liga, ett viktigt steg i den formella organiseringen."
+      ],
+      "rules": [
+        "Spelarna rullar eller kastar klot mot ett mindre målklot, pallino. Poäng beror på närheten till målet när omgången är avslutad. Olika boccegrenar har särskilda ban- och kastregler."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Första italienska ligan bildas kring Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce – Historia",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "sv": {
+      "date": "1907–1910 (traditionellt ursprung och första tävling)",
+      "place": "La Ciotat, Provence, Frankrike",
+      "overview": [
+        "Pétanque utvecklades ur provensalska klotspel i början av 1900-talet. Den traditionella berättelsen daterar uppkomsten till 1907; det franska kulturarvsregistret anger en första tävling i La Ciotat 1910. Ett nationellt förbund bildades 1945."
+      ],
+      "rules": [
+        "Spelarna kastar metallklot från en markerad cirkel mot ett litet målklot av trä. Lag får poäng för klot som ligger närmare målet än motståndarens närmaste klot. Precision och taktisk placering är centrala."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Traditionellt ursprungsår"
+        ],
+        [
+          "1910",
+          "Första tävlingen enligt kulturarvsregistret"
+        ],
+        [
+          "1945",
+          "Nationellt förbund bildas"
+        ]
+      ],
+      "sources": [
+        [
+          "Frankrikes register över immateriellt kulturarv",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
+  },
+  "Croquet": {
+    "sv": {
+      "date": "1856 (registrerade regler)",
+      "place": "Irland och England",
+      "overview": [
+        "Det exakta ursprunget till modernt krocket är omtvistat. Spelet spreds från Irland till England under 1800-talet, och Isaac Spratt registrerade en skriftlig beskrivning i London 1856. All England Croquet Club bildades i Wimbledon 1868."
+      ],
+      "rules": [
+        "Spelarna slår klot med klubbor genom bågar på en gräsmatta. Association croquet och golfkrocket har olika turordning och taktiska regler. Poängen beror på att föreskrivna mål uppfylls."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt registrerar skriftliga regler"
+        ],
+        [
+          "1868",
+          "All England Croquet Club bildas"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation – Association croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
+  },
+  "Rugby league": {
+    "sv": {
+      "date": "1895",
+      "place": "Huddersfield, England",
+      "overview": [
+        "Rugbyklubbar i norra England bildade Northern Rugby Football Union den 29 augusti 1895 efter oenighet om ersättning till spelare som gick miste om arbetsinkomst. Den nya varianten utvecklade gradvis egna regler och spreds internationellt."
+      ],
+      "rules": [
+        "Lag med tretton spelare försöker göra försök och mål. Bollinnehavet begränsas av ett bestämt antal tacklingar."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Northern Union grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "sv": {
+      "date": "1800-talet; 1958 (CFL)",
+      "place": "Kanada",
+      "overview": [
+        "Kanadensisk fotboll utvecklades ur rugbyliknande spel i kanadensiska skolor och klubbar. Regionala tävlingar utvecklade egna regler. År 1958 förenades de östliga och västliga grundarligorna i Canadian Football League."
+      ],
+      "rules": [
+        "Det vanliga kanadensiska spelet har tolv spelare per lag och tre försök att avancera tio yards. Poäng ges bland annat för touchdown och field goal."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "CFL bildas"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "sv": {
+      "date": "1887 (traditionellt ursprung)",
+      "place": "Chicago, USA",
+      "overview": [
+        "Softboll brukar härledas till ett inomhusspel i baseboll som George Hancock organiserade i Chicago 1887. Utomhusvarianter och standardiserad utrustning utvecklades senare. Fastpitch-softboll blev olympisk gren 1996."
+      ],
+      "rules": [
+        "Lagen turas om att slå och spela ute på planen. Underhandskast skiljer softboll från baseboll; fastpitch och slowpitch har olika regler."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Traditionellt ursprung i Chicago"
+        ],
+        [
+          "1996",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
+  },
+  "Field hockey": {
+    "sv": {
+      "date": "1876 (moderna regler)",
+      "place": "Storbritannien",
+      "overview": [
+        "Klubb- och bollspel har gamla föregångare. Modern landhockey utvecklades i brittiska klubbar med skriftliga regler 1876. Internationell organisering följde när FIH bildades 1924."
+      ],
+      "rules": [
+        "Lagen använder klubbor för att föra bollen och göra mål. Vanlig utomhushockey har elva spelare per lag; inomhushockey är en separat variant."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Moderna regler utarbetas"
+        ],
+        [
+          "1924",
+          "FIH grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
+  },
+  "Lacrosse": {
+    "sv": {
+      "date": "Århundraden före europeisk kontakt; 1860-talet (kodifiering)",
+      "place": "Nordamerikas urfolk; Montréal, Kanada",
+      "overview": [
+        "Lacrosse har sitt ursprung bland Nordamerikas urfolk, med kulturell och ceremoniell betydelse. William George Beers bidrog senare till att kodifiera en modern tävlingsversion i Kanada. Det första herr-VM hölls i Toronto 1967."
+      ],
+      "rules": [
+        "Spelarna bär, passar och fångar en boll med nätförsedda klubbor och försöker göra mål i motståndarnas målbur. Field, box och sixes är olika format."
+      ],
+      "timeline": [
+        [
+          "1860-talet",
+          "Moderna regler utvecklas"
+        ],
+        [
+          "1967",
+          "Herrarnas världsmästerskap"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "sv": {
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani utvecklade en inomhusfotbollsvariant i Uruguay 1930. Spelet spreds genom Sydamerika och därefter världen. FIFA organiserade sitt första VM 1989 i Nederländerna."
+      ],
+      "rules": [
+        "Fem spelare per lag tävlar på en hård plan med en boll med låg studs. Formatet betonar nära bollkontroll, snabba passningar och spelarbyten."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani utvecklar futsal"
+        ],
+        [
+          "1989",
+          "Första FIFA-VM"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "sv": {
+      "date": "1992 (modern kodifiering)",
+      "place": "Brasilianska strandtraditioner; internationell utveckling",
+      "overview": [
+        "Informell strandfotboll hade funnits i årtionden, med en särskilt stark tradition i Brasilien. Moderna standardiserade tävlingar utvecklades i början av 1990-talet. En internationell turnering i Miami 1993 ökade synligheten; FIFA:s strandfotbolls-VM startade 2005."
+      ],
+      "rules": [
+        "Lag med fem spelare tävlar barfota på sand. Matcherna består av tre perioder; underlaget uppmuntrar särskild bollkontroll och luftspel."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Internationell turnering i Miami"
+        ],
+        [
+          "2005",
+          "Första FIFA-VM i strandfotboll"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
+  },
+  "Beach volleyball": {
+    "sv": {
+      "date": "1910–1930-talen; 1996 (OS)",
+      "place": "Hawaii och Kalifornien, USA",
+      "overview": [
+        "Beachvolleyboll uppstod ur utomhusvarianter av inomhusvolleyboll. Tidiga spel på Hawaiis stränder och senare tvåmannatävlingar i Kalifornien bidrog till att forma grenen. Den blev medaljsport vid OS i Atlanta 1996."
+      ],
+      "rules": [
+        "Två spelare per lag tävlar på sand över ett nät. Lagen har vanligen högst tre bollkontakter för att returnera bollen, inklusive blockberöring i beachvolleyboll."
+      ],
+      "timeline": [
+        [
+          "1910–1930-talen",
+          "Tidig utveckling på stränder"
+        ],
+        [
+          "1996",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "sv": {
+      "date": "1890-talet",
+      "place": "Storbritannien; amerikanska basketrötter",
+      "overview": [
+        "Netball utvecklades ur tidiga anpassningar av basket på 1890-talet. Brittiska gymnastiklärarutbildningar bidrog till att etablera ett eget spel som spreds genom skolor och samväldesländer. Internationell organisering möjliggjorde regelbundna mästerskap."
+      ],
+      "rules": [
+        "Sju spelare per lag har bestämda positioner på planen. Spelarna passar i stället för att dribbla, och utsedda skyttar försöker göra mål genom en upphöjd ring."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Ett eget tidigt spel tar form"
+        ],
+        [
+          "1963",
+          "Första världsmästerskapet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "sv": {
+      "date": "1970-talet; 1986 (IFF)",
+      "place": "Sverige",
+      "overview": [
+        "Modern innebandy utvecklades i Sverige under 1970-talet med lätta klubbor och plastboll. Sverige, Finland och Schweiz bildade Internationella innebandyförbundet 1986. Världsmästerskap följde under 1990-talet."
+      ],
+      "rules": [
+        "Lagen spelar inomhus med fem utespelare och en målvakt på varje sida. Spelarna använder klubbor för att göra mål med en perforerad plastboll."
+      ],
+      "timeline": [
+        [
+          "1970-talet",
+          "Det moderna spelet utvecklas"
+        ],
+        [
+          "1986",
+          "IFF grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
+  },
+  "Sepak takraw": {
+    "sv": {
+      "date": "1965 (regional tävlingsmilstolpe)",
+      "place": "Sydostasien",
+      "overview": [
+        "Traditionella spel där flätade bollar sparkas utvecklades i hela Sydostasien. Moderna nätbaserade versioner organiserades i Thailand och Malaya under 1930-talet. Regionala regler och det asiatiska förbundet bidrog till att etablera sepak takraw som medaljgren vid SEAP-spelen 1965."
+      ],
+      "rules": [
+        "Lagen returnerar en boll över ett nät med tillåtna kroppsdelar utom händer och armar. Regu-formatet har normalt tre spelare per sida."
+      ],
+      "timeline": [
+        [
+          "1930-talet",
+          "Organiserade moderna varianter uppstår"
+        ],
+        [
+          "1965",
+          "SEAP-spelen och asiatiska förbundet"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "sv": {
+      "date": "1900-talet (modern organisering); 1990 (Asiatiska spelen)",
+      "place": "Sydasien, särskilt Indien",
+      "overview": [
+        "Kabaddi växte fram ur traditionella sydasiatiska lagtävlingar. Nationella organisationer och skriftliga regler bidrog till modern tävling. Sporten infördes i Asiatiska spelen 1990, och internationell organisering växte med första VM i Mumbai 2004."
+      ],
+      "rules": [
+        "I standardformatet går en anfallare in på motståndarnas planhalva för att vidröra försvarare och återvända enligt reglerna. Försvararna försöker stoppa anfallaren. Lagen turas om att anfalla och samla poäng."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Medaljgren vid Asiatiska spelen"
+        ],
+        [
+          "2004",
+          "Milstolpe för VM och internationellt förbund"
+        ]
+      ],
+      "sources": [
+        [
+          "Asiens olympiska råd",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "sv": {
+      "date": "1859 (skriftliga regler)",
+      "place": "Melbourne, Australien",
+      "overview": [
+        "Tidiga matcher i Melbourne 1858 föregick de första officiella reglerna som skrevs i maj 1859. Spelet utvecklades till en egen australisk fotbollsvariant genom klubbar och regionala ligor. Senare samlade nationella tävlingar lag från hela landet."
+      ],
+      "rules": [
+        "Spelarna förflyttar en oval boll genom sparkar eller handpassningar. En ren fångst efter en regelrätt spark kan ge en mark. Mål och behinds har olika poängvärden."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Tidiga dokumenterade matcher"
+        ],
+        [
+          "1859",
+          "Första officiella reglerna"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "sv": {
+      "date": "1884–1885 (modern kodifiering)",
+      "place": "Irland",
+      "overview": [
+        "Traditionella irländska fotbollsspel föregick den moderna varianten. Grundandet av Gaelic Athletic Association i Thurles 1884 främjade bevarandet och organiseringen av nationella idrotter. Skriftliga regler utvecklades under följande vinter och bidrog till gemensamma klubbtävlingar."
+      ],
+      "rules": [
+        "Lagen förflyttar en rund boll med tillåtna sparkar, bärmoment och handpassningar. Poäng kan göras över ribban eller in i målet enligt tävlingsreglerna."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA grundas"
+        ],
+        [
+          "1885",
+          "Tidig kodifiering"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "sv": {
+      "date": "Gamla irländska rötter; 1884 (modern organisering)",
+      "place": "Irland",
+      "overview": [
+        "Hurling har djupa rötter i irländsk kultur, med historiska källor som dokumenterar olika lokala former. Under 1800-talet ledde försök att återuppliva spelet till klubborganisering. Grundandet av GAA 1884 och senare formella regler förvandlade regionala traditioner till den moderna nationella sporten."
+      ],
+      "rules": [
+        "Spelarna använder en träklubba, hurley, för att slå en liten boll som kallas sliotar. Poäng görs i målet eller ovanför ribban; skyddshjälm krävs i organiserat spel."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA bildas"
+        ],
+        [
+          "1885",
+          "Tidiga formella regler"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Ultimate": {
+    "sv": {
+      "date": "1968 (första kända matchen)",
+      "place": "Maplewood, New Jersey, USA",
+      "overview": [
+        "Elever vid Columbia High School utvecklade ett lagspel med flygande disk i slutet av 1960-talet. Den första kända matchen hölls 1968. Universitetslag och senare internationella mästerskap breddade deltagandet med betoning på spelaransvar och rättvist spel."
+      ],
+      "rules": [
+        "Lagen gör poäng genom att fånga disken i motståndarnas målzon. En spelare som håller disken får inte springa med den. Spirit of the Game betonar rättvist spel och självständigt dömande."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Första kända matchen"
+        ],
+        [
+          "1986",
+          "Landslags-VM med stöd av WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "sv": {
+      "date": "1800-talet; 1896 (olympisk debut)",
+      "place": "Kontinentala Europa; Aten, Grekland (1896)",
+      "overview": [
+        "Trots namnet uppstod modern grekisk-romersk brottning ur europeiska brottningstraditioner snarare än som en direkt återgivning av antika tävlingar. Den ingick i de första moderna olympiska spelen 1896 och återkom permanent på programmet 1908."
+      ],
+      "rules": [
+        "Brottarna försöker vinna på fall eller poäng. Grepp under midjan och aktiv användning av benen mot motståndaren är förbjudna i denna stil."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olympisk debut"
+        ],
+        [
+          "1908",
+          "Permanent återkomst till OS"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "sv": {
+      "date": "1904 (olympisk debut)",
+      "place": "Storbritannien och Nordamerika; St. Louis, USA (1904)",
+      "overview": [
+        "Modern fristilsbrottning utvecklades ur flera brottningstraditioner, särskilt catch wrestling i Storbritannien och Nordamerika. Den ingick i OS i St. Louis 1904. Internationella regler skilde senare fristil från grekisk-romersk brottning; damernas fristil infördes vid OS 2004."
+      ],
+      "rules": [
+        "Brottarna får poäng genom kontrollerade nedtagningar, exponering av ryggen och andra tillåtna moment, eller vinner på fall. Till skillnad från grekisk-romersk brottning tillåter fristil benangrepp enligt reglerna."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Herrarnas olympiska debut"
+        ],
+        [
+          "2004",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "sv": {
+      "date": "1952 (efterkrigsförbund); 1970 (internationellt förbund)",
+      "place": "Japan",
+      "overview": [
+        "Kendo utvecklades ur japanska svärdsskolor. Träning med bambusvärd och skyddsrustning utvecklades under århundraden. All Japan Kendo Federation grundades 1952 och främjade återupplivandet efter kriget; internationellt förbund och första VM följde 1970."
+      ],
+      "rules": [
+        "Utövarna tävlar med bambusvärd och skyddsrustning och söker godkända träffar enligt strikta idrottsregler. Etikett, disciplin och kontrollerad träning är centrala i traditionen."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "All Japan Kendo Federation grundas"
+        ],
+        [
+          "1970",
+          "FIK och första världsmästerskapen"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "sv": {
+      "date": "Gamla kinesiska rötter; 1990 (internationellt förbund)",
+      "place": "Kina",
+      "overview": [
+        "Wushu omfattar olika kinesiska kampsporter med långa traditioner av fysisk träning, kulturutövning och uppvisning. Under 1900-talet utvecklades standardiserade tävlingsformer. En internationell inbjudningsturnering hölls i Xi’an 1985 och IWUF grundades 1990."
+      ],
+      "rules": [
+        "Modern tävlingswushu omfattar taolu, bedömda rörelseserier, och sanda, reglerade kampmatcher. Tekniska krav, poängsystem och säkerhetsregler skiljer sig mellan grenarna."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Internationell inbjudningsturnering i Xi’an"
+        ],
+        [
+          "1990",
+          "IWUF grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
+  },
+  "Savate": {
+    "sv": {
+      "date": "1800-talet",
+      "place": "Frankrike",
+      "overview": [
+        "Fransk boxning utvecklades ur folkliga franska kamptraditioner och 1800-talets boxningsskolor. Internationell organisering följde med ett förbund som bildades 1985."
+      ],
+      "rules": [
+        "Idrottsmatcherna använder reglerade slag och sparkar, skyddsutrustning och viktklasser. Assaut betonar kontrollerad kontakt; combat tillåter kraftigare kontakt enligt reglerna."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Internationellt förbund grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "sv": {
+      "date": "Kolonialtiden; 2014 (Unescos erkännande)",
+      "place": "Brasilien",
+      "overview": [
+        "Capoeira utvecklades bland afrobrasilianska samhällen och förenar kamp, musik, rörelse och kulturell identitet. Det exakta ursprungsåret är osäkert. Unesco tog upp capoeiracirkeln på sin lista 2014."
+      ],
+      "rules": [
+        "Deltagarna samspelar i en cirkel kallad roda, ackompanjerade av musik och sång. Stilar och tävlingsformat varierar; kulturutövningen är inte begränsad till idrott."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Capoeiracirkeln förs upp på Unescos lista"
+        ]
+      ],
+      "sources": [
+        [
+          "Unesco",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "sv": {
+      "date": "648 f.Kr.",
+      "place": "Olympia, antikens Grekland",
+      "overview": [
+        "Antik pankration kombinerade brottning och boxning och infördes vid de olympiska spelen 648 f.Kr. Moderna idrottsliga återupplivanden skiljer sig från den antika tävlingen och använder nutida säkerhetsregler."
+      ],
+      "rules": [
+        "Moderna format kombinerar reglerade slagmoment och brottning. Reglerna varierar mellan styrande organisationer; antika metoder utgör inte moderna säkerhetsstandarder."
+      ],
+      "timeline": [
+        [
+          "648 f.Kr.",
+          "Antik olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Greklands kulturministerium",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
+  },
+  "Aikido": {
+    "sv": {
+      "date": "1900-talet",
+      "place": "Japan",
+      "overview": [
+        "Morihei Ueshiba utvecklade aikido ur japanska kamptraditioner och sin filosofi om harmoni. Kobukan-dojon öppnade 1931. Konsten spreds senare internationellt genom skolor och föreningar."
+      ],
+      "rules": [
+        "Många skolor betonar samarbetsövningar, balans, kontrollerade rörelser och etikett snarare än tävling. Vissa stilar har tävlingsformat."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Kobukan-dojon grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "sv": {
+      "date": "Mitten av 1900-talet",
+      "place": "Centraleuropa och Israel",
+      "overview": [
+        "Imi Lichtenfeld spelade en central roll i utvecklingen av krav maga genom sin bakgrund inom fysisk träning och självförsvar. Systemet utvecklades i Israel och spreds senare till civil utbildning."
+      ],
+      "rules": [
+        "Krav maga är främst ett självförsvarssystem snarare än en standardiserad tävlingsidrott. Skolornas utbildningsprogram varierar; övervakad träning betonar säkerhet och undvikande av onödiga konflikter."
+      ],
+      "timeline": [
+        [
+          "1960-talet",
+          "Utvidgning till civil utbildning"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "sv": {
+      "date": "1898 (tidig organiserad milstolpe)",
+      "place": "Minnesota, USA",
+      "overview": [
+        "Organiserad cheerleading utvecklades kring amerikansk universitetsidrott. University of Minnesota förknippas med en viktig tidig händelse 1898. Tävlingsprogram utvecklades senare till en självständig idrott; ICU bildades 2004."
+      ],
+      "rules": [
+        "Lagen utför samordnade program med hopp, dans, gymnastisk akrobatik och reglerade gruppmoment. Bedömnings- och säkerhetskrav varierar mellan klasserna."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Milstolpe i Minnesota"
+        ],
+        [
+          "2004",
+          "ICU grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "sv": {
+      "date": "1991 (milstolpe för världsmästerskap)",
+      "place": "Internationell utveckling",
+      "overview": [
+        "Simtävlingar i floder, sjöar och hav har en lång historia. Simning i öppet vatten infördes vid världsmästerskapen i simidrott 1991. Olympisk maratonsimning över 10 kilometer debuterade i Peking 2008."
+      ],
+      "rules": [
+        "Simmarna följer markerade banor i naturliga vatten. Navigation, uthållighet och förhållanden påverkar prestationen; organiserad räddningsberedskap är nödvändig."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Världsmästerskap"
+        ],
+        [
+          "2008",
+          "Olympisk debut för maratonsimning"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "sv": {
+      "date": "1936 (olympisk medaljdebut)",
+      "place": "Europa; Berlin, Tyskland (1936)",
+      "overview": [
+        "Tävlingspaddling på lugnt vatten utvecklades ur äldre kanot- och kajaktraditioner. Internationell organisering inleddes 1924, olympiska medaljtävlingar följde 1936 och det första VM hölls i Sverige 1938."
+      ],
+      "rules": [
+        "Idrottarna tävlar i anvisade banor på lugnt vatten. Kajakpaddlar har två blad, medan sprintkanotens paddel har ett; båtklasser och distanser varierar."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Internationellt förbund bildas"
+        ],
+        [
+          "1936",
+          "Olympisk medaljdebut"
+        ],
+        [
+          "1938",
+          "Första världsmästerskapen"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "sv": {
+      "date": "1933",
+      "place": "Schweiz",
+      "overview": [
+        "Kanotslalom uppstod i Schweiz som sommarens motsvarighet till skidslalom och utvecklades till en forsgren. Världsmästerskap inleddes 1949. Grenen infördes vid OS 1972 och återkom permanent 1992."
+      ],
+      "rules": [
+        "Paddlarna navigerar genom en serie portar på en bana med strömmande vatten. Tid och straff avgör resultatet. Avsedda anläggningar och utbildad säkerhetspersonal är viktiga."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Tidig tävling"
+        ],
+        [
+          "1949",
+          "Världsmästerskap"
+        ],
+        [
+          "1972",
+          "Olympisk debut"
+        ],
+        [
+          "1992",
+          "Permanent återkomst till OS"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
+  },
+  "Kayaking": {
+    "sv": {
+      "date": "Traditionellt arktiskt ursprung; 1866 (klubbmilstolpe)",
+      "place": "Arktiska områden; London, Storbritannien (1866)",
+      "overview": [
+        "Kajaker har djupa rötter bland Arktis urfolk, däribland inuitiska samhällen. Rekreationspaddling i 1800-talets Europa bidrog till bildandet av klubbar; Royal Canoe Club grundades i London 1866. Modern kajakpaddling omfattar turpaddling, havskajak och tävlingsgrenar."
+      ],
+      "rules": [
+        "En kajak drivs med en dubbelbladig paddel. Rekreations- och tävlingsformer varierar betydligt; utbildning, flythjälpmedel och lämpliga förhållanden är viktiga."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Royal Canoe Club grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "sv": {
+      "date": "1900",
+      "place": "Paris, Frankrike (olympisk debut)",
+      "overview": [
+        "Segling utvecklades ur praktisk sjöfart och kappsegling med fritidsbåtar. Olympiska tävlingar inleddes 1900, och ett internationellt styrande organ bildades i Paris 1907. Båtkonstruktioner och tävlingsklasser har förändrats avsevärt."
+      ],
+      "rules": [
+        "Besättningar använder vindkraft för att navigera längs en markerad bana. Flottsegling och matchracing har olika poängformat; väder och taktiska beslut är centrala."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisk debut"
+        ],
+        [
+          "1907",
+          "Internationellt styrande organ bildas"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "sv": {
+      "date": "2012 (milstolpe för världsmästerskap)",
+      "place": "Hawaii och internationell utveckling",
+      "overview": [
+        "Att stå på en bräda och paddla har föregångare i flera kulturer. Modern SUP förknippades starkt med hawaiisk surfkultur och utvecklades till tävlingspaddling och vågsurfning. ISA organiserade sitt första VM 2012."
+      ],
+      "rules": [
+        "Idrottarna står på en bräda och använder en paddel. Tävlingspaddling premierar snabbhet, medan SUP-surfning bedömer vågridning. Flythjälpmedel och lämpliga förhållanden är viktiga."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Första ISA-VM"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "sv": {
+      "date": "1922",
+      "place": "Pepinsjön, Minnesota, USA",
+      "overview": [
+        "Ralph Samuelson var pionjär inom modern vattenskidåkning i Minnesota 1922. Uppvisningar bidrog till att popularisera aktiviteten under följande årtionden, och organiserade tävlingar utvecklades parallellt med fritidsbåtåkning."
+      ],
+      "rules": [
+        "En båt drar en idrottare på särskilda skidor. Traditionella tävlingsgrenar omfattar slalom, trick och hopp med olika poängregler. Avsedda vattenområden och utbildad tillsyn är nödvändiga."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson demonstrerar vattenskidåkning"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "sv": {
+      "date": "1985 (utvecklingsmilstolpe)",
+      "place": "Kalifornien, USA",
+      "overview": [
+        "Wakeboard kombinerade influenser från surfning och vattenskidåkning. Tony Finn utvecklade Skurfer 1985, ett viktigt steg i utvecklingen av moderna brädor. Senare utrustningsförändringar och tävlingar etablerade grenen."
+      ],
+      "rules": [
+        "Idrottarna åker på en bräda medan de dras av en båt eller kabelanläggning. Bedömda grenar värderar kontrollerade trick och utförande. Säkerhetsutrustning och övervakade anläggningar är viktiga."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Skurfer utvecklas"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "sv": {
+      "date": "1967 (milstolpe för europamästerskap)",
+      "place": "Angera, Italien",
+      "overview": [
+        "Fensimning utvecklades tillsammans med undervattensidrott och förbättringar av simfenor. Ett europeiskt mästerskap i undervattensaktiviteter 1967 omfattade fensimning. Separata europamästerskap i fensimning följde 1969."
+      ],
+      "rules": [
+        "Idrottarna tävlar med fenor eller monofena i bassäng och öppet vatten. Reglerna varierar mellan grenarna. Undervattensgrenar kräver utbildad säkerhetstillsyn."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Europeiskt mästerskap i undervattensaktiviteter"
+        ],
+        [
+          "1969",
+          "Separat europamästerskap i fensimning"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS medlemsförbund",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "sv": {
+      "date": "Gamla kinesiska traditioner; 1991 (IDBF)",
+      "place": "Kina; Hongkong (internationellt förbund)",
+      "overview": [
+        "Drakbåtstävlingar har långvariga kinesiska festivaltraditioner förknippade med minnet av Qu Yuan. Moderna internationella tävlingar utvecklades under 1900-talet. IDBF grundades i Hongkong 1991."
+      ],
+      "rules": [
+        "Besättningar paddlar långa båtar i samordnad rytm med en trumslagare och en styrman. Tävlingsdistanser och besättningsstorlekar beror på klassen."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "IDBF grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
   }
 }
