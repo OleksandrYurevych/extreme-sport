@@ -1536,5 +1536,1419 @@
         ]
       ]
     }
+  },
+  "Rowing": {
+    "da": {
+      "title": "Roning",
+      "date": "1829 (Oxford–Cambridge-løbet)",
+      "place": "England; ældre rotraditioner verden over",
+      "overview": [
+        "Roning har tjent transport og handel i årtusinder. Moderne konkurrenceroning udviklede sig i England, hvor det første løb mellem Oxford og Cambridge blev afholdt i 1829. International organisering begyndte i Torino i 1892 og understøttede standardiserede løb og internationale regattaer."
+      ],
+      "rules": [
+        "Besætninger driver både frem med årer, med ryggen mod sejlretningen. I sweep-roning bruger hver roer én åre, mens sculling bruger to. Bådklasser omfatter individuelle løb og holdløb."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Første Oxford–Cambridge-løb"
+        ],
+        [
+          "1892",
+          "Internationalt forbund oprettes"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing – Historie",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "da": {
+      "title": "Surfing",
+      "date": "Gamle traditioner; 1964 (verdensmesterskaber)",
+      "place": "Polynesien, især Hawaii; Manly, Australien (1964)",
+      "overview": [
+        "Bølgeridning har dybe rødder i polynesisk kultur, især på Hawaii, og kan ikke knyttes til ét opfindelsesår. Moderne brætter, internationale rejser og organiserede konkurrencer udbredte surfing i 1900-tallet. Mesterskaberne i Manly i 1964 var en milepæl for international konkurrence."
+      ],
+      "rules": [
+        "Surferne rider på brydende bølger og bedømmes i konkurrencer efter manøvrernes kvalitet, sværhedsgrad og udførelse. Brætklasser og bedømmelseskriterier varierer efter disciplin."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Verdensmesterskaber i Manly"
+        ],
+        [
+          "2021",
+          "Olympisk debut ved Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA – Verdensmesterskabsserien",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "da": {
+      "title": "Windsurfing",
+      "date": "1960'erne (moderne udvikling af sejlbrætter)",
+      "place": "USA og andre tidlige udviklingscentre",
+      "overview": [
+        "Windsurfing opstod gennem forsøg på at kombinere sejlads og brætsport. Flere opfindere bidrog med tidlige konstruktioner, så det er omstridt at tilskrive sporten én person. Jim Drake og Hoyle Schweitzer indgav en amerikansk patentansøgning i 1968; kommerciel produktion bidrog til international udbredelse."
+      ],
+      "rules": [
+        "Udøverne styrer et bræt med et bevægeligt sejl. Konkurrencediscipliner omfatter baneløb, slalom, bølgeridning og freestyle. Udstyrsklasser og regler varierer."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Drake og Schweitzers patentansøgning"
+        ],
+        [
+          "1984",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall – Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "da": {
+      "title": "Kitesurfing",
+      "date": "1984 (patentansøgning for oppustelig kite)",
+      "place": "Frankrig; senere international udvikling",
+      "overview": [
+        "Færdsel på vand ved hjælp af drager har flere forløbere. I 1984 indgav de franske brødre Bruno og Dominique Legaignoux patentansøgning for en oppustelig kite, som bidrog til at løse problemet med genstart fra vandet. Kommercielt udstyr kom frem i 1990'erne, og konkurrenceformerne bredte sig internationalt."
+      ],
+      "rules": [
+        "Udøverne bruger en trækkite til at bevæge sig over vand på et bræt. Kapløb, freestyle og bølgeridning har forskellige formater. Professionel undervisning og passende forhold er vigtige for sikkerheden."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Patentansøgning for oppustelig kite"
+        ],
+        [
+          "1997",
+          "Kommercielt Wipika-udstyr"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines – Kitesurfingens historie",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "da": {
+      "title": "Fridykning",
+      "date": "Gamle rødder; 1992 (AIDA grundlægges)",
+      "place": "Middelhavet, Østasien, Stillehavet og andre områder",
+      "overview": [
+        "Dykning med tilbageholdt åndedræt har længe tjent indsamling, fiskeri og andre praktiske formål i mange kulturer. Rekordforsøg og organiserede konkurrencer i 1900-tallet gjorde dele af traditionen til konkurrencefridykning. AIDA blev oprettet i 1992 for at udvikle regler og tilsyn."
+      ],
+      "rules": [
+        "Bassindiscipliner måler varighed eller afstand; dybdediscipliner måler dybde efter fastlagte regler. Fridykning indebærer risiko for bevidsthedstab og drukning og må aldrig dyrkes alene; uddannet sikkerhedspersonale er nødvendigt."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "AIDA oprettes"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society – Færdighedsudvikling i fridykning",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "da": {
+      "title": "Skateboarding",
+      "date": "1950'erne",
+      "place": "Californien, USA",
+      "overview": [
+        "Skateboarding voksede frem af forsøg med brætter på hjul og Californiens surfkultur. Surfere ønskede at genskabe følelsen af at ride på bølger på land. Ingen enkelt opfinder er sikkert fastslået. Kommercielle brætter, forbedrede hjul og særlige parker gjorde aktiviteten til en global sport."
+      ],
+      "rules": [
+        "Street- og parkkonkurrencer belønner kontrollerede tricks, sværhedsgrad og udførelse. Skateboarding fik olympisk debut ved Tokyo 2020, afholdt i 2021."
+      ],
+      "timeline": [
+        [
+          "1950'erne",
+          "Tidlig kommerciel udvikling"
+        ],
+        [
+          "2021",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian – Skateboards og opfindelse",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "da": {
+      "title": "Bjergbestigning",
+      "date": "1786 (historisk bestigning)",
+      "place": "Mont Blanc, Alperne",
+      "overview": [
+        "Mennesker besteg bjerge af praktiske og kulturelle grunde længe før rekreativ bjergbestigning. Jacques Balmat og Michel-Gabriel Paccard nåede toppen af Mont Blanc i 1786, en milepæl i udforskningen af Alperne. I 1800-tallet blev klubber oprettet, herunder Alpine Club i 1857, som bidrog til at popularisere aktiviteten."
+      ],
+      "rules": [
+        "Bjergbestigning kombinerer færdsel i bjergterræn, navigation og klatring. Der findes ikke ét universelt konkurrenceformat. Vejr, højde og terræn skaber alvorlige farer, som kræver træning og professionel dømmekraft."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Første dokumenterede bestigning af Mont Blanc"
+        ],
+        [
+          "1857",
+          "Alpine Club grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club – Den første bestigning af Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "da": {
+      "title": "Sportsklatring",
+      "date": "1985 (konkurrencemilepæl)",
+      "place": "Bardonecchia, Italien",
+      "overview": [
+        "Sportsklatring udviklede sig fra klippeklatring med stigende vægt på sportslig præstation og standardiserede ruter. SportRoccia-konkurrencen i 1985 markerede et vendepunkt for international konkurrence. Kunstige vægge muliggjorde siden mere ensartede arrangementer uafhængigt af naturligt terræn."
+      ],
+      "rules": [
+        "Leadklatring måler fremskridt langs en rute; speedklatring sammenligner tid; bouldering bedømmer gennemførelse af korte problemer. Hver disciplin har egne point- og sikkerhedsstandarder."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "SportRoccia-konkurrence"
+        ],
+        [
+          "2021",
+          "Olympisk debut ved Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC – Klatremesterskabernes historie",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "da": {
+      "title": "Bouldering",
+      "date": "1998 (formel konkurrenceanerkendelse)",
+      "place": "Internationalt klatremiljø; tidligere rødder i Europa og USA",
+      "overview": [
+        "Bouldering begyndte som klatring af korte klippeproblemer, både som træning og som selvstændig aktivitet. Det præcise ophav kan ikke tilskrives én person. Internationale konkurrencer anerkendte bouldering som særskilt disciplin i 1998, efterfulgt af World Cup-stævner i 1999."
+      ],
+      "rules": [
+        "Udøverne forsøger at gennemføre korte, udfordrende ruter kaldet problemer. Konkurrencepoint tager højde for gennemførte problemer, mellemliggende greb og forsøg efter formatet. Måtter og passende tilsyn reducerer, men fjerner ikke, skadesrisikoen."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Formel konkurrenceanerkendelse"
+        ],
+        [
+          "1999",
+          "Første World Cup-stævner i bouldering"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council – Konkurrenceklatringens historie",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "da": {
+      "title": "Faldskærmsudspring",
+      "date": "1797 (dokumenteret faldskærmsmilepæl)",
+      "place": "Paris, Frankrig",
+      "overview": [
+        "André-Jacques Garnerin gennemførte en historisk nedstigning med faldskærm fra en ballon den 22. oktober 1797. Det var en milepæl for faldskærmsbrug, ikke begyndelsen på moderne konkurrenceudspring. I 1900-tallet muliggjorde fly- og faldskærmsteknologi organiserede rekreative og sportslige discipliner."
+      ],
+      "rules": [
+        "Konkurrencediscipliner omfatter præcisionslanding, formationsspring og kunstneriske discipliner. Aktiviteten indebærer alvorlige risici og kræver certificeret undervisning, passende udstyr og overholdelse af luftfartsregler."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Garnerins dokumenterede nedstigning"
+        ],
+        [
+          "1900-tallet",
+          "Organiseret faldskærmssport udvikles"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI – 1797: det første moderne faldskærmsudspring",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "da": {
+      "title": "Paragliding",
+      "date": "1970'erne (moderne udvikling)",
+      "place": "Europa, især Frankrig; internationale teknologiske rødder",
+      "overview": [
+        "Paragliding udviklede sig fra faldskærmsteknologi og forsøg med personlig fri flyvning. I 1970'erne og de følgende årtier gjorde forbedrede oppustelige vinger det muligt for aktiviteten at udvikle sig uafhængigt af traditionel faldskærmssport. Klubber og internationale organisationer fremmede træning og konkurrence."
+      ],
+      "rules": [
+        "Piloter flyver med lette, fleksible vinger uden motor. Konkurrenceformer omfatter distanceflyvning og præcisionsdiscipliner. Vejrvurdering, kvalificeret uddannelse og reguleret brug af luftrum er afgørende."
+      ],
+      "timeline": [
+        [
+          "1970'erne",
+          "Hurtig udvikling af moderne fri flyvning"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI – Den frie flyvnings historie",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "da": {
+      "title": "Drageflyvning",
+      "date": "1960'erne–1970'erne",
+      "place": "Australien, USA og andre udviklingscentre",
+      "overview": [
+        "Drageflyvning har rødder i tidlige luftfartsforsøg. I midten af 1900-tallet gjorde nye fleksible vingekonstruktioner lette personlige svævefly mere praktiske. John Dickenson var blandt de vigtige pionerer. Aktiviteten bredte sig internationalt i 1970'erne."
+      ],
+      "rules": [
+        "Dragefly er motorløse luftfartøjer, der typisk styres ved pilotens vægtforskydning. Konkurrencer kan omfatte distance- og terrænflyvningsopgaver. Flyvning kræver specialiseret uddannelse og passende miljøforhold."
+      ],
+      "timeline": [
+        [
+          "1960'erne",
+          "Moderne dragefly udvikles"
+        ],
+        [
+          "1970'erne",
+          "International udbredelse"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI – Vores sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "da": {
+      "title": "BASE jumping",
+      "date": "1978 (moderne popularisering)",
+      "place": "Californien, USA",
+      "overview": [
+        "BASE jumping udviklede sig fra faldskærmsudspring fra faste objekter frem for luftfartøjer. Tidligere eksempler gik forud for den moderne bevægelse. Carl Boenishs film om spring i Californien i 1978 gav aktiviteten større synlighed og bidrog til dens egen identitet."
+      ],
+      "rules": [
+        "Navnet henviser til bygninger, antenner, broer og naturlige klippeformationer. I modsætning til almindelig faldskærmssport indebærer aktiviteten særligt alvorlige risici og juridiske begrænsninger. Denne historiske oversigt er ikke en praktisk vejledning."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish dokumenterer den fremvoksende disciplin"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum – Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "da": {
+      "title": "Sandboarding",
+      "date": "Midten til slutningen af 1900-tallet (moderne udvikling)",
+      "place": "USA, Sydamerika og andre områder",
+      "overview": [
+        "At glide ned ad sandskråninger har usikre historiske rødder. Påstande om sandboarding i oldtiden er ikke solidt dokumenteret. Moderne brætkørsel på klitter udviklede sig flere steder i 1900-tallet, herunder i det sydvestlige USA, og blev senere populær i Sydamerika og andre steder."
+      ],
+      "rules": [
+        "Udøverne kører ned ad sandskråninger på specialkonstruerede brætter. Organiserede konkurrencer kan bedømme hastighed eller manøvrer efter lokale regler. Varme, terræn og fald udgør væsentlige farer."
+      ],
+      "timeline": [
+        [
+          "1960'erne–1970'erne",
+          "Voksende moderne fritidsaktivitet"
+        ]
+      ],
+      "sources": [
+        [
+          "REI – Sandboardingens historie og udvikling",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
+  },
+  "Slacklining": {
+    "da": {
+      "title": "Slackline",
+      "date": "Begyndelsen af 1980'erne",
+      "place": "Yosemite, Californien, USA",
+      "overview": [
+        "Slackline opstod i klatremiljøer i Yosemite som en særskilt aktivitet på fleksible bånd. I modsætning til traditionel linedans bevæger den elastiske line sig under udøveren. Fritidsbrugen bredte sig til parker, undervisningsmiljøer og specialiserede konkurrenceformer."
+      ],
+      "rules": [
+        "Discipliner omfatter balance og trickline med afstand eller bedømt præstation afhængigt af formatet. Highline er en særskilt højrisikovariant, der kræver specialiseret ekspertise og sikkerhedssystemer."
+      ],
+      "timeline": [
+        [
+          "Begyndelsen af 1980'erne",
+          "Slackline opstår som selvstændig aktivitet"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association – Hvad er slackline?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "da": {
+      "title": "Formelracing",
+      "date": "1950",
+      "place": "Silverstone, Storbritannien (første F1-VM-afdeling)",
+      "overview": [
+        "Formelracing udviklede sig fra tidlige Grand Prix-konkurrencer og anvender tekniske regler, der definerer de tilladte biler. FIA lancerede verdensmesterskabet i Formel 1 i 1950. Andre formler skabte siden forskellige konkurrenceniveauer og udviklingsveje for kørere."
+      ],
+      "rules": [
+        "Kørere konkurrerer i specialbyggede ensædede biler på regulerede baner. Resultater afhænger af målplacering, og tekniske og sportslige regler styrer hver serie."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Første verdensmesterskab i Formel 1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA – Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "da": {
+      "title": "Rally",
+      "date": "1911 (Monte Carlo-milepæl)",
+      "place": "Monaco og Europa",
+      "overview": [
+        "Tidlige rallyer kombinerede navigation og kørsel mellem kontrolpunkter. Det første Monte Carlo Rally i 1911 blev en milepæl for disciplinen. Tidsmålte specialprøver, indført i senere årtier, flyttede konkurrencens fokus mod hastighed på kontrollerede veje, og internationale mesterskaber udviklede sig."
+      ],
+      "rules": [
+        "Kører og co-driver samarbejder på tidsmålte etaper. Den laveste samlede tid inklusive straffe afgør normalt vinderen. Konkurrencekørsel hører hjemme på godkendte baner og strækninger."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Første Monte Carlo Rally"
+        ],
+        [
+          "1953",
+          "Tidligt internationalt FIA-rallymesterskab"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA – Rallysportens historie",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "da": {
+      "title": "Gokart",
+      "date": "1950'erne",
+      "place": "USA",
+      "overview": [
+        "Moderne karting udviklede sig fra kompakte motorkøretøjer bygget af entusiaster i USA i 1950'erne. Specialbaner og organiserede klasser gjorde senere karting til en tilgængelig form for motorsport. Den blev et vigtigt træningsmiljø for mange banekørere."
+      ],
+      "rules": [
+        "Kørerne konkurrerer i lette åbne køretøjer på særlige baner. Klasserne varierer efter alder, motor og tekniske specifikationer; løb afvikles efter sportslige regler og sikkerhedsregler."
+      ],
+      "timeline": [
+        [
+          "1950'erne",
+          "Moderne karts udvikles"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting – Officielt forbundswebsted",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "da": {
+      "title": "Drifting",
+      "date": "1970'erne (japanske rødder); 2017 (FIA-milepæl)",
+      "place": "Japan",
+      "overview": [
+        "Drifting voksede frem af japansk bilkultur og udviklede sig til en bedømt konkurrenceform. Professionelle arrangementer flyttede aktiviteten til kontrollerede anlæg, og internationale serier udvidede publikum. I 2017 indførte FIA ensartede regler og sin første Intercontinental Drifting Cup i Tokyo."
+      ],
+      "rules": [
+        "Dommerne vurderer kontrolleret sidelæns kørsel efter kriterier som linje, vinkel og udførelse. Individuelle og tandemkonkurrencer har fastlagte regler; aktiviteten må ikke udføres på offentlig vej."
+      ],
+      "timeline": [
+        [
+          "1970'erne",
+          "Japanske rødder"
+        ],
+        [
+          "2017",
+          "Første FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA – Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "da": {
+      "title": "Motocross",
+      "date": "1957 (verdensmesterskab)",
+      "place": "Europa",
+      "overview": [
+        "Motocross udviklede sig fra tidlige motorcykelkonkurrencer i terræn. Internationale holdkonkurrencer bidrog til udbredelsen efter Anden Verdenskrig. Det europæiske 500 cm³-mesterskab fik VM-status i 1957, efterfulgt af 250 cm³-klassen i 1962."
+      ],
+      "rules": [
+        "Kørerne konkurrerer på lukkede terrænbaner med ujævnt underlag og forhindringer. Resultater afhænger af målplaceringer og mesterskabspoint. Beskyttelsesudstyr og regulerede anlæg er nødvendige."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "VM i 500 cm³-klassen"
+        ],
+        [
+          "1962",
+          "VM i 250 cm³-klassen"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM – Historie 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "da": {
+      "title": "Motorcykelbaneracing",
+      "date": "1949 (Grand Prix-verdensmesterskab)",
+      "place": "Europa",
+      "overview": [
+        "Road racing opstod sammen med tidlig motorcykelteknologi. Organiserede løb udviklede sig til internationale Grand Prix-konkurrencer, og FIM lancerede sit verdensmesterskab i 1949. Tekniske klasser og specialbyggede baner formede siden moderne motorcykelracing."
+      ],
+      "rules": [
+        "Kørerne konkurrerer over et fastlagt antal omgange eller en løbsdistance. Tekniske kategorier, kvalifikation og sikkerhedsregler styrer konkurrencen. Moderne Grand Prix-racing og mesterskaber for produktionsbaserede motorcykler er forskellige formater."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Road Racing World Championship Grand Prix lanceres"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM – Historie og kulturarv",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "da": {
+      "title": "Speedway",
+      "date": "1936 (første VM-finale)",
+      "place": "Wembley, London, Storbritannien; tidligere internationale rødder",
+      "overview": [
+        "Motorcykelspeedway voksede frem af løb på jordbaner i flere lande i begyndelsen af 1900-tallet. Organiserede stadionkonkurrencer bredte sig, og Wembley var vært for den første officielle VM-finale i 1936. Internationale mesterskaber udviklede sig omkring specialmotorcykler og korte ovale løb."
+      ],
+      "rules": [
+        "Kørerne konkurrerer i korte heats på ovale baner med løst underlag. Point tildeles efter målplacering, og mesterskabsformater kombinerer flere heats."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Første officielle VM-finale på Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM – 110-årsjubilæum",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "da": {
+      "title": "Dragracing",
+      "date": "1951 (NHRA grundlægges)",
+      "place": "USA",
+      "overview": [
+        "Dragracing udviklede sig fra amerikanske accelerationskonkurrencer og hotrod-kultur. Wally Parks grundlagde NHRA i 1951 for at organisere regulerede konkurrencer og fremme sikkerhedsstandarder. Særlige dragbaner og tekniske klasser gjorde uformelle konkurrencer til en anerkendt sport."
+      ],
+      "rules": [
+        "Køretøjer konkurrerer i acceleration på en lige strækning over en fastlagt distance. Tidtagning registrerer præstationen og afgør resultatet efter klassens regler. Løb skal foregå på godkendte dragbaner."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "NHRA grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA – Historie",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "da": {
+      "title": "Udholdenhedsracing",
+      "date": "1923 (Le Mans-milepæl)",
+      "place": "Le Mans, Frankrig",
+      "overview": [
+        "Udholdenhedsracing prøver vedvarende præstation og mekanisk pålidelighed snarere end hastighed alene. Det første 24-timersløb i Le Mans fandt sted 26.–27. maj 1923. Med tiden fremmede løbet og beslægtede mesterskaber udviklingen af køretøjers holdbarhed, effektivitet og holdstrategi."
+      ],
+      "rules": [
+        "Holdene forsøger at tilbagelægge størst mulig distance inden for en fastsat tid efter klassereglerne. Kørerskift, pitstop, pålidelighed og løbsstyring påvirker resultatet."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Første 24-timersløb i Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans – Løbets historie",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "da": {
+      "title": "Motorcykeltrial",
+      "date": "1964 (international konkurrence); 1975 (verdensmesterskab)",
+      "place": "Europa, især Storbritannien",
+      "overview": [
+        "Motorcykeltrial udviklede sig fra tidlige prøver af maskinernes pålidelighed og kørernes kontrol i vanskeligt terræn. En international konkurrence blev etableret i 1964 og blev senere et europamesterskab. VM-status fulgte i 1975."
+      ],
+      "rules": [
+        "Kørerne gennemfører markerede forhindringssektioner med vægt på balance og kontrol frem for hastighed. Fejl som at sætte en fod i jorden giver strafpoint efter gældende regler."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "International konkurrence etableres"
+        ],
+        [
+          "1975",
+          "FIM-verdensmesterskab"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM – Trial-VM's korte historie",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
+  },
+  "Road cycling": {
+    "da": {
+      "title": "Landevejscykling",
+      "date": "1896 (olympisk milepæl)",
+      "place": "Europa; Athen, Grækenland (OL)",
+      "overview": [
+        "Landevejscykling voksede frem af cykelløb i 1800-tallet. Efterhånden som cyklernes konstruktion og vejene blev forbedret, blev langdistanceløb stadig mere populære. Landevejscykling indgik ved de første moderne OL i 1896, og internationale mesterskabsstrukturer udviklede sig efter UCI's grundlæggelse i 1900."
+      ],
+      "rules": [
+        "Landevejsløb belønner udholdenhed, taktik og placering i feltet. Enkeltstarter sammenligner derimod individuelle tider eller holdtider på en bestemt rute. Etapeløb kombinerer resultater over flere dage."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisk debut"
+        ],
+        [
+          "1900",
+          "UCI grundlægges"
+        ],
+        [
+          "1921",
+          "Første UCI-VM i landevejscykling for amatører"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Historie",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "da": {
+      "title": "Banecykling",
+      "date": "1893 (milepæl for verdensmesterskab)",
+      "place": "Chicago, USA; tidligere europæiske og amerikanske rødder",
+      "overview": [
+        "Banecykling voksede frem af cykelløb på specialbyggede ovale baner. Verdensmesterskaberne i Chicago i 1893 var en vigtig international milepæl. Banecykling kom på det moderne OL-program i 1896 og udviklede både sprint- og udholdenhedsdiscipliner."
+      ],
+      "rules": [
+        "Rytterne konkurrerer på en doseret velodrom med specialcykler. Sprint, forfølgelsesløb, pointløb og andre discipliner prøver forskellige kombinationer af hastighed, udholdenhed og taktik."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "VM i banecykling i Chicago"
+        ],
+        [
+          "1896",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Historie",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "da": {
+      "title": "Mountainbike",
+      "date": "1970'erne (moderne udvikling); 1990 (UCI-VM)",
+      "place": "Californien, USA; bredere terræncykeltraditioner",
+      "overview": [
+        "Terræncykling er ældre end den moderne mountainbike. I 1970'erne bidrog californiske cykelmiljøer til udviklingen af specialcykler til ujævnt terræn. Internationale konkurrencer voksede med det første UCI-VM i mountainbike i Durango i 1990 og olympisk debut i 1996."
+      ],
+      "rules": [
+        "Cross-country kombinerer stigninger og nedkørsler i varieret terræn. Downhill lægger vægt på tidsmålte nedkørsler, mens andre formater som enduro kombinerer flere sektioner efter særskilte regler."
+      ],
+      "timeline": [
+        [
+          "1970'erne",
+          "Moderne mountainbikes udvikles"
+        ],
+        [
+          "1990",
+          "UCI-VM i Durango"
+        ],
+        [
+          "1996",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Mountainbikens udvikling",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "da": {
+      "title": "BMX-racing",
+      "date": "1970'erne; 2008 (olympisk debut)",
+      "place": "Californien, USA",
+      "overview": [
+        "Bicycle motocross opstod, da unge cyklister efterlignede motorcykelløb på jordbaner. Organiserede klubber og særlige kompakte cykler bidrog til at etablere BMX som selvstændig konkurrencedisciplin. Den kom på OL-programmet i Beijing i 2008."
+      ],
+      "rules": [
+        "Rytterne konkurrerer sammen på korte baner med doserede sving og hop. Acceleration, balance og cykelkontrol påvirker målplaceringen. Konkurrencereglerne kræver beskyttelsesudstyr."
+      ],
+      "timeline": [
+        [
+          "1970'erne",
+          "Organiseret BMX-racing udvikles"
+        ],
+        [
+          "2008",
+          "Olympisk debut i Beijing"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Hvad er BMX-racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "da": {
+      "title": "BMX freestyle",
+      "date": "Slutningen af 1970'erne–1980'erne; 2017 (UCI-VM)",
+      "place": "USA",
+      "overview": [
+        "BMX freestyle udviklede sig, da ryttere udforskede tricks ud over BMX-racing. Gadekørsel, ramper og specialbyggede parker fremmede nye stilarter. UCI indførte internationale mesterskaber i 2017; parkformatet fik olympisk debut ved Tokyo 2020, afholdt i 2021."
+      ],
+      "rules": [
+        "Freestylekonkurrencer bedømmer programmer efter kriterier som sværhedsgrad, udførelse og originalitet. Parkkørsel anvender ramper og forhindringer, mens andre former blandt andet omfatter flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Milepæl for UCI-verdensmesterskab"
+        ],
+        [
+          "2021",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Historie",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "da": {
+      "title": "Cykelcross",
+      "date": "Begyndelsen af 1900-tallet; 1950 (UCI-VM)",
+      "place": "Frankrig og Vesteuropa",
+      "overview": [
+        "Cykelcross udviklede sig i Europa fra cykelløb uden for landevejssæsonen over marker og blandet terræn. Disciplinen krævede, at rytterne tilpassede sig mudder, græs og forhindringer frem for asfalterede veje. International organisering førte til det første UCI-VM i Paris i 1950."
+      ],
+      "rules": [
+        "Rytterne gennemfører gentagne omgange på en bane med blandet underlag og kan stige af cyklen for at passere forhindringer. Resultatet afhænger af målplacering; cykelkontrol og gentagne kraftanstrengelser er vigtige."
+      ],
+      "timeline": [
+        [
+          "Begyndelsen af 1900-tallet",
+          "Cykelcross udvikles"
+        ],
+        [
+          "1950",
+          "Første UCI-VM"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Historie",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "da": {
+      "title": "Gravelcykling",
+      "date": "2000-tallet (moderne konkurrence); 2022 (UCI-VM)",
+      "place": "USA og international udvikling; Veneto, Italien (2022)",
+      "overview": [
+        "Cykling på grusveje er lige så gammel som landevejscykling. Moderne gravelkonkurrencer opstod som et særskilt format gennem udholdenhedsløb på blandede veje og udvikling af specialcykler. Det første UCI-VM i gravel fandt sted i Italien i 2022."
+      ],
+      "rules": [
+        "Gravelløb kombinerer grusveje, jævnere underlag og forskellige distancer. Udstyrsvalg afvejer effektivitet, komfort og kontrol; løb kan have forskellige regler for assistance og konkurrence."
+      ],
+      "timeline": [
+        [
+          "2000-tallet",
+          "Moderne gravelløb udbredes"
+        ],
+        [
+          "2022",
+          "Første UCI-VM i gravel"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Gravelcyklingens historie",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "da": {
+      "title": "Cykelspeedway",
+      "date": "1940'erne–1950'erne (moderne organiseret udvikling)",
+      "place": "Storbritannien",
+      "overview": [
+        "Cykelspeedway udviklede sig fra cykelløb inspireret af motorcykelspeedway. Disciplinen blev særligt knyttet til lokale britiske klubber under og efter Anden Verdenskrig. Specialbyggede baner og organiserede ligaer gjorde uformelle løb til en reguleret sport."
+      ],
+      "rules": [
+        "Rytterne konkurrerer i korte heats på små ovale baner med løst underlag. Specialcykler har normalt ét gear og ingen bremser. Målplaceringer giver point efter gældende konkurrenceregler."
+      ],
+      "timeline": [
+        [
+          "1940'erne–1950'erne",
+          "Britiske klubber og organiserede løb udvikles"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling – Om cykelspeedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "da": {
+      "title": "Sprintløb",
+      "date": "1896 (moderne olympisk milepæl)",
+      "place": "Athen, Grækenland; gamle rødder verden over",
+      "overview": [
+        "Korte løbekonkurrencer har eksisteret siden oldtiden. 100 og 400 meter var på programmet ved de første moderne OL i 1896. Standardiserede baner, startprocedurer og elektronisk tidtagning gjorde senere resultaterne mere sammenlignelige."
+      ],
+      "rules": [
+        "Atleterne løber korte distancer, normalt 100, 200 eller 400 meter udendørs. Sluttiden afgør resultatet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 og 400 meter ved moderne OL"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "da": {
+      "title": "Mellemdistanceløb",
+      "date": "1896 (olympisk milepæl)",
+      "place": "Athen, Grækenland; moderne løbetraditioner i Storbritannien og andre steder",
+      "overview": [
+        "Mellemdistanceløb udviklede sig gennem organiserede løbekonkurrencer, herunder britiske løb målt i britiske længdeenheder. 800 og 1.500 meter indgik på OL-programmet i 1896. Kvindernes 800 meter kom på programmet i 1928 og vendte tilbage i 1960."
+      ],
+      "rules": [
+        "Løb som 800 og 1.500 meter kombinerer fart, udholdenhed og taktisk placering. Vinderen er den første atlet, der kommer lovligt i mål."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrernes 800 og 1.500 meter ved OL"
+        ],
+        [
+          "1928",
+          "Kvindernes olympiske debut på 800 meter"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "da": {
+      "title": "Langdistanceløb",
+      "date": "1912 (olympisk milepæl for 5.000 og 10.000 meter)",
+      "place": "Stockholm, Sverige; tidligere rødder verden over",
+      "overview": [
+        "Langdistanceløb opstod af mange traditioner for udholdenhedskonkurrencer. 5.000 og 10.000 meter blev olympiske banediscipliner i Stockholm i 1912. Internationale mesterskaber og standardiserede baner understøttede moderne distanceløbs udvikling."
+      ],
+      "rules": [
+        "Atleterne holder et tempo over lange distancer og afvejer udholdenhed med taktiske fartskift. Baneløb og landevejsløb er forskellige konkurrencemiljøer."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisk debut for 5.000 og 10.000 meter"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "da": {
+      "title": "Maraton",
+      "date": "1896 (moderne maraton)",
+      "place": "Athen, Grækenland",
+      "overview": [
+        "Det moderne maraton blev inspireret af en legende knyttet til antikkens Marathon, ikke af et antikt olympisk løb. Det første moderne olympiske maraton fandt sted i 1896. Distancen anvendt i London i 1908 blev i 1921 grundlag for den standardiserede distance på 42,195 km."
+      ],
+      "rules": [
+        "Maraton er udholdenhedsløb over 42,195 kilometer på opmålte ruter. Tempodisponering, forberedelse og passende væskeindtag er vigtige. Kvindernes olympiske maraton debuterede i 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Første olympiske maraton"
+        ],
+        [
+          "1921",
+          "Distancen standardiseres"
+        ],
+        [
+          "1984",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "da": {
+      "title": "Kapgang",
+      "date": "1800-tallet (organiserede gangkonkurrencer)",
+      "place": "Storbritannien; senere international udvikling",
+      "overview": [
+        "Kapgang udviklede sig fra gangkonkurrencer, som var populære i 1800-tallets Storbritannien og andre steder. Kapgang kom på det moderne OL-program som særskilte discipliner i 1908. Internationale regler adskilte siden kapgang fra løb."
+      ],
+      "rules": [
+        "Dommerne vurderer, om deltagerne bevarer kontakt med jorden uden synligt tab af kontakt for det menneskelige øje og strækker det fremførte ben som foreskrevet. Overtrædelser medfører sanktioner."
+      ],
+      "timeline": [
+        [
+          "1800-tallet",
+          "Gangkonkurrencer bliver mere udbredte"
+        ],
+        [
+          "1908",
+          "Særskilte olympiske gangdiscipliner"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "da": {
+      "title": "Hækkeløb",
+      "date": "1896 (olympisk milepæl for 110 meter)",
+      "place": "Storbritannien (moderne rødder); Athen, Grækenland (OL)",
+      "overview": [
+        "Hækkeløb udviklede sig inden for britisk atletik i 1800-tallet. Herrernes 110 meter hæk var med ved de første moderne OL i 1896. Standardiserede hækhøjder, afstande og baneregler understøttede senere international konkurrence."
+      ],
+      "rules": [
+        "Løberne passerer en række hække, mens de konkurrerer mod hinanden. Distancerne omfatter 100, 110 og 400 meter med specifikationer, der varierer efter disciplin."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrernes olympiske debut på 110 meter hæk"
+        ],
+        [
+          "1900",
+          "Herrernes olympiske debut på 400 meter hæk"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "da": {
+      "title": "Forhindringsløb",
+      "date": "1920 (olympisk milepæl for 3.000 meter)",
+      "place": "Storbritannien (rødder); Antwerpen, Belgien (OL)",
+      "overview": [
+        "Steeplechase har fået sit navn fra løb gennem landskabet mellem kirketårne. Den moderne banedisciplin udviklede sig fra forhindringsløb, og herrernes 3.000 meter-format kom med ved OL i 1920. Kvindernes olympiske disciplin debuterede i 2008."
+      ],
+      "rules": [
+        "Løbet over 3.000 meter kombinerer udholdenhedsløb med faste barrierer og vandgrave. Det adskiller sig fra almindeligt hækkeløb, fordi barriererne er stive."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympisk format på 3.000 meter"
+        ],
+        [
+          "2008",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "da": {
+      "title": "Terrænløb",
+      "date": "1800-tallet (organiseret moderne konkurrence)",
+      "place": "Storbritannien",
+      "overview": [
+        "Terrænløb udviklede sig fra udendørs forfølgelseslege og klubløb i Storbritannien. Internationale konkurrencer voksede i 1900-tallet; det første IAAF-VM i terrænløb fandt sted i 1973. Naturligt terræn er fortsat en central del af ruterne."
+      ],
+      "rules": [
+        "Løberne konkurrerer på varierede naturlige underlag, ofte med individuel og holdbaseret klassifikation. Distancer og ruteforhold varierer mellem konkurrencer."
+      ],
+      "timeline": [
+        [
+          "1800-tallet",
+          "Klubløb udbredes"
+        ],
+        [
+          "1973",
+          "Første IAAF-VM i terrænløb"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "da": {
+      "title": "Længdespring",
+      "date": "1896 (moderne olympisk milepæl)",
+      "place": "Antikkens Grækenland; Athen, Grækenland (1896)",
+      "overview": [
+        "Længdespring indgik i antikkens græske femkamp, hvor atleterne anvendte håndholdte vægte. Moderne længdespring udviklede andre teknikker og kom på herrernes OL-program i 1896. Kvindernes olympiske konkurrence begyndte i 1948."
+      ],
+      "rules": [
+        "Atleterne sætter af før overtrædelseslinjen og lander i en sandgrav. Afstanden fra afsætslinjen til det nærmeste landingsmærke afgør resultatet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrernes olympiske debut"
+        ],
+        [
+          "1948",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Længdespring",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "da": {
+      "title": "Højdespring",
+      "date": "Begyndelsen af 1800-tallet; 1896 (OL)",
+      "place": "Skotland; Athen, Grækenland (1896)",
+      "overview": [
+        "Højdespringskonkurrencer var populære i Skotland i begyndelsen af 1800-tallet. Herrernes disciplin kom med ved moderne OL i 1896 og kvindernes i 1928. Fosbury-floppet fik international opmærksomhed ved OL i 1968 og ændrede teknikken."
+      ],
+      "rules": [
+        "Atleterne sætter af på én fod for at passere en vandret overligger. Tre mislykkede forsøg i træk medfører eliminering; den højeste godkendte højde er det primære resultat."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrernes olympiske debut"
+        ],
+        [
+          "1928",
+          "Kvindernes olympiske debut"
+        ],
+        [
+          "1968",
+          "Fosbury-floppet får international opmærksomhed"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Højdespring",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "da": {
+      "title": "Trespring",
+      "date": "1896 (olympisk debut)",
+      "place": "Athen, Grækenland; tidligere europæiske springtraditioner",
+      "overview": [
+        "Trespring har rødder i traditionelle springkonkurrencer. Ved OL i 1896 adskilte springfølgen sig fra den moderne disciplin. Følgen hop, skridt og spring blev standardiseret i 1908. Kvindernes trespring blev olympisk disciplin i 1996."
+      ],
+      "rules": [
+        "Atleterne gennemfører et hop, et skridt og et spring efter hinanden, før de lander i sand. Den bedste godkendte distance afgør resultatet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisk debut"
+        ],
+        [
+          "1908",
+          "Moderne springfølge standardiseres"
+        ],
+        [
+          "1996",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Trespring",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "da": {
+      "title": "Stangspring",
+      "date": "1896 (moderne olympisk milepæl)",
+      "place": "Europa og Nordamerika; Athen, Grækenland (1896)",
+      "overview": [
+        "Stænger blev historisk brugt til at passere naturlige forhindringer. Konkurrencespring i højden udviklede sig til en moderne atletikdisciplin og indgik ved OL i 1896. Overgangen fra stive til fleksible kompositstænger ændrede sporten. Kvindernes olympiske stangspring begyndte i 2000."
+      ],
+      "rules": [
+        "Atleterne bruger en specialstang til at passere en vandret overligger og lande på en beskyttelsesmåtte. Den højeste godkendte højde er det primære resultat. Specialiseret trænervejledning og faciliteter er nødvendige."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrernes olympiske debut"
+        ],
+        [
+          "2000",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Stangspring",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "da": {
+      "title": "Kuglestød",
+      "date": "1800-tallet (moderne udvikling); 1896 (OL)",
+      "place": "Skotland; Athen, Grækenland (1896)",
+      "overview": [
+        "Konkurrencer i stenstød har gamle forløbere. Moderne kuglestød udviklede sig delvist fra de skotske Highland Games, hvor deltagere stødte tunge genstande fra bag en linje. Herrernes kuglestød indgik ved OL i 1896 og kvindernes i 1948."
+      ],
+      "rules": [
+        "Atleterne støder et tungt kugleformet redskab fra skulderen inden for en markeret ring. Den længste godkendte distance vinder. Redskaber og ringregler er standardiseret efter kategori."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrernes olympiske debut"
+        ],
+        [
+          "1948",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Kuglestød",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
+  },
+  "Discus throw": {
+    "da": {
+      "title": "Diskoskast",
+      "date": "Antikkens Grækenland; 1896 (moderne olympisk milepæl)",
+      "place": "Antikkens Grækenland; Athen, Grækenland (1896)",
+      "overview": [
+        "Diskoskast indgik i antikkens græske femkamp. Disciplinen blev genoptaget ved de første moderne OL i 1896, selv om moderne udstyr og teknikker adskiller sig fra antikkens. Kvindernes diskoskast var blandt de første olympiske atletikdiscipliner for kvinder i 1928."
+      ],
+      "rules": [
+        "Atleterne kaster et rundt redskab fra en markeret ring ind i en fastlagt sektor. Det længste lovlige kast afgør resultatet. Konkurrencen foregår i et beskyttet kasteområde."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderne olympisk debut for herrer"
+        ],
+        [
+          "1928",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Diskoskast",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "da": {
+      "title": "Spydkast",
+      "date": "1908 (moderne olympisk debut)",
+      "place": "Antikkens Grækenland (historiske rødder); London, Storbritannien (1908)",
+      "overview": [
+        "Spydkast har rødder i jagt og antikke idrætskonkurrencer, herunder den græske femkamp. Den moderne olympiske herredisciplin blev indført i 1908; kvindernes konkurrence fulgte i 1932. Senere ændringer i redskabets konstruktion ændrede flyveegenskaber og konkurrencerekorder."
+      ],
+      "rules": [
+        "Atleterne kaster et standardiseret konkurrencespyd fra en tilløbsbane ind i en markeret sektor. Det længste godkendte kast vinder. Strenge sikkerhedsprocedurer gælder i konkurrenceområdet."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Herrernes olympiske debut"
+        ],
+        [
+          "1932",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Spydkast",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "da": {
+      "title": "Hammerkast",
+      "date": "1900 (olympisk debut)",
+      "place": "De Britiske Øer (traditionelle rødder); Paris, Frankrig (1900)",
+      "overview": [
+        "Hammerkast udviklede sig fra traditionelle styrkeprøver på De Britiske Øer. Legendariske fortællinger om meget ældre kastekonkurrencer bør ikke betragtes som bekræftede grundlæggelsesdatoer. Herrernes moderne disciplin kom på OL-programmet i 1900; kvindernes fulgte i 2000."
+      ],
+      "rules": [
+        "Konkurrenceredskabet består af en metalkugle, en stålwire og et håndtag. Atleterne konkurrerer om kastelængde inden for en reguleret kastering og et sikkerhedsbur."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Herrernes olympiske debut"
+        ],
+        [
+          "2000",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Hammerkast",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "da": {
+      "title": "Tikamp",
+      "date": "1911 (moderne format); 1912 (olympisk debut)",
+      "place": "Europa; Stockholm, Sverige (1912)",
+      "overview": [
+        "Mangekamp har antikke forløbere, især den græske femkamp. Der blev konkurreret i det moderne tikampsformat i 1911, og det kom på OL-programmet i Stockholm i 1912, hvor Jim Thorpe vandt. Pointtabeller udviklede sig for at sammenligne præstationer på tværs af discipliner."
+      ],
+      "rules": [
+        "Udendørs tikamp består af ti løbe-, spring- og kastediscipliner over to dage. Præstationer omregnes til point, og den højeste samlede score vinder."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Konkurrence i moderne format"
+        ],
+        [
+          "1912",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Tikamp",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
   }
 }
