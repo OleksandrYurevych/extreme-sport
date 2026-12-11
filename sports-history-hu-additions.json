@@ -2950,5 +2950,738 @@
         ]
       ]
     }
+  },
+  "Heptathlon": {
+    "hu": {
+      "title": "Hétpróba",
+      "date": "1981 (első hitelesített női világcsúcs); 1984 (olimpia)",
+      "place": "Nemzetközi atlétika; Los Angeles, USA (1984)",
+      "overview": [
+        "A női szabadtéri hétpróba a korábbi ötpróbából fejlődött ki. Az első IAAF által hitelesített női hétpróba-világcsúcsot 1981-ben érték el. A versenyszám 1984-ben Los Angelesben váltotta fel a női olimpiai ötpróbát. A férfi fedett pályás hétpróba különálló, hét versenyszámból álló formátum."
+      ],
+      "rules": [
+        "A női szabadtéri hétpróba két nap alatt gátfutást, magasugrást, súlylökést, 200 méteres futást, távolugrást, gerelyhajítást és 800 méteres futást foglal magában. A teljesítményeket pontokra váltják és összesítik."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Az első hitelesített női világcsúcs"
+        ],
+        [
+          "1984",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
+  },
+  "Triathlon": {
+    "hu": {
+      "title": "Triatlon",
+      "date": "1974 (a modern versenyek mérföldköve)",
+      "place": "San Diego, Kalifornia, USA",
+      "overview": [
+        "Korábbi összetett állóképességi versenyek több országban is léteztek. Az 1974-es San Diegó-i verseny a modern triatlon fontos mérföldköve lett. A nemzetközi szervezet 1989-ben alakult meg, a triatlon pedig 2000-ben Sydneyben került az olimpiai programba."
+      ],
+      "rules": [
+        "A sportolók egymás után úsznak, kerékpároznak és futnak. A versenyszámok közötti átmenetek a versenyidő részét képezik. A sprint-, standard és hosszabb távú versenyek szabályai eltérnek."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Verseny San Diegóban"
+        ],
+        [
+          "1989",
+          "A nemzetközi szövetség megalapítása"
+        ],
+        [
+          "2000",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "hu": {
+      "title": "Duatlon",
+      "date": "1990 (első világbajnokság)",
+      "place": "Cathedral City, Kalifornia, USA",
+      "overview": [
+        "A duatlon a futást és kerékpározást úszószakasz nélkül ötvöző összetett sportként fejlődött ki. Az 1990-es első világbajnokság fontos szervezeti mérföldkő volt; a szabványos bajnoki távot 1994-ben határozták meg."
+      ],
+      "rules": [
+        "A sportolók futnak, kerékpároznak, majd ismét futnak. A standard formátum 10 km futásból, 40 km kerékpározásból és 5 km futásból áll; rövidebb és terepformátumok is léteznek."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Az első világbajnokság"
+        ],
+        [
+          "1994",
+          "A szabványos bajnoki táv meghatározása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "hu": {
+      "title": "Modern öttusa",
+      "date": "1912",
+      "place": "Stockholm, Svédország",
+      "overview": [
+        "Pierre de Coubertin az ókori, több versenyszámban próbára tett sportoló eszményének modern változatát szorgalmazta. Az 1912-es olimpiai verseny vívásból, lövészetből, úszásból, lovaglásból és futásból állt. A 2024-es párizsi játékok után a lovaglást akadályverseny váltotta fel; a módosított formátum 2025-ben került be az UIPM felnőttversenyeibe."
+      ],
+      "rules": [
+        "A jelenlegi formátum a vívást, akadályversenyt, úszást, futást és lézerlövészetet ötvözi, az utóbbi két szám együtt a Laser Run. Valamennyi versenyszám eredménye meghatározza az összesített sorrendet."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "2024",
+          "Az utolsó olimpia lovaglással"
+        ],
+        [
+          "2025",
+          "Akadályverseny bevezetése a felnőttversenyeken"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "hu": {
+      "title": "Terepfutás (trail running)",
+      "date": "2007 (első világbajnokság); régebbi hagyományok",
+      "place": "Nemzetközi fejlődés",
+      "overview": [
+        "A természetes ösvényeken való futás megelőzte a modern sportot. A szakág hegyi és állóképességi versenyek révén fejlődött; az IAU 2007-ben rendezte meg az első terepfutó-világbajnokságot. Az ITRA 2013-ban alakult, a terepfutás pedig 2015-ben kapott hivatalos IAAF-elismerést."
+      ],
+      "rules": [
+        "A sportolók elsősorban természetes terepen futnak, gyakran jelentős szintkülönbséggel. A távok, a terep, a támogatás és a kötelező felszerelés a versenyszabályoktól függően változnak."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Az első terepfutó-világbajnokság"
+        ],
+        [
+          "2013",
+          "Az ITRA megalapítása"
+        ],
+        [
+          "2015",
+          "Az IAAF elismerése"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "hu": {
+      "title": "Akadálypályás versenyzés (OCR)",
+      "date": "1980-as és 1990-es évek (modern versenyformák)",
+      "place": "Nemzetközi fejlődés; egyetlen keletkezési hely nélkül",
+      "overview": [
+        "Az akadályversenyek a katonai testedzésből, a szabadtéri játékokból és az állóképességi versenyekből merítenek. Az 1980-as és 1990-es évek rövidebb kalandversenyei segítettek elterjeszteni az épített akadályokkal kialakított pályákat. A kereskedelmi versenysorozatok később bővítették a részvételt, a nemzetközi szervezetek pedig versenyformákat alakítottak ki."
+      ],
+      "rules": [
+        "A versenyzők futnak, és az egyensúlyt, fogáserőt, koordinációt és állóképességet próbára tevő akadályokat küzdenek le. A távok, büntetések és pontozás versenyenként változnak. A biztonsághoz felügyelt sportlétesítmények és megfelelő felkészülés fontosak."
+      ],
+      "timeline": [
+        [
+          "1980-as és 1990-es évek",
+          "A modern akadályverseny-formátumok fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "hu": {
+      "title": "Tájfutás és tájékozódási sportok",
+      "date": "1893–1897 (korai dokumentált nyilvános versenyek)",
+      "place": "Ausztria és Norvégia",
+      "overview": [
+        "A térképes tájékozódásnak régebbi gyakorlati és katonai gyökerei vannak. Az IOF által közzétett kutatás egy 1893-as dokumentált bécsi nyilvános kerékpáros tájékozódási versenyt említ, amely megelőzte az ismert 1897-es oslói nyilvános gyalogos tájékozódási versenyt. Az IOF 1961-ben Koppenhágában alakult."
+      ],
+      "rules": [
+        "A sportolók térképpel és ahol megengedett, tájolóval haladnak az ellenőrzőpontok között. A legtöbb versenyformában a gyorsaság és az útvonalválasztás dönt; más formák a tájékozódás pontosságát hangsúlyozzák."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Dokumentált kerékpáros tájékozódási verseny Bécsben"
+        ],
+        [
+          "1897",
+          "Nyilvános gyalogos tájékozódási verseny Oslóban"
+        ],
+        [
+          "1961",
+          "Az IOF megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  },
+  "Adventure racing": {
+    "hu": {
+      "title": "Kalandversenyzés (adventure racing)",
+      "date": "1989 (a modern expedíciós versenyek mérföldköve)",
+      "place": "Új-Zéland; tágabb nemzetközi gyökerek",
+      "overview": [
+        "A kalandversenyzés állóképességi expedíciókból, tájékozódási versenyekből és összetett sportokból született. Vadonban zajló versenyek korábban is léteztek, de az 1989-ben Új-Zélandon elindított Raid Gauloises segített meghonosítani a modern expedíciós formátumot. Később nemzetközi versenysorozatok alakultak ki."
+      ],
+      "rules": [
+        "A csapatok vagy egyéni versenyzők tájékozódást és több tevékenységet, gyakran gyaloglást, hegyikerékpározást és evezést ötvöző útvonalakat teljesítenek. Fontos az együttműködés, az állóképesség és a biztonságos döntéshozatal; minden versenynek saját szabályai vannak."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "A Raid Gauloises elindítása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
+  },
+  "Rhythmic gymnastics": {
+    "hu": {
+      "title": "Ritmikus gimnasztika",
+      "date": "1963 (első világbajnokság)",
+      "place": "Európa; Budapest, Magyarország (1963)",
+      "overview": [
+        "A ritmikus gimnasztika a mozgásnevelés, a tánc és a kifejező torna európai hagyományaiból fejlődött ki. Az első világbajnokságot 1963-ban Budapesten rendezték, amikor a szakág a FIG részévé vált. Az egyéni női verseny 1984-ben, a csapatverseny 1996-ban került az olimpiai programba."
+      ],
+      "rules": [
+        "A tornászok koreografált mozgást kombinálnak olyan kéziszerekkel, mint a karika, a labda, a buzogány és a szalag. A bírók a vonatkozó szabályok szerint a nehézséget, a művészi hatást és a kivitelezést értékelik."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Az első világbajnokság"
+        ],
+        [
+          "1984",
+          "Az egyéni verseny olimpiai bemutatkozása"
+        ],
+        [
+          "1996",
+          "A csapatverseny olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "hu": {
+      "title": "Trambulinugrás",
+      "date": "20. század; 2000 (olimpiai bemutatkozás)",
+      "place": "USA (a modern eszköz fejlesztése); Sydney, Ausztrália (2000)",
+      "overview": [
+        "A modern trambulintorna a rugózó eszközök fejlesztésének és a 20. századi szervezett akrobatikus edzésnek köszönhetően alakult ki. A nemzetközi versenyek önálló tornaszakágként honosították meg a trambulinugrást. Az egyéni verseny 2000-ben Sydneyben mutatkozott be az olimpián."
+      ],
+      "rules": [
+        "A sportolók a trambulinon kontrollált légi akrobatikus elemek sorozatát hajtják végre. A pontozás a nehézséget, kivitelezést és a szakágra jellemző egyéb méréseket veszi figyelembe. A szinkronugrás önálló versenyformátum."
+      ],
+      "timeline": [
+        [
+          "20. század",
+          "A versenyszerű trambulinugrás fejlődése"
+        ],
+        [
+          "2000",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "hu": {
+      "title": "Sportaerobik",
+      "date": "1995 (első FIG-világbajnokság)",
+      "place": "Nemzetközi fejlődés; Párizs, Franciaország (1995)",
+      "overview": [
+        "A sportaerobik a zenére végzett testedzésből és a versenyaerobikból nőtt ki. A FIG 1995-ben rendezte meg az első világbajnokságot, és 1996-ban hivatalosan elismerte a szakágat. Ez strukturált nemzetközi értékelési és versenyrendszert hozott létre."
+      ],
+      "rules": [
+        "A sportolók folyamatos, intenzív mozgássorokat mutatnak be zenére, nehézségi elemeket, koordinációt és művészi előadást ötvözve. Az egyéni és csoportos formátumokat a megfelelő szabályok szerint értékelik."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Az első FIG-világbajnokság"
+        ],
+        [
+          "1996",
+          "A szakág hivatalos FIG-elismerése"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
+  },
+  "Archery": {
+    "hu": {
+      "title": "Íjászat",
+      "date": "1900 (olimpiai bemutatkozás); 1931 (szövetség)",
+      "place": "Ősi gyökerek világszerte; Párizs, Franciaország (1900)",
+      "overview": [
+        "Az íjászat számos régió vadászati és kulturális hagyományaiban ősi gyökerekkel rendelkezik. A szervezett céllövő versenyek modern sporttá fejlődtek. Az íjászat az 1900-as párizsi olimpián jelent meg; a nemzetközi szövetség 1931-ben alakult, a szakág pedig 1972-ben végleg visszatért az olimpiai programba."
+      ],
+      "rules": [
+        "A sportíjászat szabályozott körülmények között értékeli a célba lövés pontosságát. A céltáblás, terep- és egyéb íjászati formák pontozása eltér. Szakképzett felügyelet és kijelölt sportlétesítmények szükségesek."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "1931",
+          "A nemzetközi szövetség megalapítása"
+        ],
+        [
+          "1972",
+          "Tartós visszatérés az olimpiai programba"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "hu": {
+      "title": "Sportlövészet",
+      "date": "1896 (olimpiai mérföldkő); 1907 (szövetség)",
+      "place": "Európa; Zürich, Svájc (1907)",
+      "overview": [
+        "A szervezett céllövészet nemzeti klubokban és versenyeken már a modern olimpiai játékok előtt fejlődött. A lövészet az 1896-os athéni olimpia része volt. 1907-ben Zürichben a küldöttek megalapították a ma ISSF néven ismert nemzetközi szövetséget, amely elősegítette a közös szabályokat és a nemzetközi bajnokságokat."
+      ],
+      "rules": [
+        "A sportlövészet pontossági verseny jóváhagyott sportlétesítményekben, szigorú felügyelet és biztonsági előírások mellett. Az olimpiai szakágak eltérő pontozású puska-, pisztoly- és koronglövő versenyszámokat foglalnak magukban."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olimpiai bemutatkozás"
+        ],
+        [
+          "1907",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "hu": {
+      "title": "Darts",
+      "date": "1925 (National Darts Association)",
+      "place": "Anglia",
+      "overview": [
+        "A modern darts brit szabadidős célbadobó játékokból nőtt ki. A vendéglőkhöz és sörfőzdékhez kötődő ligák a 20. század elején elterjedtek, ami egységes szabályokat tett szükségessé. A National Darts Association 1925-ben alakult, a későbbi országos tornák pedig szervezett látványsporttá alakították a játékot."
+      ],
+      "rules": [
+        "A játékosok nyilakat dobnak számozott céltáblára. A szokásos 501-es formátumban a kezdőpontszámot pontosan nullára csökkentik, általában dupla értékű dobással fejezve be. A különböző formátumoknak saját szabályaik vannak."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "A National Darts Association megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "hu": {
+      "title": "Karambolbiliárd",
+      "date": "1923 (nemzetközi szövetségi mérföldkő)",
+      "place": "Európa; a korábbi eredet vitatott",
+      "overview": [
+        "A biliárd olyan dákós sportok csoportja, amelyek Európában évszázadokon át fejlődtek. A modern karambol és a lyukas asztalon játszott változatok eltérő asztalokat és pontozási rendszereket alakítottak ki. A nemzetközi amatőr biliárdszövetség, az UIFAB 1923-ban alakult; karambolbeli utódját, az UMB-t 1959-ben alapították."
+      ],
+      "rules": [
+        "A karambolszakágakban a játékosok a golyók előírt érintkezéseiért kapnak pontokat lyuk nélküli asztalon. Az egyik fő formátum a háromfalas karambol. A pool és a snooker szabályai eltérnek."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Az UIFAB megalapítása"
+        ],
+        [
+          "1959",
+          "Az UMB megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "hu": {
+      "title": "Snooker",
+      "date": "1875 (hagyományosan megadott keletkezési dátum)",
+      "place": "Dzsabalpur, India",
+      "overview": [
+        "A snooker kialakulását általában az indiai Dzsabalpurban 1875 körül szolgáló brit katonatisztekhez kötik, akik meglévő dákós játékokkal és további színes golyókkal kísérleteztek. A játék Nagy-Britanniába is eljutott és profi versennyé fejlődött. Joe Davis a korai profi bajnokságok központi alakja lett."
+      ],
+      "rules": [
+        "A játékosok a fehér golyó segítségével piros és színes golyókat juttatnak a lyukakba előírt sorrendben. Minden golyónak meghatározott pontértéke van. A magasabb pontszám dönt a frame győzteséről; a mérkőzések meghatározott számú frame-ből állnak."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "A hagyományosan megadott indiai eredet"
+        ],
+        [
+          "1927",
+          "Joe Davis győzelme a korai profi bajnokságon"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "hu": {
+      "title": "Pool (lyukas biliárd)",
+      "date": "19. század (modern amerikai fejlődés)",
+      "place": "USA; a dákós sportok európai gyökerei",
+      "overview": [
+        "Az amerikai pool több 19. századi játékból fejlődött ki, köztük a tizenöt golyós poolból. A felszerelés fejlődése és a versenyszabványok elősegítették elterjedését. A modern nyolcas és kilences játék a 20. század elején önálló formátumként alakult ki; a kilences játék eredetét általában 1920 körülre teszik."
+      ],
+      "rules": [
+        "A játékosok dákóval a fehér golyót a többi golyó felé irányítják, hogy azokat a lyukakba juttassák. A nyolcas és kilences játék eltérő célgolyósorrenddel és győzelmi feltételekkel rendelkezik."
+      ],
+      "timeline": [
+        [
+          "19. század",
+          "Az amerikai pool fejlődése"
+        ],
+        [
+          "1920 körül",
+          "A kilences játék kialakulása"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "hu": {
+      "title": "Bowling",
+      "date": "1895 (a tízbábus bowling szervezeti mérföldköve)",
+      "place": "New York, USA; régebbi európai hagyományok",
+      "overview": [
+        "A golyók bábuk vagy célpontok felé gurításával járó játékok jóval a modern bowling előtt léteztek. A tízbábus bowling az USA-ban fejlődött ki régebbi hagyományokból. Az American Bowling Congress 1895-ben New Yorkban alakult, és támogatta a szabályok és felszerelés egységesítését."
+      ],
+      "rules": [
+        "A tízbábus bowlingban a játékos a pályán gurítja a golyót tíz bábu ledöntéséhez. A játék tíz frame-ből áll; a strike és a spare pontbónuszt eredményez. Más változatok eltérő felszerelést és pontozást alkalmaznak."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Az American Bowling Congress megalakulása"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "hu": {
+      "title": "Bocce",
+      "date": "1947 (olasz ligamérföldkő)",
+      "place": "Olaszország; régebbi golyójáték-hagyományok",
+      "overview": [
+        "A bocce a Földközi-tenger térségében és másutt kialakult hagyományos golyójátékok széles csoportjába tartozik. A modern olasz játék a közösségek és a migráció révén terjedt el világszerte. 1947-ben a Torino közelében fekvő Rivoli környékének csapatai olasz ligát alapítottak, ami a hivatalos szerveződés fontos állomása volt."
+      ],
+      "rules": [
+        "A játékosok a pallino nevű kisebb célgolyó felé gurítják vagy dobják golyóikat. A pontok a kör végén a célhoz való közelségtől függnek. A bocce különböző szakágainak saját pálya- és dobásszabályaik vannak."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Az első olasz liga létrejötte Rivoli környékén"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "hu": {
+      "title": "Pétanque",
+      "date": "1907–1910 (hagyományos eredet és első verseny)",
+      "place": "La Ciotat, Provence, Franciaország",
+      "overview": [
+        "A pétanque a 20. század elején a provence-i golyójátékokból fejlődött ki. A hagyomány 1907-re teszi keletkezését; a francia kulturális örökségi nyilvántartás 1910-ben La Ciotat-ban említi az első versenyt. A nemzeti szövetséget 1945-ben alapították."
+      ],
+      "rules": [
+        "A játékosok kijelölt körből fémgolyókat dobnak egy kis fa célgolyó felé. A csapatok az ellenfél legközelebbi golyójánál a célhoz közelebb lévő golyókért kapnak pontot. A pontosság és a taktikai elhelyezés alapvető."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Hagyományosan megadott keletkezési dátum"
+        ],
+        [
+          "1910",
+          "A kulturális örökségi nyilvántartásban szereplő első verseny"
+        ],
+        [
+          "1945",
+          "A nemzeti szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
+  },
+  "Croquet": {
+    "hu": {
+      "title": "Krokett",
+      "date": "1856 (bejegyzett szabályok)",
+      "place": "Írország és Anglia",
+      "overview": [
+        "A modern krokett pontos eredete vitatott. A 19. században Írországból Angliába terjedt, Isaac Spratt pedig 1856-ban Londonban bejegyeztette a játék írásos leírását. Az All England Croquet Clubot 1868-ban Wimbledonban alapították."
+      ],
+      "rules": [
+        "A játékosok ütőkalapácsokkal golyókat ütnek át a gyepen felállított kapukon. Az association croquet és a golf croquet eltérő lépéssorrendet és taktikai szabályokat alkalmaz. A pontozás az előírt feladatok teljesítésétől függ."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt bejegyezteti az írásos szabályokat"
+        ],
+        [
+          "1868",
+          "Az All England Croquet Club megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
+  },
+  "Rugby league": {
+    "hu": {
+      "title": "Tizenhárom fős rögbi (rugby league)",
+      "date": "1895",
+      "place": "Huddersfield, Anglia",
+      "overview": [
+        "Az észak-angliai rögbiklubok 1895. augusztus 29-én megalapították a Northern Rugby Football Uniont, miután nézeteltérések támadtak a játékosok kieső munkabérének megtérítéséről. Az új változat fokozatosan saját szabályokat alakított ki és világszerte elterjedt."
+      ],
+      "rules": [
+        "A tizenhárom fős csapatok célokkal és kapura rúgásokkal próbálnak pontot szerezni. A labdabirtoklást a szerelések száma korlátozza."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "A Northern Union megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "hu": {
+      "title": "Kanadai futball",
+      "date": "19. század; 1958 (CFL)",
+      "place": "Kanada",
+      "overview": [
+        "A kanadai futball a kanadai iskolák és klubok rögbihez hasonló játékaiból fejlődött ki. A regionális versenyek eltérő szokásokat alakítottak ki. 1958-ban a keleti és nyugati alapító ligák a Canadian Football League-ben egyesültek."
+      ],
+      "rules": [
+        "A hagyományos kanadai játékban oldalanként tizenkét játékos szerepel, és három kísérlet áll rendelkezésre tíz yard megtételéhez. A pontszerzés touchdownokat és kapura rúgásokat foglal magában."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "A CFL létrejötte"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "hu": {
+      "title": "Softball",
+      "date": "1887 (hagyományosan megadott eredet)",
+      "place": "Chicago, USA",
+      "overview": [
+        "A softball eredetét hagyományosan egy fedett pályás baseballmérkőzéshez kötik, amelyet George Hancock 1887-ben Chicagóban rendezett. Később szabadtéri változatok és szabványos felszerelések alakultak ki. A fastpitch softball 1996-ban lett olimpiai sportág."
+      ],
+      "rules": [
+        "A csapatok felváltva ütnek és védekeznek a mezőnyben. Az alsó dobómozdulat különbözteti meg a softballt a baseballtól; a fastpitch és slowpitch szabályai eltérnek."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Hagyományosan megadott chicagói eredet"
+        ],
+        [
+          "1996",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
+  },
+  "Field hockey": {
+    "hu": {
+      "title": "Gyeplabda",
+      "date": "1876 (modern szabályok)",
+      "place": "Egyesült Királyság",
+      "overview": [
+        "Az ütővel és labdával játszott játékoknak ókori előzményeik vannak. A modern gyeplabda brit klubokban fejlődött ki, és 1876-ban írásos szabályokat kapott. A nemzetközi szerveződés 1924-ben a FIH megalapításával folytatódott."
+      ],
+      "rules": [
+        "A csapatok ütőkkel továbbítják a labdát és szereznek gólokat. A szabadtéri gyeplabdában csapatonként tizenegy játékos szerepel; a teremgyeplabda önálló változat."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "A modern szabályok leírása"
+        ],
+        [
+          "1924",
+          "A FIH megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
   }
 }
