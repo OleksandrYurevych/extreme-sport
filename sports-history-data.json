@@ -522,6 +522,38 @@
         ]
       ],
       "title": "Voetbal"
+    },
+    "sv": {
+      "date": "1863 (moderna regler)",
+      "place": "London, England",
+      "overview": [
+        "Bollspel där man sparkar bollen förekom i många samhällen långt före modern fotboll. Det finns ingen enskild dokumenterad uppfinnare av alla historiska former av spelet.",
+        "Under 1800-talet spelade brittiska skolor och klubbar efter olika regler. När Football Association bildades i London 1863 skapades ett gemensamt regelverk för fotboll, skilt från rugbyliknande spel.",
+        "Sporten spreds genom klubbar, skolor och internationella tävlingar. Dess attraktionskraft bygger på ett enkelt mål: att få in bollen i motståndarnas mål genom att kombinera individuell teknik med lagtaktik."
+      ],
+      "rules": [
+        "Två lag försöker göra mål. I den vanliga utomhusformen har varje lag elva spelare. Utespelare får i regel inte avsiktligt spela bollen med handen."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Football Association bildas"
+        ],
+        [
+          "1970",
+          "Röda och gula kort införs vid fotbolls-VM"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA – Historia",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB – Spelreglernas historia",
+          "https://theifab.com/history/"
+        ]
+      ]
     }
   },
   "Basketball": {
@@ -1047,6 +1079,38 @@
         ]
       ],
       "title": "Basketbal"
+    },
+    "sv": {
+      "date": "1891",
+      "place": "Springfield, Massachusetts, USA",
+      "overview": [
+        "James Naismith utvecklade basket 1891 vid den institution som i dag heter Springfield College. Uppgiften var att skapa en inomhusaktivitet för vinterns idrottsundervisning.",
+        "I det tidiga spelet användes upphöjda korgar och ett kort regelverk. Passningar och poäng betonades i stället för den kroppskontakt som präglade vissa utomhusspel.",
+        "När basket spreds utvecklades utrustningen och reglerna. Organiserade tävlingar bidrog till att förvandla skolaktiviteten till en internationell lagsport."
+      ],
+      "rules": [
+        "Lagen gör poäng genom att kasta bollen genom en upphöjd korg. I standardformatet på helplan spelar fem spelare per lag; 3x3 är en separat tävlingsform."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith uppfinner basket"
+        ],
+        [
+          "1892",
+          "De ursprungliga reglerna publiceras"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College – Basketens födelseplats",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA – Basketens historia",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
     }
   },
   "Volleyball": {
@@ -1636,6 +1700,42 @@
         ]
       ],
       "title": "Volleybal"
+    },
+    "sv": {
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, USA",
+      "overview": [
+        "William G. Morgan skapade volleyboll 1895 när han arbetade med idrottsundervisning vid YMCA i Holyoke. Han ville skapa ett spel med mindre kroppskontakt än basket.",
+        "Aktiviteten kallades ursprungligen Mintonette och utvecklades till ett tävlingsspel över nät. Spridningen mellan länder ledde så småningom till gemensamma internationella regler.",
+        "Bildandet av FIVB 1947 och införandet av inomhusvolleyboll vid OS 1964 var viktiga milstolpar i sportens internationella utveckling."
+      ],
+      "rules": [
+        "Lag på var sin sida av ett nät försöker få bollen att landa på motståndarnas planhalva. Inomhusvolleyboll spelas normalt med sex spelare per lag, beachvolleyboll med två."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan skapar spelet"
+        ],
+        [
+          "1947",
+          "FIVB grundas"
+        ],
+        [
+          "1964",
+          "Olympisk debut i Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB – Historia",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB – 126 år av volleyboll",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
     }
   },
   "Boxing": {
@@ -2161,6 +2261,38 @@
         ]
       ],
       "title": "Boksen"
+    },
+    "sv": {
+      "date": "688 f.Kr. (debut vid antikens olympiska spel)",
+      "place": "Olympia, antikens Grekland; äldre rötter på andra platser",
+      "overview": [
+        "Knytnävskamp föregår den moderna organiserade idrotten. Dess första förekomst kan inte knytas till ett visst år eller en uppfinnare.",
+        "Boxning infördes i antikens olympiska program 688 f.Kr. De antika tävlingarna skilde sig avsevärt från dagens reglerade boxning.",
+        "Modern boxning utvecklade system med ronder, viktklasser, handskar och domare. Sporten gjorde debut vid de moderna olympiska spelen 1904."
+      ],
+      "rules": [
+        "Två tävlande använder tillåtna slag enligt ett fastställt regelverk. Domare och medicinska säkerhetsåtgärder är nödvändiga; reglerna varierar mellan tävlingsformer."
+      ],
+      "timeline": [
+        [
+          "688 f.Kr.",
+          "Boxning vid antikens olympiska spel"
+        ],
+        [
+          "1904",
+          "Modern olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Greklands kulturministerium – Boxning",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia – Boxning",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
     }
   },
   "Athletics": {
@@ -2686,6 +2818,38 @@
         ]
       ],
       "title": "Atletiek"
+    },
+    "sv": {
+      "date": "1896 (moderna OS); 1912 (internationellt förbund)",
+      "place": "Aten, Grekland; Stockholm, Sverige",
+      "overview": [
+        "Löpning, hopp och kast är grundläggande mänskliga rörelser med lång historia inom organiserade tävlingar. Antikens friidrott kan inte tillskrivas en enda uppfinnare.",
+        "Friidrott ingick i de första moderna olympiska spelen i Aten 1896. Standardiserade mätmetoder och tävlingsregler gjorde resultaten alltmer jämförbara.",
+        "År 1912 grundade representanter för nationella förbund IAAF i Stockholm, den organisation som i dag heter World Athletics. Internationell samordning främjade gemensamma regler och erkännande av rekord."
+      ],
+      "rules": [
+        "Friidrott omfattar banlöpning, hopp, kast, mångkamp, landsvägslöpning och gång. Resultaten bedöms efter tid, längd, höjd eller poäng beroende på gren."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderna OS i Aten"
+        ],
+        [
+          "1912",
+          "Internationellt förbund grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Historia",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics – Tidigt ursprung",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
     }
   },
   "Judo": {
@@ -3147,6 +3311,34 @@
         ]
       ],
       "title": "Judo"
+    },
+    "sv": {
+      "date": "1882",
+      "place": "Tokyo, Japan",
+      "overview": [
+        "Jigoro Kano grundade Kodokan-judo 1882 och utvecklade ett utbildningssystem ur äldre japanska jujutsutraditioner.",
+        "I stället för att betrakta kamp som ett självändamål betonade Kano fysisk utveckling, intellektuell utbildning och etiskt uppförande. Träningen kombinerar strukturerade former (kata) och fri träning (randori).",
+        "Judo utvecklades till en internationell tävlingssport och gjorde olympisk debut i Tokyo 1964."
+      ],
+      "rules": [
+        "Tävlingsjudo betonar kast och kontrollerad brottning; seger kan uppnås genom ippon. Reglerna begränsar farliga tekniker."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Kodokan grundas"
+        ],
+        [
+          "1964",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Internationella judoförbundet – Historia",
+          "https://ijf.org/page/history"
+        ]
+      ]
     }
   },
   "Wrestling": {
@@ -3608,6 +3800,34 @@
         ]
       ],
       "title": "Worstelen"
+    },
+    "sv": {
+      "date": "708 f.Kr. (milstolpe vid antikens OS)",
+      "place": "Olympia, antikens Grekland; äldre traditioner världen över",
+      "overview": [
+        "Brottning är en uråldrig fysisk tävlingsform med traditioner i många kulturer. Dess uppkomst kan inte tillskrivas en enda person eller ett visst år.",
+        "Brottning ingick i antikens olympiska program 708 f.Kr. Senare utvecklades standardiserade regler och skilda stilar inom modern organiserad brottning.",
+        "Grekisk-romersk brottning ingick i Aten 1896, de första moderna olympiska spelen. Fristilsbrottning blev därefter en annan viktig olympisk gren."
+      ],
+      "rules": [
+        "Brottare försöker kontrollera motståndaren, vinna på fall eller på poäng. Grekisk-romersk brottning och fristil skiljer sig åt i tillåtna grepp och användning av benen."
+      ],
+      "timeline": [
+        [
+          "708 f.Kr.",
+          "Brottning vid antikens OS"
+        ],
+        [
+          "1896",
+          "Grekisk-romersk brottning vid moderna OS"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling – Historia",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
     }
   },
   "Swimming": {
@@ -4133,6 +4353,38 @@
         ]
       ],
       "title": "Zwemmen"
+    },
+    "sv": {
+      "date": "1837 (milstolpe för organiserade tävlingar)",
+      "place": "Storbritannien; uråldriga rötter världen över",
+      "overview": [
+        "Simning har använts för överlevnad, transport och rekreation sedan antiken. Det finns inget enskilt grundläggningsdatum för själva simningen.",
+        "National Swimming Society grundades i Storbritannien 1837, vilket speglar framväxten av organiserad tävlingssimning under 1800-talet.",
+        "Simning ingick i de moderna olympiska spelen 1896. Internationell organisering och gemensamma tävlingsregler utvecklades vidare under 1900-talet."
+      ],
+      "rules": [
+        "Bassängsimning omfattar frisim, ryggsim, bröstsim, fjärilsim och medley. Simning i öppet vatten är en separat tävlingsform."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Modern olympisk debut"
+        ],
+        [
+          "1908",
+          "Internationellt förbund grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics – Simningens historia",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
     }
   },
   "Weightlifting": {
@@ -4658,6 +4910,38 @@
         ]
       ],
       "title": "Gewichtheffen"
+    },
+    "sv": {
+      "date": "1896 (milstolpe vid moderna OS)",
+      "place": "Aten, Grekland; äldre styrketraditioner världen över",
+      "overview": [
+        "Att lyfta tunga föremål som styrkeprov har förekommit i århundraden i olika kulturer. Styrketävlingarnas ursprung är mycket äldre än modern skivstångsidrott.",
+        "Tyngdlyftning ingick i de första moderna olympiska spelen i Aten 1896, då tävlingsformerna skilde sig från dagens.",
+        "Internationell organisering från 1905 och senare standardisering av lyft och viktklasser gjorde tyngdlyftning till en noggrant reglerad sport."
+      ],
+      "rules": [
+        "Modern olympisk tyngdlyftning består av ryck och stöt. De tävlande delas in i viktklasser och summan av deras bästa godkända lyft avgör resultatet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Första moderna OS"
+        ],
+        [
+          "1905",
+          "Det internationella förbundets ursprung"
+        ],
+        [
+          "1913",
+          "Tidiga viktklasser"
+        ]
+      ],
+      "sources": [
+        [
+          "Internationella tyngdlyftningsförbundet – Historia",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
     }
   },
   "Tennis": {
@@ -5119,6 +5403,34 @@
         ]
       ],
       "title": "Tennis"
+    },
+    "sv": {
+      "date": "1870-talet (modern grästennis)",
+      "place": "Storbritannien; medeltida europeiska föregångare",
+      "overview": [
+        "Modern tennis har rötter i tidigare europeiska bollspel på bana, där spelare slog bollen med handen eller racket.",
+        "Grästennis utvecklades i Storbritannien under 1800-talet. Flyttbar utrustning och publicerade regler bidrog till spridningen under 1870-talet. Wimbledonturneringen började 1877.",
+        "Internationella turneringar och standardiserade regler gjorde tennis till en global sport. Tävlingsformerna omfattar singel, dubbel och mixed dubbel."
+      ],
+      "rules": [
+        "Spelarna slår bollen över ett nät till motståndarens banhalva. Poängsystemet består av poäng, game och set; underlaget och spelformen påverkar taktiken."
+      ],
+      "timeline": [
+        [
+          "1870-talet",
+          "Grästennisen sprids"
+        ],
+        [
+          "1877",
+          "Första Wimbledonmästerskapet"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF – Tennisens historia",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
     }
   },
   "Calisthenics": {
@@ -5484,6 +5796,28 @@
         ]
       ],
       "title": "Calisthenics"
+    },
+    "sv": {
+      "date": "Tidigt 1800-tal (dokumenterad pedagogisk rörelse)",
+      "place": "Storbritannien och Europa; äldre träningstraditioner världen över",
+      "overview": [
+        "Kroppsviktsträning har ingen enskild uppfinnare. I 1800-talets Storbritannien blev calisthenics en etablerad metod för fysisk fostran, bland annat genom Marian Masons undervisning. Äldre träningstraditioner ska inte förväxlas med grundandet av en modern tävlingsgren."
+      ],
+      "rules": [
+        "I dag omfattar begreppet övningar med den egna kroppsvikten, exempelvis armhävningar, chins och kontrollerade statiska positioner. Street workout som tävlingsidrott är en närbesläktad men separat utveckling."
+      ],
+      "timeline": [
+        [
+          "1800-talet",
+          "Calisthenics utvecklas som ett system för fysisk fostran."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University – Historisk forskning om calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
     }
   },
   "Acrobatics": {
@@ -5849,6 +6183,28 @@
         ]
       ],
       "title": "Acrobatiek"
+    },
+    "sv": {
+      "date": "Bronsåldern (tidiga konstnärliga belägg); 1999 (milstolpe för FIG-mästerskap)",
+      "place": "Antika kulturer; Gent, Belgien (1999)",
+      "overview": [
+        "Akrobatiska rörelser har djupa rötter i scenkonst och fysisk kultur. Bilder från bronsåldern visar prestationer som tjurhoppning, men fastställer inte en enda födelseplats för akrobatik. Cirkuskonst, partnerbalans och tumbling utvecklades senare till skilda traditioner."
+      ],
+      "rules": [
+        "Tävlingsakrobatik inom gymnastik utförs i par och grupper med balansövningar, dynamiska övningar och kombinerade program till musik. Domare bedömer utförande, svårighet och konstnärlighet. Gent stod 1999 värd för de första världsmästerskapen under FIG:s ledning."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Första världsmästerskapen i akrobatik under FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Akrobatikens historia",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
     }
   },
   "Artistic gymnastics": {
@@ -6214,6 +6570,28 @@
         ]
       ],
       "title": "Turnen"
+    },
+    "sv": {
+      "date": "1881 (förbundets milstolpe); 1896 (OS)",
+      "place": "Europa; Aten, Grekland (1896)",
+      "overview": [
+        "Modern gymnastik växte fram ur europeiska traditioner inom fysisk fostran, med äldre föregångare i många kulturer. Ett internationellt förbund bildades 1881 och artistisk gymnastik ingick i de första moderna olympiska spelen 1896. Med tiden standardiserades redskap och bedömningssystem."
+      ],
+      "rules": [
+        "Gymnaster utför program på redskap och kombinerar styrka, balans, rörlighet och precision. Herrarnas och damernas program skiljer sig åt i fråga om redskap. Svårighet och utförande poängsätts."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Artistisk gymnastik vid de första moderna olympiska spelen."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Historia",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
     }
   },
   "Karate": {
@@ -6579,6 +6957,28 @@
         ]
       ],
       "title": "Karate"
+    },
+    "sv": {
+      "date": "Tidigt 1900-tal (modern spridning)",
+      "place": "Okinawa och det japanska fastlandet",
+      "overview": [
+        "Karate utvecklades ur Okinawas kamptraditioner, bland annat den metod som kallas Te. Dess exakta början kan inte knytas till ett enskilt år. Gichin Funakoshi bidrog till att introducera disciplinen på det japanska fastlandet, och organiserad undervisning spreds senare internationellt."
+      ],
+      "rules": [
+        "Sportkarate omfattar kata, där standardiserade rörelseserier bedöms, och kumite, kontrollerad tävlingskamp. Regler och poängsättning beror på organisationen."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA börjar skicka instruktörer utomlands."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association – Historia",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
     }
   },
   "Mixed martial arts (MMA)": {
@@ -6944,6 +7344,28 @@
         ]
       ],
       "title": "Gemengde vechtsport (MMA)"
+    },
+    "sv": {
+      "date": "1993 (UFC lanseras, modern popularisering)",
+      "place": "USA; äldre traditioner av blandad kamp världen över",
+      "overview": [
+        "Mixed martial arts kombinerar tekniker från flera kampsporter. Äldre tävlingar förekom i olika länder, så 1993 är inte året då blandad kamp i sig uppfanns. UFC:s lansering 1993 gav det moderna formatet större internationell uppmärksamhet. Regeländringar under följande årtionde bidrog till att standardisera sporten."
+      ],
+      "rules": [
+        "MMA kombinerar slag- och brottningstekniker inom ett fastställt tävlingsregelverk. Viktklasser, domare och medicinska säkerhetsåtgärder skiljer reglerade tävlingar från okontrollerad kamp."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "UFC lanseras."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF – Vad är MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
     }
   },
   "Rugby union": {
@@ -7517,6 +7939,41 @@
         ]
       ],
       "title": "Rugby union"
+    },
+    "sv": {
+      "date": "1871 (första landskampen)",
+      "place": "Storbritannien",
+      "overview": [
+        "Rugby utvecklades ur brittiska skolors fotbollsspel. Berättelsen om att William Webb Ellis tog upp bollen 1823 är en ursprungslegend, inte en säkert dokumenterad uppfinning. Klubbarna antog gradvis gemensamma regler, vilket möjliggjorde organiserade tävlingar.",
+        "År 1871 spelade Skottland och England den första landskampen i rugby union. Rugby union utvecklades separat från rugby league efter splittringen 1895. Internationella tävlingar bidrog till att sprida spelet utanför Storbritannien."
+      ],
+      "rules": [
+        "Lag med femton spelare för bollen framåt genom löpning, sparkar och bakåtpassningar. Försök, målsparkar efter försök, straffsparkar och drop goals ger poäng."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Traditionell ursprungslegend"
+        ],
+        [
+          "1871",
+          "Första landskampen"
+        ],
+        [
+          "1895",
+          "Splittring mellan union och league"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby – Historia",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby – Första landskampen",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
     }
   },
   "Baseball": {
@@ -7962,6 +8419,33 @@
         ]
       ],
       "title": "Honkbal"
+    },
+    "sv": {
+      "date": "1845 (Knickerbockers regler)",
+      "place": "New York, USA",
+      "overview": [
+        "Baseboll uppstod ur tidigare slagbollsspel. Ingen enskild uppfinnare kan fastställas. Klubben New York Knickerbocker antog skriftliga regler i september 1845, en viktig milstolpe i det moderna spelets utveckling.",
+        "Dokumenterade matcher från 1845 visar varför den berömda matchen 1846 inte bör beskrivas som den första basebollmatchen någonsin. Klubbar, professionella ligor och standardiserade regler formade därefter sporten."
+      ],
+      "rules": [
+        "Två lag turas om att slå och spela i fält. Slagmän försöker nå baserna och göra poäng, medan försvarslaget försöker bränna spelare. En vanlig professionell match består av nio innings."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Knickerbockers regler antas"
+        ],
+        [
+          "1846",
+          "Dokumenterad match på Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research – Tidiga matcher",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
     }
   },
   "Cricket": {
@@ -8535,6 +9019,41 @@
         ]
       ],
       "title": "Cricket"
+    },
+    "sv": {
+      "date": "1744 (tidiga skrivna regler)",
+      "place": "England",
+      "overview": [
+        "Cricket uppstod i England innan de första formella reglerna skrevs. Regelverket från 1744 och senare revideringar lade grunden för enhetliga tävlingar.",
+        "Spelet spreds internationellt genom resor, handel och kolonial expansion. År 1844 spelade USA och Kanada en landskamp, och matcherna mellan England och Australien 1877 erkänns som de första testmatcherna."
+      ],
+      "rules": [
+        "Lag med elva spelare turas om att slå och spela i fält. Runs görs genom att springa mellan wickets eller slå bollen till eller över planens gräns. Testcricket, endagscricket och Twenty20 skiljer sig i längd och format."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Tidiga regler skrivs"
+        ],
+        [
+          "1844",
+          "Landskamp mellan USA och Kanada"
+        ],
+        [
+          "1877",
+          "Första erkända testmatcherna"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC – Tidig cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC – 1800-talet",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
     }
   },
   "Ice hockey": {
@@ -9044,6 +9563,37 @@
         ]
       ],
       "title": "IJshockey"
+    },
+    "sv": {
+      "date": "1875 (organiserad inomhusmatch)",
+      "place": "Montreal, Kanada",
+      "overview": [
+        "Ishockey utvecklades ur äldre klubb- och bollspel på is. Dess utveckling kan inte tillskrivas en enda uppfinning. En organiserad inomhusmatch ägde rum på Victoria Skating Rink i Montreal den 3 mars 1875.",
+        "Regler och klubbar utvecklades i Kanada under slutet av 1800-talet. Det internationella förbundet grundades 1908 och lade en organisatorisk grund för internationella ishockeytävlingar."
+      ],
+      "rules": [
+        "Lagen använder klubbor för att styra pucken in i motståndarnas mål. I standardformatet har varje lag fem utespelare och en målvakt, med spelarbyten, utvisningar och tre perioder."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Organiserad match i Montreal"
+        ],
+        [
+          "1908",
+          "Internationellt förbund grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF – Historia",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University – Organiserad ishockey 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
     }
   },
   "Handball": {
@@ -9617,6 +10167,41 @@
         ]
       ],
       "title": "Handbal"
+    },
+    "sv": {
+      "date": "Tidigt 1900-tal; olympisk debut 1936",
+      "place": "Nord- och Centraleuropa",
+      "overview": [
+        "Modern handboll utvecklades ur europeiska bollspel och traditioner inom fysisk fostran. Både utomhus- och inomhusformer uppstod; inget enskilt datum fångar hela utvecklingen.",
+        "Fälthandboll spelades vid OS i Berlin 1936. Det internationella förbundet grundades 1946. Herrarnas inomhushandboll infördes i det olympiska programmet i München 1972, följd av damernas 1976."
+      ],
+      "rules": [
+        "Inomhuslag har sju spelare inklusive målvakten. Spelarna passar, studsar bollen och skjuter mot motståndarnas mål."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Fälthandboll vid OS"
+        ],
+        [
+          "1946",
+          "IHF grundas"
+        ],
+        [
+          "1972",
+          "Herrarnas olympiska inomhusdebut"
+        ],
+        [
+          "1976",
+          "Damernas olympiska inomhusdebut"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF – Tidslinje över milstolpar",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
     }
   },
   "American football": {
