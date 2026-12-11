@@ -4778,5 +4778,765 @@
         ]
       ]
     }
+  },
+  "Nordic combined": {
+    "sw": {
+      "title": "Mchanganyiko wa ski wa Nordic",
+      "date": "1924 (mwanzo katika Olimpiki)",
+      "place": "Norway; Chamonix, Ufaransa",
+      "overview": [
+        "Nordic combined iliibuka kutokana na mashindano ya ski ya Skandinavia yaliyopima uwezo wa kuruka na ustahimilivu. Ilijumuishwa katika Olimpiki za kwanza za Majira ya Baridi mwaka 1924. Miundo ya kisasa huchanganya matokeo ya taaluma mbili tofauti."
+      ],
+      "rules": [
+        "Wanariadha hushindana katika kuruka kwa ski na mbio za ski za masafa. Katika miundo ya pursuit, alama za kuruka huathiri mpangilio wa kuanza na tofauti za muda."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "sw": {
+      "title": "Ski za mtindo huru",
+      "date": "Miaka ya 1960–1970; 1992 (mwanzo wa medali za Olimpiki)",
+      "place": "Amerika Kaskazini; Albertville, Ufaransa (1992)",
+      "overview": [
+        "Ski za mtindo huru zilikua kutokana na utelezaji wa kujieleza na mashindano ya saraksi Amerika Kaskazini na Ulaya. Moguls ikawa tukio la medali za Olimpiki mwaka 1992, na aerials ikafuata mwaka 1994. Miundo ya baadaye iliupanua mchezo."
+      ],
+      "rules": [
+        "Matukio ya moguls, aerials, ski cross na freeski hutumia michanganyiko tofauti ya vipimo vya muda, maonyesho yanayohukumiwa na nafasi za kumaliza."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Mwanzo wa medali za Olimpiki wa moguls"
+        ],
+        [
+          "1994",
+          "Mwanzo wa aerials katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "sw": {
+      "title": "Kuteleza kwa kasi kwenye njia fupi ya barafu",
+      "date": "1992 (mwanzo wa medali za Olimpiki)",
+      "place": "Amerika Kaskazini; Albertville, Ufaransa",
+      "overview": [
+        "Short track ilikua kutokana na mbio za ndani za kuteleza ambapo washindani huanza pamoja, hasa Amerika Kaskazini. Mashindano ya kimataifa yalikua katika karne ya 20. Ikawa mchezo wa medali katika Olimpiki mwaka 1992."
+      ],
+      "rules": [
+        "Wachezaji hushindana pamoja kwenye njia ndogo ya barafu yenye umbo la duara refu. Mbio za mtu mmoja na relay zinahitaji kasi, nafasi nzuri na kufuata kanuni za mgusano."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Mwanzo wa medali za Olimpiki"
+        ],
+        [
+          "2022",
+          "Mwanzo wa relay ya mchanganyiko katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "sw": {
+      "title": "Skeleton",
+      "date": "1928 (mwanzo katika Olimpiki)",
+      "place": "St. Moritz, Uswisi",
+      "overview": [
+        "Skeleton ilikua kutokana na mbio za sled za burudani katika Alps za Uswisi. Ilionekana katika Olimpiki za Majira ya Baridi za 1928 na 1948 mjini St. Moritz na ikarejea katika mpango mwaka 2002."
+      ],
+      "rules": [
+        "Wanariadha huteremka njia ya barafu iliyopozwa wakiwa wamelala kifudifudi kwenye sled maalumu, kichwa mbele. Jumla ya muda wa miteremko huamua matokeo."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "2002",
+          "Kurejea katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "sw": {
+      "title": "Luge",
+      "date": "Karne ya 19; 1964 (mwanzo katika Olimpiki)",
+      "place": "Maeneo ya Alps barani Ulaya; Innsbruck, Austria",
+      "overview": [
+        "Luge ilikua kutokana na utelezaji wa jadi kwa sled na mbio zilizopangwa katika Alps. Shirikisho la kimataifa FIL lilianzishwa mwaka 1957, na luge ikaingia Olimpiki za Majira ya Baridi mwaka 1964."
+      ],
+      "rules": [
+        "Wanariadha huteremka njia iliyoundwa maalumu kwa sled huku miguu ikiwa mbele. Matokeo hutegemea jumla ya muda wa miteremko iliyowekwa."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "FIL yaanzishwa"
+        ],
+        [
+          "1964",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "sw": {
+      "title": "Upandaji milima kwa ski",
+      "date": "Karne ya 20 (mbio zilizopangwa)",
+      "place": "Alps za Ulaya",
+      "overview": [
+        "Upandaji milima kwa ski ulikua kutokana na safari za vitendo milimani wakati wa baridi na matembezi katika Alps. Mbio za ustahimilivu zilizopangwa na usimamizi wa kimataifa zilisaidia kuanzisha miundo ya mashindano."
+      ],
+      "rules": [
+        "Wanariadha hupanda na kushuka njia za milima kwa ski maalumu, huku baadhi ya sehemu wakipita kwa miguu. Miundo ya mbio hutofautiana; usalama dhidi ya maporomoko ya theluji na hatari za milimani ni muhimu."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Maendeleo ya mbio zilizopangwa"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "sw": {
+      "title": "Kupanda barafu",
+      "date": "Karne ya 20",
+      "place": "Maeneo ya Alps; maendeleo ya kimataifa",
+      "overview": [
+        "Kupanda barafu kulikua kutokana na upandaji milima kwenye barafuto na maporomoko ya maji yaliyoganda. Vifaa maalumu na miundo bandia ya mashindano vilisaidia kuanzisha miundo ya michezo. UIAA huandaa mashindano ya kimataifa ya kupanda barafu."
+      ],
+      "rules": [
+        "Matukio ya lead hupima maendeleo kwenye njia, huku matukio ya speed yakilinganisha muda wa kukamilisha. Mafunzo ya kitaalamu na mifumo ya usalama inayodhibitiwa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Maendeleo ya taaluma ya mashindano"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "sw": {
+      "title": "Bandy (hoki ya barafu kwa mpira)",
+      "date": "1891 (usanifishaji wa kanuni za Uingereza)",
+      "place": "Uingereza; Ulaya Kaskazini",
+      "overview": [
+        "Bandy ilikua kutokana na michezo ya awali ya fimbo na mpira iliyochezwa kwenye barafu. Kanuni za Uingereza zilisanifishwa mwaka 1891, huku mchezo ukijikita hasa katika nchi za Nordic. Shirikisho la kimataifa lilianzishwa mwaka 1955."
+      ],
+      "rules": [
+        "Timu za wachezaji 11 huteleza kwenye uwanja mkubwa wa barafu na kutumia fimbo kupeleka mpira langoni mwa wapinzani."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Kanuni za Uingereza zasanifishwa"
+        ],
+        [
+          "1955",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "sw": {
+      "title": "Kuteleza kwa sketi zenye magurudumu ya mstari mmoja",
+      "date": "Miaka ya 1980 (kuenea kwa kisasa)",
+      "place": "Minnesota, Marekani; miundo ya awali ya Ulaya",
+      "overview": [
+        "Sketi zenye magurudumu ya mstari mmoja zilikuwepo kabla ya karne ya 20, lakini miundo ya kisasa ilipata umaarufu kupitia uboreshaji wa ndugu Olson miaka ya 1980. Utelezaji wa burudani ulikua pamoja na taaluma za mbio na maonyesho ya kisanaa."
+      ],
+      "rules": [
+        "Wachezaji hutumia buti zenye magurudumu yaliyopangwa katika mstari mmoja. Utelezaji wa kasi, wa kisanaa na wa mtindo wa aggressive una kanuni tofauti za mashindano."
+      ],
+      "timeline": [
+        [
+          "1980s",
+          "Maendeleo ya sketi za kisasa za mstari mmoja"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "sw": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, Marekani",
+      "overview": [
+        "Roller derby ilianza kama maonyesho ya kibiashara ya ustahimilivu wa kuteleza kwa magurudumu, yaliyotangazwa na Leo Seltzer mwaka 1935. Ilikua kuwa mchezo wa timu wenye mgusano. Ufufuaji ulioongozwa na jamii mwanzoni mwa karne ya 21 ulifanya mashindano ya njia tambarare yawe maarufu."
+      ],
+      "rules": [
+        "Timu huteleza kuzunguka njia yenye umbo la duara refu. Wachezaji walioteuliwa kufunga hupata pointi kwa kuwapita wapinzani kihalali, huku walinzi wakiwasaidia wenzao kwa kufuata kanuni za mgusano."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Tukio la awali Chicago"
+        ],
+        [
+          "2005",
+          "WFTDA yapitisha jina lake la sasa"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "sw": {
+      "title": "Canyoning (safari katika korongo)",
+      "date": "Miaka ya 1970 (maendeleo ya burudani iliyopangwa)",
+      "place": "Uhispania na Ufaransa",
+      "overview": [
+        "Uchunguzi wa korongo una mizizi ya zamani katika jiografia na upandaji milima. Miaka ya 1970 waongozaji wa milimani na wakufunzi wa uchunguzi wa mapango walianza kupanga canyoning ya burudani katika Sierra de Guara na sehemu za kusini za Alps za Ufaransa."
+      ],
+      "rules": [
+        "Washiriki husafiri kupitia korongo za asili kwa kutembea, kuogelea na kutumia mbinu za kamba zinazodhibitiwa. Hakuna muundo mmoja wa mashindano unaotumika duniani kote. Uongozaji wa kitaalamu na tathmini ya hatari za maji na hali ya hewa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Maendeleo ya canyoning ya burudani iliyopangwa"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "sw": {
+      "title": "Dressage (maonyesho ya usahihi wa farasi)",
+      "date": "1912 (mwanzo katika Olimpiki)",
+      "place": "Mapokeo ya upandaji farasi ya Ulaya; Stockholm, Uswidi",
+      "overview": [
+        "Dressage ilikua kutokana na sanaa ya jadi ya kupanda farasi na mafunzo ya askari wa farasi. Iliingia katika mpango wa Olimpiki mwaka 1912. FEI ilianzishwa mwaka 1921 ili kupanga michezo ya kimataifa ya farasi."
+      ],
+      "rules": [
+        "Farasi na mpanda farasi hufanya mienendo iliyowekwa. Waamuzi hutathmini usahihi, mizani na maelewano; ustawi wa farasi ni jambo la msingi."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "1921",
+          "FEI yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "sw": {
+      "title": "Kuruka vikwazo kwa farasi",
+      "date": "1900 (matukio ya awali ya kuruka katika Olimpiki)",
+      "place": "Ulaya; Paris, Ufaransa",
+      "overview": [
+        "Kuruka vikwazo kwa farasi kulikua kutokana na mashindano ya kuvuka vikwazo kwa farasi. Matukio ya kuruka yalionekana katika Olimpiki za Paris mwaka 1900, na taaluma hiyo ikawa tukio la kawaida la Olimpiki kuanzia 1912. Ubingwa wa kwanza wa dunia wa FEI wa kuruka ulifanyika Paris mwaka 1953."
+      ],
+      "rules": [
+        "Farasi na mpanda farasi huvuka njia yenye vikwazo. Adhabu na muda huamua matokeo kwa mujibu wa muundo husika."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Matukio ya awali ya kuruka katika Olimpiki"
+        ],
+        [
+          "1953",
+          "Ubingwa wa kwanza wa dunia wa FEI wa kuruka"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "sw": {
+      "title": "Eventing (mashindano ya farasi ya taaluma tatu)",
+      "date": "1912",
+      "place": "Stockholm, Uswidi",
+      "overview": [
+        "Eventing iliibuka kutokana na majaribio ya kijeshi ya uwezo wa farasi na wapanda farasi kufanya kazi mbalimbali na kustahimili. Ilianza katika Olimpiki mwaka 1912. Mashindano ya kisasa yalikua kuwa na hatua tatu zinazokamilishana."
+      ],
+      "rules": [
+        "Dressage, cross-country na show jumping hupima ujuzi tofauti. Adhabu hujumlishwa katika hatua zote, huku uchunguzi wa madaktari wa wanyama na kanuni za ustawi zikiwalinda farasi."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "sw": {
+      "title": "Polo ya farasi",
+      "date": "Mizizi ya kale; tarehe halisi haina uhakika",
+      "place": "Asia; maendeleo ya kimataifa ya baadaye",
+      "overview": [
+        "Polo ilikua kutokana na michezo ya kale ya mpira iliyochezwa kwa kupanda farasi barani Asia. Asili yake halisi haina uhakika. Polo ya kisasa ya vilabu ilienea kupitia India na Uingereza katika karne ya 19, kisha ikakua kimataifa."
+      ],
+      "rules": [
+        "Katika polo ya nje, timu mbili za wapanda farasi wanne hutumia nyundo maalumu kuelekeza mpira langoni mwa wapinzani. Mechi hugawanywa katika vipindi vinavyoitwa chukka."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Kuenea kwa polo ya kisasa ya vilabu"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "sw": {
+      "title": "Mbio za farasi",
+      "date": "Mizizi ya kale; karne ya 18 (maendeleo nchini Uingereza)",
+      "place": "Mapokeo ya kale duniani; Uingereza",
+      "overview": [
+        "Mbio za farasi zina vitangulizi vya kale katika jamii nyingi. Mbio zilizopangwa zikawa sehemu muhimu ya utamaduni wa michezo wa Uingereza katika karne ya 18, zikiwa na kanuni na mikutano ya mbio iliyozidi kurasimishwa."
+      ],
+      "rules": [
+        "Farasi hushindana katika umbali uliowekwa, na mpangilio wa kumaliza huamua matokeo. Mbio tambarare na mbio za vikwazo zina kanuni tofauti. Usimamizi wa madaktari wa wanyama na ustawi wa wanyama ni muhimu."
+      ],
+      "timeline": [
+        [
+          "18th century",
+          "Kuenea kwa mbio za farasi zilizopangwa nchini Uingereza"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "sw": {
+      "title": "Gymnastiki juu ya farasi",
+      "date": "1920 (hatua ya Olimpiki); 1983 (utambuzi wa FEI)",
+      "place": "Ulaya; Antwerp, Ubelgiji (1920)",
+      "overview": [
+        "Gymnastiki juu ya farasi ilikua kutokana na mazoezi ya gymnastiki mgongoni mwa farasi na mapokeo ya upandaji farasi. Shindano linalohusiana la vaulting lilionekana katika Olimpiki za Antwerp za 1920. FEI ilitambua vaulting ya kisasa mwaka 1983."
+      ],
+      "rules": [
+        "Watu binafsi au timu hufanya mienendo ya gymnastiki juu ya farasi anayezunguka katika duara chini ya udhibiti wa mwongozaji wa kamba. Waamuzi huzingatia utekelezaji, usanii na mwendo wa farasi."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Mashindano ya vaulting katika Olimpiki"
+        ],
+        [
+          "1983",
+          "FEI yatambua taaluma"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "sw": {
+      "title": "Upandaji farasi wa masafa marefu",
+      "date": "1982 (utambuzi wa FEI)",
+      "place": "Maendeleo ya kimataifa",
+      "overview": [
+        "Upandaji farasi wa masafa marefu una mizizi katika usafiri na safari za kijeshi. Mashindano ya kisasa ya ustahimilivu yalikua kama majaribio ya stamina yanayodhibitiwa. FEI ilitambua taaluma hii mwaka 1982."
+      ],
+      "rules": [
+        "Farasi na mpanda farasi hupitia njia ndefu iliyowekwa. Madaktari wa wanyama hutathmini uwezo wa farasi kuendelea. Muda wa kumaliza una umuhimu pamoja na kufuata kanuni za ustawi na mashindano."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "FEI yatambua taaluma"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "sw": {
+      "title": "Shatranji (chess)",
+      "date": "1924 (kuanzishwa kwa FIDE)",
+      "place": "India na Asia (mizizi ya awali); Paris, Ufaransa (1924)",
+      "overview": [
+        "Shatranji ilikua kutokana na michezo ya awali ya ubao ya Asia na kupata sehemu kubwa ya muundo wake wa kisasa Ulaya kufikia mwishoni mwa karne ya 15. Shirikisho la kimataifa FIDE lilianzishwa Paris mwaka 1924."
+      ],
+      "rules": [
+        "Wachezaji wawili husogeza vipande kwa kanuni tofauti kwenye ubao wenye visanduku 64. Lengo ni kumtega mfalme wa mpinzani bila njia ya kujinasua (checkmate); mchezo unaweza pia kumalizika kwa sare."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "FIDE yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "sw": {
+      "title": "Go",
+      "date": "Mizizi ya kale; 1982 (IGF)",
+      "place": "China; baadaye Japani, Korea na duniani kote",
+      "overview": [
+        "Go ilianzia China ya kale na kukuza mapokeo tofauti kote Asia Mashariki. Tarehe yake halisi ya uvumbuzi haijulikani. International Go Federation iliundwa Tokyo mwaka 1982."
+      ],
+      "rules": [
+        "Wachezaji hubadilishana kuweka mawe meusi na meupe kwenye gridi, kwa kawaida ya 19 kwa 19. Lengo ni kudhibiti eneo na kukamata mawe ya mpinzani kwa mujibu wa kanuni husika za alama."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "IGF yaundwa Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "sw": {
+      "title": "Michezo ya kielektroniki (esports)",
+      "date": "1972 (mashindano ya awali yaliyorekodiwa)",
+      "place": "Chuo Kikuu cha Stanford, California, Marekani",
+      "overview": [
+        "Mashindano ya awali ya michezo ya video yaliyorekodiwa yalifanyika Stanford tarehe 19 Oktoba 1972 yakitumia Spacewar! Mashindano ya arcade, kompyuta zilizounganishwa katika mtandao na michezo ya wachezaji wengi mtandaoni baadaye viliwezesha ligi za kitaaluma na mashindano ya kimataifa."
+      ],
+      "rules": [
+        "Watu binafsi au timu hushindana katika michezo ya video kwa kanuni maalumu za kila mchezo. Mchezo wa haki, udhibiti dhidi ya udanganyifu, miundo ya mashindano na ustawi wa wachezaji ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Mashindano ya Spacewar huko Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "sw": {
+      "title": "Breaking (dansi ya breakdance)",
+      "date": "Miaka ya 1970",
+      "place": "Bronx, New York, Marekani",
+      "overview": [
+        "Breaking ilikua Bronx kama sehemu ya utamaduni wa hip-hop, ikichochewa na muziki, jamii za wacheza dansi na mashindano ya ubunifu. Mashindano ya kimataifa yaliyopangwa yalifuata. Ilianza katika Olimpiki za Paris 2024."
+      ],
+      "rules": [
+        "Wacheza dansi hushindana katika battles, wakibuni mienendo papo hapo kwa muziki na kuonyesha mbinu, ubunifu, uelewa wa muziki na utekelezaji. Mifumo ya uamuzi hutofautiana kwa tukio."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Breaking yaibuka"
+        ],
+        [
+          "2024",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "sw": {
+      "title": "Dansi ya mashindano (DanceSport)",
+      "date": "Karne ya 20",
+      "place": "Ulaya; maendeleo ya kimataifa",
+      "overview": [
+        "Dansi ya ukumbini ya mashindano ilikua kupitia shule za dansi, vilabu na matukio ya kimataifa katika karne ya 20. Mashirika ya kimataifa yaliunganisha kanuni na uamuzi, na hatimaye kuunda World DanceSport Federation."
+      ],
+      "rules": [
+        "Jozi au vikundi hucheza dansi kwa muziki. Taaluma za Standard na Latin zina mitindo tofauti; waamuzi hupima kufuata mdundo, mbinu, uratibu na uwasilishaji."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Mashindano ya awali yaliyoonyeshwa kwenye televisheni nchini Ujerumani"
+        ],
+        [
+          "2012",
+          "Jina WDSF lapitishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "sw": {
+      "title": "Saraksi za ndege za mashindano",
+      "date": "1960 (ubingwa wa kwanza wa dunia)",
+      "place": "Bratislava, Chekoslovakia (1960)",
+      "overview": [
+        "Saraksi za ndege zilikua kutokana na maonyesho ya awali ya anga na safari za usahihi zilizopangwa. FAI ilianzisha ubingwa wake wa kwanza wa dunia wa aerobatics Bratislava mwaka 1960. Saraksi za ndege zenye injini na zisizo na injini zilikuza madaraja tofauti ya mashindano."
+      ],
+      "rules": [
+        "Marubani hufanya mifululizo iliyowekwa au iliyobuniwa kwa uhuru ya mienendo ya angani katika anga inayodhibitiwa. Waamuzi hupima usahihi na utekelezaji. Mafunzo ya kitaalamu na mahitaji ya usalama wa anga ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Ubingwa wa kwanza wa dunia wa FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "sw": {
+      "title": "Mbio za ndege",
+      "date": "1909 (hatua ya awali ya kimataifa)",
+      "place": "Reims, Ufaransa",
+      "overview": [
+        "Mbio za ndege ziliibuka muda mfupi baada ya kuanza kwa safari za ndege zenye injini. Mkutano mkubwa wa anga karibu na Reims mwaka 1909 ulijumuisha mashindano ya kasi. Matukio ya baadaye yalihimiza uboreshaji wa utendaji wa ndege na miundo maalumu ya mbio."
+      ],
+      "rules": [
+        "Ndege hushindana kwenye njia zilizotengwa au dhidi ya saa kwa kanuni maalumu za tukio. Leseni za anga, anga inayodhibitiwa na usimamizi wa usalama ni mambo ya msingi."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Mkutano wa anga wa Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "sw": {
+      "title": "Gofu ya diski",
+      "date": "1976 (kuanzishwa kwa PDGA)",
+      "place": "Marekani",
+      "overview": [
+        "Gofu ya diski ilikua kutokana na michezo ya burudani ya kulenga shabaha kwa diski inayoruka. Mashindano yaliyopangwa yaliibuka miaka ya 1970 pamoja na shabaha na viwanja maalumu. Professional Disc Golf Association ilianzishwa mwaka 1976."
+      ],
+      "rules": [
+        "Wachezaji hutupa diski kuelekea vikapu vilivyotengwa, wakilenga kukamilisha kila sehemu ya uwanja kwa mitupo michache iwezekanavyo. Kwa kawaida jumla ndogo zaidi ya alama hushinda."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "PDGA yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "sw": {
+      "title": "Kuvuta kamba",
+      "date": "1900 (mwanzo katika Olimpiki)",
+      "place": "Mizizi ya jadi duniani; Paris, Ufaransa (1900)",
+      "overview": [
+        "Kuvuta kamba kuna mapokeo ya muda mrefu katika tamaduni nyingi. Kulikuwa sehemu ya mpango wa Olimpiki kuanzia 1900 hadi 1920. Tug of War International Federation ilianzishwa London mwaka 1960."
+      ],
+      "rules": [
+        "Timu huvuta ncha mbili za kamba kuelekea pande tofauti ili kusogeza sehemu iliyowekwa alama kuvuka mstari maalumu. Mashindano hutumia madaraja ya uzito, idadi maalumu ya wachezaji na kanuni za usalama."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "1920",
+          "Kuonekana kwa mwisho katika Olimpiki"
+        ],
+        [
+          "1960",
+          "TWIF yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "sw": {
+      "title": "Trampolining (gymnastiki ya trampolini)",
+      "date": "1964 (ubingwa wa kwanza wa dunia)",
+      "place": "London, Uingereza (1964)",
+      "overview": [
+        "Trampolining ni jina jingine la gymnastiki ya trampolini, si mchezo tofauti na kipengele cha Trampoline katika katalogi. Ubingwa wa kwanza wa dunia ulifanyika London mwaka 1964. Usimamizi wa kimataifa uliunganishwa na FIG mwaka 1998, na mashindano ya Olimpiki yakafuata mwaka 2000."
+      ],
+      "rules": [
+        "Wanariadha hufanya mifululizo ya mienendo iliyodhibitiwa angani kwa trampolini. Familia pana ya mashindano inajumuisha trampolini ya mtu mmoja na iliyosawazishwa, double mini-trampoline na tumbling. Usimamizi wa wataalamu ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Ubingwa wa kwanza wa dunia"
+        ],
+        [
+          "1998",
+          "Kuunganishwa na FIG"
+        ],
+        [
+          "2000",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
