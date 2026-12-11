@@ -1,0 +1,1540 @@
+{
+  "Football": {
+    "da": {
+      "title": "Fodbold",
+      "date": "1863 (moderne regler)",
+      "place": "London, England",
+      "overview": [
+        "Boldspil, hvor man sparker til bolden, fandtes i mange samfund længe før moderne fodbold. Der er ingen dokumenteret enkeltstående opfinder af alle spillets historiske former.",
+        "I 1800-tallets Storbritannien spillede skoler og klubber efter forskellige regler. Oprettelsen af Football Association i London i 1863 fastlagde et fælles regelsæt for fodbold, adskilt fra rugbylignende spil.",
+        "Sporten bredte sig gennem klubber, skoler og internationale konkurrencer. Dens tiltrækningskraft bygger på et enkelt mål: at få bolden i modstanderens mål ved at kombinere individuel teknik med holdtaktik."
+      ],
+      "rules": [
+        "To hold forsøger at score mål; den almindelige udendørsform har elleve spillere på hvert hold. Markspillere må som regel ikke forsætligt spille bolden med hånden."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Football Association dannes"
+        ],
+        [
+          "1970",
+          "Røde og gule kort indføres ved FIFA-VM"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA – Historie",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB – Spillereglernes historie",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "da": {
+      "title": "Basketball",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, USA",
+      "overview": [
+        "James Naismith udviklede basketball i 1891 på den institution, der nu hedder Springfield College. Opgaven var at finde en indendørs aktivitet til vinterens idrætsundervisning.",
+        "Det tidlige spil brugte højt placerede kurve og et kort regelsæt. Det lagde vægt på afleveringer og scoring frem for de fysiske sammenstød, der prægede visse udendørsspil.",
+        "Efterhånden som basketball bredte sig, udviklede udstyr og regler sig. Organiserede konkurrencer gjorde en skoleaktivitet til en international holdsport."
+      ],
+      "rules": [
+        "Hold scorer ved at kaste bolden gennem en højt placeret kurv. Standardformatet på fuld bane har fem spillere pr. hold; 3x3 er et særskilt konkurrenceformat."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith opfinder basketball"
+        ],
+        [
+          "1892",
+          "De oprindelige regler offentliggøres"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College – Basketballens fødested",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA – Basketballens historie",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "da": {
+      "title": "Volleyball",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, USA",
+      "overview": [
+        "William G. Morgan skabte volleyball i 1895, mens han arbejdede med idrætsundervisning ved YMCA i Holyoke. Han ønskede et spil med mindre fysisk kontakt end basketball.",
+        "Aktiviteten hed oprindeligt Mintonette og udviklede sig til et konkurrencepræget netspil. Udbredelsen til flere lande fremmede fælles internationale regler.",
+        "Grundlæggelsen af FIVB i 1947 og optagelsen af indendørs volleyball ved OL i 1964 var store milepæle i sportens internationale udvikling."
+      ],
+      "rules": [
+        "Hold på hver sin side af et net forsøger at få bolden til at ramme modstanderens bane. Indendørs volleyball har normalt seks spillere pr. hold; beachvolleyball har to."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan skaber spillet"
+        ],
+        [
+          "1947",
+          "FIVB grundlægges"
+        ],
+        [
+          "1964",
+          "Olympisk debut i Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB – Historie",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB – 126 år med volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "da": {
+      "title": "Boksning",
+      "date": "688 f.Kr. (debut ved antikkens OL)",
+      "place": "Olympia, antikkens Grækenland; tidligere rødder andre steder",
+      "overview": [
+        "Nævekamp er ældre end organiseret moderne sport. Dens første forekomst kan ikke knyttes til ét bestemt år eller én opfinder.",
+        "Boksning blev optaget på det antikke olympiske program i 688 f.Kr. Antikkens kampe adskilte sig væsentligt fra nutidens regulerede boksning.",
+        "Moderne boksning udviklede systemer med runder, vægtklasser, handsker og dommere. Den kom med ved de moderne olympiske lege i 1904."
+      ],
+      "rules": [
+        "To deltagere anvender tilladte slag efter et fastlagt regelsæt. Dommere og medicinske sikkerhedsforanstaltninger er nødvendige; reglerne varierer efter konkurrenceform."
+      ],
+      "timeline": [
+        [
+          "688 f.Kr.",
+          "Boksning ved antikkens OL"
+        ],
+        [
+          "1904",
+          "Moderne olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Grækenlands kulturministerium – Boksning",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia – Boksning",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "da": {
+      "title": "Atletik",
+      "date": "1896 (moderne OL); 1912 (internationalt forbund)",
+      "place": "Athen, Grækenland; Stockholm, Sverige",
+      "overview": [
+        "Løb, spring og kast er grundlæggende menneskelige bevægelser med en lang konkurrencehistorie. Antikkens atletik kan ikke tilskrives én opfinder.",
+        "Atletik var på programmet ved de første moderne olympiske lege i Athen i 1896. Standardiserede målinger og konkurrenceregler gjorde resultaterne stadig mere sammenlignelige.",
+        "I 1912 grundlagde repræsentanter for nationale forbund IAAF i Stockholm, organisationen der nu hedder World Athletics. International organisering understøttede fælles regler og anerkendelse af rekorder."
+      ],
+      "rules": [
+        "Atletik omfatter baneløb, spring, kast, mangekamp, landevejsløb og kapgang. Resultater måles i tid, afstand, højde eller point afhængigt af disciplinen."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderne OL i Athen"
+        ],
+        [
+          "1912",
+          "Internationalt forbund grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Historie",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics – Tidlige rødder",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "da": {
+      "title": "Judo",
+      "date": "1882",
+      "place": "Tokyo, Japan",
+      "overview": [
+        "Jigoro Kano grundlagde Kodokan-judo i 1882 og udviklede et uddannelsessystem ud fra ældre japanske jujutsu-traditioner.",
+        "I stedet for at betragte kamp som et mål i sig selv lagde Kano vægt på fysisk udvikling, intellektuel uddannelse og etisk adfærd. Træningen kombinerer faste former (kata) og fri træning (randori).",
+        "Judo udviklede sig til en international konkurrencesport og fik olympisk debut i Tokyo i 1964."
+      ],
+      "rules": [
+        "Konkurrencejudo lægger vægt på kast og kontrolleret brydning, hvor sejr kan opnås med ippon. Reglerne begrænser farlige teknikker."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Kodokan grundlægges"
+        ],
+        [
+          "1964",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation – Historie",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "da": {
+      "title": "Brydning",
+      "date": "708 f.Kr. (olympisk milepæl i antikken)",
+      "place": "Olympia, antikkens Grækenland; ældre traditioner verden over",
+      "overview": [
+        "Brydning er en gammel fysisk konkurrenceform med traditioner i mange kulturer. Den første opfindelse kan ikke knyttes til én person eller ét år.",
+        "Brydning kom på det antikke olympiske program i 708 f.Kr. Moderne organiseret brydning udviklede senere standardiserede regler og forskellige stilarter.",
+        "Græsk-romersk brydning var med i Athen i 1896 ved de første moderne OL. Fristilsbrydning blev siden en anden vigtig olympisk disciplin."
+      ],
+      "rules": [
+        "Bryderne forsøger at kontrollere eller fastholde modstanderen på ryggen eller vinde på point. Græsk-romersk stil og fristil adskiller sig i tilladte greb og brug af benene."
+      ],
+      "timeline": [
+        [
+          "708 f.Kr.",
+          "Brydning ved antikkens OL"
+        ],
+        [
+          "1896",
+          "Græsk-romersk brydning ved moderne OL"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling – Historie",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "da": {
+      "title": "Svømning",
+      "date": "1837 (milepæl for organiseret konkurrence)",
+      "place": "Storbritannien; gamle rødder verden over",
+      "overview": [
+        "Svømning har tjent overlevelse, transport og rekreation siden oldtiden. Der findes ingen enkelt grundlæggelsesdato for selve svømningen.",
+        "National Swimming Society blev oprettet i Storbritannien i 1837, hvilket afspejlede fremkomsten af organiseret konkurrencesvømning i 1800-tallet.",
+        "Svømning var med ved de moderne OL i 1896. International organisering og fælles konkurrenceregler udviklede sig videre i 1900-tallet."
+      ],
+      "rules": [
+        "Bassinsvømning omfatter fri, rygcrawl, brystsvømning, butterfly og medley. Svømning i åbent vand er et særskilt konkurrenceformat."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Moderne olympisk debut"
+        ],
+        [
+          "1908",
+          "Internationalt forbund grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics – Svømningens historie",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "da": {
+      "title": "Vægtløftning",
+      "date": "1896 (moderne olympisk milepæl)",
+      "place": "Athen, Grækenland; ældre styrketraditioner verden over",
+      "overview": [
+        "At løfte tunge genstande som styrkeprøve har eksisteret i århundreder på tværs af kulturer. Styrkekonkurrencer er langt ældre end moderne vægtstangssport.",
+        "Vægtløftning var med ved de første moderne OL i Athen i 1896, hvor konkurrenceformerne adskilte sig fra nutidens.",
+        "International organisering fra 1905 og senere standardisering af løft og vægtklasser gjorde vægtløftning til en stærkt reguleret sport."
+      ],
+      "rules": [
+        "Moderne olympisk vægtløftning består af træk og stød. Deltagerne konkurrerer i vægtklasser, og summen af deres bedste godkendte løft afgør resultatet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Første moderne OL"
+        ],
+        [
+          "1905",
+          "Det internationale forbunds rødder"
+        ],
+        [
+          "1913",
+          "Tidlige kropsvægtklasser"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation – Historie",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "da": {
+      "title": "Tennis",
+      "date": "1870'erne (moderne græstennis)",
+      "place": "Storbritannien; middelalderlige europæiske forløbere",
+      "overview": [
+        "Moderne tennis har rødder i tidligere europæiske banespil, herunder spil hvor en bold blev slået med hånden eller en ketsjer.",
+        "Græstennis udviklede sig i 1800-tallets Storbritannien, hvor transportabelt udstyr og offentliggjorte regler fremmede udbredelsen i 1870'erne. Wimbledon begyndte i 1877.",
+        "Internationale turneringer og standardiserede regler gjorde tennis til en global sport. Konkurrenceformerne omfatter single, double og mixed double."
+      ],
+      "rules": [
+        "Spillerne slår en bold over et net ind på modstanderens bane. Pointsystemet består af point, partier og sæt; underlag og format påvirker taktikken."
+      ],
+      "timeline": [
+        [
+          "1870'erne",
+          "Græstennis udbredes"
+        ],
+        [
+          "1877",
+          "Første Wimbledon-mesterskab"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF – Tennisens historie",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "da": {
+      "title": "Kropsvægtstræning (calisthenics)",
+      "date": "Begyndelsen af 1800-tallet (dokumenteret undervisningsbevægelse)",
+      "place": "Storbritannien og Europa; ældre træningstraditioner verden over",
+      "overview": [
+        "Kropsvægtstræning har ingen enkelt opfinder. I 1800-tallets Storbritannien blev calisthenics en genkendelig tilgang til idrætsundervisning, blandt andet gennem Marian Masons undervisning. Ældre træningstraditioner bør ikke forveksles med grundlæggelsen af en moderne konkurrencesport."
+      ],
+      "rules": [
+        "I dag omfatter betegnelsen øvelser med egen kropsvægt, herunder armbøjninger, kropshævninger og kontrollerede statiske positioner. Konkurrenceformen street workout er en beslægtet, men særskilt udvikling."
+      ],
+      "timeline": [
+        [
+          "1800-tallet",
+          "Calisthenics udvikles som et system for idrætsundervisning."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University – Historisk forskning i calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "da": {
+      "title": "Akrobatik",
+      "date": "Bronzealderen (tidlige billedlige vidnesbyrd); 1999 (FIG-mesterskabsmilepæl)",
+      "place": "Antikke kulturer; Gent, Belgien (1999)",
+      "overview": [
+        "Akrobatiske bevægelser har dybe rødder i optræden og fysisk kultur. Billeder fra bronzealderen viser præstationer som spring over tyre, men fastslår ikke ét fødested for akrobatik. Cirkusoptræden, partnerbalance og tumbling udviklede sig senere til forskellige traditioner."
+      ],
+      "rules": [
+        "Konkurrenceakrobatik omfatter par og grupper, der udfører balanceøvelser, dynamiske og kombinerede programmer til musik. Dommerne vurderer udførelse, sværhedsgrad og kunstnerisk udtryk. I 1999 var Gent vært for det første VM i FIG-perioden."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Første VM i akrobatik under FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Akrobatikkens historie",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "da": {
+      "title": "Redskabsgymnastik",
+      "date": "1881 (forbundsmilepæl); 1896 (OL)",
+      "place": "Europa; Athen, Grækenland (1896)",
+      "overview": [
+        "Moderne gymnastik voksede frem af europæiske idrætsundervisningstraditioner med ældre forløbere i mange kulturer. Et internationalt forbund blev oprettet i 1881, og redskabsgymnastik indgik ved de første moderne OL i 1896. Med tiden blev redskaber og bedømmelsessystemer standardiseret."
+      ],
+      "rules": [
+        "Gymnasterne udfører programmer på redskaber og kombinerer styrke, balance, smidighed og præcision. Herre- og dameprogrammerne bruger forskellige redskaber; sværhedsgrad og udførelse bedømmes."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Redskabsgymnastik ved de første moderne OL."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Historie",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "da": {
+      "title": "Karate",
+      "date": "Begyndelsen af 1900-tallet (moderne udbredelse)",
+      "place": "Okinawa og det japanske hovedland",
+      "overview": [
+        "Karate udviklede sig fra kamptraditioner på Okinawa, herunder den praksis der kaldes Te. Den præcise begyndelse kan ikke knyttes til ét år. Gichin Funakoshi bidrog til at introducere disciplinen på det japanske hovedland, og organiseret undervisning bredte sig senere internationalt."
+      ],
+      "rules": [
+        "Sportskarate omfatter kata, hvor standardiserede bevægelsesserier bedømmes, og kumite, kontrolleret konkurrencesparring. Regler og pointgivning afhænger af organisationen."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA begynder at sende instruktører til udlandet."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association – Historie",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "da": {
+      "title": "Mixed martial arts (MMA)",
+      "date": "1993 (UFC lanceres, moderne popularisering)",
+      "place": "USA; ældre traditioner for blandet kamp verden over",
+      "overview": [
+        "MMA kombinerer teknikker fra flere kampdiscipliner. Tidligere konkurrencer fandtes i forskellige lande, så 1993 er ikke selve opfindelsesåret for blandet kamp. Lanceringen af UFC i 1993 gav det moderne format større international opmærksomhed. Regelændringer i det følgende årti bidrog til at standardisere sporten."
+      ],
+      "rules": [
+        "MMA kombinerer slag- og brydeteknikker inden for et fastlagt konkurrenceregelsæt. Vægtklasser, dommere og medicinske sikkerhedsforanstaltninger adskiller reguleret konkurrence fra ukontrolleret kamp."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "UFC lanceres."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF – Hvad er MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "da": {
+      "title": "Rugby union",
+      "date": "1871 (første landskamp)",
+      "place": "Storbritannien",
+      "overview": [
+        "Rugby udviklede sig fra britisk skolefodbold. Fortællingen om, at William Webb Ellis samlede bolden op i 1823, er en grundlæggelseslegende, ikke en sikkert dokumenteret opfindelse. Klubberne vedtog gradvist fælles regler, som muliggjorde organiseret konkurrence.",
+        "I 1871 spillede Skotland og England den første internationale rugby union-kamp. Rugby union udviklede sig adskilt fra rugby league efter splittelsen i 1895. Internationale konkurrencer bidrog til at udbrede spillet uden for Storbritannien."
+      ],
+      "rules": [
+        "Hold med femten spillere fører bolden frem ved løb, spark og bagudrettede afleveringer. Tries, conversions, straffespark og dropmål bidrager til scoren."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Traditionel grundlæggelseslegende"
+        ],
+        [
+          "1871",
+          "Første landskamp"
+        ],
+        [
+          "1895",
+          "Splittelse mellem union og league"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby – Historie",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby – Første landskamp",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "da": {
+      "title": "Baseball",
+      "date": "1845 (Knickerbocker-reglerne)",
+      "place": "New York, USA",
+      "overview": [
+        "Baseball opstod af tidligere spil med bat og bold. Ingen enkelt opfinder kan fastslås. New York Knickerbocker-klubben vedtog skriftlige regler i september 1845, en vigtig milepæl i det moderne spils udvikling.",
+        "Optegnelser om kampe i 1845 viser, hvorfor den berømte kamp i 1846 ikke bør beskrives som den første baseballkamp nogensinde. Klubber, professionelle ligaer og standardiserede regler formede siden sporten."
+      ],
+      "rules": [
+        "To hold skiftes til at slå og spille i marken. Slagspillere forsøger at nå baser og score løb; markholdet forsøger at få spillere ude. En almindelig professionel kamp har ni innings."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Knickerbocker-reglerne vedtages"
+        ],
+        [
+          "1846",
+          "Dokumenteret kamp på Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research – Tidlige kampe",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "da": {
+      "title": "Cricket",
+      "date": "1744 (tidlige skriftlige regler)",
+      "place": "England",
+      "overview": [
+        "Cricket opstod i England, før de første formelle regler blev nedskrevet. Regelsættet fra 1744 og senere revisioner dannede grundlag for ensartede konkurrencer.",
+        "Spillet bredte sig internationalt gennem rejser, handel og kolonial ekspansion. I 1844 spillede USA og Canada en landskamp, og kampene mellem England og Australien i 1877 anerkendes som de første testkampe."
+      ],
+      "rules": [
+        "Hold med elleve spillere skiftes til at slå og spille i marken. Løb scores ved at løbe mellem gærderne eller slå bolden til banens grænse. Testcricket, endagscricket og Twenty20 har forskellig varighed og form."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Tidlige regler nedskrives"
+        ],
+        [
+          "1844",
+          "Landskamp USA–Canada"
+        ],
+        [
+          "1877",
+          "Første anerkendte testkampe"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC – Tidlig cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC – 1800-tallet",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "da": {
+      "title": "Ishockey",
+      "date": "1875 (organiseret indendørs kamp)",
+      "place": "Montréal, Canada",
+      "overview": [
+        "Ishockey udviklede sig fra tidligere spil med stok og bold på is. Udviklingen kan ikke tilskrives én opfindelse. En organiseret indendørs kamp fandt sted i Victoria Skating Rink i Montréal den 3. marts 1875.",
+        "Regler og klubber udviklede sig i Canada i slutningen af 1800-tallet. Det internationale forbund blev grundlagt i 1908 og skabte et institutionelt grundlag for internationale ishockeykonkurrencer."
+      ],
+      "rules": [
+        "Hold bruger stave til at føre en puck ind i modstanderens mål. Standardspillet har fem markspillere og en målmand på hver side samt udskiftninger, udvisninger og tre perioder."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Organiseret kamp i Montréal"
+        ],
+        [
+          "1908",
+          "Internationalt forbund grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF – Historie",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University – Organiseret ishockey i 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "da": {
+      "title": "Håndbold",
+      "date": "Begyndelsen af 1900-tallet; olympisk debut 1936",
+      "place": "Nord- og Centraleuropa",
+      "overview": [
+        "Moderne håndbold udviklede sig fra europæiske boldspil og idrætsundervisningstraditioner. Både udendørs- og indendørsformer opstod; ingen enkelt dato dækker hele udviklingen.",
+        "Markhåndbold var med i Berlin i 1936. Det internationale forbund blev grundlagt i 1946. Indendørs herrehåndbold kom på OL-programmet i München i 1972, efterfulgt af kvindehåndbold i 1976."
+      ],
+      "rules": [
+        "Indendørshold har syv spillere inklusive målmanden. Spillerne afleverer, dribler og skyder mod modstanderens mål."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Markhåndbold ved OL"
+        ],
+        [
+          "1946",
+          "IHF grundlægges"
+        ],
+        [
+          "1972",
+          "Olympisk debut for indendørs herrehåndbold"
+        ],
+        [
+          "1976",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF – Tidslinje over milepæle",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "da": {
+      "title": "Amerikansk fodbold",
+      "date": "1880'erne (moderne regler)",
+      "place": "USA",
+      "overview": [
+        "Amerikansk fodbold udviklede sig fra fodbold- og rugbytraditioner på amerikanske colleges. Kampen Rutgers–Princeton i 1869 lignede mere almindelig fodbold end nutidens amerikanske fodbold.",
+        "Walter Camp bidrog til at omforme rugbylignende spil i 1880'erne ved at indføre et særskilt system for boldbesiddelse og forsøg. Professionelle konkurrencer udviklede sig derefter fra idrætsklubber."
+      ],
+      "rules": [
+        "Hold fører bolden frem ved løb og afleveringer for at score touchdowns eller field goals. En række forsøg begrænser mulighederne for at avancere."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Collegekamp Rutgers–Princeton"
+        ],
+        [
+          "1880'erne",
+          "Camps regelreformer"
+        ],
+        [
+          "1892",
+          "Tidlig dokumenteret professionel betaling"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame – Professionel fodbolds fødsel",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "da": {
+      "title": "Bordtennis",
+      "date": "Slutningen af 1800-tallet; forbundsmilepæl i 1926",
+      "place": "England; Berlin og London (1926)",
+      "overview": [
+        "Bordtennis udviklede sig som en indendørs tilpasning af ketsjerspil, efter at græstennis blev populært i slutningen af 1800-tallet. Det tidlige udstyr varierede betydeligt.",
+        "International organisering i 1926 etablerede fælles konkurrencestrukturer og det første VM i London. Bordtennis kom med ved OL i 1988."
+      ],
+      "rules": [
+        "Single- og doublespillere slår en let bold over et net på et bord. Skru, placering og reaktionshastighed præger taktikken."
+      ],
+      "timeline": [
+        [
+          "1880'erne",
+          "Græstennisens popularitet fremmer indendørsvarianter"
+        ],
+        [
+          "1926",
+          "ITTF og første VM"
+        ],
+        [
+          "1988",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF – Bordtennisens historie",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "da": {
+      "title": "Badminton",
+      "date": "1800-tallet; forbundsmilepæl i 1934",
+      "place": "Britisk Indien og Storbritannien",
+      "overview": [
+        "Tidligere spil med fjerbolde fandtes i flere kulturer. Moderne badminton udviklede sig gennem spil i Britisk Indien og Storbritannien i 1800-tallet frem for én sikkert fastslået opfindelsesdato.",
+        "Det internationale forbund blev grundlagt i London den 5. juli 1934. Badminton blev olympisk medaljesport i 1992, og forbundet antog navnet BWF i 2006."
+      ],
+      "rules": [
+        "Spillerne bruger ketsjere til at slå en fjerbold over et net. Single og double kræver smidighed, præcis placering og hurtige retningsskift."
+      ],
+      "timeline": [
+        [
+          "1800-tallet",
+          "Det moderne spil udvikles"
+        ],
+        [
+          "1934",
+          "Internationalt forbund grundlægges"
+        ],
+        [
+          "1992",
+          "Olympisk medaljedebut"
+        ],
+        [
+          "2006",
+          "Navnet BWF antages"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF – Badmintonens korte historie",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "da": {
+      "title": "Golf",
+      "date": "1457 (dokumentation); 1744 (skriftlige regler)",
+      "place": "Skotland",
+      "overview": [
+        "Den præcise opfindelse af golf er usikker. En skotsk parlamentslov fra 1457, der forbød golf og fodbold, viser, at golf allerede var kendt på det tidspunkt.",
+        "Skriftlige konkurrenceregler fremkom i Edinburgh i 1744. Klubber og baner udviklede senere fælles konventioner, herunder den velkendte runde på atten huller."
+      ],
+      "rules": [
+        "Spillerne forsøger at gennemføre en bane med så få slag som muligt. Slagspil og hulspil er forskellige pointformater."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Skotsk parlamentsoptegnelse"
+        ],
+        [
+          "1744",
+          "Skriftlige konkurrenceregler"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland – Tidlige begivenheder i skotsk golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "da": {
+      "title": "Fægtning",
+      "date": "1896 (moderne olympisk milepæl)",
+      "place": "Europa; Athen, Grækenland (OL)",
+      "overview": [
+        "Moderne sportsfægtning voksede frem af historisk sværdkunst og europæiske undervisningstraditioner. Overgangen fra praktisk kamp til reguleret konkurrence indebar ændringer i udstyr og pointgivning.",
+        "Fægtning indgik ved de første moderne OL i 1896. Oprettelsen af det internationale forbund i 1913 bidrog til at koordinere regler og internationale konkurrencer."
+      ],
+      "rules": [
+        "Konkurrencefægtning har tre våben: fleuret, kårde og sabel. Gyldige træffelader og pointregler er forskellige; beskyttelsesudstyr er nødvendigt."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderne olympisk debut"
+        ],
+        [
+          "1913",
+          "FIE grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE – Historie",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  },
+  "Taekwondo": {
+    "da": {
+      "title": "Taekwondo",
+      "date": "Midten af 1900-tallet",
+      "place": "Korea",
+      "overview": [
+        "Moderne taekwondo udviklede sig i koreanske kampsportsskoler efter Anden Verdenskrig. Forskellige skoler bidrog til den tekniske og institutionelle udvikling; ældre koreanske kamptraditioner udgør en del af den kulturelle baggrund.",
+        "Det internationale forbund blev oprettet i 1973. Efter demonstrationsoptrædener i Seoul og Barcelona blev taekwondo olympisk medaljesport i Sydney i 2000."
+      ],
+      "rules": [
+        "Konkurrencesparring lægger vægt på kontrollerede spark og slag efter fastlagte pointregler. Formøvelser, kendt som poomsae, er en anden disciplin."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Internationalt forbund oprettes"
+        ],
+        [
+          "1988",
+          "Olympisk demonstration"
+        ],
+        [
+          "2000",
+          "Olympisk medaljedebut"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC – Taekwondos olympiske historie",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "da": {
+      "title": "Sambo",
+      "date": "16. november 1938 (officiel anerkendelse)",
+      "place": "Sovjetunionen",
+      "overview": [
+        "Sambo opstod gennem udviklingen af systemer for ubevæbnet selvforsvar og konkurrencebrydning i Sovjetunionen. Teknikkerne byggede på judo og forskellige regionale brydetraditioner. Det internationale forbund betragter 16. november 1938 som den officielle grundlæggelsesmilepæl.",
+        "Det første VM fandt sted i Teheran i 1973. Et selvstændigt internationalt forbund blev oprettet i 1984 og understøttede disciplinens internationale udvikling."
+      ],
+      "rules": [
+        "Sportssambo anvender kast, fastholdelser og tilladte ledlåse. Kampsambo har et andet regelsæt med slag; beskyttelsesudstyr og dommere er nødvendige."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Officiel anerkendelse"
+        ],
+        [
+          "1973",
+          "Første verdensmesterskab"
+        ],
+        [
+          "1984",
+          "FIAS oprettes"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS – Sambos historie",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "da": {
+      "title": "Kickboksning",
+      "date": "1960'erne–1970'erne",
+      "place": "Japan og USA",
+      "overview": [
+        "Moderne kickboksning opstod gennem flere traditioner for regulerede slagkonkurrencer. Japansk udvikling byggede på karate og muay thai, mens amerikansk full-contact-karate udviklede egne konkurrenceformer. Der findes ingen enkelt universel grundlæggelsesdato.",
+        "Internationale organisationer bidrog til at etablere kategorier, konkurrencestandarder og særskilte ring- og tatamiformer. Forskellige professionelle og amatørorganisationer har fortsat forskellige regler."
+      ],
+      "rules": [
+        "Kickboksning kombinerer bokseslag med spark. Tilladte teknikker, kontaktintensitet og pointgivning varierer efter disciplin."
+      ],
+      "timeline": [
+        [
+          "1960'erne",
+          "Japansk kickboksning udvikles"
+        ],
+        [
+          "1970'erne",
+          "Amerikansk full-contact-konkurrence og international organisering udvides"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO – Om forbundet",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "da": {
+      "title": "Muay thai",
+      "date": "Historiske thailandske traditioner; 1993 (IFMA)",
+      "place": "Thailand",
+      "overview": [
+        "Muay thai udviklede sig fra thailandske kamptraditioner med historiske forbindelser til militær træning, festivaler og lokale konkurrencer. Et præcist opfindelsesår kan ikke fastslås. Moderne sportskonkurrence udviklede sig gennem indførelsen af ringe, tidsbestemte runder og udstyrsstandarder.",
+        "Stadionkampe blev en vigtig del af thailandsk idrætskultur i 1900-tallet. IFMA blev oprettet i 1993 for at koordinere international konkurrence og udvikling."
+      ],
+      "rules": [
+        "Muay thai tillader slag, spark, knæ, albuer og reguleret clincharbejde afhængigt af konkurrencekategori. Ritualer som Wai Kru afspejler den kulturelle arv."
+      ],
+      "timeline": [
+        [
+          "1900-tallet",
+          "Regulerede stadionkampe udvikles"
+        ],
+        [
+          "1993",
+          "IFMA oprettes"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA – Muay thais historie",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "da": {
+      "title": "Brasiliansk jiu-jitsu",
+      "date": "Begyndelsen af 1900-tallet",
+      "place": "Brasilien; japanske kampsportsrødder",
+      "overview": [
+        "Brasiliansk jiu-jitsu opstod gennem tilpasning af japanske brydetraditioner i Brasilien. Japanske instruktører, herunder Mitsuyo Maeda, bidrog til udviklingen sammen med andre lærere og brasilianske udøvere. Historisk forskning dokumenterer aktivitet før Maedas ankomst, så sporten bør ikke tilskrives én grundlægger.",
+        "Gracie-familien spillede en betydelig rolle i disciplinens popularisering. I 1900-tallet udviklede skoler og turneringer en særskilt konkurrencekultur, som senere bredte sig internationalt."
+      ],
+      "rules": [
+        "Konkurrencer lægger vægt på positionskontrol og submissions. Gi- og no-gi-formater adskiller sig i beklædning og tilladte greb. Regler afhænger af alder, grad og organisation."
+      ],
+      "timeline": [
+        [
+          "Begyndelsen af 1900-tallet",
+          "Japansk kampsport undervises i Brasilien"
+        ],
+        [
+          "1910'erne–1920'erne",
+          "Brasilianske skoler og traditioner udvikles"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences – Tidlig jiu-jitsu i Brasilien",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "da": {
+      "title": "Sumobrydning",
+      "date": "Antikke rødder; 712 og 720 (skriftlige kilder)",
+      "place": "Japan",
+      "overview": [
+        "Sumo har rødder i japansk religiøs, ceremoniel og fysisk kultur. Tidlige krøniker, herunder Kojiki og Nihon Shoki, indeholder legendariske styrkeprøver. Disse beretninger viser kulturel betydning snarere end en præcis opfindelsesdato.",
+        "Sumo var knyttet til landbrugsritualer og hofceremonier. I Edo-perioden udvikledes organiserede professionelle grupper, som lagde grundlaget for den senere professionelle sport."
+      ],
+      "rules": [
+        "En bryder vinder ved at tvinge modstanderen uden for ringen eller få en anden kropsdel end fodsålerne til at røre jorden, underlagt reglerne. Professionel sumo bevarer omfattende ceremonier og et rangsystem."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Kojiki sammenstilles"
+        ],
+        [
+          "720",
+          "Nihon Shoki sammenstilles"
+        ],
+        [
+          "1603–1868",
+          "Professionel udvikling i Edo-perioden"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association – Historie",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "da": {
+      "title": "Bodybuilding",
+      "date": "1901 (moderne konkurrence)",
+      "place": "London, Storbritannien",
+      "overview": [
+        "Fysisk kultur i 1800-tallet bidrog til at etablere bodybuilding som en disciplin med fokus på muskeludvikling og præsentation. Eugen Sandow organiserede en stor moderne fysikkonkurrence i Royal Albert Hall den 14. september 1901. Senere konkurrencer og specialorganisationer udbredte sporten internationalt."
+      ],
+      "rules": [
+        "I modsætning til vægtløftning bedømmes muskeludvikling, proportioner, symmetri og præsentation frem for den løftede vægt. Bedømmelseskriterierne varierer efter division."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition i London"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records – Første bodybuildingkonkurrence",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  },
+  "Powerlifting": {
+    "da": {
+      "title": "Styrkeløft",
+      "date": "1971–1973 (internationale milepæle)",
+      "place": "USA",
+      "overview": [
+        "Styrkeløft voksede frem af styrkekonkurrencer med løft, der adskilte sig fra olympisk vægtløftning. Et internationalt mesterskab fandt sted i York, Pennsylvania, i 1971. IPF blev grundlagt i 1972; det første officielle VM blev afholdt i Harrisburg i 1973."
+      ],
+      "rules": [
+        "De tre konkurrenceløft er squat, bænkpres og dødløft. Summen af det bedste godkendte forsøg i hvert løft afgør resultatet inden for den relevante kategori."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "International Powerlifting Federation grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF – Historie",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "da": {
+      "title": "Strongman",
+      "date": "1977 (debut for World's Strongest Man)",
+      "place": "USA; ældre styrketraditioner verden over",
+      "overview": [
+        "Traditionelle styrkepræstationer er langt ældre end organiserede strongmankonkurrencer. World's Strongest Man begyndte i 1977, hvor Bruce Wilhelm vandt den første udgave. Formatet samlede forskellige styrkeopgaver i én tv-transmitteret konkurrence og bidrog til at popularisere den moderne sport."
+      ],
+      "rules": [
+        "Øvelserne kan omfatte at bære, trække, presse eller læsse tunge genstande. Resultater afhænger af tid, afstand, gentagelser eller vægt, og point lægges sammen på tværs af øvelser."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Første World's Strongest Man-konkurrence"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man – Tidslinje",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "da": {
+      "title": "Armlægning",
+      "date": "1970'erne (dokumenterede internationale mesterskaber)",
+      "place": "Flere lande; moderne organiseret konkurrence i Nordamerika og andre steder",
+      "overview": [
+        "Armlægning er en udbredt traditionel styrkeprøve uden en fastslået enkelt opfinder. Turneringsoptegnelser fra 1970'erne dokumenterer væksten i organiserede internationale mesterskaber. Specialforbund udviklede derefter standardiserede borde, dommerprocedurer og kategorier."
+      ],
+      "rules": [
+        "Modstanderne griber hinandens hånd over et bord og forsøger at presse den andens hånd ned efter reglerne. Konkurrencer skelner mellem højre og venstre arm og anvender vægt- eller aldersklasser."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Dokumenterede WAWF-verdensmesterskaber"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives – Historiske konkurrenceresultater",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "da": {
+      "title": "Kettlebellsport",
+      "date": "1948 (milepæl for organiseret konkurrence)",
+      "place": "Moskva, Sovjetunionen",
+      "overview": [
+        "Kettlebelløft udviklede sig fra ældre styrke- og fysiske kulturtraditioner. En dokumenteret sovjetisk konkurrence i Moskva i 1948 var en vigtig fase i den organiserede udvikling. Senere standardisering indførte tidsbegrænsede sæt og vægtklasser, og internationale konkurrencer udviklede sig."
+      ],
+      "rules": [
+        "Klassiske discipliner omfatter stød, træk og long cycle. Deltagerne udfører gentagne løft inden for en tidsgrænse; regler varierer efter forbund og disciplin."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Organiseret kettlebellkonkurrence i Moskva"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon – Historie",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "da": {
+      "title": "Street workout",
+      "date": "2011 (milepæl for første VM)",
+      "place": "Riga, Letland; internationalt udviklet bevægelse",
+      "overview": [
+        "Street workout udviklede sig gennem udendørs træningsfællesskaber, der brugte egen kropsvægt på offentlige stænger og andre redskaber. Der findes ingen universelt accepteret grundlæggelsesdato. I 2011 markerede et internationalt mesterskab og en aftale mellem deltagere fra ni lande dannelsen af en organiseret international bevægelse."
+      ],
+      "rules": [
+        "Konkurrenceformerne omfatter freestyleprogrammer og styrkebaserede discipliner. Bedømmelsen kan omfatte teknisk sværhedsgrad, udførelse, kombinationer og gentagelser efter konkurrencereglerne."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Første WSWCF-VM og international aftale"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF – Om forbundet",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "da": {
+      "title": "Funktionel fitness",
+      "date": "2007 (milepæl for CrossFit Games)",
+      "place": "Californien, USA; bredere træningsrødder",
+      "overview": [
+        "Funktionel træning er en bred tilgang snarere end en sport med én opfinder. Konkurrencepræget funktionel fitness fik opmærksomhed i 2000'erne, især gennem de første CrossFit Games i 2007. Formatet kombinerede forskellige prøver af fysisk kapacitet frem for at specialisere sig i én bevægelse."
+      ],
+      "rules": [
+        "Disciplinerne kan kombinere løft, gymnastik og udholdenhedsopgaver. Deltagerne rangeres efter tid, gentagelser, belastning eller andre fastlagte mål; reglerne varierer mellem arrangører."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Første CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games – Den oprindelige blanding",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "da": {
+      "title": "Parkour",
+      "date": "1990'erne",
+      "place": "Lisses og Évry, Frankrig",
+      "overview": [
+        "Moderne parkour udviklede sig i Paris' forstæder i 1990'erne gennem grupper af udøvere, der udforskede effektiv bevægelse over forhindringer. David Belle og medlemmer af Yamakasi-kollektivet bidrog til beslægtede bevægelsestraditioner. Film og medier bragte senere aktiviteten til et internationalt publikum."
+      ],
+      "rules": [
+        "Parkour omfatter løb, spring, passage af forhindringer og klatring. Konkurrenceformer kan bedømme hastighed eller freestylepræstationer, mens mange udøvere dyrker bevægelsestræning uden konkurrence."
+      ],
+      "timeline": [
+        [
+          "1990'erne",
+          "Udvikling i Lisses og Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Parkours historie",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "da": {
+      "title": "Kunstskøjteløb",
+      "date": "1882",
+      "place": "Wien, Østrig",
+      "overview": [
+        "Skøjteløb udviklede sig fra transport og rekreation til kunstnerisk optræden. Den internationale konkurrence i Wien i 1882 og grundlæggelsen af ISU i 1892 bidrog til fælles standarder. Kunstskøjteløb optrådte ved sommer-OL i 1908, før de første vinterlege i 1924."
+      ],
+      "rules": [
+        "Single, parløb og isdans har forskellige tekniske elementer og bedømmelseskriterier. Skøjteløberne kombinerer kontrol over skøjternes kanter, trin og koreograferede bevægelser."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "ISU grundlægges"
+        ],
+        [
+          "1908",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU – Historie",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "da": {
+      "title": "Hurtigløb på skøjter",
+      "date": "1893 (officielt verdensmesterskab)",
+      "place": "Amsterdam, Nederlandene; ældre nordeuropæiske traditioner",
+      "overview": [
+        "Skøjteløb på frosne vandveje tjente praktiske behov i århundreder. Nederlandske traditioner for langdistanceskøjteløb illustrerer overgangen til organiserede løb. Efter international organisering begyndte i 1892, var Amsterdam vært for det officielle ISU-VM i 1893."
+      ],
+      "rules": [
+        "Deltagere på langbane konkurrerer mod uret på en oval, normalt 400 meter lang bane. Distanceløb prøver tempodisponering, teknik og udholdenhed; massestart har et andet konkurrenceformat."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Officielt ISU-VM"
+        ],
+        [
+          "1924",
+          "Debut ved vinter-OL"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU – Hurtigløbets oprindelse",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "da": {
+      "title": "Skiskydning",
+      "date": "1960 (moderne olympisk debut)",
+      "place": "Skandinavien (rødder); Squaw Valley, USA (olympisk debut)",
+      "overview": [
+        "Skiskydning voksede frem af skitraditioner knyttet til jagt og militær transport i Nordeuropa. Militærpatrulje ved vinter-OL i 1924 var en forløber for moderne konkurrence. Den moderne individuelle olympiske disciplin debuterede i 1960; kvindernes olympiske discipliner fulgte i 1992."
+      ],
+      "rules": [
+        "Deltagerne kombinerer langrend og målskydning. Forbiere medfører tids- eller distancestraf afhængigt af disciplinen. Formaterne omfatter individuelt løb, sprint, jagtstart, massestart og stafet."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Militærpatrulje i Chamonix"
+        ],
+        [
+          "1960",
+          "Moderne olympisk debut"
+        ],
+        [
+          "1992",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU – Olympisk historie",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "da": {
+      "title": "Langrend",
+      "date": "Begyndelsen af 1800-tallet (organiserede løb)",
+      "place": "Skandinavien",
+      "overview": [
+        "Ski har været anvendt til transport i årtusinder. Skandinaviske løbstraditioner udviklede sig til organiserede konkurrencer i begyndelsen af 1800-tallet. Grundlæggelsen af FIS i Chamonix i 1924 understøttede international standardisering, og langrend indgik ved disse første vinterlege."
+      ],
+      "rules": [
+        "Deltagerne bevæger sig gennem varieret snedækket terræn med klassisk eller fri teknik. Løbene omfatter sprint, distanceløb og stafetter med forskellige startformer."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Første vinter-OL og grundlæggelse af FIS"
+        ],
+        [
+          "1952",
+          "Olympiske kvindediscipliner"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia – Langrend",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "da": {
+      "title": "Alpint skiløb",
+      "date": "1911 (tidligt dokumenteret styrtløb)",
+      "place": "Montana, Schweiz",
+      "overview": [
+        "Alpine skiløb udviklede sig fra rekreativt skiløb i bjergområder. Et dokumenteret styrtløb fandt sted i Montana i 1911, og en slalomkonkurrence fulgte i Mürren i 1922. Alpint skiløb kom på OL-programmet i 1936 som en kombineret disciplin."
+      ],
+      "rules": [
+        "Skiløberne kører ned ad markerede baner mod uret. Styrtløb og super-G lægger vægt på hastighed; slalom og storslalom på kontrollerede sving gennem porte."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Styrtløb i Montana"
+        ],
+        [
+          "1922",
+          "Slalom i Mürren"
+        ],
+        [
+          "1936",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia – Alpint skiløb",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "da": {
+      "title": "Snowboarding",
+      "date": "1965 (Snurfer-prototype)",
+      "place": "Michigan, USA",
+      "overview": [
+        "Snowboarding udviklede sig fra forsøg med sidelæns kørsel på sne. Sherman Poppens Snurfer-prototype fra 1965 var en vigtig milepæl, men ikke den eneste forløber for det moderne snowboard. Senere udstyr og organiserede konkurrencer udvidede disciplinen, som kom med ved vinter-OL i Nagano i 1998."
+      ],
+      "rules": [
+        "Udøverne bruger ét bræt til at køre ned over snedækket terræn. Konkurrenceformerne omfatter tidsløb, snowboardcross og bedømte freestylegrene som halfpipe og slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Snurfer-prototype"
+        ],
+        [
+          "1998",
+          "Olympisk debut i Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian – Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "da": {
+      "title": "Bobslæde",
+      "date": "1897 (første klub)",
+      "place": "St. Moritz, Schweiz",
+      "overview": [
+        "Bobslæde udviklede sig fra rekreativ kælkning i de schweiziske alper. Vintergæster bidrog til at etablere organiserede løb og særlige styrbare slæder. St. Moritz Bobsleigh Club blev grundlagt i 1897, og sporten indgik ved de første vinter-OL i 1924."
+      ],
+      "rules": [
+        "Besætninger kører ned ad en specialbygget isbane i en styrbar slæde. Startacceleration, styring og jævne linjer påvirker tiden. Konkurrenceformerne omfatter to- og firepersonersslæder samt monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "St. Moritz-klubben grundlægges"
+        ],
+        [
+          "1924",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum – Bobslædesportens fødsel",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "da": {
+      "title": "Curling",
+      "date": "1838 (formel vedtagelse af regler)",
+      "place": "Edinburgh, Skotland; ældre skotske traditioner",
+      "overview": [
+        "Curling udviklede sig på frosne skotske vandveje, før kunstig is var tilgængelig. Skotske klubber organiserede spillet, og udvandrere bragte det til andre lande. Grand Caledonian Curling Club, oprettet i Edinburgh i 1838, vedtog formelt regler, som understøttede ensartede konkurrencer."
+      ],
+      "rules": [
+        "Hold sender sten mod et cirkulært mål kaldet huset. Fejning kan påvirke stenens bevægelse. Hold scorer efter deres stens placering i forhold til modstanderens nærmeste sten ved afslutningen af hver omgang."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Grand Caledonian Curling Club grundlægges"
+        ],
+        [
+          "1924",
+          "Olympisk konkurrence"
+        ],
+        [
+          "1998",
+          "Tilbagevenden som medaljesport"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling – Historie",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "da": {
+      "title": "Udspring",
+      "date": "1904 (olympisk debut)",
+      "place": "Europa; St. Louis, USA (olympisk debut)",
+      "overview": [
+        "Moderne konkurrenceudspring udviklede sig fra svømning og europæiske gymnastiktraditioner. Den første olympiske optræden i 1904 markerede overgangen til internationalt anerkendt konkurrence. Sporten udviklede senere standardiserede redskaber, sværhedsgrader og bedømmelse."
+      ],
+      "rules": [
+        "Udspringerne udfører akrobatiske bevægelser fra vipper eller tårne. Dommerne vurderer udførelse og sværhedsgrad; i synkronudspring bedømmes også koordination."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olympisk debut"
+        ],
+        [
+          "2000",
+          "Synkronudspring optages på OL-programmet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics – Historie",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "da": {
+      "title": "Kunstsvømning",
+      "date": "1923 (vandballetklub)",
+      "place": "Chicago, USA; bredere internationale rødder",
+      "overview": [
+        "Kunstsvømning udviklede sig fra vandballet og optrædener i vand. Katherine Curtis oprettede en klub ved University of Chicago i 1923, og hendes gruppe optrådte ved verdensudstillingen i Chicago i 1934. Internationale mesterskaber og olympisk anerkendelse gjorde optrædentraditioner til en bedømt sport."
+      ],
+      "rules": [
+        "Deltagerne udfører koreograferede programmer i vand til musik. Sværhedsgrad, udførelse og kunstnerisk præsentation bedømmes efter disciplinens regler."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Vandballetklub i Chicago"
+        ],
+        [
+          "1973",
+          "Verdensmesterskaber"
+        ],
+        [
+          "1984",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB – Kunstsvømningens historie",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "da": {
+      "title": "Vandpolo",
+      "date": "1900 (olympisk milepæl)",
+      "place": "Storbritannien (moderne rødder); Paris, Frankrig (OL)",
+      "overview": [
+        "Vandpolo udviklede sig fra boldspil i vand i 1800-tallets Storbritannien. Tidlige varianter adskilte sig fra nutidens regulerede bassinsport. Internationale konkurrencer fremmede fælles regler, og herredisciplinen blev optaget ved OL i Paris i 1900. Kvindernes olympiske konkurrence fulgte et århundrede senere."
+      ],
+      "rules": [
+        "To hold forsøger at score ved at kaste en bold ind i modstanderens mål. Svømning, afleveringer og defensiv placering er afgørende; forseelser og boldbesiddelsestid reguleres."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Herrernes olympiske debut"
+        ],
+        [
+          "2000",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics – Historie",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  }
+}
