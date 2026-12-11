@@ -1,0 +1,783 @@
+{
+  "Football": {
+    "az": {
+      "title": "Futbol",
+      "date": "1863 (müasir qaydalar)",
+      "place": "London, İngiltərə",
+      "overview": [
+        "Müasir futboldan xeyli əvvəl bir çox cəmiyyətdə topa ayaqla zərbə vurulan oyunlar mövcud idi. Oyunun bütün tarixi formalarının vahid ixtiraçısı müəyyən edilməyib.",
+        "XIX əsr İngiltərəsində məktəblər və klublar müxtəlif qaydalardan istifadə edirdilər. 1863-cü ildə Londonda Futbol Assosiasiyasının yaradılması reqbidən fərqlənən futbolun ortaq əsasını qoydu.",
+        "Oyun klublar, məktəblər və beynəlxalq yarışlar vasitəsilə yayıldı. Onun cazibəsi sadə məqsəddən ibarətdir: fərdi bacarıqla komanda taktikasını birləşdirərək rəqibin qapısına qol vurmaq."
+      ],
+      "rules": [
+        "İki komanda qol vurmağa çalışır; standart açıq meydança oyununda hər tərəfdə 11 oyunçu olur. Meydan oyunçularının qəsdən topa əllə toxunmasına adətən icazə verilmir."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Futbol Assosiasiyasının yaradılması"
+        ],
+        [
+          "1970",
+          "FIFA Dünya Kubokunda qırmızı və sarı kartların tətbiqi"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "az": {
+      "title": "Basketbol",
+      "date": "1891",
+      "place": "Sprinqfild, Massaçusets, ABŞ",
+      "overview": [
+        "Ceyms Neysmit basketbolu 1891-ci ildə hazırda Sprinqfild Kolleci kimi tanınan müəssisədə yaratdı. Məqsəd qışda bədən tərbiyəsi üçün uyğun qapalı məkan məşğuliyyəti təşkil etmək idi.",
+        "İlk oyunda hündürdə yerləşdirilmiş səbətlərdən və az sayda qaydadan istifadə olunurdu. Bəzi açıq hava oyunlarında geniş yayılmış fiziki toqquşmalar əvəzinə ötürmələr və xal qazanmaq ön plana çəkilirdi.",
+        "Oyun yayıldıqca avadanlıq və qaydalar dəyişdi. Mütəşəkkil yarışlar məktəb məşğuliyyətini beynəlxalq komanda idmanına çevirdi."
+      ],
+      "rules": [
+        "Komandalar topu hündürdəki halqadan keçirərək xal qazanırlar. Standart tam meydança formatında hər komandada beş oyunçu olur; 3×3 ayrıca yarış formatıdır."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Neysmit basketbolu yaradır"
+        ],
+        [
+          "1892",
+          "İlk qaydalar dərc olunur"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "az": {
+      "title": "Voleybol",
+      "date": "1895",
+      "place": "Holiok, Massaçusets, ABŞ",
+      "overview": [
+        "Uilyam Q. Morqan 1895-ci ildə Holiok YMCA-da bədən tərbiyəsi üzrə çalışarkən voleybolu yaratdı. O, basketboldan daha az fiziki təmas tələb edən oyun istəyirdi.",
+        "Əvvəlcə Mintonette adlandırılan məşğuliyyət tor üzərindən oynanılan yarış idmanına çevrildi. Müxtəlif ölkələrdə yayılması ümumi beynəlxalq qaydaların qəbulunu təşviq etdi.",
+        "1947-ci ildə FIVB-nin yaradılması və 1964-cü il Olimpiadasına zal voleybolunun daxil edilməsi beynəlxalq inkişafın mühüm mərhələləri oldu."
+      ],
+      "rules": [
+        "Torla ayrılan komandalar topu rəqibin meydançasına salmağa çalışırlar. Zal voleybolunda adətən hər tərəfdə altı, çimərlik voleybolunda isə iki oyunçu olur."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morqan oyunu yaradır"
+        ],
+        [
+          "1947",
+          "FIVB yaradılır"
+        ],
+        [
+          "1964",
+          "Tokioda Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "az": {
+      "title": "Boks",
+      "date": "E.ə. 688 (qədim Olimpiya oyunlarında debüt)",
+      "place": "Olimpiya, qədim Yunanıstan; daha qədim köklər başqa bölgələrdə",
+      "overview": [
+        "Yumruq döyüşləri müasir mütəşəkkil idmandan əvvəl mövcud idi. Onların başlanğıcını bir il və ya bir ixtiraçı ilə dəqiq əlaqələndirmək mümkün deyil.",
+        "Boks e.ə. 688-ci ildə qədim Olimpiya oyunlarının proqramına daxil edildi. Qədim yarışlar bugünkü qaydalarla tənzimlənən boksdan xeyli fərqlənirdi.",
+        "Müasir boksda raundlar, çəki dərəcələri, əlcəklər və hakimlik sistemi inkişaf etdi. 1904-cü ildə müasir Olimpiya oyunlarına daxil edildi."
+      ],
+      "rules": [
+        "İki yarışçı müəyyən qaydalar çərçivəsində icazəli yumruq zərbələrindən istifadə edir. Hakimlər və tibbi təhlükəsizlik vacibdir; qaydalar yarış formatına görə fərqlənir."
+      ],
+      "timeline": [
+        [
+          "E.ə. 688",
+          "Qədim Olimpiya oyunlarında boks"
+        ],
+        [
+          "1904",
+          "Müasir Olimpiya oyunlarında debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "az": {
+      "title": "Yüngül atletika",
+      "date": "1896 (müasir Olimpiada); 1912 (beynəlxalq federasiya)",
+      "place": "Afina, Yunanıstan; Stokholm, İsveç",
+      "overview": [
+        "Qaçış, tullanma və atma insanın uzun yarış tarixinə malik əsas hərəkətləridir. Qədim atletikanı vahid ixtiraçı ilə əlaqələndirmək mümkün deyil.",
+        "Yüngül atletika 1896-cı ildə Afinada keçirilən ilk müasir Olimpiya oyunlarında təmsil olundu. Standart ölçülər və yarış qaydaları nəticələrin müqayisəsini asanlaşdırdı.",
+        "1912-ci ildə milli federasiyaların nümayəndələri Stokholmda IAAF-ı, hazırda World Athletics adlanan qurumu yaratdılar. Beynəlxalq idarəetmə ümumi qaydaları və rekordların tanınmasını dəstəklədi."
+      ],
+      "rules": [
+        "Yüngül atletika stadion qaçışlarını, tullanmaları, atmaları, çoxnövçülüyü, şose qaçışlarını və idman yerişini əhatə edir. Nəticələr növdən asılı olaraq vaxt, məsafə, hündürlük və ya xalla ölçülür."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Afinada müasir Olimpiya oyunları"
+        ],
+        [
+          "1912",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "az": {
+      "title": "Cüdo",
+      "date": "1882",
+      "place": "Tokio, Yaponiya",
+      "overview": [
+        "Ciqoro Kano 1882-ci ildə Yaponiyanın qədim cücütsü ənənələrindən təhsil sistemi inkişaf etdirərək Kodokan cüdosunu yaratdı.",
+        "Kano döyüşü özlüyündə məqsəd hesab etmək əvəzinə fiziki inkişafı, zehni təhsili və etikanı vurğulayırdı. Məşqlər müəyyən edilmiş hərəkət formalarını (kata) və sərbəst məşqi (randori) birləşdirir.",
+        "Cüdo beynəlxalq yarış idmanına çevrildi və 1964-cü ildə Tokio Olimpiadasına daxil edildi."
+      ],
+      "rules": [
+        "Yarış cüdosu atma və nəzarət üsullarını ön plana çəkir; ipponla qələbə qazanmaq mümkündür. Qaydalar təhlükəli fəndləri məhdudlaşdırır."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Kodokanın yaradılması"
+        ],
+        [
+          "1964",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "az": {
+      "title": "Güləş",
+      "date": "E.ə. 708 (qədim Olimpiya oyunlarında mərhələ)",
+      "place": "Olimpiya, qədim Yunanıstan; dünyanın qədim ənənələri",
+      "overview": [
+        "Güləş bir çox mədəniyyətdə ənənələri olan qədim fiziki yarış formasıdır. Onun ilk yaranmasını bir şəxsə və ya ilə aid etmək mümkün deyil.",
+        "Güləş e.ə. 708-ci ildə qədim Olimpiya oyunlarına daxil edildi. Sonralar müasir mütəşəkkil güləşdə standart qaydalar və müxtəlif üslublar formalaşdı.",
+        "Yunan-Roma güləşi 1896-cı ildə Afinada ilk müasir Olimpiya oyunlarında keçirildi. Sonralar sərbəst güləş digər əsas Olimpiya növünə çevrildi."
+      ],
+      "rules": [
+        "Yarışçılar rəqibi nəzarətdə saxlamağa, kürəklərini döşəyə sıxmağa və ya xalla qalib gəlməyə çalışırlar. Yunan-Roma və sərbəst güləş icazə verilən tutmalar və ayaqlardan istifadə baxımından fərqlənir."
+      ],
+      "timeline": [
+        [
+          "E.ə. 708",
+          "Qədim Olimpiya oyunlarında güləş"
+        ],
+        [
+          "1896",
+          "Müasir Olimpiadada Yunan-Roma güləşi"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "az": {
+      "title": "Üzgüçülük",
+      "date": "1837 (mütəşəkkil yarışlar mərhələsi)",
+      "place": "İngiltərə; qədim dünya ənənələri",
+      "overview": [
+        "Üzgüçülük qədimdən sağ qalmaq, hərəkət etmək və istirahət üçün istifadə olunub. Üzgüçülüyün özünün vahid yaranma tarixi yoxdur.",
+        "1837-ci ildə İngiltərədə Milli Üzgüçülük Cəmiyyəti yaradıldı; bu, XIX əsrdə mütəşəkkil yarışların meydana çıxmasını əks etdirirdi.",
+        "Üzgüçülük 1896-cı ildə müasir Olimpiya oyunlarına daxil edildi. Beynəlxalq təşkilatlanma və ortaq qaydalar XX əsrdə inkişaf etməyə davam etdi."
+      ],
+      "rules": [
+        "Hovuz üzgüçülüyünə sərbəst üsul, arxası üstə üzmə, brass, batterflyay və kompleks üzmə daxildir. Açıq suda üzmə ayrıca yarış formatıdır."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "Milli Üzgüçülük Cəmiyyəti"
+        ],
+        [
+          "1896",
+          "Müasir Olimpiya oyunlarında debüt"
+        ],
+        [
+          "1908",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "az": {
+      "title": "Ağır atletika",
+      "date": "1896 (müasir Olimpiya mərhələsi)",
+      "place": "Afina, Yunanıstan; qədim dünya güc ənənələri",
+      "overview": [
+        "Ağır əşyaları güc sınağı kimi qaldırmaq müxtəlif mədəniyyətlərdə əsrlər boyu mövcud olub. Güc yarışlarının tarixi müasir ştanq idmanından daha qədimdir.",
+        "Ağır atletika 1896-cı ildə Afinada ilk müasir Olimpiya oyunlarına daxil edildi; o dövrdə yarış formatları bugünkündən fərqlənirdi.",
+        "1905-ci ildən beynəlxalq idarəetmənin inkişafı, qaldırma üsullarının və çəki dərəcələrinin standartlaşdırılması idmanı daha dəqiq tənzimlənən sahəyə çevirdi."
+      ],
+      "rules": [
+        "Olimpiya ağır atletikasında birdən qaldırma və təkanla qaldırma hərəkətləri var. İdmançılar çəki dərəcələrində yarışırlar; ən yaxşı uğurlu cəhdlərin cəmi nəticəni müəyyən edir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "İlk müasir Olimpiya oyunları"
+        ],
+        [
+          "1905",
+          "Beynəlxalq federasiyanın başlanğıcı"
+        ],
+        [
+          "1913",
+          "İlk bədən çəkisi dərəcələri"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "az": {
+      "title": "Tennis",
+      "date": "1870-ci illər (müasir otüstü tennis)",
+      "place": "İngiltərə; orta əsr Avropa oyunları",
+      "overview": [
+        "Müasir tennisin kökləri oyunçuların topa əllə və ya raketlə vurduğu əvvəlki Avropa meydança oyunlarına gedib çıxır.",
+        "Otüstü tennis XIX əsrdə İngiltərədə inkişaf etdi; daşına bilən avadanlıq və dərc olunmuş qaydalar 1870-ci illərdə yayılmasına kömək etdi. Uimbldon 1877-ci ildə başladı.",
+        "Beynəlxalq yarışlar və standart qaydalar tennisi dünya idmanına çevirdi. Formatlarına tək, cüt və qarışıq cüt oyunlar daxildir."
+      ],
+      "rules": [
+        "Oyunçular topu torun üzərindən rəqibin meydançasına vururlar. Hesab xallardan, geymlərdən və setlərdən ibarətdir; meydançanın örtüyü və format taktikanı dəyişir."
+      ],
+      "timeline": [
+        [
+          "1870-ci illər",
+          "Otüstü tennisin yayılması"
+        ],
+        [
+          "1877",
+          "İlk Uimbldon turniri"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "az": {
+      "title": "Kalistenika",
+      "date": "XIX əsrin əvvəlləri (sənədləşdirilmiş təhsil hərəkatları)",
+      "place": "İngiltərə və Avropa; dünyanın qədim məşq ənənələri",
+      "overview": [
+        "Bədən çəkisi ilə məşqlərin vahid ixtiraçısı yoxdur. XIX əsr İngiltərəsində kalistenika Marian Meysonun təlimləri də daxil olmaqla bədən tərbiyəsi üsulu kimi meydana çıxdı. Qədim məşq ənənələri müasir yarış növünün yaranması ilə qarışdırılmamalıdır."
+      ],
+      "rules": [
+        "Bu gün termin öz bədən çəkisindən istifadə olunan jim, turnikdə dartınma və nəzarətli statik duruşlar kimi hərəkətləri əhatə edir. Yarış xarakterli street workout əlaqəli, lakin ayrıca inkişaf istiqamətidir."
+      ],
+      "timeline": [
+        [
+          "XIX əsr",
+          "Kalistenika bədən tərbiyəsi sistemi kimi inkişaf edir"
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "az": {
+      "title": "Akrobatika",
+      "date": "Tunc dövrü (erkən bədii sübutlar); 1999 (FIG yarış mərhələsi)",
+      "place": "Qədim mədəniyyətlər; Gent, Belçika (1999)",
+      "overview": [
+        "Akrobatik hərəkətlərin tamaşa sənətində və bədən mədəniyyətində dərin kökləri var. Tunc dövrü təsvirlərində öküzün üzərindən tullanmaq kimi hərəkətlər görünür, lakin onlar akrobatikanın vahid doğulduğu yeri sübut etmir. Sirk çıxışları, cüt tarazlıq və tullanmalar sonralar ayrıca ənənələr kimi inkişaf etdi."
+      ],
+      "rules": [
+        "Yarış akrobatik gimnastikasında cütlər və qruplar musiqi ilə tarazlıq, dinamik və kombinə edilmiş hərəkətlər yerinə yetirirlər. Hakimlər icranı, çətinliyi və artistizmi qiymətləndirirlər. 1999-cu ildə Gent FIG dövrünün ilk dünya çempionatına ev sahibliyi etdi."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "FIG çərçivəsində ilk akrobatika dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "az": {
+      "title": "İdman gimnastikası",
+      "date": "1881 (federasiya mərhələsi); 1896 (Olimpiada)",
+      "place": "Avropa; Afina, Yunanıstan (1896)",
+      "overview": [
+        "Müasir gimnastika dünyanın bir çox mədəniyyətindəki qədim sələfləri ilə Avropa bədən tərbiyəsi ənənələrindən inkişaf etdi. Beynəlxalq federasiya 1881-ci ildə yaradıldı və idman gimnastikası 1896-cı ildə ilk müasir Olimpiya oyunlarına daxil edildi. Alətlər və hakimlik sistemləri zamanla standartlaşdırıldı."
+      ],
+      "rules": [
+        "İdmançılar gücü, tarazlığı, elastikliyi və dəqiqliyi birləşdirən hərəkət komplekslərini alətlərdə icra edirlər. Kişi və qadın proqramları alətlərə görə fərqlənir; çətinlik və icra xalla qiymətləndirilir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "İlk müasir Olimpiadada idman gimnastikası"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "az": {
+      "title": "Karate",
+      "date": "XX əsrin əvvəlləri (müasir yayılma)",
+      "place": "Okinava və Yaponiyanın əsas adaları",
+      "overview": [
+        "Karate Okinavanın Te adlanan məşqlər də daxil olmaqla döyüş ənənələrindən inkişaf etdi. Başlanğıcını bir ilə aid etmək olmaz. Giçin Funakoşi karateni Yaponiyanın əsas adalarında tanıtmağa kömək etdi, mütəşəkkil təlim isə sonralar beynəlxalq miqyasda yayıldı."
+      ],
+      "rules": [
+        "İdman karatesinə standart hərəkət ardıcıllığının qiymətləndirildiyi kata və qaydalarla tənzimlənən yarış döyüşü kumite daxildir. Qaydalar və xal sistemi təşkilatdan asılıdır."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA xaricə təlimatçılar göndərməyə başlayır"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "az": {
+      "title": "Qarışıq döyüş sənətləri (MMA)",
+      "date": "1993 (UFC-nin başlanması, müasir populyarlaşma)",
+      "place": "ABŞ; dünyanın əvvəlki qarışıq döyüş ənənələri",
+      "overview": [
+        "Qarışıq döyüş sənətləri müxtəlif döyüş növlərinin texnikalarını birləşdirir. Əvvəlki yarışlar müxtəlif ölkələrdə mövcud olduğundan 1993-cü il qarışıq döyüşün özünün ixtira tarixi deyil. UFC-nin 1993-cü ildə başlaması müasir formatı geniş beynəlxalq auditoriyaya tanıtdı. Sonrakı onillikdə tənzimləmə dəyişiklikləri idmanın standartlaşdırılmasına kömək etdi."
+      ],
+      "rules": [
+        "MMA müəyyən yarış qaydaları daxilində zərbə və güləş texnikalarını birləşdirir. Çəki dərəcələri, hakimlər və tibbi təhlükəsizlik tənzimlənən yarışları nəzarətsiz döyüşlərdən fərqləndirir."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "UFC-nin başlanması"
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "az": {
+      "title": "Reqbi-15",
+      "date": "1871 (ilk beynəlxalq matç)",
+      "place": "Böyük Britaniya",
+      "overview": [
+        "Reqbi Britaniya məktəblərinin top oyunlarından inkişaf etdi. Uilyam Uebb Ellisin 1823-cü ildə topu əlinə alması barədə rəvayət sübut olunmuş ixtira deyil. Klublar tədricən ümumi qaydaları qəbul edərək mütəşəkkil yarışlara imkan yaratdılar.",
+        "1871-ci ildə Şotlandiya və İngiltərə reqbi-15 üzrə ilk beynəlxalq matçı keçirdilər. 1895-ci il parçalanmasından sonra reqbi-15 və reqbi-liqa ayrı istiqamətlərdə inkişaf etdi. Beynəlxalq turnirlər idmanın Britaniyadan kənarda yayılmasına kömək etdi."
+      ],
+      "rules": [
+        "15 nəfərlik komandalar topu qaçış, ayaq zərbələri və geriyə ötürmələrlə irəlilədirlər. Topu xal zonasına yerə qoymaq, çevirmə zərbəsi, cərimə zərbəsi və drop-qol xal gətirir."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Ənənəvi mənşə rəvayəti"
+        ],
+        [
+          "1871",
+          "İlk beynəlxalq matç"
+        ],
+        [
+          "1895",
+          "Reqbi-15 və reqbi-liqanın ayrılması"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "az": {
+      "title": "Beysbol",
+      "date": "1845 (Knikerboker qaydaları)",
+      "place": "Nyu-York, ABŞ",
+      "overview": [
+        "Beysbol əvvəlki dəyənək və top oyunlarından meydana çıxdı. Vahid ixtiraçısını təsdiqləmək mümkün deyil. Nyu-York Knikerboker klubu 1845-ci ilin sentyabrında yazılı qaydalar qəbul etdi; bu, müasir oyunun inkişafında mühüm mərhələ idi.",
+        "1845-ci ilin oyun qeydləri 1846-cı ilin məşhur matçının tarixdə ilk beysbol oyunu adlandırılmamalı olduğunu göstərir. Klublar, peşəkar liqalar və standart qaydalar sonralar idmanı formalaşdırdı."
+      ],
+      "rules": [
+        "İki komanda növbə ilə topa dəyənəklə vurur və meydançada müdafiə olunur. Vuran oyunçular bazalara çatmağa və ran qazanmağa çalışır; müdafiəçilər aut etməyə çalışırlar. Standart peşəkar oyun doqquz inninqdən ibarətdir."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Knikerboker qaydaları qəbul edilir"
+        ],
+        [
+          "1846",
+          "Elizian Fildsdə sənədləşdirilmiş oyun"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "az": {
+      "title": "Kriket",
+      "date": "1744 (ilk yazılı qaydalar)",
+      "place": "İngiltərə",
+      "overview": [
+        "Kriket ilk rəsmi qaydaları yazılmamışdan əvvəl İngiltərədə yaranmışdı. 1744-cü il qaydaları və sonrakı dəyişikliklər vahid qaydalı yarışların əsasını qoydu.",
+        "Oyun səfərlər, ticarət və müstəmləkə genişlənməsi vasitəsilə beynəlxalq miqyasda yayıldı. 1844-cü ildə ABŞ və Kanada beynəlxalq matç keçirdilər; İngiltərə və Avstraliyanın 1877-ci il matçları ilk Test matçları kimi tanınır."
+      ],
+      "rules": [
+        "11 nəfərlik komandalar növbə ilə topa vurur və müdafiə olunur. Ranlar viketlər arasında qaçmaqla və ya topu meydançanın sərhədinə vurmaqla qazanılır. Test, birgünlük oyun və Twenty20 müddət və format baxımından fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "İlk qaydalar yazılır"
+        ],
+        [
+          "1844",
+          "ABŞ və Kanada arasında beynəlxalq matç"
+        ],
+        [
+          "1877",
+          "Tanınan ilk Test matçları"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "az": {
+      "title": "Buzüstü xokkey",
+      "date": "1875 (mütəşəkkil qapalı məkan matçı)",
+      "place": "Monreal, Kanada",
+      "overview": [
+        "Buzüstü xokkey əvvəlki buz üzərində çubuq və top oyunlarından inkişaf etdi. Onun inkişafını vahid ixtira ilə əlaqələndirmək olmaz. Mütəşəkkil qapalı matç 3 mart 1875-ci ildə Monrealın Victoria Skating Rink meydançasında keçirildi.",
+        "Qaydalar və klublar XIX əsrin sonunda Kanadada inkişaf etdi. Beynəlxalq federasiya 1908-ci ildə yaradılaraq beynəlxalq xokkey yarışlarına institusional əsas verdi."
+      ],
+      "rules": [
+        "Komandalar şaybanı rəqib qapısına yönəltmək üçün xokkey çubuqlarından istifadə edirlər. Standart oyunda hər tərəfdə beş meydan oyunçusu və bir qapıçı olur; oyun əvəzetmələr, cəzalar və üç perioddan ibarətdir."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Monrealda mütəşəkkil matç"
+        ],
+        [
+          "1908",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "az": {
+      "title": "Həndbol",
+      "date": "XX əsrin əvvəlləri; 1936-cı ildə Olimpiya debütü",
+      "place": "Şimali və Mərkəzi Avropa",
+      "overview": [
+        "Müasir həndbol Avropa top oyunları və bədən tərbiyəsi ənənələrindən yaranıb. Açıq və qapalı məkan formatları meydana çıxıb; bütün inkişafı əhatə edən vahid tarix yoxdur.",
+        "Meydan həndbolu 1936-cı ildə Berlində nümayiş olundu. Beynəlxalq federasiya 1946-cı ildə yaradıldı. Kişilərin zal həndbolu 1972-ci ildə Münhen Olimpiadasına, qadınlarınkı isə 1976-cı ildə proqrama daxil edildi."
+      ],
+      "rules": [
+        "Zal komandalarında qapıçı daxil olmaqla yeddi nəfər olur. Oyunçular topu ötürür, yerə vuraraq aparır və rəqibin qapısına atırlar."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Olimpiya oyunlarında meydan həndbolu"
+        ],
+        [
+          "1946",
+          "IHF yaradılır"
+        ],
+        [
+          "1972",
+          "Kişilərin zal həndbolunun Olimpiya debütü"
+        ],
+        [
+          "1976",
+          "Qadınların zal həndbolunun Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "az": {
+      "title": "Amerikan futbolu",
+      "date": "1880-ci illər (müasir qaydalar)",
+      "place": "ABŞ",
+      "overview": [
+        "Amerikan futbolu ABŞ kolleclərindəki futbol və reqbi ənənələrindən inkişaf etdi. Rutgers və Prinstonun 1869-cu il matçı bugünkü amerikan futbolundan daha çox adi futbola bənzəyirdi.",
+        "Uolter Kemp 1880-ci illərdə reqbiyə bənzər oyunu dəyişdirməyə kömək etdi, topa sahiblik və irəliləmə cəhdləri üçün fərqli sistem yaratdı. Peşəkar yarışlar daha sonra idman klublarından inkişaf etdi."
+      ],
+      "rules": [
+        "Komandalar taçdaun və ya fild-qol məqsədilə topu qaçış və ötürmələrlə irəlilədirlər. Cəhdlər seriyası (downs) irəliləmək üçün imkanların sayını məhdudlaşdırır."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Rutgers və Prinston kolleclərinin matçı"
+        ],
+        [
+          "1880-ci illər",
+          "Kempin qayda dəyişiklikləri"
+        ],
+        [
+          "1892",
+          "İlk sənədləşdirilmiş peşəkar ödənişlər"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "az": {
+      "title": "Stolüstü tennis",
+      "date": "XIX əsrin sonu; 1926 (federasiya)",
+      "place": "İngiltərə; Berlin və London (1926)",
+      "overview": [
+        "Stolüstü tennis XIX əsrin sonunda otüstü tennis populyarlaşdıqdan sonra raket oyunlarının qapalı məkan variantı kimi inkişaf etdi. İlk avadanlıqlar bir-birindən xeyli fərqlənirdi.",
+        "1926-cı ildə beynəlxalq təşkilatlanma ümumi yarış formatlarını və Londonda ilk dünya çempionatını müəyyənləşdirdi. Stolüstü tennis 1988-ci ildə Olimpiya oyunlarına daxil edildi."
+      ],
+      "rules": [
+        "Tək və ya cüt oyunçular yüngül topu stol üzərindəki torun üstündən vururlar. Topun fırlanması, istiqamətləndirilməsi və reaksiya sürəti taktikanı formalaşdırır."
+      ],
+      "timeline": [
+        [
+          "1880-ci illər",
+          "Otüstü tennisin populyarlığı qapalı oyunları təşviq edir"
+        ],
+        [
+          "1926",
+          "ITTF və ilk dünya çempionatı"
+        ],
+        [
+          "1988",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "az": {
+      "title": "Badminton",
+      "date": "XIX əsr; 1934 (federasiya)",
+      "place": "Britaniya Hindistanı və İngiltərə",
+      "overview": [
+        "Volanla oynanılan qədim oyunlar bir neçə mədəniyyətdə mövcud idi. Müasir badminton XIX əsrdə Britaniya Hindistanında və İngiltərədə oynanılan oyun vasitəsilə inkişaf etdi; vahid sübut olunmuş ixtira tarixi yoxdur.",
+        "Beynəlxalq federasiya 5 iyul 1934-cü ildə Londonda yaradıldı. Badminton 1992-ci il Olimpiadasında medal idman növünə çevrildi və federasiya 2006-cı ildə BWF adını qəbul etdi."
+      ],
+      "rules": [
+        "Oyunçular volanı torun üstündən vurmaq üçün raketlərdən istifadə edirlər. Tək və ya cüt oyun çeviklik, dəqiq istiqamətləndirmə və sürətli istiqamət dəyişikliyi tələb edir."
+      ],
+      "timeline": [
+        [
+          "XIX əsr",
+          "Müasir oyun inkişaf edir"
+        ],
+        [
+          "1934",
+          "Beynəlxalq federasiya yaradılır"
+        ],
+        [
+          "1992",
+          "Olimpiya medal yarışlarında debüt"
+        ],
+        [
+          "2006",
+          "BWF adı qəbul edilir"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "az": {
+      "title": "Qolf",
+      "date": "1457 (yazılı sübut); 1744 (yazılı qaydalar)",
+      "place": "Şotlandiya",
+      "overview": [
+        "Qolfun dəqiq ixtira tarixi məlum deyil. Şotlandiya parlamentinin 1457-ci ildə qolf və futbolu qadağan edən qanunu qolfun artıq tanındığını göstərir.",
+        "Yazılı yarış qaydaları 1744-cü ildə Edinburqda meydana çıxdı. Klublar və meydançalar sonralar 18 dəlikli raund daxil olmaqla ümumi ənənələri inkişaf etdirdilər."
+      ],
+      "rules": [
+        "Oyunçular meydançanı mümkün qədər az zərbə ilə tamamlamağa çalışırlar. Zərbə sayı üzrə oyun (stroke play) və dəliklər üzrə oyun (match play) fərqli hesab formatlarıdır."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Şotlandiya parlamentinin qeydi"
+        ],
+        [
+          "1744",
+          "Yazılı yarış qaydaları"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  }
+}
