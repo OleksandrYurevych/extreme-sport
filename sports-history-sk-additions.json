@@ -1,0 +1,813 @@
+{
+  "Football": {
+    "sk": {
+      "title": "Futbal",
+      "date": "1863 (moderné pravidlá)",
+      "place": "Londýn, Anglicko",
+      "overview": [
+        "Loptové hry založené na kopaní existovali v mnohých spoločnostiach dávno pred moderným futbalom. Nemožno doložiť jediného vynálezcu všetkých historických podôb hry.",
+        "V Británii 19. storočia hrali školy a kluby podľa rôznych pravidiel. Založenie Football Association v Londýne v roku 1863 vytvorilo spoločný rámec futbalu odlišný od ragbyových hier.",
+        "Šport sa šíril prostredníctvom klubov, škôl a medzinárodných súťaží. Cieľom je dostať loptu do súperovej brány a spojiť individuálnu techniku s tímovou taktikou."
+      ],
+      "rules": [
+        "Dva tímy sa snažia strieľať góly; štandardná vonkajšia hra má jedenásť hráčov na každej strane. Hráči v poli spravidla nesmú úmyselne hrať rukou."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Založenie Football Association"
+        ],
+        [
+          "1970",
+          "Zavedenie červených a žltých kariet na majstrovstvách sveta FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "sk": {
+      "title": "Basketbal",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, USA",
+      "overview": [
+        "James Naismith vytvoril basketbal v roku 1891 v inštitúcii dnes známej ako Springfield College. Úlohou bolo vymyslieť halovú aktivitu vhodnú na zimnú telesnú výchovu.",
+        "Pôvodná hra používala vyvýšené koše a krátky súbor pravidiel. Zdôrazňovala prihrávky a skórovanie namiesto fyzických stretov typických pre niektoré vonkajšie hry.",
+        "S rozšírením basketbalu sa vyvíjalo vybavenie aj pravidlá. Organizované súťaže premenili školskú aktivitu na medzinárodný tímový šport."
+      ],
+      "rules": [
+        "Tímy získavajú body vhadzovaním lopty do vyvýšeného koša. Štandardná hra má päť hráčov na tím; 3x3 je samostatný súťažný formát."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith vytvára basketbal"
+        ],
+        [
+          "1892",
+          "Zverejnenie pôvodných pravidiel"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "sk": {
+      "title": "Volejbal",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, USA",
+      "overview": [
+        "William G. Morgan vytvoril volejbal v roku 1895 pri práci v oblasti telesnej výchovy v YMCA v Holyoke. Hľadal hru s menším fyzickým kontaktom než basketbal.",
+        "Hra pôvodne nazývaná Mintonette sa vyvinula na súťaž cez sieť. Jej medzinárodné šírenie podnietilo prijatie spoločných pravidiel.",
+        "Založenie FIVB v roku 1947 a zaradenie halového volejbalu do olympijských hier v roku 1964 boli významnými míľnikmi medzinárodného rozvoja."
+      ],
+      "rules": [
+        "Tímy oddelené sieťou sa snažia dostať loptu na zem súperovho ihriska. Halový volejbal má zvyčajne šesť hráčov na strane, plážový dvoch."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan vytvára hru"
+        ],
+        [
+          "1947",
+          "Založenie FIVB"
+        ],
+        [
+          "1964",
+          "Olympijská premiéra v Tokiu"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "sk": {
+      "title": "Box",
+      "date": "688 pred n. l. (premiéra na antických olympijských hrách)",
+      "place": "Olympia, staroveké Grécko; staršie korene aj inde",
+      "overview": [
+        "Pästné súboje predchádzajú organizovanému modernému športu. Ich prvý výskyt nemožno spojiť s jediným rokom ani vynálezcom.",
+        "Box bol zaradený do programu antických olympijských hier v roku 688 pred n. l. Vtedajšie súboje sa výrazne líšili od dnešného regulovaného boxu.",
+        "Moderný box vytvoril systém kôl, hmotnostných kategórií, rukavíc a rozhodovania. Na moderných olympijských hrách sa objavil v roku 1904."
+      ],
+      "rules": [
+        "Dvaja súperi používajú povolené údery päsťou podľa stanovených pravidiel. Rozhodca a zdravotné zabezpečenie sú nevyhnutné; pravidlá sa líšia podľa formátu."
+      ],
+      "timeline": [
+        [
+          "688 pred n. l.",
+          "Box na antických olympijských hrách"
+        ],
+        [
+          "1904",
+          "Moderná olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "sk": {
+      "title": "Atletika",
+      "date": "1896 (moderné olympijské hry); 1912 (medzinárodná federácia)",
+      "place": "Atény, Grécko; Štokholm, Švédsko",
+      "overview": [
+        "Beh, skoky a hody sú základné ľudské pohyby s dlhou históriou organizovaných súťaží. Starovekú atletiku nemožno pripísať jedinému vynálezcovi.",
+        "Atletika bola súčasťou prvých moderných olympijských hier v Aténach v roku 1896. Štandardizácia merania a pravidiel umožnila lepšie porovnávať výsledky.",
+        "V roku 1912 zástupcovia národných federácií založili v Štokholme IAAF, dnes World Athletics. Medzinárodné riadenie podporilo spoločné pravidlá a uznávanie rekordov."
+      ],
+      "rules": [
+        "Atletika zahŕňa behy na dráhe, skoky, hody a vrhy, viacboje, cestný beh a športovú chôdzu. Výsledky sa hodnotia časom, vzdialenosťou, výškou alebo bodmi."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderné olympijské hry v Aténach"
+        ],
+        [
+          "1912",
+          "Založenie medzinárodnej federácie"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "sk": {
+      "title": "Džudo",
+      "date": "1882",
+      "place": "Tokio, Japonsko",
+      "overview": [
+        "Džigoró Kanó založil v roku 1882 Kodokan džudo a vytvoril vzdelávací systém zo starších japonských tradícií džudžucu.",
+        "Kanó nepovažoval boj za cieľ sám osebe; zdôrazňoval telesný rozvoj, duševné vzdelávanie a etické konanie. Tréning spája štruktúrované formy (kata) a voľné cvičenie (randori).",
+        "Džudo sa vyvinulo na medzinárodný súťažný šport a olympijskú premiéru malo v Tokiu v roku 1964."
+      ],
+      "rules": [
+        "Súťažné džudo zdôrazňuje hody a kontrolovaný zápas, pričom víťazstvo možno dosiahnuť ipponom. Pravidlá obmedzujú nebezpečné techniky."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Založenie Kodokanu"
+        ],
+        [
+          "1964",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "sk": {
+      "title": "Zápasenie",
+      "date": "708 pred n. l. (míľnik antických olympijských hier)",
+      "place": "Olympia, staroveké Grécko; staršie tradície po celom svete",
+      "overview": [
+        "Zápasenie je starobylá forma telesného súperenia s tradíciami v mnohých kultúrach. Jeho vznik nemožno pripísať jednej osobe ani roku.",
+        "Zápasenie sa objavilo v programe antických olympijských hier v roku 708 pred n. l. Moderné organizované zápasenie neskôr získalo štandardizované pravidlá a odlišné štýly.",
+        "Grécko-rímske zápasenie bolo súčasťou prvých moderných olympijských hier v Aténach v roku 1896. Voľný štýl sa následne stal ďalšou významnou olympijskou disciplínou."
+      ],
+      "rules": [
+        "Zápasníci sa usilujú o kontrolu súpera, položenie na lopatky alebo víťazstvo na body. Grécko-rímsky a voľný štýl sa líšia povolenými úchopmi a používaním nôh."
+      ],
+      "timeline": [
+        [
+          "708 pred n. l.",
+          "Zápasenie na antických olympijských hrách"
+        ],
+        [
+          "1896",
+          "Grécko-rímske zápasenie na moderných olympijských hrách"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "sk": {
+      "title": "Plávanie",
+      "date": "1837 (míľnik organizovaných súťaží)",
+      "place": "Británia; staroveké korene po celom svete",
+      "overview": [
+        "Plávanie od staroveku slúžilo na prežitie, dopravu aj rekreáciu. Samotné plávanie nemá jediný dátum vzniku.",
+        "National Swimming Society bola založená v Británii v roku 1837, čo odrážalo vznik organizovaného súťažného plávania v 19. storočí.",
+        "Plávanie bolo súčasťou moderných olympijských hier v roku 1896. Medzinárodná organizácia a spoločné súťažné pravidlá sa ďalej rozvíjali počas 20. storočia."
+      ],
+      "rules": [
+        "Bazénové plávanie zahŕňa voľný spôsob, znak, prsia, motýlik a polohové preteky. Plávanie na otvorenej vode je samostatný súťažný formát."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Moderná olympijská premiéra"
+        ],
+        [
+          "1908",
+          "Založenie medzinárodnej federácie"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "sk": {
+      "title": "Vzpieranie",
+      "date": "1896 (míľnik moderných olympijských hier)",
+      "place": "Atény, Grécko; staršie silové tradície po celom svete",
+      "overview": [
+        "Zdvíhanie ťažkých predmetov ako skúška sily existuje po stáročia v rôznych kultúrach. Silové súťaže majú oveľa starší pôvod než moderný šport s činkou.",
+        "Vzpieranie bolo zaradené do prvých moderných olympijských hier v Aténach v roku 1896, keď sa súťažné formáty líšili od dnešných.",
+        "Vývoj medzinárodnej organizácie od roku 1905 a neskoršia štandardizácia zdvihov a hmotnostných kategórií premenili vzpieranie na vysoko regulovaný šport."
+      ],
+      "rules": [
+        "Moderné olympijské vzpieranie zahŕňa trh a nadhod. Športovci súťažia v hmotnostných kategóriách; rozhoduje súčet najlepších platných pokusov."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Prvé moderné olympijské hry"
+        ],
+        [
+          "1905",
+          "Počiatky medzinárodnej federácie"
+        ],
+        [
+          "1913",
+          "Prvé hmotnostné kategórie"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "sk": {
+      "title": "Tenis",
+      "date": "70. roky 19. storočia (moderný lawn tenis)",
+      "place": "Veľká Británia; stredovekí európski predchodcovia",
+      "overview": [
+        "Moderný tenis má korene v starších európskych dvorských hrách, pri ktorých sa lopta odbíjala rukou alebo raketou.",
+        "Lawn tenis sa vyvinul v Británii 19. storočia; prenosné vybavenie a publikované pravidlá podporili jeho šírenie v 70. rokoch. Wimbledon sa začal v roku 1877.",
+        "Medzinárodné turnaje a štandardizované pravidlá pomohli tenisu stať sa globálnym športom. Súťažné formáty zahŕňajú dvojhru, štvorhru a zmiešanú štvorhru."
+      ],
+      "rules": [
+        "Hráči odbíjajú loptičku cez sieť do súperovho poľa. Bodovanie využíva body, hry a sety; povrch a formát ovplyvňujú taktiku."
+      ],
+      "timeline": [
+        [
+          "70. roky 19. storočia",
+          "Šírenie lawn tenisu"
+        ],
+        [
+          "1877",
+          "Prvé majstrovstvá vo Wimbledone"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "sk": {
+      "title": "Kalistenika",
+      "date": "Začiatok 19. storočia (doložený vzdelávací smer)",
+      "place": "Británia a Európa; staršie tradície cvičenia po celom svete",
+      "overview": [
+        "Cvičenie s vlastnou hmotnosťou nemá jediného vynálezcu. V Británii 19. storočia sa kalistenika stala rozpoznateľným prístupom k telesnej výchove, okrem iného vďaka výučbe Marian Masonovej. Staršie tradície cvičenia nemožno zamieňať so vznikom modernej súťažnej disciplíny."
+      ],
+      "rules": [
+        "Dnes pojem zahŕňa cvičenia s vlastnou hmotnosťou, napríklad kľuky, zhyby a kontrolované výdrže. Súťažný street workout je príbuzný, ale odlišný smer."
+      ],
+      "timeline": [
+        [
+          "19. storočie",
+          "Kalistenika sa rozvíja ako systém telesnej výchovy."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "sk": {
+      "title": "Akrobacia",
+      "date": "Doba bronzová (rané výtvarné doklady); 1999 (míľnik majstrovstiev FIG)",
+      "place": "Staroveké kultúry; Gent, Belgicko (1999)",
+      "overview": [
+        "Akrobatický pohyb má hlboké korene v umeleckom vystupovaní a telesnej kultúre. Vyobrazenia z doby bronzovej zachytávajú napríklad preskoky cez býky, neurčujú však jediné miesto vzniku akrobacie. Cirkusové vystúpenia, párová rovnováha a akrobatické skoky sa neskôr vyvinuli do rôznych tradícií."
+      ],
+      "rules": [
+        "Súťažná športová akrobacia využíva dvojice a skupiny, ktoré vykonávajú rovnovážne, dynamické a kombinované zostavy na hudbu. Rozhodcovia hodnotia predvedenie, obťažnosť a umelecký prejav. Gent v roku 1999 hostil prvé majstrovstvá sveta v ére FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Prvé majstrovstvá sveta v akrobacii pod FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "sk": {
+      "title": "Športová gymnastika",
+      "date": "1881 (míľnik federácie); 1896 (olympijské hry)",
+      "place": "Európa; Atény, Grécko (1896)",
+      "overview": [
+        "Moderná gymnastika vyrástla z európskych tradícií telesnej výchovy so staršími predchodcami v mnohých kultúrach. Medzinárodná federácia vznikla v roku 1881 a športová gymnastika bola zaradená do prvých moderných olympijských hier v roku 1896. Postupne sa štandardizovalo náradie a hodnotenie."
+      ],
+      "rules": [
+        "Športovci vykonávajú zostavy na náradí a spájajú silu, rovnováhu, pružnosť a presnosť. Mužský a ženský program sa líšia náradím; hodnotí sa obťažnosť a predvedenie."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Športová gymnastika na prvých moderných olympijských hrách."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "sk": {
+      "title": "Karate",
+      "date": "Začiatok 20. storočia (moderné šírenie)",
+      "place": "Okinava a japonská pevnina",
+      "overview": [
+        "Karate sa vyvinulo z okinavských bojových tradícií vrátane cvičenia známeho ako Te. Jeho presné začiatky nemožno priradiť k jedinému roku. Gičin Funakoši pomohol predstaviť disciplínu na japonskej pevnine a organizovaná výučba sa neskôr rozšírila medzinárodne."
+      ],
+      "rules": [
+        "Športové karate zahŕňa kata, pri ktorej sa hodnotia štandardizované zostavy, a kumite, kontrolovaný súťažný zápas. Pravidlá a bodovanie závisia od organizácie."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA začína vysielať inštruktorov do zahraničia."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "sk": {
+      "title": "Zmiešané bojové umenia (MMA)",
+      "date": "1993 (vznik UFC, moderná popularizácia)",
+      "place": "USA; staršie tradície zmiešaného boja po celom svete",
+      "overview": [
+        "Zmiešané bojové umenia spájajú techniky viacerých bojových disciplín. Staršie súťaže existovali v rôznych krajinách, preto rok 1993 nie je rokom vynálezu zmiešaného boja ako takého. Vznik UFC v roku 1993 pritiahlo k modernému formátu širšiu medzinárodnú pozornosť. Zmeny regulácie v nasledujúcom desaťročí pomohli šport štandardizovať."
+      ],
+      "rules": [
+        "MMA kombinuje úderové techniky a zápasenie podľa stanovených súťažných pravidiel. Hmotnostné kategórie, rozhodcovia a zdravotné zabezpečenie odlišujú regulované súťaže od nekontrolovaného boja."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Vznik UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "sk": {
+      "title": "Ragby (rugby union)",
+      "date": "1871 (prvý medzištátny zápas)",
+      "place": "Británia",
+      "overview": [
+        "Ragby sa vyvinulo z britského školského futbalu. Príbeh o tom, že William Webb Ellis v roku 1823 zdvihol loptu, je zakladateľskou legendou, nie spoľahlivo doloženým vynálezom. Kluby postupne prijímali spoločné pravidlá, čo umožnilo organizované súťaže.",
+        "V roku 1871 odohrali Škótsko a Anglicko prvý medzištátny zápas rugby union. Po rozdelení v roku 1895 sa rugby union vyvíjalo oddelene od rugby league. Medzinárodné súťaže pomohli šíriť hru za hranice Británie."
+      ],
+      "rules": [
+        "Pätnásťčlenné tímy postupujú s loptou behom, kopaním a prihrávkami dozadu. Skóre tvoria položenia lopty, následné kopy, trestné kopy a drop góly."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Tradičná zakladateľská legenda"
+        ],
+        [
+          "1871",
+          "Prvý medzištátny zápas"
+        ],
+        [
+          "1895",
+          "Rozdelenie na union a league"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "sk": {
+      "title": "Bejzbal",
+      "date": "1845 (pravidlá Knickerbocker)",
+      "place": "New York, USA",
+      "overview": [
+        "Bejzbal vznikol zo starších hier s pálkou a loptou. Nemožno určiť jediného vynálezcu. Newyorský klub Knickerbocker prijal v septembri 1845 písomné pravidlá, dôležitý míľnik vývoja modernej hry.",
+        "Záznamy o hrách z roku 1845 ukazujú, prečo nemožno slávny zápas z roku 1846 označiť za vôbec prvé bejzbalové stretnutie. Šport následne formovali kluby, profesionálne ligy a štandardizované pravidlá."
+      ],
+      "rules": [
+        "Dva tímy sa striedajú na pálke a v poli. Pálkari sa snažia dosiahnuť méty a získať dobehy, obrana sa usiluje o auty. Štandardný profesionálny zápas má deväť zmien."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Prijatie pravidiel Knickerbocker"
+        ],
+        [
+          "1846",
+          "Doložený zápas na Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "sk": {
+      "title": "Kriket",
+      "date": "1744 (rané písomné pravidlá)",
+      "place": "Anglicko",
+      "overview": [
+        "Kriket vznikol v Anglicku pred spísaním prvých formálnych pravidiel. Kódex z roku 1744 a jeho neskoršie úpravy vytvorili základ jednotných súťaží.",
+        "Hra sa šírila medzinárodne vďaka cestovaniu, obchodu a koloniálnej expanzii. V roku 1844 odohrali USA a Kanada medzištátny zápas a stretnutia Anglicka s Austráliou v roku 1877 sa uznávajú ako prvé testovacie zápasy."
+      ],
+      "rules": [
+        "Jedenásťčlenné tímy sa striedajú na pálke a v poli. Body sa získavajú behom medzi bránkami alebo odpalmi za hranicu ihriska. Testovací, jednodňový kriket a Twenty20 sa líšia dĺžkou a formátom."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Spísanie raných pravidiel"
+        ],
+        [
+          "1844",
+          "Medzištátny zápas USA–Kanada"
+        ],
+        [
+          "1877",
+          "Prvé uznávané testovacie zápasy"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "sk": {
+      "title": "Ľadový hokej",
+      "date": "1875 (organizovaný halový zápas)",
+      "place": "Montréal, Kanada",
+      "overview": [
+        "Ľadový hokej sa vyvinul zo starších hier s palicou a loptou na ľade. Jeho vývoj nemožno pripísať jedinému vynálezu. Dňa 3. marca 1875 sa na Victoria Skating Rink v Montréale konal organizovaný halový zápas.",
+        "Pravidlá a kluby sa rozvíjali v Kanade koncom 19. storočia. Medzinárodná federácia vznikla v roku 1908 a vytvorila inštitucionálny základ medzinárodných hokejových súťaží."
+      ],
+      "rules": [
+        "Tímy používajú hokejky na dopravenie puku do súperovej brány. Štandardná hra má na každej strane päť hráčov v poli a brankára, umožňuje striedanie a zahŕňa tresty a tri tretiny."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Organizovaný zápas v Montréale"
+        ],
+        [
+          "1908",
+          "Založenie medzinárodnej federácie"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "sk": {
+      "title": "Hádzaná",
+      "date": "Začiatok 20. storočia; olympijská premiéra 1936",
+      "place": "Severná a stredná Európa",
+      "overview": [
+        "Moderná hádzaná sa vyvinula z európskych loptových hier a tradícií telesnej výchovy. Vznikli vonkajšie aj halové formáty; jediný dátum nevystihuje celý vývoj.",
+        "Vonkajšia hádzaná sa objavila v Berlíne v roku 1936. Medzinárodná federácia vznikla v roku 1946. Mužská halová hádzaná vstúpila do olympijského programu v Mníchove v roku 1972, ženská nasledovala v roku 1976."
+      ],
+      "rules": [
+        "Halové tímy majú sedem hráčov vrátane brankára. Hráči prihrávajú, driblujú a strieľajú na súperovu bránu."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Vonkajšia hádzaná na olympijských hrách"
+        ],
+        [
+          "1946",
+          "Založenie IHF"
+        ],
+        [
+          "1972",
+          "Mužská halová olympijská premiéra"
+        ],
+        [
+          "1976",
+          "Ženská olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "sk": {
+      "title": "Americký futbal",
+      "date": "80. roky 19. storočia (moderné pravidlá)",
+      "place": "USA",
+      "overview": [
+        "Americký futbal sa vyvinul z futbalových a ragbyových tradícií amerických vysokých škôl. Stretnutie Rutgers–Princeton v roku 1869 bolo bližšie klasickému futbalu než dnešnému americkému futbalu.",
+        "Walter Camp pomohol počas 80. rokov 19. storočia pretvoriť ragbyový štýl hry zavedením odlišného systému držania lopty a pokusov. Profesionálne súťaže následne vznikali zo športových klubov."
+      ],
+      "rules": [
+        "Tímy postupujú s loptou behom a prihrávkami a usilujú sa o touchdowny alebo field goaly. Séria pokusov obmedzuje možnosti postupu."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Univerzitné stretnutie Rutgers–Princeton"
+        ],
+        [
+          "80. roky 19. storočia",
+          "Campove reformy pravidiel"
+        ],
+        [
+          "1892",
+          "Raný doložený profesionálny honorár"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "sk": {
+      "title": "Stolný tenis",
+      "date": "Koniec 19. storočia; 1926 (míľnik federácie)",
+      "place": "Anglicko; Berlín a Londýn (1926)",
+      "overview": [
+        "Stolný tenis vznikol ako halová adaptácia raketových hier po tom, čo si lawn tenis koncom 19. storočia získal obľubu. Rané vybavenie sa výrazne líšilo.",
+        "Medzinárodná organizácia v roku 1926 vytvorila spoločné súťažné štruktúry a prvé majstrovstvá sveta v Londýne. Stolný tenis vstúpil na olympijské hry v roku 1988."
+      ],
+      "rules": [
+        "Hráči dvojhry a štvorhry odbíjajú ľahkú loptičku cez sieť na stole. Taktiku ovplyvňuje rotácia, umiestnenie loptičky a rýchlosť reakcie."
+      ],
+      "timeline": [
+        [
+          "80. roky 19. storočia",
+          "Obľuba lawn tenisu podnecuje halové varianty"
+        ],
+        [
+          "1926",
+          "ITTF a prvé majstrovstvá sveta"
+        ],
+        [
+          "1988",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "sk": {
+      "title": "Bedminton",
+      "date": "19. storočie; 1934 (míľnik federácie)",
+      "place": "Britská India a Británia",
+      "overview": [
+        "Staršie hry s opereným košíkom existovali vo viacerých kultúrach. Moderný bedminton sa vyvinul počas 19. storočia v Britskej Indii a Británii, nie v jedinom spoľahlivo doloženom roku vzniku.",
+        "Medzinárodná federácia vznikla v Londýne 5. júla 1934. Bedminton sa stal medailovým olympijským športom v roku 1992 a federácia prijala názov BWF v roku 2006."
+      ],
+      "rules": [
+        "Hráči používajú rakety na odbíjanie opereného košíka cez sieť. Dvojhra a štvorhra vyžadujú obratnosť, presné umiestnenie a rýchle zmeny smeru."
+      ],
+      "timeline": [
+        [
+          "19. storočie",
+          "Vývoj modernej hry"
+        ],
+        [
+          "1934",
+          "Založenie medzinárodnej federácie"
+        ],
+        [
+          "1992",
+          "Premiéra ako olympijský medailový šport"
+        ],
+        [
+          "2006",
+          "Prijatie názvu BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "sk": {
+      "title": "Golf",
+      "date": "1457 (písomný doklad); 1744 (písané pravidlá)",
+      "place": "Škótsko",
+      "overview": [
+        "Presný vznik golfu je neistý. Škótsky parlamentný zákon z roku 1457 zakazujúci golf a futbal dokladá, že golf bol vtedy už známy.",
+        "Písomné súťažné pravidlá sa objavili v Edinburghu v roku 1744. Kluby a ihriská neskôr vytvorili spoločné zvyklosti vrátane známeho osemnásťjamkového kola."
+      ],
+      "rules": [
+        "Hráči sa snažia dokončiť ihrisko s čo najmenším počtom úderov. Hra na rany a hra na jamky sú odlišné spôsoby hodnotenia."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Záznam škótskeho parlamentu"
+        ],
+        [
+          "1744",
+          "Písomné súťažné pravidlá"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "sk": {
+      "title": "Šerm",
+      "date": "1896 (míľnik moderných olympijských hier)",
+      "place": "Európa; Atény, Grécko (olympijské hry)",
+      "overview": [
+        "Moderný športový šerm vyrástol z historického šermiarstva a európskych výučbových tradícií. Prechod od praktického boja k regulovaným súťažiam zahŕňal zmeny vybavenia a bodovania.",
+        "Šerm bol súčasťou prvých moderných olympijských hier v roku 1896. Založenie medzinárodnej federácie v roku 1913 pomohlo koordinovať pravidlá a medzinárodné súťaže."
+      ],
+      "rules": [
+        "Súťažný šerm má tri zbrane: fleret, kord a šabľu. Platné zásahové plochy a pravidlá bodovania sa líšia; ochranné vybavenie je nevyhnutné."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderná olympijská premiéra"
+        ],
+        [
+          "1913",
+          "Založenie FIE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  }
+}
