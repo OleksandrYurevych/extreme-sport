@@ -1,0 +1,1030 @@
+{
+  "Football": {
+    "zh": {
+      "title": "足球",
+      "date": "1863年（现代规则）",
+      "place": "英格兰伦敦",
+      "overview": [
+        "现代足球出现以前，许多社会早已存在用脚踢球的游戏。这些历史形式没有一个共同且有文献记载的发明者。",
+        "19世纪英国各学校和俱乐部采用不同规则。1863年英格兰足球协会在伦敦成立，为区别于橄榄球式运动的协会足球建立了共同框架。",
+        "足球通过俱乐部、学校及国际比赛传播。它的吸引力在于简单的目标：结合个人技术和团队战术，将球送入对方球门。"
+      ],
+      "rules": [
+        "两队以进球为目标；标准室外比赛每队11人。非守门员通常不得故意用手触球。"
+      ],
+      "timeline": [
+        [
+          "1863年",
+          "英格兰足球协会成立"
+        ],
+        [
+          "1970年",
+          "国际足联世界杯引入红黄牌"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "zh": {
+      "title": "篮球",
+      "date": "1891年",
+      "place": "美国马萨诸塞州斯普林菲尔德",
+      "overview": [
+        "詹姆斯·奈史密斯于1891年在现今的斯普林菲尔德学院发明篮球，目的是设计适合冬季体育教学的室内活动。",
+        "早期比赛使用悬高的篮筐和少量规则，强调传球和得分，而非某些室外运动常见的身体冲撞。",
+        "随着篮球传播，器材和规则不断演变。有组织的比赛使学校活动逐步发展成为国际团队运动。"
+      ],
+      "rules": [
+        "球队将球投入高处篮圈得分。标准全场比赛每队5人；三人篮球是独立的竞赛形式。"
+      ],
+      "timeline": [
+        [
+          "1891年",
+          "奈史密斯发明篮球"
+        ],
+        [
+          "1892年",
+          "原始规则公布"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "zh": {
+      "title": "排球",
+      "date": "1895年",
+      "place": "美国马萨诸塞州霍利奥克",
+      "overview": [
+        "威廉·G·摩根于1895年在霍利奥克基督教青年会从事体育教学时创立排球，希望设计一种身体接触少于篮球的运动。",
+        "这项活动最初称为Mintonette，后来发展为隔网竞技运动。随着它传播到各国，统一国际规则的需求逐渐增加。",
+        "1947年国际排球联合会成立，1964年室内排球进入奥运会，成为国际发展的重要里程碑。"
+      ],
+      "rules": [
+        "隔网的两队力争让球落在对方场内。室内排球通常每队6人，沙滩排球每队2人。"
+      ],
+      "timeline": [
+        [
+          "1895年",
+          "摩根创立排球"
+        ],
+        [
+          "1947年",
+          "国际排联成立"
+        ],
+        [
+          "1964年",
+          "东京奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "zh": {
+      "title": "拳击",
+      "date": "公元前688年（古代奥运会首次亮相）",
+      "place": "古希腊奥林匹亚；其他地区存在更早的传统",
+      "overview": [
+        "徒手拳斗早于有组织的现代体育，无法确定其最早出现的年份或发明者。",
+        "公元前688年，拳击进入古代奥运会项目。古代比赛与今天受规则约束的拳击有很大区别。",
+        "现代拳击发展出回合、体重级别、拳套和裁判制度，于1904年进入现代奥运会。"
+      ],
+      "rules": [
+        "两名选手按照既定规则使用允许的拳法比赛。裁判和医疗保障不可或缺；不同比赛形式的规则有所不同。"
+      ],
+      "timeline": [
+        [
+          "公元前688年",
+          "古代奥运会拳击比赛"
+        ],
+        [
+          "1904年",
+          "现代奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "zh": {
+      "title": "田径",
+      "date": "1896年（现代奥运会）；1912年（国际联合会）",
+      "place": "希腊雅典；瑞典斯德哥尔摩",
+      "overview": [
+        "跑、跳、投是人类的基本动作，具有悠久的有组织竞技历史。古代田径无法归功于某一位发明者。",
+        "1896年雅典首届现代奥运会设有田径比赛。标准化的测量方式与竞赛规则使成绩越来越具有可比性。",
+        "1912年，各国协会代表在斯德哥尔摩成立国际田径联合会（IAAF），即今天的世界田联。国际管理促进了共同规则和纪录认证制度的发展。"
+      ],
+      "rules": [
+        "田径包括径赛、跳跃、投掷、全能、公路跑和竞走。根据项目，以时间、距离、高度或积分评定成绩。"
+      ],
+      "timeline": [
+        [
+          "1896年",
+          "雅典现代奥运会"
+        ],
+        [
+          "1912年",
+          "国际联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "zh": {
+      "title": "柔道",
+      "date": "1882年",
+      "place": "日本东京",
+      "overview": [
+        "嘉纳治五郎于1882年创立讲道馆柔道，在日本传统柔术的基础上发展出一套教育体系。",
+        "嘉纳并不把格斗本身视为最终目的，而是重视身体发展、智力教育与道德行为。练习结合规定动作（形）和自由练习（乱取）。",
+        "柔道发展成为国际竞技运动，并于1964年东京奥运会首次亮相。"
+      ],
+      "rules": [
+        "竞技柔道重视投技和受控的缠斗，可通过获得一本直接取胜。规则限制危险技术。"
+      ],
+      "timeline": [
+        [
+          "1882年",
+          "讲道馆创立"
+        ],
+        [
+          "1964年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "zh": {
+      "title": "摔跤",
+      "date": "公元前708年（古代奥运会里程碑）",
+      "place": "古希腊奥林匹亚；世界各地有更早传统",
+      "overview": [
+        "摔跤是一种古老的身体竞技形式，许多文化都有相关传统，无法确定唯一的发明者或起源年份。",
+        "公元前708年，摔跤进入古代奥运会。现代有组织的摔跤后来发展出标准规则及不同风格。",
+        "1896年雅典首届现代奥运会设有古典式摔跤，自由式摔跤随后成为另一项主要奥运项目。"
+      ],
+      "rules": [
+        "摔跤运动员力求控制对手、使其双肩着地或凭积分获胜。古典式与自由式在允许的抓握和腿部使用方面有所不同。"
+      ],
+      "timeline": [
+        [
+          "公元前708年",
+          "古代奥运会摔跤比赛"
+        ],
+        [
+          "1896年",
+          "现代奥运会古典式摔跤"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "zh": {
+      "title": "游泳",
+      "date": "1837年（有组织竞赛的里程碑）",
+      "place": "英国；世界各地均有古老传统",
+      "overview": [
+        "自古以来，游泳就服务于生存、交通和娱乐，游泳本身没有单一的创立日期。",
+        "1837年英国成立全国游泳协会，反映了19世纪有组织的竞技游泳的兴起。",
+        "1896年现代奥运会设有游泳比赛。20世纪国际组织和统一竞赛规则进一步发展。"
+      ],
+      "rules": [
+        "泳池比赛包括自由泳、仰泳、蛙泳、蝶泳和混合泳。公开水域游泳是独立的竞赛形式。"
+      ],
+      "timeline": [
+        [
+          "1837年",
+          "全国游泳协会成立"
+        ],
+        [
+          "1896年",
+          "现代奥运会首次亮相"
+        ],
+        [
+          "1908年",
+          "国际联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "zh": {
+      "title": "举重",
+      "date": "1896年（现代奥运会里程碑）",
+      "place": "希腊雅典；世界各地有更早的力量竞技传统",
+      "overview": [
+        "举起重物以检验力量的活动在各种文化中已存在数百年。力量竞技的起源远早于现代杠铃运动。",
+        "1896年雅典首届现代奥运会设有举重比赛，当时的竞赛形式与今天不同。",
+        "从1905年起国际管理体系逐渐发展，随后举重动作和体重级别得到统一，使举重成为规则高度完善的运动。"
+      ],
+      "rules": [
+        "现代奥运举重由抓举和挺举组成。运动员按体重级别参赛，两项最佳成功成绩之和决定结果。"
+      ],
+      "timeline": [
+        [
+          "1896年",
+          "首届现代奥运会"
+        ],
+        [
+          "1905年",
+          "国际联合会的起源"
+        ],
+        [
+          "1913年",
+          "早期体重分级"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "zh": {
+      "title": "网球",
+      "date": "19世纪70年代（现代草地网球）",
+      "place": "英国；欧洲中世纪已有前身",
+      "overview": [
+        "现代网球源于欧洲早期的球场游戏，包括用手或球拍击球的活动。",
+        "草地网球在19世纪英国发展起来，便携器材和公开规则促进了它在1870年代的传播。温布尔登赛事始于1877年。",
+        "国际赛事与标准化规则推动网球成为全球性运动，比赛形式包括单打、双打和混合双打。"
+      ],
+      "rules": [
+        "球员将球越过球网击入对方场地。计分采用分、局、盘体系，场地表面和赛制影响战术。"
+      ],
+      "timeline": [
+        [
+          "19世纪70年代",
+          "草地网球传播"
+        ],
+        [
+          "1877年",
+          "首届温布尔登锦标赛"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "zh": {
+      "title": "自重训练",
+      "date": "19世纪初（有记载的体育教育运动）",
+      "place": "英国和欧洲；世界各地有更早的锻炼传统",
+      "overview": [
+        "自重训练没有唯一的发明者。19世纪英国，自重体操成为一种明确的体育教育方式，其中包括玛丽安·梅森的教学。早期锻炼传统不应与现代竞技项目的建立混为一谈。"
+      ],
+      "rules": [
+        "今天该词涵盖利用自身体重的训练，例如俯卧撑、引体向上和受控静力支撑。竞技街头健身是与之相关但不同的发展方向。"
+      ],
+      "timeline": [
+        [
+          "19世纪",
+          "自重体操发展成为体育教育体系"
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "zh": {
+      "title": "杂技",
+      "date": "青铜时代（早期艺术证据）；1999年（国际体联锦标赛里程碑）",
+      "place": "古代各文化；比利时根特（1999年）",
+      "overview": [
+        "杂技动作在表演和身体文化中有深厚根基。青铜时代图像描绘了跃牛等技艺，但不能据此确定杂技的唯一发源地。马戏表演、双人平衡和翻腾后来发展为不同传统。"
+      ],
+      "rules": [
+        "竞技技巧体操由双人或多人配合音乐完成平衡、动力及联合套路，裁判评估完成质量、难度和艺术表现。1999年根特举办国际体联时代首届世界锦标赛。"
+      ],
+      "timeline": [
+        [
+          "1999年",
+          "国际体联旗下首届技巧体操世界锦标赛"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "zh": {
+      "title": "竞技体操",
+      "date": "1881年（联合会里程碑）；1896年（奥运会）",
+      "place": "欧洲；希腊雅典（1896年）",
+      "overview": [
+        "现代体操源于欧洲体育教育传统，许多文化也存在更早的前身。1881年国际联合会成立，1896年首届现代奥运会纳入竞技体操。器械与评分体系逐渐标准化。"
+      ],
+      "rules": [
+        "运动员在器械上完成结合力量、平衡、柔韧性和精确性的套路。男子和女子项目使用的器械有所不同；难度与完成质量均计分。"
+      ],
+      "timeline": [
+        [
+          "1896年",
+          "首届现代奥运会竞技体操"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "zh": {
+      "title": "空手道",
+      "date": "20世纪初（现代传播）",
+      "place": "冲绳及日本本土",
+      "overview": [
+        "空手道从冲绳武术传统演变而来，包括被称为“手”的技艺。其确切起源无法归于某一年。船越义珍帮助将其引入日本本土，有组织的教学随后传播至国际。"
+      ],
+      "rules": [
+        "竞技空手道包括型（评估规定动作套路）和组手（受控竞技对抗）。规则和计分取决于组织。"
+      ],
+      "timeline": [
+        [
+          "1958年",
+          "日本空手道协会开始派遣教练赴海外"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "zh": {
+      "title": "综合格斗（MMA）",
+      "date": "1993年（UFC创立，现代普及）",
+      "place": "美国；世界各地有更早的混合格斗传统",
+      "overview": [
+        "综合格斗结合多种格斗项目的技术。不同国家早有类似比赛，因此1993年并非混合格斗本身的发明时间。1993年UFC创立使现代赛制获得更广泛的国际关注。随后十年的监管变化有助于运动标准化。"
+      ],
+      "rules": [
+        "综合格斗在明确的竞赛规则下结合打击与缠斗。体重级别、裁判和医疗保障将受监管的比赛与无约束的打斗区分开来。"
+      ],
+      "timeline": [
+        [
+          "1993年",
+          "UFC创立"
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "zh": {
+      "title": "英式橄榄球（联合会制）",
+      "date": "1871年（首场国际比赛）",
+      "place": "英国",
+      "overview": [
+        "橄榄球源于英国学校足球。关于威廉·韦布·埃利斯在1823年抱球奔跑的故事属于创始传说，而非确证的发明记录。俱乐部逐渐采用共同规则，使有组织的比赛成为可能。",
+        "1871年苏格兰与英格兰举行首场国际英式橄榄球联合会制比赛。1895年分裂后，联合会制与联盟制分别发展。国际比赛帮助这项运动传播到英国以外。"
+      ],
+      "rules": [
+        "每队15人，通过持球跑动、踢球和向后传球推进。达阵、附加射门、罚踢和落踢射门均可得分。"
+      ],
+      "timeline": [
+        [
+          "1823年",
+          "传统创始传说"
+        ],
+        [
+          "1871年",
+          "首场国际比赛"
+        ],
+        [
+          "1895年",
+          "联合会制与联盟制分裂"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "zh": {
+      "title": "棒球",
+      "date": "1845年（尼克博克规则）",
+      "place": "美国纽约",
+      "overview": [
+        "棒球起源于更早的击球游戏，无法确定唯一发明者。纽约尼克博克俱乐部于1845年9月采用书面规则，成为现代棒球发展的重要里程碑。",
+        "1845年的比赛记录说明著名的1846年比赛不应被称为史上第一场棒球赛。此后俱乐部、职业联盟和标准化规则塑造了这项运动。"
+      ],
+      "rules": [
+        "两队轮流击球与防守。击球员争取上垒并得分，防守方力求使对手出局。标准职业比赛为9局。"
+      ],
+      "timeline": [
+        [
+          "1845年",
+          "尼克博克规则通过"
+        ],
+        [
+          "1846年",
+          "伊利西安球场有记载的比赛"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "zh": {
+      "title": "板球",
+      "date": "1744年（早期书面规则）",
+      "place": "英格兰",
+      "overview": [
+        "板球起源于英格兰，早于第一套正式规则。1744年的规则及随后修订为统一竞赛奠定基础。",
+        "板球通过旅行、贸易与殖民扩张传播到世界各地。1844年美国与加拿大举行国际比赛，1877年英格兰与澳大利亚之间的比赛被公认为首批测试赛。"
+      ],
+      "rules": [
+        "每队11人，轮流击球与防守。通过在三柱门之间跑动或将球击至边界得分。测试赛、单日赛和二十轮赛在时长及形式上各不相同。"
+      ],
+      "timeline": [
+        [
+          "1744年",
+          "早期规则成文"
+        ],
+        [
+          "1844年",
+          "美国与加拿大国际比赛"
+        ],
+        [
+          "1877年",
+          "首批获认可的测试赛"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "zh": {
+      "title": "冰球",
+      "date": "1875年（有组织的室内比赛）",
+      "place": "加拿大蒙特利尔",
+      "overview": [
+        "冰球从更早的冰上持杆击球游戏演变而来，不能归于单一发明。1875年3月3日蒙特利尔维多利亚滑冰场举行了一场有组织的室内比赛。",
+        "19世纪末加拿大逐渐发展出规则与俱乐部。1908年国际联合会成立，为国际冰球比赛提供了组织基础。"
+      ],
+      "rules": [
+        "球队用球杆将冰球送入对方球门。标准比赛每队5名滑冰球员和1名守门员，设换人、处罚及三个比赛时段。"
+      ],
+      "timeline": [
+        [
+          "1875年",
+          "蒙特利尔有组织的比赛"
+        ],
+        [
+          "1908年",
+          "国际联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "zh": {
+      "title": "手球",
+      "date": "20世纪初；1936年奥运会首次亮相",
+      "place": "北欧和中欧",
+      "overview": [
+        "现代手球源于欧洲球类游戏和体育教育传统。室外与室内形式均得到发展，无法用单一日期概括整个过程。",
+        "1936年柏林奥运会设有室外手球。1946年国际联合会成立。1972年慕尼黑奥运会纳入男子室内手球，1976年纳入女子手球。"
+      ],
+      "rules": [
+        "室内手球每队7人，包括守门员。球员通过传球、运球及射门将球打入对方球门。"
+      ],
+      "timeline": [
+        [
+          "1936年",
+          "奥运会室外手球"
+        ],
+        [
+          "1946年",
+          "国际手联成立"
+        ],
+        [
+          "1972年",
+          "男子室内手球奥运会首次亮相"
+        ],
+        [
+          "1976年",
+          "女子手球奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "zh": {
+      "title": "美式橄榄球",
+      "date": "19世纪80年代（现代规则）",
+      "place": "美国",
+      "overview": [
+        "美式橄榄球源自美国高校的协会足球和橄榄球传统。1869年罗格斯大学与普林斯顿大学的比赛更接近足球，而非今天的美式橄榄球。",
+        "沃尔特·坎普在1880年代帮助改革橄榄球式比赛，引入独特的球权和进攻档数制度。职业比赛后来从体育俱乐部中发展起来。"
+      ],
+      "rules": [
+        "球队通过跑动与传球推进，争取达阵或射门得分。有限的进攻档数规定了推进机会。"
+      ],
+      "timeline": [
+        [
+          "1869年",
+          "罗格斯大学与普林斯顿大学比赛"
+        ],
+        [
+          "19世纪80年代",
+          "坎普的规则改革"
+        ],
+        [
+          "1892年",
+          "早期有记载的职业球员报酬"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "zh": {
+      "title": "乒乓球",
+      "date": "19世纪末；1926年联合会里程碑",
+      "place": "英格兰；柏林和伦敦（1926年）",
+      "overview": [
+        "19世纪末草地网球流行后，乒乓球作为球拍运动的室内变体发展起来。早期器材差异很大。",
+        "1926年国际组织建立了统一的竞赛结构，并在伦敦举办首届世界锦标赛。乒乓球于1988年进入奥运会。"
+      ],
+      "rules": [
+        "单打和双打球员在球桌上将轻质小球击过球网。旋转、落点和反应速度影响战术。"
+      ],
+      "timeline": [
+        [
+          "19世纪80年代",
+          "草地网球流行促进室内变体发展"
+        ],
+        [
+          "1926年",
+          "国际乒联成立及首届世界锦标赛"
+        ],
+        [
+          "1988年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "zh": {
+      "title": "羽毛球",
+      "date": "19世纪；1934年联合会里程碑",
+      "place": "英属印度和英国",
+      "overview": [
+        "多种文化中早有类似毽球的游戏。现代羽毛球通过19世纪英属印度及英国的实践发展而来，并无单一确证的发明日期。",
+        "1934年7月5日国际联合会在伦敦成立。羽毛球于1992年奥运会成为奖牌项目，联合会于2006年采用BWF名称。"
+      ],
+      "rules": [
+        "球员用球拍将羽毛球击过球网。单打与双打均需要敏捷性、精准落点及快速变向。"
+      ],
+      "timeline": [
+        [
+          "19世纪",
+          "现代羽毛球发展"
+        ],
+        [
+          "1934年",
+          "国际联合会成立"
+        ],
+        [
+          "1992年",
+          "奥运会奖牌项目首次亮相"
+        ],
+        [
+          "2006年",
+          "采用BWF名称"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "zh": {
+      "title": "高尔夫",
+      "date": "1457年（文献证据）；1744年（书面规则）",
+      "place": "苏格兰",
+      "overview": [
+        "高尔夫的确切发明时间尚不明确。1457年苏格兰议会颁布禁止高尔夫和足球的法令，证明当时已有高尔夫运动。",
+        "1744年爱丁堡出现书面竞赛规则。俱乐部与球场随后形成共同惯例，包括常见的18洞一轮赛制。"
+      ],
+      "rules": [
+        "球员争取以尽可能少的击球次数完成球场。比杆赛与比洞赛是不同的计分形式。"
+      ],
+      "timeline": [
+        [
+          "1457年",
+          "苏格兰议会记录"
+        ],
+        [
+          "1744年",
+          "书面竞赛规则"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "zh": {
+      "title": "击剑",
+      "date": "1896年（现代奥运会里程碑）",
+      "place": "欧洲；希腊雅典（奥运会）",
+      "overview": [
+        "现代竞技击剑源于历史剑术与欧洲教学传统。从实际格斗转向规范竞技的过程中，器材和计分方法发生变化。",
+        "1896年首届现代奥运会设有击剑比赛。1913年国际联合会成立，促进了规则和国际比赛的协调。"
+      ],
+      "rules": [
+        "竞技击剑分为花剑、重剑和佩剑三种剑种。有效击中区域和计分规则不同；防护装备不可或缺。"
+      ],
+      "timeline": [
+        [
+          "1896年",
+          "现代奥运会首次亮相"
+        ],
+        [
+          "1913年",
+          "国际击剑联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  },
+  "Taekwondo": {
+    "zh": {
+      "title": "跆拳道",
+      "date": "20世纪中期",
+      "place": "朝鲜半岛",
+      "overview": [
+        "现代跆拳道在第二次世界大战后的韩国武术学校中发展起来。不同学校推动其技术与组织发展，更古老的朝鲜半岛格斗传统构成其文化背景。",
+        "1973年国际联合会成立。经过首尔和巴塞罗那奥运会的表演项目阶段，跆拳道于2000年悉尼奥运会成为正式奖牌项目。"
+      ],
+      "rules": [
+        "竞技对练强调在明确计分规则下受控的踢击与拳击。品势是另一种竞赛项目。"
+      ],
+      "timeline": [
+        [
+          "1973年",
+          "国际联合会成立"
+        ],
+        [
+          "1988年",
+          "奥运会表演项目"
+        ],
+        [
+          "2000年",
+          "奥运会奖牌项目首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "zh": {
+      "title": "桑搏",
+      "date": "1938年11月16日（正式承认）",
+      "place": "苏联",
+      "overview": [
+        "桑搏源于苏联徒手防身体系与竞技摔跤的发展，技术借鉴了柔道和不同地区的摔跤传统。国际联合会将1938年11月16日视为正式创立的里程碑。",
+        "1973年首届世界锦标赛在德黑兰举行。1984年独立的国际联合会成立，促进了该项目的国际发展。"
+      ],
+      "rules": [
+        "运动桑搏使用投技、控制技及允许的关节技。格斗桑搏采用包含打击技术的不同规则；防护装备和裁判不可或缺。"
+      ],
+      "timeline": [
+        [
+          "1938年",
+          "正式承认"
+        ],
+        [
+          "1973年",
+          "首届世界锦标赛"
+        ],
+        [
+          "1984年",
+          "国际桑搏联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "zh": {
+      "title": "踢拳",
+      "date": "20世纪60至70年代",
+      "place": "日本和美国",
+      "overview": [
+        "现代踢拳源于多种受规则约束的打击竞技传统。日本的发展借鉴空手道和泰拳，美国全接触空手道则形成自身的竞赛形式。不存在全球统一的创立日期。",
+        "国际组织帮助建立类别、竞赛标准，以及分别在拳台和垫上进行的项目。不同职业及业余组织仍采用不同规则。"
+      ],
+      "rules": [
+        "踢拳结合拳击的拳法与腿法。允许的技术、接触强度和计分方式因项目而异。"
+      ],
+      "timeline": [
+        [
+          "20世纪60年代",
+          "日本踢拳的发展"
+        ],
+        [
+          "20世纪70年代",
+          "美国全接触比赛和国际组织的扩展"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "zh": {
+      "title": "泰拳",
+      "date": "泰国历史传统；1993年（IFMA）",
+      "place": "泰国",
+      "overview": [
+        "泰拳源于泰国武术传统，与军事训练、节庆及地方比赛存在历史联系。无法确定其确切发明年份。现代竞技通过引入拳台、限时回合和器材标准发展起来。",
+        "20世纪，体育场馆内的比赛成为泰国体育文化的重要组成部分。1993年国际泰拳联合会成立，以协调国际比赛与发展。"
+      ],
+      "rules": [
+        "根据竞赛类别，泰拳允许拳、腿、膝、肘及受规则约束的缠抱技术。拜师礼等仪式体现了文化传承。"
+      ],
+      "timeline": [
+        [
+          "20世纪",
+          "规范化场馆比赛的发展"
+        ],
+        [
+          "1993年",
+          "国际泰拳联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "zh": {
+      "title": "巴西柔术",
+      "date": "20世纪初",
+      "place": "巴西；日本武术渊源",
+      "overview": [
+        "巴西柔术源于日本缠斗传统在巴西的本土化。前田光世等日本教练，以及其他教师与巴西练习者均推动其发展。历史研究指出前田抵达前已有相关活动，因此不应把运动归于单一创始人。",
+        "格雷西家族在推广这一项目方面发挥了重要作用。20世纪，学校及赛事形成独特的竞技文化，随后传播至国际。"
+      ],
+      "rules": [
+        "比赛强调位置控制和降服技术。有道服和无道服形式在服装及允许的抓握方面不同。规则取决于年龄、等级和组织。"
+      ],
+      "timeline": [
+        [
+          "20世纪初",
+          "日本武术在巴西得到教授"
+        ],
+        [
+          "20世纪10至20年代",
+          "巴西学校与传统的发展"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "zh": {
+      "title": "相扑",
+      "date": "古代起源；712年与720年（书面记录）",
+      "place": "日本",
+      "overview": [
+        "相扑植根于日本宗教、礼仪和身体文化。包括《古事记》和《日本书纪》在内的早期典籍记载了传说中的力量比赛。这些叙述体现其文化重要性，而非确切的发明日期。",
+        "相扑与农业仪式和宫廷典礼有关。江户时代形成有组织的职业团体，为后来职业相扑奠定基础。"
+      ],
+      "rules": [
+        "依照规则，将对手推出土俵或使其除脚底外的身体部位触地即可获胜。职业相扑保留复杂的仪式和等级制度。"
+      ],
+      "timeline": [
+        [
+          "712年",
+          "《古事记》编成"
+        ],
+        [
+          "720年",
+          "《日本书纪》编成"
+        ],
+        [
+          "1603–1868年",
+          "江户时代职业化发展"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "zh": {
+      "title": "健美",
+      "date": "1901年（现代比赛）",
+      "place": "英国伦敦",
+      "overview": [
+        "19世纪身体文化推动健美成为专注肌肉发展和形体展示的项目。尤金·山道于1901年9月14日在皇家阿尔伯特音乐厅举办了一场重要的现代形体比赛。后续比赛及专业组织使运动走向国际。"
+      ],
+      "rules": [
+        "与举重不同，形体比赛评估肌肉发展、比例、对称性及展示，而非举起的重量。评判标准因组别而异。"
+      ],
+      "timeline": [
+        [
+          "1901年",
+          "伦敦大型健美比赛"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  }
+}
