@@ -3546,5 +3546,681 @@
         ]
       ]
     }
+  },
+  "Croquet": {
+    "fil": {
+      "title": "Croquet",
+      "date": "1856 (nakarehistrong tuntunin)",
+      "place": "Ireland at England",
+      "overview": [
+        "Pinagtatalunan pa ang eksaktong pinagmulan ng makabagong croquet. Lumaganap ito mula Ireland patungong England noong ika-19 na siglo, at nagparehistro si Isaac Spratt ng nakasulat na paglalarawan ng laro sa London noong 1856. Itinatag sa Wimbledon ang All England Croquet Club noong 1868."
+      ],
+      "rules": [
+        "Hinahampas ng mga manlalaro ang mga bola gamit ang mallet upang dumaan sa mga hoop sa damuhan. Magkaiba ang mga turno at taktikal na tuntunin ng association croquet at golf croquet. Nakabatay ang puntos sa pagtupad sa mga itinakdang layunin."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Ipinarehistro ni Spratt ang nakasulat na tuntunin"
+        ],
+        [
+          "1868",
+          "Itinatag ang All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
+  },
+  "Rugby league": {
+    "fil": {
+      "title": "Rugby league",
+      "date": "1895",
+      "place": "Huddersfield, England",
+      "overview": [
+        "Binuo ng mga rugby club sa hilagang England ang Northern Rugby Football Union noong 29 Agosto 1895 matapos ang hindi pagkakasundo tungkol sa kabayaran sa mga manlalarong lumiliban sa trabaho. Unti-unting nagkaroon ng sariling tuntunin ang bagong uri ng rugby at lumaganap sa mundo."
+      ],
+      "rules": [
+        "Nagsisikap ang mga koponang may tig-13 manlalaro na makapuntos sa pamamagitan ng try at goal. Nililimitahan ang posesyon ng bilang ng tackle."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Itinatag ang Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "fil": {
+      "title": "Canadian football",
+      "date": "Ika-19 na siglo; 1958 (CFL)",
+      "place": "Canada",
+      "overview": [
+        "Umunlad ang Canadian football mula sa mga larong kahawig ng rugby sa mga paaralan at club sa Canada. Nagkaroon ng magkakaibang kaugalian ang mga panrehiyong paligsahan. Noong 1958, nagsanib ang mga liga sa silangan at kanluran bilang Canadian Football League."
+      ],
+      "rules": [
+        "Karaniwang may 12 manlalaro bawat panig at tatlong down upang umabante ng sampung yarda. Kabilang sa pagmamarka ang touchdown at field goal."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Binuo ang CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "fil": {
+      "title": "Softball",
+      "date": "1887 (tradisyonal na pinagmulan)",
+      "place": "Chicago, USA",
+      "overview": [
+        "Karaniwang iniuugnay ang softball sa panloob na larong baseball na inorganisa ni George Hancock sa Chicago noong 1887. Sumunod na umunlad ang mga bersiyong panlabas at pamantayang kagamitan. Naging isport sa Olimpiko ang fastpitch softball noong 1996."
+      ],
+      "rules": [
+        "Nagsasalitan ang mga koponan sa pagpalo at depensa. Naiiba sa baseball ang softball dahil sa paghagis mula sa ibaba ng braso; magkaiba ang regulasyon ng fastpitch at slowpitch."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Tradisyonal na pinagmulan sa Chicago"
+        ],
+        [
+          "1996",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
+  },
+  "Field hockey": {
+    "fil": {
+      "title": "Hockey sa damuhan",
+      "date": "1876 (makabagong tuntunin)",
+      "place": "United Kingdom",
+      "overview": [
+        "May sinaunang pinagmulan ang mga larong gumagamit ng patpat at bola. Umunlad ang makabagong field hockey sa mga club sa Britain, na may nakasulat na tuntunin noong 1876. Sumunod ang pandaigdigang organisasyon sa pagtatatag ng FIH noong 1924."
+      ],
+      "rules": [
+        "Gumagamit ng stick ang mga koponan upang igalaw ang bola at makapuntos ng goal. May 11 manlalaro bawat koponan sa karaniwang panlabas na hockey; ibang disiplina ang indoor hockey."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Binalangkas ang makabagong tuntunin"
+        ],
+        [
+          "1924",
+          "Itinatag ang FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
+  },
+  "Lacrosse": {
+    "fil": {
+      "title": "Lacrosse",
+      "date": "Mga siglo bago ang pakikipag-ugnayan sa mga Europeo; dekada 1860 (pagtatakda ng tuntunin)",
+      "place": "Mga katutubong pamayanan sa North America; Montreal, Canada",
+      "overview": [
+        "Nagmula ang lacrosse sa mga katutubong mamamayan ng North America at may kahulugang pangkultura at seremonyal. Kalaunan, tumulong si William George Beers sa pagtatakda ng tuntunin ng makabagong kompetitibong bersiyon sa Canada. Idinaos sa Toronto ang unang kampeonato sa mundo ng kalalakihan noong 1967."
+      ],
+      "rules": [
+        "Dinadala, ipinapasa at sinasalo ng mga manlalaro ang bola gamit ang stick na may lambat upang makapuntos sa goal ng kalaban. Magkaiba ang field, box at sixes na format."
+      ],
+      "timeline": [
+        [
+          "1860s",
+          "Binuo ang makabagong tuntunin"
+        ],
+        [
+          "1967",
+          "Kampeonato sa mundo ng kalalakihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "fil": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Bumuo si Juan Carlos Ceriani ng panloob na format ng football sa Uruguay noong 1930. Lumaganap ang laro sa South America at kalaunan sa buong mundo. Inorganisa ng FIFA ang unang kampeonato sa mundo noong 1989 sa Netherlands."
+      ],
+      "rules": [
+        "Limang manlalaro bawat koponan ang naglalaro sa matigas na court gamit ang bolang mahina ang talbog. Binibigyang-diin ang malapit na kontrol, mabilis na pagpasa at pagpapalit ng manlalaro."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Binuo ni Ceriani ang futsal"
+        ],
+        [
+          "1989",
+          "Unang kampeonato sa mundo ng FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "fil": {
+      "title": "Football sa dalampasigan",
+      "date": "1992 (makabagong pagtatakda ng tuntunin)",
+      "place": "Mga tradisyon sa dalampasigan ng Brazil; pandaigdigang pag-unlad",
+      "overview": [
+        "Matagal nang nilalaro ang impormal na football sa dalampasigan, lalo na sa Brazil. Umunlad ang pamantayang paligsahan noong unang bahagi ng dekada 1990. Nakatulong ang pandaigdigang torneo sa Miami noong 1993 sa pagpapakilala nito; nagsimula ang FIFA Beach Soccer World Cup noong 2005."
+      ],
+      "rules": [
+        "Naglalaro nang nakapaa sa buhangin ang mga koponang may limang manlalaro. Tatlong yugto ang bawat laban; hinihikayat ng ibabaw ang natatanging kontrol ng bola at paglalaro sa ere."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Pandaigdigang torneo sa Miami"
+        ],
+        [
+          "2005",
+          "Unang FIFA Beach Soccer World Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
+  },
+  "Beach volleyball": {
+    "fil": {
+      "title": "Volleyball sa dalampasigan",
+      "date": "Dekada 1910–1930; 1996 (Olimpiko)",
+      "place": "Hawaii at California, USA",
+      "overview": [
+        "Nagmula ang beach volleyball sa panlabas na mga bersiyon ng indoor volleyball. Nakatulong ang mga unang laro sa dalampasigan ng Hawaii at ang paligsahang dalawahan sa California sa paghubog ng disiplina. Naging medal event ito sa Olimpiko sa Atlanta noong 1996."
+      ],
+      "rules": [
+        "Dalawang manlalaro bawat koponan ang naglalaban sa buhangin sa magkabilang panig ng net. Karaniwang may hanggang tatlong pagdikit sa bola upang maibalik ito, kasama ang pagdikit sa block sa beach volleyball."
+      ],
+      "timeline": [
+        [
+          "1910s–1930s",
+          "Maagang pag-unlad sa dalampasigan"
+        ],
+        [
+          "1996",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "fil": {
+      "title": "Netball",
+      "date": "Dekada 1890",
+      "place": "United Kingdom; mga pinagmulan sa basketball sa America",
+      "overview": [
+        "Umunlad ang netball mula sa mga unang bersiyon ng basketball noong dekada 1890. Tumulong ang mga kolehiyo sa pagsasanay pangkatawan sa Britain na magtatag ng natatanging laro na lumaganap sa mga paaralan at bansang Commonwealth. Nagbigay-daan ang pandaigdigang organisasyon sa regular na kampeonato."
+      ],
+      "rules": [
+        "Pitong manlalaro bawat koponan ang may itinakdang posisyon sa court. Nagpapasa sila sa halip na mag-dribble, at ang itinalagang shooter ang sumusubok na magpasok ng bola sa nakataas na ring."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Nabuo ang natatanging maagang laro"
+        ],
+        [
+          "1963",
+          "Unang kampeonato sa mundo"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "fil": {
+      "title": "Floorball",
+      "date": "Dekada 1970; 1986 (IFF)",
+      "place": "Sweden",
+      "overview": [
+        "Umunlad ang makabagong floorball sa Sweden noong dekada 1970 gamit ang magagaang stick at plastik na bola. Itinatag ng Sweden, Finland at Switzerland ang International Floorball Federation noong 1986. Sumunod ang mga kampeonato sa mundo noong dekada 1990."
+      ],
+      "rules": [
+        "Naglalaro sa loob ang mga koponang may limang field player at isang goalkeeper bawat panig. Gumagamit ng stick upang makapuntos gamit ang plastik na bolang may mga butas."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Umunlad ang makabagong laro"
+        ],
+        [
+          "1986",
+          "Itinatag ang IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
+  },
+  "Sepak takraw": {
+    "fil": {
+      "title": "Sepak takraw",
+      "date": "1965 (mahalagang yugto sa panrehiyong paligsahan)",
+      "place": "Southeast Asia",
+      "overview": [
+        "Umunlad sa Southeast Asia ang mga tradisyonal na larong sinisipa ang hinabing bola. Naorganisa ang makabagong mga bersiyong may net sa Thailand at Malaya noong dekada 1930. Nakatulong ang panrehiyong tuntunin at pederasyong Asyano upang maging medal event ito sa SEAP Games noong 1965."
+      ],
+      "rules": [
+        "Ibinabalik ng mga koponan ang bola sa ibabaw ng net gamit ang pinahihintulutang bahagi ng katawan maliban sa kamay at braso. Karaniwang may tatlong manlalaro bawat panig sa regu."
+      ],
+      "timeline": [
+        [
+          "1930s",
+          "Lumitaw ang organisadong makabagong bersiyon"
+        ],
+        [
+          "1965",
+          "SEAP Games at pederasyong Asyano"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "fil": {
+      "title": "Kabaddi",
+      "date": "Ika-20 siglo (makabagong organisasyon); 1990 (Asian Games)",
+      "place": "South Asia, lalo na ang India",
+      "overview": [
+        "Nagmula ang kabaddi sa tradisyonal na pangkoponang paligsahan sa South Asia. Nakatulong ang pambansang organisasyon at nakasulat na tuntunin sa makabagong kompetisyon. Isinama ito sa Asian Games noong 1990, at lumawak ang pandaigdigang organisasyon sa unang World Cup sa Mumbai noong 2004."
+      ],
+      "rules": [
+        "Sa karaniwang format, pumapasok ang raider sa kalahati ng kalaban upang mahawakan ang mga defender at ligtas na makabalik ayon sa tuntunin. Sinisikap siyang pigilan ng mga defender. Nagsasalitan ang mga koponan sa raid at nag-iipon ng puntos."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Medal event sa Asian Games"
+        ],
+        [
+          "2004",
+          "World Cup at mahalagang yugto ng pandaigdigang pederasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "fil": {
+      "title": "Australian rules football",
+      "date": "1859 (nakasulat na tuntunin)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Nauna ang mga unang laban sa Melbourne noong 1858 sa opisyal na tuntuning isinulat noong Mayo 1859. Umunlad ang laro bilang natatanging uri ng football sa Australia sa pamamagitan ng mga club at panrehiyong liga. Kalaunan, pinagsama ng pambansang kompetisyon ang mga koponan mula sa buong bansa."
+      ],
+      "rules": [
+        "Iginagalaw ng mga manlalaro ang hugis-itlog na bola sa pagsipa o handball. Maaaring magbigay ng mark ang malinis na pagsalo mula sa angkop na sipa. Magkaiba ang halaga ng puntos ng goal at behind."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Mga unang naitalang laban"
+        ],
+        [
+          "1859",
+          "Unang opisyal na tuntunin"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "fil": {
+      "title": "Gaelic football",
+      "date": "1884–1885 (makabagong pagtatakda ng tuntunin)",
+      "place": "Ireland",
+      "overview": [
+        "Nauna ang mga tradisyonal na larong football ng Ireland sa makabagong uri nito. Sinuportahan ng pagtatatag ng Gaelic Athletic Association sa Thurles noong 1884 ang pagpapanatili at organisasyon ng pambansang mga laro. Nabuo ang nakasulat na tuntunin sa sumunod na taglamig at nakatulong sa pagtatatag ng magkakatulad na paligsahan ng mga club."
+      ],
+      "rules": [
+        "Iginagalaw ng mga koponan ang bilog na bola gamit ang pinahihintulutang pagsipa, pagdala at pagpasa sa kamay. Maaaring makapuntos sa ibabaw ng crossbar o sa loob ng goal ayon sa tuntunin."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Itinatag ang GAA"
+        ],
+        [
+          "1885",
+          "Maagang pagtatakda ng tuntunin"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "fil": {
+      "title": "Hurling",
+      "date": "Sinaunang pinagmulan sa Ireland; 1884 (makabagong organisasyon)",
+      "place": "Ireland",
+      "overview": [
+        "Malalim ang ugat ng hurling sa kultura ng Ireland, at dokumentado sa kasaysayan ang iba't ibang lokal na anyo. Noong ika-19 na siglo, humantong sa pagbuo ng mga club ang pagsisikap na buhayin ang laro. Nakatulong ang pagtatatag ng GAA noong 1884 at ang sumunod na pormal na tuntunin upang gawing makabagong pambansang isport ang mga panrehiyong tradisyon."
+      ],
+      "rules": [
+        "Gumagamit ang mga manlalaro ng kahoy na hurley upang hampasin ang maliit na bolang sliotar. Nakakakuha ng puntos sa loob ng goal o sa ibabaw ng crossbar; kinakailangan ang proteksiyon sa ulo sa organisadong laro."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Itinatag ang GAA"
+        ],
+        [
+          "1885",
+          "Maagang pormal na tuntunin"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Ultimate": {
+    "fil": {
+      "title": "Ultimate (larong flying disc)",
+      "date": "1968 (unang kilalang laro)",
+      "place": "Maplewood, New Jersey, USA",
+      "overview": [
+        "Bumuo ang mga mag-aaral sa Columbia High School ng pangkoponang laro gamit ang lumilipad na disc noong huling bahagi ng dekada 1960. Naganap ang unang kilalang laban noong 1968. Pinalawak ng mga koponan sa kolehiyo at pandaigdigang kampeonato ang paglahok, na binibigyang-diin ang pananagutan at patas na laro."
+      ],
+      "rules": [
+        "Nakakakuha ng puntos ang koponan sa pagsalo ng disc sa end zone ng kalaban. Hindi maaaring tumakbo ang may hawak ng disc. Binibigyang-diin ng Spirit of the Game ang patas na laro at sariling pagpapatupad ng tuntunin."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Unang kilalang laro"
+        ],
+        [
+          "1986",
+          "Kampeonato sa mundo ng mga pambansang koponan sa ilalim ng WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "fil": {
+      "title": "Greco-Roman wrestling",
+      "date": "Ika-19 na siglo; 1896 (unang paglahok sa Olimpiko)",
+      "place": "Kontinental na Europe; Athens, Greece (1896)",
+      "overview": [
+        "Sa kabila ng pangalan nito, nagmula ang makabagong Greco-Roman wrestling sa mga tradisyon ng pakikipagbuno sa Europe at hindi direktang pag-uulit ng sinaunang paligsahan. Lumitaw ito sa unang makabagong Olimpiko noong 1896 at permanenteng bumalik sa programa noong 1908."
+      ],
+      "rules": [
+        "Nagsisikap ang mga wrestler na maipako ang kalaban sa banig o manalo sa puntos. Ipinagbabawal ang paghawak sa ibaba ng baywang at aktibong paggamit ng mga binti laban sa kalaban."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang paglahok sa makabagong Olimpiko"
+        ],
+        [
+          "1908",
+          "Permanenteng pagbabalik sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "fil": {
+      "title": "Freestyle wrestling",
+      "date": "1904 (unang paglahok sa Olimpiko)",
+      "place": "Britain at North America; St. Louis, USA (1904)",
+      "overview": [
+        "Umunlad ang makabagong freestyle wrestling mula sa ilang tradisyon ng pakikipagbuno, lalo na ang catch wrestling sa Britain at North America. Lumitaw ito sa Olimpiko sa St. Louis noong 1904. Kalaunan, pinag-iba ng pandaigdigang tuntunin ang freestyle at Greco-Roman wrestling; sumali ang freestyle ng kababaihan sa Olimpiko noong 2004."
+      ],
+      "rules": [
+        "Nakakakuha ng puntos ang mga wrestler sa kontroladong pagpapabagsak, exposure at iba pang pinahihintulutang galaw, o nananalo sa fall. Hindi tulad ng Greco-Roman, pinapayagan sa freestyle ang mga atakeng gumagamit ng binti ayon sa tuntunin."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Unang paglahok ng kalalakihan sa Olimpiko"
+        ],
+        [
+          "2004",
+          "Unang paglahok ng kababaihan sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "fil": {
+      "title": "Kendo",
+      "date": "1952 (pederasyon pagkatapos ng digmaan); 1970 (pandaigdigang pederasyon)",
+      "place": "Japan",
+      "overview": [
+        "Umunlad ang kendo mula sa mga paaralan ng sining ng espada sa Japan. Nabuo sa loob ng maraming siglo ang pagsasanay gamit ang espadang kawayan at proteksiyon na baluti. Itinatag ang All Japan Kendo Federation noong 1952, na sumuporta sa muling pagbangon pagkatapos ng digmaan; sumunod ang pandaigdigang pederasyon at unang kampeonato sa mundo noong 1970."
+      ],
+      "rules": [
+        "Naglalaban ang mga kalahok gamit ang espadang kawayan at baluti, na naghahangad ng wastong tama sa ilalim ng mahigpit na tuntunin. Sentral sa tradisyon ang kagandahang-asal, disiplina at kontroladong pagsasanay."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Itinatag ang All Japan Kendo Federation"
+        ],
+        [
+          "1970",
+          "FIK at unang kampeonato sa mundo"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "fil": {
+      "title": "Wushu",
+      "date": "Sinaunang pinagmulan sa China; 1990 (pandaigdigang pederasyon)",
+      "place": "China",
+      "overview": [
+        "Saklaw ng wushu ang iba't ibang sining ng pakikipaglaban ng China na may mahabang kasaysayan ng pisikal na pagsasanay, gawaing pangkultura at pagtatanghal. Umunlad noong ika-20 siglo ang pamantayang kompetitibong anyo. Idinaos ang pandaigdigang invitational tournament sa Xi'an noong 1985 at itinatag ang IWUF noong 1990."
+      ],
+      "rules": [
+        "Kabilang sa makabagong sport wushu ang taolu, mga rutinang hinuhusgahan, at sanda, reguladong paligsahan sa pakikipaglaban. Magkaiba ang teknikal na pangangailangan, puntos at regulasyon sa kaligtasan."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Pandaigdigang invitational tournament sa Xi'an"
+        ],
+        [
+          "1990",
+          "Itinatag ang IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
+  },
+  "Savate": {
+    "fil": {
+      "title": "Savate (boksing na Pranses)",
+      "date": "Ika-19 na siglo",
+      "place": "France",
+      "overview": [
+        "Umunlad ang boksing na Pranses mula sa popular na tradisyon ng pakikipaglaban sa France at mga paaralan ng boksing noong ika-19 na siglo. Sumunod ang pandaigdigang organisasyon sa pagtatatag ng pederasyon noong 1985."
+      ],
+      "rules": [
+        "Gumagamit ang mga laban ng reguladong suntok at sipa, kagamitang proteksiyon at mga kategorya ng timbang. Binibigyang-diin ng assaut ang kontroladong contact; pinapayagan ng combat ang mas malakas na contact ayon sa tuntunin."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Itinatag ang pandaigdigang pederasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "fil": {
+      "title": "Capoeira",
+      "date": "Panahon ng kolonyalismo; 2014 (pagkilala ng UNESCO)",
+      "place": "Brazil",
+      "overview": [
+        "Umunlad ang capoeira sa mga pamayanang Afro-Brazilian, na pinagsasama ang pagpapahayag sa pakikipaglaban, musika, galaw at pagkakakilanlang pangkultura. Hindi tiyak ang eksaktong petsa ng pinagmulan. Isinama ng UNESCO ang bilog ng capoeira sa talaan nito noong 2014."
+      ],
+      "rules": [
+        "Nakikipag-ugnayan ang mga kalahok sa bilog na tinatawag na roda na sinasabayan ng musika at awit. Magkaiba ang mga estilo at format ng paligsahan; hindi limitado sa isport ang gawaing pangkultura."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Isinama ng UNESCO ang bilog ng capoeira sa talaan"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "fil": {
+      "title": "Pankration",
+      "date": "648 BCE",
+      "place": "Olympia, sinaunang Greece",
+      "overview": [
+        "Pinagsama ng sinaunang pankration ang pakikipagbuno at boksing at isinama ito sa pistang Olimpiko noong 648 BCE. Naiiba ang makabagong muling pagbangon ng isport sa sinaunang paligsahan at gumagamit ng kasalukuyang regulasyon sa kaligtasan."
+      ],
+      "rules": [
+        "Pinagsasama ng makabagong format ang reguladong striking at grappling. Nag-iiba ang tuntunin ayon sa namamahalang organisasyon; hindi pamantayan ng makabagong kaligtasan ang sinaunang pamamaraan."
+      ],
+      "timeline": [
+        [
+          "648 BCE",
+          "Unang paglahok sa sinaunang Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
   }
 }
