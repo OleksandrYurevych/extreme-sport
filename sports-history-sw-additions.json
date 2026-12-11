@@ -2370,5 +2370,833 @@
         ]
       ]
     }
+  },
+  "Cyclocross": {
+    "sw": {
+      "title": "Cyclocross",
+      "date": "Mwanzoni mwa karne ya 20; 1950 (ubingwa wa UCI)",
+      "place": "Ufaransa na Ulaya Magharibi",
+      "overview": [
+        "Cyclocross ilikua Ulaya kutokana na mbio za baiskeli nje ya msimu kwenye mashamba na ardhi mchanganyiko. Taaluma hiyo ilihitaji waendesha kukabiliana na matope, nyasi na vikwazo badala ya kutegemea barabara za lami. Uratibu wa kimataifa ulileta ubingwa wa kwanza wa dunia wa UCI Paris mwaka 1950."
+      ],
+      "rules": [
+        "Waendesha hukamilisha mizunguko kadhaa kwenye saketi yenye nyuso tofauti na wanaweza kushuka kwenye baiskeli kuvuka vikwazo. Matokeo hutegemea nafasi ya kumaliza; udhibiti na juhudi za kurudiwa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "Early 20th century",
+          "Maendeleo ya cyclocross"
+        ],
+        [
+          "1950",
+          "Ubingwa wa kwanza wa dunia wa UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "sw": {
+      "title": "Mbio za baiskeli kwenye changarawe",
+      "date": "Karne ya 21 (mashindano ya kisasa); 2022 (ubingwa wa UCI)",
+      "place": "Marekani na maendeleo ya kimataifa; Veneto, Italia (2022)",
+      "overview": [
+        "Kuendesha kwenye barabara zisizo na lami ni kwa zamani kama baiskeli za barabarani zenyewe. Mashindano ya kisasa ya gravel yaliibuka kama muundo tofauti kupitia mbio za ustahimilivu kwenye barabara mchanganyiko na maendeleo ya baiskeli maalumu. Ubingwa wa kwanza wa dunia wa UCI wa gravel ulifanyika Italia mwaka 2022."
+      ],
+      "rules": [
+        "Mbio za gravel huchanganya barabara zisizo na lami, nyuso laini na umbali mbalimbali. Uchaguzi wa vifaa husawazisha ufanisi, starehe na udhibiti; matukio yanaweza kutofautiana kwa msaada na kanuni."
+      ],
+      "timeline": [
+        [
+          "21st century",
+          "Kuenea kwa matukio ya kisasa ya gravel"
+        ],
+        [
+          "2022",
+          "Ubingwa wa kwanza wa dunia wa gravel wa UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "sw": {
+      "title": "Speedway ya baiskeli",
+      "date": "Miaka ya 1940–1950 (maendeleo ya kisasa yaliyopangwa)",
+      "place": "Uingereza",
+      "overview": [
+        "Speedway ya baiskeli ilitokana na mbio zilizoiga speedway ya pikipiki. Ilihusishwa hasa na vilabu vya jamii vya Uingereza wakati na baada ya Vita vya Pili vya Dunia. Njia maalumu na ligi zilizopangwa zilisaidia kugeuza mbio zisizo rasmi kuwa mchezo unaodhibitiwa."
+      ],
+      "rules": [
+        "Waendesha hushindana katika mbio fupi kwenye njia ndogo za mviringo zenye uso usioshikamana. Baiskeli maalumu kwa kawaida zina gia moja bila breki. Nafasi za kumaliza hupata pointi kwa kanuni husika."
+      ],
+      "timeline": [
+        [
+          "1940s–1950s",
+          "Maendeleo ya vilabu vya Uingereza na mbio zilizopangwa"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "sw": {
+      "title": "Mbio fupi",
+      "date": "1896 (hatua ya Olimpiki za kisasa)",
+      "place": "Athens, Ugiriki; mizizi ya kale duniani",
+      "overview": [
+        "Mbio fupi za miguu zimekuwepo tangu zamani. Mita 100 na 400 zilishindaniwa katika Olimpiki za kwanza za kisasa mwaka 1896. Njia sanifu, taratibu za kuanza na kupima muda kielektroniki baadaye ziliboresha ulinganishaji wa matokeo."
+      ],
+      "rules": [
+        "Wanariadha hushindana kwa umbali mfupi, kwa kawaida mita 100, 200 au 400 nje. Muda wa kumaliza huamua matokeo."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mita 100 na 400 katika Olimpiki za kisasa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "sw": {
+      "title": "Mbio za masafa ya kati",
+      "date": "1896 (hatua ya Olimpiki)",
+      "place": "Athens, Ugiriki; mapokeo ya kisasa ya mbio Uingereza na kwingineko",
+      "overview": [
+        "Mbio za masafa ya kati zilikua kupitia mbio za miguu zilizopangwa, ikiwemo zile za Uingereza kwa vipimo vya kifalme. Mita 800 na 1500 zilijumuishwa katika mpango wa Olimpiki za 1896. Mita 800 za wanawake ziliingia Olimpiki mwaka 1928 na kurejea mwaka 1960."
+      ],
+      "rules": [
+        "Mbio kama mita 800 na 1500 huchanganya kasi, ustahimilivu na nafasi za kimkakati. Mshindi ni mwanariadha wa kwanza kumaliza kwa kufuata kanuni."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mita 800 na 1500 za wanaume katika Olimpiki"
+        ],
+        [
+          "1928",
+          "Mwanzo wa mita 800 za wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "sw": {
+      "title": "Mbio za masafa marefu",
+      "date": "1912 (hatua ya mita 5000 na 10000 katika Olimpiki)",
+      "place": "Stockholm, Uswidi; mizizi ya zamani duniani",
+      "overview": [
+        "Mbio za masafa marefu ziliibuka kutoka mapokeo mengi ya mashindano ya ustahimilivu. Mita 5000 na 10000 zikawa matukio ya uwanjani ya Olimpiki Stockholm mwaka 1912. Ubingwa wa kimataifa na njia sanifu zilisaidia maendeleo ya mbio za kisasa za masafa."
+      ],
+      "rules": [
+        "Wanariadha hudumisha kasi katika umbali mrefu, wakisawazisha ustahimilivu na mabadiliko ya kasi ya kimkakati. Mbio za uwanjani na barabarani ni mazingira tofauti ya mashindano."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Mwanzo wa mita 5000 na 10000 katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "sw": {
+      "title": "Marathoni",
+      "date": "1896 (marathoni ya kisasa)",
+      "place": "Athens, Ugiriki",
+      "overview": [
+        "Marathoni ya kisasa ilihamasishwa na hadithi inayohusishwa na Marathon ya kale, si mbio za Olimpiki za kale. Marathoni ya kwanza ya Olimpiki za kisasa ilifanyika mwaka 1896. Umbali uliotumiwa London mwaka 1908 ukawa msingi wa umbali sanifu wa kilomita 42.195 mwaka 1921."
+      ],
+      "rules": [
+        "Marathoni ni mbio za ustahimilivu za kilomita 42.195 kwenye njia zilizopimwa. Upangaji wa kasi, maandalizi na unywaji wa maji unaofaa ni muhimu. Marathoni ya wanawake ilianza Olimpiki mwaka 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Marathoni ya kwanza ya Olimpiki"
+        ],
+        [
+          "1921",
+          "Umbali wasanifishwa"
+        ],
+        [
+          "1984",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "sw": {
+      "title": "Kutembea kwa mashindano",
+      "date": "Karne ya 19 (mashindano yaliyopangwa ya kutembea)",
+      "place": "Uingereza; maendeleo ya kimataifa ya baadaye",
+      "overview": [
+        "Kutembea kwa mashindano kulikua kutoka pedestrianism, iliyokuwa maarufu Uingereza na kwingineko katika karne ya 19. Mchezo uliingia mpango wa Olimpiki za kisasa kama matukio tofauti mwaka 1908. Kanuni za kimataifa baadaye ziliutofautisha na kukimbia."
+      ],
+      "rules": [
+        "Waamuzi hutathmini kama washindani wanadumisha mgusano na ardhi unaoonekana kwa jicho la binadamu na kunyoosha mguu unaosonga mbele kama inavyotakiwa. Ukiukaji huleta adhabu."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Ukuaji wa pedestrianism"
+        ],
+        [
+          "1908",
+          "Matukio tofauti ya kutembea katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "sw": {
+      "title": "Mbio za vizuizi",
+      "date": "1896 (hatua ya mita 110 katika Olimpiki)",
+      "place": "Uingereza (mizizi ya kisasa); Athens, Ugiriki (Olimpiki)",
+      "overview": [
+        "Mbio za vizuizi zilikua katika riadha za Uingereza za karne ya 19. Mita 110 za vizuizi za wanaume zilishindaniwa katika Olimpiki za kwanza za kisasa mwaka 1896. Urefu na nafasi sanifu za vizuizi pamoja na kanuni za njia baadaye zilisaidia mashindano ya kimataifa."
+      ],
+      "rules": [
+        "Wakimbiaji huvuka mfululizo wa vizuizi wakishindana na wapinzani. Umbali unajumuisha mita 100, 110 na 400, na vipimo hutofautiana kwa tukio."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo wa mita 110 za wanaume katika Olimpiki"
+        ],
+        [
+          "1900",
+          "Mwanzo wa mita 400 za wanaume katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "sw": {
+      "title": "Mbio za vikwazo na maji",
+      "date": "1920 (hatua ya mita 3000 katika Olimpiki)",
+      "place": "Uingereza (mizizi); Antwerp, Ubelgiji (Olimpiki)",
+      "overview": [
+        "Steeplechase ilipata jina kutokana na mbio mashambani kati ya minara ya makanisa. Tukio la kisasa la uwanjani lilikua kutoka mbio za vikwazo, muundo wa mita 3000 wa wanaume ukionekana Olimpiki za 1920. Tukio la wanawake lilianza Olimpiki mwaka 2008."
+      ],
+      "rules": [
+        "Tukio la mita 3000 huchanganya mbio za ustahimilivu na vizuizi visivyohamishika pamoja na kuruka maji. Linatofautiana na mbio za vizuizi za kawaida kwa sababu vizuizi vyake ni imara."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Muundo wa Olimpiki wa mita 3000"
+        ],
+        [
+          "2008",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "sw": {
+      "title": "Mbio za nyika",
+      "date": "Karne ya 19 (mashindano ya kisasa yaliyopangwa)",
+      "place": "Uingereza",
+      "overview": [
+        "Mbio za nyika zilikua kutoka michezo ya kufukuzana nje na mbio za vilabu Uingereza. Mashindano ya kimataifa yalipanuka katika karne ya 20; ubingwa wa kwanza wa dunia wa IAAF wa nyika ulifanyika mwaka 1973. Ardhi asilia imebaki kuwa sifa kuu ya njia."
+      ],
+      "rules": [
+        "Wakimbiaji hushindana kwenye nyuso mbalimbali za asili, mara nyingi katika uainishaji wa binafsi na timu. Umbali na hali za njia hutofautiana kati ya mashindano."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Ukuaji wa mbio za vilabu"
+        ],
+        [
+          "1973",
+          "Ubingwa wa kwanza wa dunia wa nyika wa IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "sw": {
+      "title": "Kuruka mbali",
+      "date": "1896 (hatua ya Olimpiki za kisasa)",
+      "place": "Ugiriki ya kale; Athens, Ugiriki (1896)",
+      "overview": [
+        "Kuruka kwa umbali kulikuwa sehemu ya pentathlon ya Ugiriki ya kale, ambapo wanariadha walitumia mizigo mikononi. Kuruka mbali kwa kisasa kulikuza mbinu tofauti na kuingia mpango wa Olimpiki wa wanaume mwaka 1896. Mashindano ya wanawake yalianza Olimpiki mwaka 1948."
+      ],
+      "rules": [
+        "Wanariadha huondoka ardhini kabla ya mstari wa kosa na kutua kwenye shimo la mchanga. Umbali kutoka mstari wa kurukia hadi alama ya karibu zaidi ya kutua huamua matokeo."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo wa wanaume katika Olimpiki"
+        ],
+        [
+          "1948",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "sw": {
+      "title": "Kuruka juu",
+      "date": "Mwanzoni mwa karne ya 19; 1896 (Olimpiki)",
+      "place": "Scotland; Athens, Ugiriki (1896)",
+      "overview": [
+        "Mashindano ya kuruka juu yalikuwa maarufu Scotland mwanzoni mwa karne ya 19. Tukio la wanaume liliingia Olimpiki za kisasa mwaka 1896 na la wanawake mwaka 1928. Mbinu ya Fosbury flop ilipata umaarufu duniani katika Olimpiki za 1968 na kubadili ufundi wa mchezo."
+      ],
+      "rules": [
+        "Wanariadha huondoka ardhini kwa mguu mmoja kuvuka fito ya mlalo. Kushindwa mara tatu mfululizo humwondoa mshindani; kimo kikubwa zaidi halali ndicho matokeo ya msingi."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo wa wanaume katika Olimpiki"
+        ],
+        [
+          "1928",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ],
+        [
+          "1968",
+          "Fosbury flop yapata umaarufu kimataifa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "sw": {
+      "title": "Kuruka mara tatu",
+      "date": "1896 (mwanzo katika Olimpiki)",
+      "place": "Athens, Ugiriki; mapokeo ya zamani ya kuruka Ulaya",
+      "overview": [
+        "Kuruka mara tatu kuna mizizi katika mashindano ya jadi ya kuruka. Katika Olimpiki za 1896 mfuatano ulitofautiana na tukio la kisasa. Mfuatano wa hop, step na jump ulisanifishwa mwaka 1908. Kuruka mara tatu kwa wanawake kukawa tukio la Olimpiki mwaka 1996."
+      ],
+      "rules": [
+        "Wanariadha hukamilisha hop, hatua na mruko kwa mfululizo kabla ya kutua mchanga. Umbali bora halali huamua matokeo."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "1908",
+          "Mfuatano wa kisasa wasanifishwa"
+        ],
+        [
+          "1996",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "sw": {
+      "title": "Kuruka juu kwa kutumia nguzo",
+      "date": "1896 (hatua ya Olimpiki za kisasa)",
+      "place": "Ulaya na Amerika Kaskazini; Athens, Ugiriki (1896)",
+      "overview": [
+        "Nguzo zilitumiwa kihistoria kuvuka vikwazo vya asili. Kuruka kwa nguzo kwa kimo kulikua kuwa tukio la kisasa la riadha na kuonekana Olimpiki za 1896. Mpito kutoka nguzo ngumu kwenda nguzo nyumbufu za vifaa mchanganyiko ulibadili mchezo. Tukio la wanawake lilianza Olimpiki mwaka 2000."
+      ],
+      "rules": [
+        "Wanariadha hutumia nguzo maalumu kuvuka fito ya mlalo na kutua kwenye mkeka wa kujikinga. Kimo kikubwa zaidi halali ndicho matokeo ya msingi. Mafunzo na vifaa maalumu ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo wa wanaume katika Olimpiki"
+        ],
+        [
+          "2000",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "sw": {
+      "title": "Kusukuma tufe",
+      "date": "Karne ya 19 (maendeleo ya kisasa); 1896 (Olimpiki)",
+      "place": "Scotland; Athens, Ugiriki (1896)",
+      "overview": [
+        "Mashindano ya kusukuma mawe yana vitangulizi vya kale. Shot put ya kisasa ilikua kwa sehemu kutokana na Highland Games za Scotland, ambapo washindani walisukuma vitu vizito kutoka nyuma ya mstari. Tukio la wanaume lilionekana Olimpiki za 1896 na la wanawake mwaka 1948."
+      ],
+      "rules": [
+        "Wanariadha husukuma tufe zito kutoka begani ndani ya duara lililowekwa alama. Umbali mrefu zaidi halali hushinda. Vifaa na kanuni za duara zimesanifishwa kwa kila daraja."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo wa wanaume katika Olimpiki"
+        ],
+        [
+          "1948",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
+  },
+  "Discus throw": {
+    "sw": {
+      "title": "Kutupa kisahani",
+      "date": "Ugiriki ya kale; 1896 (hatua ya Olimpiki za kisasa)",
+      "place": "Ugiriki ya kale; Athens, Ugiriki (1896)",
+      "overview": [
+        "Kutupa kisahani kulikuwa sehemu ya pentathlon ya Ugiriki ya kale. Taaluma hiyo ilifufuliwa katika Olimpiki za kwanza za kisasa mwaka 1896, ingawa vifaa na mbinu za sasa hutofautiana na za kale. Kisahani cha wanawake kilikuwa miongoni mwa matukio ya kwanza ya riadha za Olimpiki kwa wanawake mwaka 1928."
+      ],
+      "rules": [
+        "Wanariadha hutupa kifaa cha duara kutoka duara lililowekwa alama hadi sekta maalumu. Mtupo mrefu zaidi halali huamua matokeo. Mashindano hufanyika katika eneo la kutupia lililolindwa."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo wa wanaume katika Olimpiki za kisasa"
+        ],
+        [
+          "1928",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "sw": {
+      "title": "Kutupa mkuki",
+      "date": "1908 (mwanzo katika Olimpiki za kisasa)",
+      "place": "Ugiriki ya kale (mizizi ya kihistoria); London, Uingereza (1908)",
+      "overview": [
+        "Kutupa mkuki kuna mizizi katika uwindaji na mashindano ya kale ya riadha, ikiwemo pentathlon ya Ugiriki. Tukio la kisasa la wanaume lilianzishwa Olimpiki mwaka 1908; wanawake walifuata mwaka 1932. Mabadiliko ya baadaye ya muundo wa vifaa yalibadili sifa za kuruka na rekodi za mashindano."
+      ],
+      "rules": [
+        "Wanariadha hutupa mkuki wa michezo uliosanifishwa kutoka njia ya kukimbilia hadi sekta iliyowekwa alama. Mtupo mrefu zaidi halali hushinda. Taratibu kali za usalama hutawala eneo la mashindano."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Mwanzo wa wanaume katika Olimpiki"
+        ],
+        [
+          "1932",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "sw": {
+      "title": "Kutupa nyundo",
+      "date": "1900 (mwanzo katika Olimpiki)",
+      "place": "Visiwa vya Uingereza (mizizi ya jadi); Paris, Ufaransa (1900)",
+      "overview": [
+        "Kutupa nyundo kulikua kutokana na mashindano ya jadi ya nguvu katika Visiwa vya Uingereza. Hadithi za mashindano ya zamani zaidi ya kutupa zisichukuliwe kama tarehe za kuanzishwa zilizothibitishwa. Tukio la kisasa la wanaume liliingia Olimpiki mwaka 1900; la wanawake lilifuata mwaka 2000."
+      ],
+      "rules": [
+        "Kifaa cha michezo kina tufe la chuma, waya na mpini. Wanariadha hushindana kwa umbali ndani ya duara la kutupia linalodhibitiwa na kizimba cha usalama."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Mwanzo wa wanaume katika Olimpiki"
+        ],
+        [
+          "2000",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "sw": {
+      "title": "Desathlon (riadha za matukio kumi)",
+      "date": "1911 (muundo wa kisasa); 1912 (mwanzo katika Olimpiki)",
+      "place": "Ulaya; Stockholm, Uswidi (1912)",
+      "overview": [
+        "Mashindano ya riadha mchanganyiko yana vitangulizi vya kale, hasa pentathlon ya Ugiriki. Muundo wa kisasa wa matukio kumi ulishindaniwa mwaka 1911 na kuingia Olimpiki Stockholm mwaka 1912, ambapo Jim Thorpe alishinda. Majedwali ya alama yalibadilika ili kulinganisha matokeo ya matukio tofauti."
+      ],
+      "rules": [
+        "Desathlon ya nje ina matukio kumi ya kukimbia, kuruka na kutupa kwa siku mbili. Matokeo hubadilishwa kuwa pointi na mwenye jumla kubwa zaidi hushinda."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Muundo wa kisasa washindaniwa"
+        ],
+        [
+          "1912",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
+  },
+  "Heptathlon": {
+    "sw": {
+      "title": "Heptathlon (riadha za matukio saba)",
+      "date": "1981 (rekodi ya kwanza ya dunia ya wanawake iliyoidhinishwa); 1984 (Olimpiki)",
+      "place": "Riadha za kimataifa; Los Angeles, Marekani (1984)",
+      "overview": [
+        "Heptathlon ya nje ya wanawake ilikua kutoka pentathlon ya awali. Rekodi ya kwanza ya dunia ya wanawake iliyoidhinishwa na IAAF iliwekwa mwaka 1981. Tukio lilichukua nafasi ya pentathlon ya wanawake katika Olimpiki za Los Angeles mwaka 1984. Heptathlon ya ndani ya wanaume ni muundo tofauti wa matukio saba."
+      ],
+      "rules": [
+        "Heptathlon ya nje ya wanawake huchanganya vizuizi, kuruka juu, kusukuma tufe, mita 200, kuruka mbali, mkuki na mita 800 kwa siku mbili. Matokeo hubadilishwa kuwa pointi na kujumlishwa."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Rekodi ya kwanza ya dunia ya wanawake iliyoidhinishwa"
+        ],
+        [
+          "1984",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
+  },
+  "Triathlon": {
+    "sw": {
+      "title": "Triathlon",
+      "date": "1974 (hatua ya mashindano ya kisasa)",
+      "place": "San Diego, California, Marekani",
+      "overview": [
+        "Mashindano ya awali ya ustahimilivu yenye michezo mingi yalikuwepo katika nchi kadhaa. Tukio la San Diego la 1974 likawa hatua muhimu ya triathlon ya kisasa. Uratibu wa kimataifa ulifuata mwaka 1989 na triathlon ikaingia mpango wa Olimpiki Sydney mwaka 2000."
+      ],
+      "rules": [
+        "Wanariadha hukamilisha kuogelea, kuendesha baiskeli na kukimbia kwa mfululizo. Mabadiliko kati ya taaluma ni sehemu ya muda wa mbio. Sprint, umbali wa kawaida na umbali mrefu vina kanuni tofauti."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Shindano la San Diego"
+        ],
+        [
+          "1989",
+          "Shirikisho la kimataifa laanzishwa"
+        ],
+        [
+          "2000",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "sw": {
+      "title": "Duathlon",
+      "date": "1990 (ubingwa wa kwanza wa dunia)",
+      "place": "Cathedral City, California, Marekani",
+      "overview": [
+        "Duathlon ilikua kama muundo wa michezo mingi unaochanganya kukimbia na kuendesha baiskeli bila kuogelea. Ubingwa wa kwanza wa dunia mwaka 1990 ulikuwa hatua muhimu ya kitaasisi, na umbali wa kawaida wa ubingwa ukawekwa mwaka 1994."
+      ],
+      "rules": [
+        "Wanariadha hukimbia, huendesha baiskeli na hukimbia tena. Muundo wa kawaida ni kukimbia km 10, baiskeli km 40 na kukimbia km 5; pia kuna miundo mifupi na ya nje ya barabara."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Ubingwa wa kwanza wa dunia"
+        ],
+        [
+          "1994",
+          "Umbali wa kawaida wa ubingwa wawekwa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "sw": {
+      "title": "Pentathlon ya kisasa",
+      "date": "1912",
+      "place": "Stockholm, Uswidi",
+      "overview": [
+        "Pierre de Coubertin alihimiza toleo la kisasa la dhana ya kale ya kumjaribu mwanariadha katika taaluma mbalimbali. Tukio la Olimpiki la 1912 lilijumuisha mchezo wa upanga, kupiga shabaha, kuogelea, kupanda farasi na kukimbia. Baada ya Michezo ya Paris 2024, mbio za vikwazo zilichukua nafasi ya kupanda farasi; muundo uliorekebishwa uliingia mashindano ya wakubwa ya UIPM mwaka 2025."
+      ],
+      "rules": [
+        "Muundo wa sasa unachanganya upanga, mbio za vikwazo, kuogelea, kukimbia na kupiga shabaha kwa leza; mbili za mwisho zimeunganishwa katika Laser Run. Matokeo ya taaluma zote huamua matokeo ya jumla."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "2024",
+          "Olimpiki za mwisho zenye kupanda farasi"
+        ],
+        [
+          "2025",
+          "Mashindano ya wakubwa yapitisha mbio za vikwazo"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "sw": {
+      "title": "Mbio kwenye njia za asili",
+      "date": "2007 (ubingwa wa kwanza wa dunia); mapokeo ya awali",
+      "place": "Maendeleo ya kimataifa",
+      "overview": [
+        "Kukimbia kwenye njia za asili kulikuwepo kabla ya michezo ya kisasa. Taaluma ilikua kupitia mbio za milimani na za ustahimilivu; IAU iliandaa ubingwa wake wa kwanza wa dunia wa trail mwaka 2007. ITRA ilianzishwa mwaka 2013 na mchezo ukatambuliwa rasmi ndani ya IAAF mwaka 2015."
+      ],
+      "rules": [
+        "Wanariadha hukimbia hasa kwenye ardhi asilia, mara nyingi yenye mabadiliko makubwa ya mwinuko. Umbali, ardhi, msaada na vifaa vya lazima hutofautiana kwa kanuni za mbio."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Ubingwa wa kwanza wa dunia wa trail"
+        ],
+        [
+          "2013",
+          "ITRA yaanzishwa"
+        ],
+        [
+          "2015",
+          "Utambuzi wa IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "sw": {
+      "title": "Mbio za njia zenye vikwazo",
+      "date": "Miaka ya 1980–1990 (miundo ya kisasa ya mashindano)",
+      "place": "Maendeleo ya kimataifa; hakuna mahali pamoja pa asili",
+      "overview": [
+        "Mashindano ya vikwazo yanatokana na mazoezi ya kijeshi, michezo ya nje na mbio za ustahimilivu. Mbio fupi za adventure za miaka ya 1980 na 1990 zilisaidia kuanzisha njia zenye vikwazo vilivyojengwa. Mifululizo ya kibiashara baadaye ilipanua ushiriki na mashirika ya kimataifa yakakuza miundo ya mashindano."
+      ],
+      "rules": [
+        "Washindani hukimbia na kuvuka vikwazo vinavyojaribu mizani, mshiko, uratibu na ustahimilivu. Umbali, adhabu na alama hutofautiana kwa mbio. Maeneo yanayosimamiwa na maandalizi yanayofaa ni muhimu kwa usalama."
+      ],
+      "timeline": [
+        [
+          "1980s–1990s",
+          "Maendeleo ya miundo ya kisasa ya mbio za vikwazo"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "sw": {
+      "title": "Mbio za urambazaji kwa ramani",
+      "date": "1893–1897 (mashindano ya awali ya umma yaliyorekodiwa)",
+      "place": "Austria na Norway",
+      "overview": [
+        "Urambazaji kwa ramani una mizizi ya zamani ya vitendo na kijeshi. Utafiti uliochapishwa na IOF unatambua mbio za umma za urambazaji kwa baiskeli Vienna mwaka 1893, kabla ya tukio linalojulikana la urambazaji kwa miguu Oslo mwaka 1897. IOF ilianzishwa Copenhagen mwaka 1961."
+      ],
+      "rules": [
+        "Wanariadha husafiri kati ya vituo vya ukaguzi kwa ramani na, inapokubalika, dira. Kasi na uchaguzi wa njia ni muhimu katika miundo mingi; mingine husisitiza usahihi wa urambazaji."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Mbio za urambazaji kwa baiskeli zilizorekodiwa Vienna"
+        ],
+        [
+          "1897",
+          "Mashindano ya umma ya urambazaji kwa miguu Oslo"
+        ],
+        [
+          "1961",
+          "IOF yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  },
+  "Adventure racing": {
+    "sw": {
+      "title": "Mbio za safari za changamoto",
+      "date": "1989 (hatua ya mbio za kisasa za safari ndefu)",
+      "place": "New Zealand; mizizi mipana ya kimataifa",
+      "overview": [
+        "Adventure racing iliibuka kutoka safari za ustahimilivu, mashindano ya urambazaji na matukio ya michezo mingi. Mbio za awali nyikani zilikuwepo, lakini Raid Gauloises iliyozinduliwa New Zealand mwaka 1989 ilisaidia kuanzisha muundo wa kisasa wa mbio za safari ndefu. Mifululizo ya kimataifa baadaye ilikua."
+      ],
+      "rules": [
+        "Timu au watu binafsi huvuka njia zinazochanganya urambazaji na shughuli mbalimbali, mara nyingi kutembea milimani, baiskeli za milimani na kupiga makasia. Ushirikiano, ustahimilivu na maamuzi salama ni muhimu; kila tukio lina kanuni maalumu."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Raid Gauloises yazinduliwa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
   }
 }
