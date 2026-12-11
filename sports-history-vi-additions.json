@@ -1926,5 +1926,913 @@
         ]
       ]
     }
+  },
+  "Slacklining": {
+    "vi": {
+      "title": "Đi dây thăng bằng Slackline",
+      "date": "Đầu thập niên 1980",
+      "place": "Yosemite, California, Hoa Kỳ",
+      "overview": [
+        "Slacklining xuất hiện từ cộng đồng leo núi ở Yosemite như một hoạt động riêng trên dây đai mềm. Khác đi dây căng truyền thống, dây đàn hồi chuyển động dưới chân vận động viên. Hoạt động giải trí mở rộng đến công viên, môi trường giáo dục và thể thức thi đấu chuyên biệt."
+      ],
+      "rules": [
+        "Các nội dung gồm giữ thăng bằng và trickline; tùy thể thức có thể đánh giá khoảng cách hoặc biểu diễn. Highline là biến thể riêng có nguy cơ cao, đòi hỏi chuyên môn và hệ thống an toàn."
+      ],
+      "timeline": [
+        [
+          "Đầu thập niên 1980",
+          "Xuất hiện hoạt động slacklining độc lập"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "vi": {
+      "title": "Đua xe công thức",
+      "date": "1950",
+      "place": "Silverstone, Vương quốc Anh (chặng vô địch F1 đầu tiên)",
+      "overview": [
+        "Đua xe công thức phát triển từ các cuộc đua Grand Prix ban đầu và sử dụng quy định kỹ thuật xác định xe đủ điều kiện. FIA khởi động giải vô địch thế giới Formula One năm 1950. Các công thức khác sau đó tạo ra nhiều cấp độ thi đấu và lộ trình phát triển tay đua."
+      ],
+      "rules": [
+        "Tay đua sử dụng xe một chỗ ngồi chuyên dụng trên đường đua có quản lý. Kết quả phụ thuộc vị trí về đích; mỗi giải có quy định kỹ thuật và thể thao riêng."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Giải vô địch thế giới Formula One đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "vi": {
+      "title": "Đua xe rally",
+      "date": "1911 (cột mốc Monte Carlo)",
+      "place": "Monaco và châu Âu",
+      "overview": [
+        "Các cuộc rally ban đầu kết hợp định hướng và di chuyển giữa các điểm kiểm tra. Rally Monte Carlo đầu tiên năm 1911 trở thành cột mốc. Các chặng đặc biệt tính giờ được đưa vào những thập niên sau chuyển trọng tâm sang tốc độ trên đường có kiểm soát; các giải quốc tế phát triển."
+      ],
+      "rules": [
+        "Tay lái và phụ lái phối hợp qua các chặng tính giờ. Tổng thời gian thấp nhất, gồm hình phạt, thường quyết định người thắng. Lái xe thi đấu chỉ thực hiện trên đường được cấp phép."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Rally Monte Carlo đầu tiên"
+        ],
+        [
+          "1953",
+          "Giải rally quốc tế FIA thời kỳ đầu"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "vi": {
+      "title": "Đua xe kart",
+      "date": "Thập niên 1950",
+      "place": "Hoa Kỳ",
+      "overview": [
+        "Karting hiện đại phát triển từ phương tiện cơ giới nhỏ do người đam mê ở Hoa Kỳ chế tạo trong thập niên 1950. Đường đua chuyên dụng và các hạng có tổ chức sau đó biến karting thành hình thức đua xe dễ tiếp cận. Nó trở thành môi trường đào tạo quan trọng cho nhiều tay đua đường trường chuyên dụng."
+      ],
+      "rules": [
+        "Tay đua thi đấu bằng xe nhẹ kiểu mở trên đường chuyên dụng. Hạng khác nhau theo tuổi, động cơ và thông số kỹ thuật; cuộc đua tuân theo quy định thể thao và an toàn."
+      ],
+      "timeline": [
+        [
+          "thập niên 1950",
+          "Phát triển xe kart hiện đại"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "vi": {
+      "title": "Drift xe",
+      "date": "Thập niên 1970 (nguồn gốc Nhật Bản); 2017 (cột mốc FIA)",
+      "place": "Nhật Bản",
+      "overview": [
+        "Drift phát triển từ văn hóa ô tô Nhật Bản thành thi đấu có chấm điểm. Các sự kiện chuyên nghiệp đưa hoạt động vào địa điểm có kiểm soát và các giải quốc tế mở rộng khán giả. Năm 2017 FIA đưa ra quy định thống nhất và tổ chức Intercontinental Drifting Cup đầu tiên tại Tokyo."
+      ],
+      "rules": [
+        "Trọng tài đánh giá việc lái xe trượt ngang có kiểm soát theo đường chạy, góc và kỹ thuật thực hiện. Thi đấu đơn và đôi có luật xác định; không thực hiện hoạt động trên đường công cộng."
+      ],
+      "timeline": [
+        [
+          "thập niên 1970",
+          "Nguồn gốc Nhật Bản"
+        ],
+        [
+          "2017",
+          "FIA Intercontinental Drifting Cup đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "vi": {
+      "title": "Đua mô tô địa hình Motocross",
+      "date": "1957 (giải vô địch thế giới)",
+      "place": "Châu Âu",
+      "overview": [
+        "Motocross phát triển từ các cuộc đua mô tô ngoài đường nhựa thời kỳ đầu. Các sự kiện đồng đội quốc tế giúp phổ biến môn này sau Thế chiến II. Giải châu Âu 500cc đạt quy chế vô địch thế giới năm 1957, tiếp theo là hạng 250cc năm 1962."
+      ],
+      "rules": [
+        "Tay đua thi đấu trên đường địa hình khép kín có mặt đất gồ ghề và chướng ngại vật. Kết quả phụ thuộc vị trí về đích và điểm vô địch. Trang bị bảo hộ và địa điểm có quản lý là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Giải vô địch thế giới 500cc"
+        ],
+        [
+          "1962",
+          "Giải vô địch thế giới 250cc"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "vi": {
+      "title": "Đua mô tô đường trường",
+      "date": "1949 (giải vô địch thế giới Grand Prix)",
+      "place": "Châu Âu",
+      "overview": [
+        "Đua đường trường xuất hiện cùng kỹ thuật mô tô ban đầu. Các cuộc đua có tổ chức phát triển thành Grand Prix quốc tế; FIM khởi động giải thế giới năm 1949. Các hạng kỹ thuật và đường đua chuyên dụng sau đó định hình đua mô tô hiện đại."
+      ],
+      "rules": [
+        "Tay đua thi đấu qua số vòng hoặc cự ly xác định. Các hạng kỹ thuật, vòng phân hạng và luật an toàn điều chỉnh thi đấu. Grand Prix hiện đại và các giải dựa trên xe sản xuất thương mại là những thể thức riêng."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Khởi động giải vô địch thế giới Road Racing Grand Prix"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "vi": {
+      "title": "Đua mô tô Speedway",
+      "date": "1936 (chung kết thế giới đầu tiên)",
+      "place": "Wembley, Luân Đôn, Vương quốc Anh; nguồn gốc quốc tế sớm hơn",
+      "overview": [
+        "Speedway mô tô phát triển từ đua đường đất tại nhiều quốc gia đầu thế kỷ XX. Thi đấu sân vận động có tổ chức lan rộng; Wembley tổ chức chung kết thế giới chính thức đầu tiên năm 1936. Các giải quốc tế phát triển quanh xe chuyên dụng và cuộc đua ngắn hình bầu dục."
+      ],
+      "rules": [
+        "Tay đua thi đấu từng lượt ngắn trên đường hình bầu dục có bề mặt tơi. Điểm được trao theo thứ tự về đích; thể thức vô địch tổng hợp nhiều lượt."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Chung kết thế giới chính thức đầu tiên tại Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "vi": {
+      "title": "Đua xe tăng tốc",
+      "date": "1951 (thành lập NHRA)",
+      "place": "Hoa Kỳ",
+      "overview": [
+        "Drag racing phát triển từ các cuộc thi tăng tốc và văn hóa hot rod ở Mỹ. Wally Parks thành lập NHRA năm 1951 nhằm tổ chức thi đấu có quy định và thúc đẩy tiêu chuẩn an toàn. Đường đua chuyên dụng và các hạng kỹ thuật giúp biến cuộc thi tự phát thành môn thể thao được công nhận."
+      ],
+      "rules": [
+        "Xe thi tăng tốc trên đường thẳng với cự ly xác định. Hệ thống tính giờ ghi thành tích và quyết định kết quả theo luật từng hạng. Chỉ đua trên đường chuyên dụng được cấp phép."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Thành lập NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "vi": {
+      "title": "Đua xe sức bền",
+      "date": "1923 (cột mốc Le Mans)",
+      "place": "Le Mans, Pháp",
+      "overview": [
+        "Đua sức bền thử thách hiệu suất duy trì và độ tin cậy cơ khí thay vì chỉ tốc độ. Cuộc đua 24 giờ Le Mans đầu tiên diễn ra ngày 26–27 tháng 5 năm 1923. Theo thời gian, sự kiện và các giải liên quan thúc đẩy phát triển độ bền xe, hiệu suất và chiến thuật đồng đội."
+      ],
+      "rules": [
+        "Các đội tìm cách hoàn thành quãng đường lớn nhất trong thời gian xác định theo luật từng hạng. Thay tay lái, dừng pit, độ tin cậy và quản lý cuộc đua ảnh hưởng kết quả."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Cuộc đua 24 giờ Le Mans đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "vi": {
+      "title": "Đua mô tô vượt chướng ngại Trial",
+      "date": "1964 (thử thách quốc tế); 1975 (giải thế giới)",
+      "place": "Châu Âu, đặc biệt Anh",
+      "overview": [
+        "Trial mô tô phát triển từ những bài kiểm tra sớm về độ tin cậy máy và khả năng điều khiển trên địa hình khó. Một giải thử thách quốc tế được thành lập năm 1964 và sau đó trở thành giải châu Âu. Quy chế giải thế giới tiếp nối năm 1975."
+      ],
+      "rules": [
+        "Tay đua vượt các đoạn chướng ngại đánh dấu, chú trọng thăng bằng và kiểm soát hơn tốc độ. Điểm phạt được tính cho lỗi như chạm chân xuống đất theo luật áp dụng."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Thành lập giải thử thách quốc tế"
+        ],
+        [
+          "1975",
+          "Giải vô địch thế giới FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
+  },
+  "Road cycling": {
+    "vi": {
+      "title": "Đua xe đạp đường trường",
+      "date": "1896 (cột mốc Olympic)",
+      "place": "Châu Âu; Athens, Hy Lạp (Olympic)",
+      "overview": [
+        "Đua xe đạp đường trường xuất hiện từ đua xe đạp thế kỷ XIX. Khi thiết kế xe và đường sá cải thiện, các cuộc đua dài trở nên phổ biến. Môn này xuất hiện tại Olympic hiện đại đầu tiên năm 1896; cơ cấu giải quốc tế phát triển sau khi UCI thành lập năm 1900."
+      ],
+      "rules": [
+        "Đua đường trường đề cao sức bền, chiến thuật và vị trí trong nhóm. Đua tính giờ so sánh thời gian cá nhân hoặc đội trên tuyến xác định. Đua nhiều chặng tổng hợp kết quả qua nhiều ngày."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic"
+        ],
+        [
+          "1900",
+          "Thành lập UCI"
+        ],
+        [
+          "1921",
+          "Giải vô địch thế giới đường trường nghiệp dư UCI đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "vi": {
+      "title": "Đua xe đạp lòng chảo",
+      "date": "1893 (cột mốc giải thế giới)",
+      "place": "Chicago, Hoa Kỳ; nguồn gốc sớm ở châu Âu và Mỹ",
+      "overview": [
+        "Đua xe đạp lòng chảo phát triển từ các cuộc đua trên đường hình bầu dục xây riêng. Giải thế giới năm 1893 tại Chicago là cột mốc quốc tế quan trọng. Môn này vào chương trình Olympic hiện đại năm 1896 và phát triển cả nội dung nước rút lẫn sức bền."
+      ],
+      "rules": [
+        "Tay đua sử dụng xe chuyên dụng trên đường velodrome nghiêng. Nước rút, truy đuổi, đua tính điểm và các nội dung khác thử thách những kết hợp khác nhau của tốc độ, sức bền và chiến thuật."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Giải thế giới lòng chảo tại Chicago"
+        ],
+        [
+          "1896",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "vi": {
+      "title": "Đua xe đạp địa hình",
+      "date": "Thập niên 1970 (phát triển hiện đại); 1990 (giải thế giới UCI)",
+      "place": "California, Hoa Kỳ; truyền thống địa hình rộng hơn",
+      "overview": [
+        "Đi xe đạp ngoài đường nhựa có trước xe đạp địa hình hiện đại. Trong thập niên 1970, cộng đồng đạp xe California giúp phát triển xe chuyên dụng cho địa hình gồ ghề. Thi đấu quốc tế mở rộng với giải thế giới UCI đầu tiên tại Durango năm 1990 và ra mắt Olympic năm 1996."
+      ],
+      "rules": [
+        "Cross-country kết hợp lên và xuống dốc qua địa hình đa dạng. Downhill chú trọng xuống dốc tính giờ; các thể thức như enduro kết hợp nhiều đoạn theo luật riêng."
+      ],
+      "timeline": [
+        [
+          "thập niên 1970",
+          "Phát triển xe đạp địa hình hiện đại"
+        ],
+        [
+          "1990",
+          "Giải thế giới UCI tại Durango"
+        ],
+        [
+          "1996",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "vi": {
+      "title": "Đua xe đạp BMX",
+      "date": "Thập niên 1970; 2008 (ra mắt Olympic)",
+      "place": "California, Hoa Kỳ",
+      "overview": [
+        "Bicycle motocross xuất hiện khi các tay đua xe đạp trẻ bắt chước đua mô tô trên đường đất. Các câu lạc bộ có tổ chức và xe đạp nhỏ chuyên dụng giúp BMX trở thành nội dung thi đấu độc lập. Môn này vào chương trình Olympic tại Bắc Kinh năm 2008."
+      ],
+      "rules": [
+        "Tay đua thi đấu cùng nhau trên đường ngắn có dốc nghiêng và chỗ nhảy. Tăng tốc, thăng bằng và điều khiển ảnh hưởng vị trí về đích. Luật yêu cầu trang bị bảo hộ."
+      ],
+      "timeline": [
+        [
+          "thập niên 1970",
+          "Phát triển đua BMX có tổ chức"
+        ],
+        [
+          "2008",
+          "Ra mắt Olympic tại Bắc Kinh"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "vi": {
+      "title": "BMX tự do",
+      "date": "Cuối thập niên 1970–1980; 2017 (giải thế giới UCI)",
+      "place": "Hoa Kỳ",
+      "overview": [
+        "BMX tự do phát triển khi người chơi khám phá kỹ thuật ngoài đua BMX. Đạp xe đường phố, dốc và công viên chuyên dụng thúc đẩy các phong cách mới. UCI đưa vào giải quốc tế năm 2017; thể thức park ra mắt tại Olympic Tokyo 2020 tổ chức năm 2021."
+      ],
+      "rules": [
+        "Thi đấu tự do đánh giá bài biểu diễn theo tiêu chí như độ khó, kỹ thuật và tính sáng tạo. Park dùng dốc và chướng ngại; các hình thức khác gồm flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Cột mốc giải thế giới UCI"
+        ],
+        [
+          "2021",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "vi": {
+      "title": "Đua xe đạp Cyclocross",
+      "date": "Đầu thế kỷ XX; 1950 (giải thế giới UCI)",
+      "place": "Pháp và Tây Âu",
+      "overview": [
+        "Cyclocross phát triển ở châu Âu từ đua xe đạp ngoài mùa giải qua cánh đồng và địa hình hỗn hợp. Môn này yêu cầu tay đua thích nghi với bùn, cỏ và chướng ngại thay vì dựa vào đường nhựa. Tổ chức quốc tế dẫn đến giải thế giới UCI đầu tiên tại Paris năm 1950."
+      ],
+      "rules": [
+        "Tay đua hoàn thành nhiều vòng trên đường hỗn hợp và có thể xuống xe để vượt chướng ngại. Kết quả phụ thuộc thứ hạng; khả năng điều khiển và nỗ lực lặp lại rất quan trọng."
+      ],
+      "timeline": [
+        [
+          "Đầu thế kỷ 20",
+          "Phát triển cyclocross"
+        ],
+        [
+          "1950",
+          "Giải thế giới UCI đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "vi": {
+      "title": "Đua xe đạp Gravel",
+      "date": "Thế kỷ XXI (thi đấu hiện đại); 2022 (giải thế giới UCI)",
+      "place": "Hoa Kỳ và phát triển quốc tế; Veneto, Ý (2022)",
+      "overview": [
+        "Đi xe trên đường không trải nhựa lâu đời như đua xe đạp đường trường. Thi đấu gravel hiện đại xuất hiện như thể thức riêng qua các cuộc đua sức bền trên đường hỗn hợp và phát triển xe chuyên dụng. Giải thế giới gravel UCI đầu tiên diễn ra tại Ý năm 2022."
+      ],
+      "rules": [
+        "Đua gravel kết hợp đường không trải nhựa, bề mặt mượt hơn và nhiều cự ly. Lựa chọn thiết bị cân bằng hiệu suất, sự thoải mái và điều khiển; các giải có thể khác nhau về hỗ trợ và luật đua."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XXI",
+          "Mở rộng các sự kiện gravel hiện đại"
+        ],
+        [
+          "2022",
+          "Giải vô địch thế giới gravel UCI đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "vi": {
+      "title": "Đua xe đạp Speedway",
+      "date": "Thập niên 1940–1950 (phát triển tổ chức hiện đại)",
+      "place": "Anh",
+      "overview": [
+        "Cycle speedway phát triển từ đua xe đạp lấy cảm hứng từ speedway mô tô. Môn này đặc biệt gắn với các câu lạc bộ cộng đồng Anh trong và sau Thế chiến II. Đường đua chuyên dụng và giải có tổ chức giúp biến cuộc đua tự phát thành môn thể thao có quản lý."
+      ],
+      "rules": [
+        "Tay đua thi từng lượt ngắn trên đường hình bầu dục nhỏ có bề mặt tơi. Xe chuyên dụng thường có một số truyền động và không phanh. Vị trí về đích mang lại điểm theo luật áp dụng."
+      ],
+      "timeline": [
+        [
+          "thập niên 1940–thập niên 1950",
+          "Phát triển các câu lạc bộ và đua có tổ chức ở Anh"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "vi": {
+      "title": "Chạy nước rút",
+      "date": "1896 (cột mốc Olympic hiện đại)",
+      "place": "Athens, Hy Lạp; nguồn gốc cổ xưa trên thế giới",
+      "overview": [
+        "Chạy cự ly ngắn đã tồn tại từ thời cổ đại. 100m và 400m được thi đấu tại Olympic hiện đại đầu tiên năm 1896. Đường chạy, thủ tục xuất phát và tính giờ điện tử được chuẩn hóa sau đó giúp so sánh kết quả tốt hơn."
+      ],
+      "rules": [
+        "Vận động viên chạy đua cự ly ngắn, thường là 100, 200 hoặc 400 mét ngoài trời. Thời gian về đích quyết định kết quả."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100m và 400m tại Olympic hiện đại"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "vi": {
+      "title": "Chạy cự ly trung bình",
+      "date": "1896 (cột mốc Olympic)",
+      "place": "Athens, Hy Lạp; truyền thống đua hiện đại ở Anh và nơi khác",
+      "overview": [
+        "Chạy cự ly trung bình phát triển qua các cuộc đua có tổ chức, gồm các cự ly theo đơn vị Anh. 800m và 1500m được đưa vào chương trình Olympic 1896. Nội dung 800m nữ vào Olympic năm 1928 và trở lại năm 1960."
+      ],
+      "rules": [
+        "Các cuộc đua như 800m và 1500m kết hợp tốc độ, sức bền và chọn vị trí chiến thuật. Người về đích hợp lệ đầu tiên thắng."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "800m và 1500m nam tại Olympic"
+        ],
+        [
+          "1928",
+          "Ra mắt 800m nữ tại Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "vi": {
+      "title": "Chạy đường dài",
+      "date": "1912 (cột mốc Olympic 5000m và 10000m)",
+      "place": "Stockholm, Thụy Điển; nguồn gốc sớm hơn trên thế giới",
+      "overview": [
+        "Chạy đường dài xuất hiện từ nhiều truyền thống thi đấu sức bền. 5000m và 10000m trở thành nội dung chạy piste tại Olympic Stockholm năm 1912. Giải quốc tế và đường chạy chuẩn hóa hỗ trợ phát triển đua cự ly dài hiện đại."
+      ],
+      "rules": [
+        "Vận động viên duy trì nhịp độ trên cự ly dài, cân bằng sức bền và thay đổi tốc độ chiến thuật. Đua piste và đua đường bộ là các môi trường thi đấu riêng."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Ra mắt 5000m và 10000m tại Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "vi": {
+      "title": "Marathon",
+      "date": "1896 (marathon hiện đại)",
+      "place": "Athens, Hy Lạp",
+      "overview": [
+        "Marathon hiện đại lấy cảm hứng từ truyền thuyết gắn với Marathon cổ đại, không phải cuộc đua Olympic cổ đại. Marathon Olympic hiện đại đầu tiên diễn ra năm 1896. Cự ly sử dụng tại Luân Đôn năm 1908 trở thành cơ sở chuẩn hóa 42,195 km năm 1921."
+      ],
+      "rules": [
+        "Marathon là cuộc đua sức bền 42,195 km trên tuyến được đo. Nhịp độ, chuẩn bị và bổ sung nước phù hợp rất quan trọng. Marathon nữ Olympic ra mắt năm 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Marathon Olympic đầu tiên"
+        ],
+        [
+          "1921",
+          "Chuẩn hóa cự ly"
+        ],
+        [
+          "1984",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "vi": {
+      "title": "Đi bộ thể thao",
+      "date": "Thế kỷ XIX (thi đi bộ có tổ chức)",
+      "place": "Anh; phát triển quốc tế sau đó",
+      "overview": [
+        "Đi bộ thi đấu phát triển từ phong trào đua đi bộ phổ biến ở Anh và nơi khác trong thế kỷ XIX. Đi bộ thể thao vào chương trình Olympic hiện đại với nội dung riêng năm 1908. Luật quốc tế sau đó phân biệt môn này với chạy."
+      ],
+      "rules": [
+        "Trọng tài đánh giá liệu người thi có duy trì tiếp xúc mặt đất theo quan sát bằng mắt thường và duỗi thẳng chân trước theo quy định hay không. Vi phạm chịu hình phạt."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XIX",
+          "Phong trào thi đi bộ phát triển"
+        ],
+        [
+          "1908",
+          "Nội dung đi bộ Olympic riêng"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "vi": {
+      "title": "Chạy vượt rào",
+      "date": "1896 (cột mốc Olympic 110m)",
+      "place": "Anh (nguồn gốc hiện đại); Athens, Hy Lạp (Olympic)",
+      "overview": [
+        "Chạy vượt rào phát triển trong điền kinh Anh thế kỷ XIX. 110m rào nam có mặt tại Olympic hiện đại đầu tiên năm 1896. Chiều cao, khoảng cách rào và luật làn chạy được chuẩn hóa sau đó hỗ trợ thi đấu quốc tế."
+      ],
+      "rules": [
+        "Vận động viên vượt một chuỗi rào trong khi đua với đối thủ. Cự ly gồm 100m, 110m và 400m, với thông số tùy nội dung."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt 110m rào nam tại Olympic"
+        ],
+        [
+          "1900",
+          "Ra mắt 400m rào nam tại Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "vi": {
+      "title": "Chạy vượt chướng ngại vật",
+      "date": "1920 (cột mốc Olympic 3000m)",
+      "place": "Anh (nguồn gốc); Antwerp, Bỉ (Olympic)",
+      "overview": [
+        "Tên steeplechase bắt nguồn từ các cuộc đua xuyên vùng nông thôn giữa các tháp chuông nhà thờ. Nội dung piste hiện đại phát triển từ đua vượt chướng ngại, thể thức 3000m nam xuất hiện tại Olympic 1920. Nội dung nữ ra mắt năm 2008."
+      ],
+      "rules": [
+        "Nội dung 3000m kết hợp chạy sức bền với rào cố định và hố nước. Khác chạy rào thông thường vì rào cứng, không đổ."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Thể thức 3000m tại Olympic"
+        ],
+        [
+          "2008",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "vi": {
+      "title": "Chạy việt dã",
+      "date": "Thế kỷ XIX (thi đấu hiện đại có tổ chức)",
+      "place": "Anh",
+      "overview": [
+        "Chạy việt dã phát triển từ trò chơi đuổi bắt ngoài trời và các cuộc đua câu lạc bộ ở Anh. Thi đấu quốc tế mở rộng trong thế kỷ XX; giải vô địch thế giới việt dã IAAF đầu tiên diễn ra năm 1973. Địa hình tự nhiên vẫn là yếu tố trung tâm của đường chạy."
+      ],
+      "rules": [
+        "Vận động viên đua trên nhiều bề mặt tự nhiên, thường có xếp hạng cá nhân và đồng đội. Cự ly và điều kiện đường chạy khác nhau giữa các giải."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XIX",
+          "Phát triển đua câu lạc bộ"
+        ],
+        [
+          "1973",
+          "Giải vô địch thế giới việt dã IAAF đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "vi": {
+      "title": "Nhảy xa",
+      "date": "1896 (cột mốc Olympic hiện đại)",
+      "place": "Hy Lạp cổ đại; Athens, Hy Lạp (1896)",
+      "overview": [
+        "Nhảy xa là một phần của năm môn phối hợp Hy Lạp cổ đại, khi vận động viên dùng tạ cầm tay. Nhảy xa hiện đại phát triển kỹ thuật khác và vào chương trình Olympic nam năm 1896. Thi đấu Olympic nữ bắt đầu năm 1948."
+      ],
+      "rules": [
+        "Vận động viên giậm nhảy trước vạch phạm quy và tiếp đất trong hố cát. Khoảng cách từ vạch giậm nhảy đến dấu tiếp đất gần nhất quyết định kết quả."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic nam"
+        ],
+        [
+          "1948",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "vi": {
+      "title": "Nhảy cao",
+      "date": "Đầu thế kỷ XIX; 1896 (Olympic)",
+      "place": "Scotland; Athens, Hy Lạp (1896)",
+      "overview": [
+        "Thi nhảy cao phổ biến ở Scotland đầu thế kỷ XIX. Nội dung nam vào Olympic hiện đại năm 1896, nữ năm 1928. Kỹ thuật Fosbury flop được chú ý toàn cầu tại Olympic 1968 và làm thay đổi kỹ thuật."
+      ],
+      "rules": [
+        "Vận động viên giậm bằng một chân để vượt xà ngang. Ba lần thất bại liên tiếp dẫn đến bị loại; độ cao hợp lệ lớn nhất là kết quả chính."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic nam"
+        ],
+        [
+          "1928",
+          "Ra mắt Olympic nữ"
+        ],
+        [
+          "1968",
+          "Fosbury flop được chú ý quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "vi": {
+      "title": "Nhảy ba bước",
+      "date": "1896 (ra mắt Olympic)",
+      "place": "Athens, Hy Lạp; truyền thống nhảy châu Âu sớm hơn",
+      "overview": [
+        "Nhảy ba bước bắt nguồn từ các cuộc thi nhảy truyền thống. Tại Olympic 1896, trình tự khác nội dung hiện đại. Trình tự hop, step và jump được chuẩn hóa năm 1908. Nhảy ba bước nữ trở thành nội dung Olympic năm 1996."
+      ],
+      "rules": [
+        "Vận động viên thực hiện liên tiếp một bước nhảy lò cò, một bước chuyển và một bước nhảy trước khi tiếp đất trong cát. Khoảng cách hợp lệ tốt nhất quyết định kết quả."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic"
+        ],
+        [
+          "1908",
+          "Chuẩn hóa trình tự hiện đại"
+        ],
+        [
+          "1996",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "vi": {
+      "title": "Nhảy sào",
+      "date": "1896 (cột mốc Olympic hiện đại)",
+      "place": "Châu Âu và Bắc Mỹ; Athens, Hy Lạp (1896)",
+      "overview": [
+        "Sào từng được dùng để vượt các chướng ngại tự nhiên. Thi nhảy sào theo độ cao phát triển thành nội dung điền kinh hiện đại và xuất hiện tại Olympic 1896. Chuyển từ sào cứng sang sào composite mềm làm thay đổi môn này. Nhảy sào nữ Olympic bắt đầu năm 2000."
+      ],
+      "rules": [
+        "Vận động viên dùng sào chuyên dụng vượt xà ngang và tiếp đất trên đệm bảo vệ. Độ cao hợp lệ lớn nhất là kết quả chính. Huấn luyện chuyên môn và cơ sở phù hợp là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic nam"
+        ],
+        [
+          "2000",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "vi": {
+      "title": "Đẩy tạ",
+      "date": "Thế kỷ XIX (phát triển hiện đại); 1896 (Olympic)",
+      "place": "Scotland; Athens, Hy Lạp (1896)",
+      "overview": [
+        "Thi đẩy đá có tiền thân cổ xưa. Đẩy tạ hiện đại phát triển một phần từ Highland Games của Scotland, nơi người thi đẩy vật nặng từ sau vạch. Đẩy tạ nam xuất hiện tại Olympic 1896, nữ năm 1948."
+      ],
+      "rules": [
+        "Vận động viên đẩy vật nặng hình cầu từ vai trong vòng tròn đánh dấu. Khoảng cách hợp lệ xa nhất thắng. Dụng cụ và quy định vòng tròn được chuẩn hóa theo hạng."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic nam"
+        ],
+        [
+          "1948",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
   }
 }
