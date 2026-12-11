@@ -5077,5 +5077,466 @@
         ]
       ]
     }
+  },
+  "Dressage": {
+    "hu": {
+      "title": "Díjlovaglás",
+      "date": "1912 (olimpiai bemutatkozás)",
+      "place": "Európai lovas hagyományok; Stockholm, Svédország",
+      "overview": [
+        "A díjlovaglás a klasszikus lovasművészetből és a lovasság kiképzéséből fejlődött ki. 1912-ben bekerült az olimpiai programba. A FEI 1921-ben alakult a nemzetközi lovassport megszervezésére."
+      ],
+      "rules": [
+        "A ló és a lovas előírt gyakorlatokat hajt végre. A bírók a pontosságot, az egyensúlyt és az összhangot értékelik; a lovak jólléte alapvető fontosságú."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "1921",
+          "A FEI megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "hu": {
+      "title": "Díjugratás",
+      "date": "1900 (korai olimpiai ugróversenyek)",
+      "place": "Európa; Párizs, Franciaország",
+      "overview": [
+        "A díjugratás a lovas akadályversenyekből nőtt ki. Ugróversenyek már az 1900-as párizsi olimpián szerepeltek, 1912-től pedig a szakág rendszeres része lett az olimpiai játékoknak. Az első FEI díjugrató-világbajnokságot 1953-ban Párizsban rendezték."
+      ],
+      "rules": [
+        "A ló és a lovas akadályokkal kialakított pályát teljesít. Az eredményeket a vonatkozó versenyforma szerint a hibapontok és az idő határozzák meg."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Korai olimpiai ugróversenyek"
+        ],
+        [
+          "1953",
+          "Az első FEI díjugrató-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "hu": {
+      "title": "Lovastusa (military)",
+      "date": "1912",
+      "place": "Stockholm, Svédország",
+      "overview": [
+        "A lovastusa a lovak és lovasok sokoldalúságát és állóképességét vizsgáló katonai próbákból alakult ki. Olimpiai bemutatkozására 1912-ben került sor. A modern verseny három egymást kiegészítő szakasszá fejlődött."
+      ],
+      "rules": [
+        "A díjlovaglás, a terepverseny és a díjugratás különböző képességeket tesz próbára. A szakaszok hibapontjait összesítik; a lovakat állatorvosi ellenőrzések és állatjólléti szabályok védik."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "hu": {
+      "title": "Lovaspóló",
+      "date": "Ősi gyökerek; a pontos dátum bizonytalan",
+      "place": "Ázsia; későbbi nemzetközi fejlődés",
+      "overview": [
+        "A lovaspóló ősi ázsiai lovas labdajátékokból nőtt ki. Pontos eredete bizonytalan. A modern klubpóló a 19. században Indiában és Nagy-Britanniában terjedt el, majd nemzetközileg fejlődött tovább."
+      ],
+      "rules": [
+        "A szabadtéri pólóban két négyfős lovascsapat ütőkkel juttatja a labdát az ellenfél kapujába. A mérkőzések chukka nevű játékrészekre oszlanak."
+      ],
+      "timeline": [
+        [
+          "19. század",
+          "A modern klubpóló elterjedése"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "hu": {
+      "title": "Lóversenyzés",
+      "date": "Ősi gyökerek; 18. század (brit fejlődés)",
+      "place": "Ősi hagyományok világszerte; Nagy-Britannia",
+      "overview": [
+        "A lóversenyzésnek számos társadalomban vannak ókori előzményei. A szervezett lóversenyek a 18. században a brit sportkultúra jelentős részévé váltak, egyre formálisabb szabályokkal és versenyrendezvényekkel."
+      ],
+      "rules": [
+        "A lovak meghatározott távon versenyeznek, az eredményt a befutási sorrend határozza meg. A sík- és akadályversenyek külön előírásokkal rendelkeznek. Az állatorvosi felügyelet és az állatok jólléte nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "18. század",
+          "A szervezett brit lóversenyek fellendülése"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "hu": {
+      "title": "Lovastorna (voltizsálás)",
+      "date": "1920 (olimpiai mérföldkő); 1983 (FEI-elismerés)",
+      "place": "Európa; Antwerpen, Belgium (1920)",
+      "overview": [
+        "A lovastorna a lovon végzett tornagyakorlatokból és lovas hagyományokból fejlődött ki. Egy rokon lovastornaverseny az 1920-as antwerpeni olimpián szerepelt. A FEI 1983-ban ismerte el a modern lovastornát."
+      ],
+      "rules": [
+        "Az egyéni versenyzők vagy csapatok tornagyakorlatokat mutatnak be egy körön mozgó, futószárazó által vezetett lovon. Az értékelés figyelembe veszi a kivitelezést, a művészi teljesítményt és a ló mozgását."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olimpiai lovastornaverseny"
+        ],
+        [
+          "1983",
+          "A szakág FEI-elismerése"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "hu": {
+      "title": "Távlovaglás",
+      "date": "1982 (FEI-elismerés)",
+      "place": "Nemzetközi fejlődés",
+      "overview": [
+        "A hosszú távú lovaglás a közlekedésben és a katonai menetelésben gyökerezik. A modern távlovagló-versenyek szabályozott állóképességi próbákká fejlődtek. A FEI 1982-ben ismerte el a távlovaglást."
+      ],
+      "rules": [
+        "A ló és a lovas meghatározott hosszú távot teljesít. Állatorvosi ellenőrzések vizsgálják, hogy a ló alkalmas-e a folytatásra. A célba érkezési idő csak a versenyszabályok és a ló jóllétét védő előírások betartásával értékelhető."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "A szakág FEI-elismerése"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "hu": {
+      "title": "Sakk",
+      "date": "1924 (a FIDE megalapítása)",
+      "place": "India és Ázsia (korai gyökerek); Párizs, Franciaország (1924)",
+      "overview": [
+        "A sakk régebbi ázsiai táblajátékokból fejlődött ki, és modern formájának nagy részét Európában nyerte el a 15. század végére. A FIDE nemzetközi szövetséget 1924-ben Párizsban alapították."
+      ],
+      "rules": [
+        "Két játékos eltérő szabályok szerint mozgatja a figurákat egy 64 mezős sakktáblán. A cél a mattadás; a játszma döntetlennel is végződhet."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "A FIDE megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "hu": {
+      "title": "Go",
+      "date": "Ősi gyökerek; 1982 (IGF)",
+      "place": "Kína; később Japán, Korea és az egész világ",
+      "overview": [
+        "A go az ókori Kínában alakult ki, és Kelet-Ázsia-szerte sajátos hagyományokat teremtett. Keletkezésének pontos dátuma nem ismert. A Nemzetközi Go Szövetséget 1982-ben Tokióban alapították."
+      ],
+      "rules": [
+        "A játékosok felváltva helyeznek fekete és fehér köveket egy általában 19 × 19-es rácsra. A cél a területek ellenőrzése és az ellenfél köveinek elfogása az alkalmazott pontozási szabályok szerint."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Az IGF megalapítása Tokióban"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "hu": {
+      "title": "E-sport (elektronikus sportok)",
+      "date": "1972 (korai dokumentált verseny)",
+      "place": "Stanford Egyetem, Kalifornia, USA",
+      "overview": [
+        "1972. október 19-én a Stanford Egyetemen rendezték meg az egyik korai dokumentált videojáték-versenyt, amelynek játéka a Spacewar! volt. A játéktermi versenyek, a hálózatba kapcsolt számítógépek és az online többjátékos játékok később elősegítették a profi ligák és nemzetközi versenyek kialakulását."
+      ],
+      "rules": [
+        "Egyének vagy csapatok az adott videojáték szabályai szerint versenyeznek. Fontos a sportszerűség, a csalás elleni védelem, a versenyformátumok és a játékosok egészsége."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Spacewar-verseny a Stanford Egyetemen"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "hu": {
+      "title": "Breaking (breaktánc)",
+      "date": "1970-es évek",
+      "place": "Bronx, New York, USA",
+      "overview": [
+        "A breaking Bronxban, a hiphopkultúra részeként fejlődött ki, amelyet a zene, a táncos közösségek és a kreatív párharcok alakítottak. Később szervezett nemzetközi versenyek indultak. Olimpiai bemutatkozására 2024-ben Párizsban került sor."
+      ],
+      "rules": [
+        "A táncosok párharcokban versenyeznek, zenére improvizálnak, bemutatva technikájukat, eredetiségüket, zeneiségüket és kivitelezésüket. Az értékelési rendszerek versenyenként eltérnek."
+      ],
+      "timeline": [
+        [
+          "1970-es évek",
+          "A breaking kialakulása"
+        ],
+        [
+          "2024",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "hu": {
+      "title": "Táncsport",
+      "date": "20. század",
+      "place": "Európa; nemzetközi fejlődés",
+      "overview": [
+        "A versenyszerű társastánc tánciskolák, klubok és nemzetközi rendezvények révén fejlődött a 20. században. A nemzetközi szervezetek egységesítették a szabályokat és az értékelést, majd fokozatosan a Táncsport Világszövetségévé alakultak."
+      ],
+      "rules": [
+        "Párok vagy csoportok zenére mutatnak be táncokat. A standard és latin-amerikai szakágak sajátos stílusokkal rendelkeznek; a bírók az időzítést, technikát, koordinációt és előadásmódot értékelik."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Korai televíziós verseny Németországban"
+        ],
+        [
+          "2012",
+          "A WDSF név felvétele"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "hu": {
+      "title": "Műrepülés",
+      "date": "1960 (első világbajnokság)",
+      "place": "Pozsony, Csehszlovákia (1960)",
+      "overview": [
+        "A műrepülés a korai repülőbemutatókból és a szervezett precíziós repülésből fejlődött ki. A FAI 1960-ban Pozsonyban rendezte meg az első műrepülő-világbajnokságot. A motoros és motor nélküli műrepülés külön versenykategóriákat alakított ki."
+      ],
+      "rules": [
+        "A pilóták előírt vagy szabadon összeállított műrepülő figurákat mutatnak be szabályozott légtérben. A bírók a pontosságot és a kivitelezést értékelik. Szakszerű képzés és a repülésbiztonsági előírások betartása nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Az első FAI-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "hu": {
+      "title": "Repülőversenyzés",
+      "date": "1909 (korai nemzetközi mérföldkő)",
+      "place": "Reims, Franciaország",
+      "overview": [
+        "A repülőversenyek röviddel a motoros repülés kezdetei után alakultak ki. Az 1909-es nagy, Reims közelében rendezett repülőtalálkozón gyorsasági versenyek is szerepeltek. A későbbi rendezvények elősegítették a repülőgépek teljesítményének javítását és a speciális versenygépek fejlesztését."
+      ],
+      "rules": [
+        "A repülőgépek kijelölt pályákon vagy az idő ellen versenyeznek az adott rendezvény szabályai szerint. Alapvető fontosságúak a repülési jogosultságok, az ellenőrzött légtér és a biztonsági felügyelet."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Reimsi repülőtalálkozó"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "hu": {
+      "title": "Discgolf",
+      "date": "1976 (a PDGA megalapítása)",
+      "place": "USA",
+      "overview": [
+        "A discgolf a repülő koronggal célra játszott szabadidős játékokból alakult ki. A szervezett versenyek az 1970-es években jelentek meg a speciális célokkal és pályákkal együtt. A Professional Disc Golf Association 1976-ban alakult."
+      ],
+      "rules": [
+        "A játékosok kijelölt kosarak felé dobják a korongokat, és minden szakaszt a lehető legkevesebb dobással próbálnak teljesíteni. Általában a legalacsonyabb összesített dobásszám nyer."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "A PDGA megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "hu": {
+      "title": "Kötélhúzás",
+      "date": "1900 (olimpiai bemutatkozás)",
+      "place": "Hagyományos gyökerek világszerte; Párizs, Franciaország (1900)",
+      "overview": [
+        "A kötélhúzás számos kultúrában hosszú hagyományokra tekint vissza. 1900 és 1920 között az olimpiai program része volt. A nemzetközi kötélhúzó szövetséget 1960-ban Londonban alapították."
+      ],
+      "rules": [
+        "A csapatok a kötél ellentétes végeit húzzák, hogy a megjelölt szakaszt egy meghatározott vonalon túlra mozdítsák. A versenyeken súlycsoportokat, előírt csapatlétszámot és biztonsági szabályokat alkalmaznak."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "1920",
+          "Utolsó olimpiai szereplés"
+        ],
+        [
+          "1960",
+          "A TWIF megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "hu": {
+      "title": "Trambulintorna",
+      "date": "1964 (első világbajnokság)",
+      "place": "London, Egyesült Királyság (1964)",
+      "overview": [
+        "A trambulintorna a trambulinugrás másik megnevezése, nem a katalógus Trampoline tételétől különálló sport. Az első világbajnokságot 1964-ben Londonban rendezték meg. A nemzetközi irányítás 1998-ban beolvadt a FIG-be, az olimpiai verseny pedig 2000-ben következett."
+      ],
+      "rules": [
+        "A sportolók kontrollált légi akrobatikus gyakorlatokat mutatnak be trambulinon. A tágabb versenycsoport egyéni és szinkronugrást, dupla minitrambulint és tumblingot foglal magában. A szakértői felügyelet nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Az első világbajnokság"
+        ],
+        [
+          "1998",
+          "Beolvadás a FIG-be"
+        ],
+        [
+          "2000",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
