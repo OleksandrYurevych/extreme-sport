@@ -19850,6 +19850,32 @@
         ]
       ],
       "title": "Langebaanschaatsen"
+    },
+    "sv": {
+      "date": "1893 (officiellt världsmästerskap)",
+      "place": "Amsterdam, Nederländerna; äldre nordeuropeiska traditioner",
+      "overview": [
+        "Skridskoåkning på frusna vattendrag fyllde praktiska behov i århundraden. Nederländska långfärdstraditioner illustrerar övergången till organiserad tävling. Efter att internationell organisering inletts 1892 stod Amsterdam värd för ISU:s officiella världsmästerskap 1893."
+      ],
+      "rules": [
+        "Åkarna tävlar mot klockan på en oval bana, vanligen 400 meter lång. Distanslopp prövar tempohållning, teknik och uthållighet; masstart har ett annat format."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Officiellt ISU-världsmästerskap"
+        ],
+        [
+          "1924",
+          "Olympisk vinterdebut"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU – Hastighetsåkningens ursprung",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
     }
   },
   "Biathlon": {
@@ -20343,6 +20369,36 @@
         ]
       ],
       "title": "Biatlon"
+    },
+    "sv": {
+      "date": "1960 (modern olympisk debut)",
+      "place": "Skandinavien (rötter); Squaw Valley, USA (olympisk debut)",
+      "overview": [
+        "Skidskytte växte fram ur nordiska skidtraditioner för jakt och militära förflyttningar. Militärpatrull vid vinter-OS 1924 var en föregångare till dagens tävlingar. Den moderna individuella OS-grenen debuterade 1960; damernas grenar följde 1992."
+      ],
+      "rules": [
+        "Utövarna kombinerar längdskidåkning och målskytte. Bommar ger tids- eller distansstraff beroende på gren. Formaten omfattar distans, sprint, jaktstart, masstart och stafett."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Militärpatrull i Chamonix"
+        ],
+        [
+          "1960",
+          "Modern olympisk debut"
+        ],
+        [
+          "1992",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU – Olympisk historia",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
     }
   },
   "Cross-country skiing": {
@@ -20772,6 +20828,32 @@
         ]
       ],
       "title": "Langlaufen"
+    },
+    "sv": {
+      "date": "Tidigt 1800-tal (organiserade lopp)",
+      "place": "Skandinavien",
+      "overview": [
+        "Skidor har använts som transportmedel i årtusenden. Skandinaviska tävlingstraditioner utvecklades till organiserade lopp i början av 1800-talet. Grundandet av FIS i Chamonix 1924 främjade internationell standardisering, och längdskidåkning ingick i dessa första vinterspel."
+      ],
+      "rules": [
+        "Åkarna färdas över varierad snötäckt terräng med klassisk eller fri teknik. Tävlingarna omfattar sprint, distanslopp och stafetter med olika startformer."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Första vinter-OS och grundandet av FIS"
+        ],
+        [
+          "1952",
+          "Damernas OS-grenar"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia – Längdskidåkning",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
     }
   },
   "Alpine skiing": {
@@ -21265,6 +21347,36 @@
         ]
       ],
       "title": "Alpineskiën"
+    },
+    "sv": {
+      "date": "1911 (tidigt dokumenterat störtlopp)",
+      "place": "Montana, Schweiz",
+      "overview": [
+        "Alpin tävlingsåkning utvecklades ur fritidsskidåkning i bergsområden. Ett dokumenterat störtlopp ägde rum i Montana 1911, följt av en slalomtävling i Mürren 1922. Alpin skidåkning infördes i OS 1936 som en kombinationstävling."
+      ],
+      "rules": [
+        "Skidåkarna åker nedför markerade banor mot klockan. Störtlopp och super-G betonar fart; slalom och storslalom betonar kontrollerade svängar genom portar."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Störtlopp i Montana"
+        ],
+        [
+          "1922",
+          "Slalom i Mürren"
+        ],
+        [
+          "1936",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia – Alpin skidåkning",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
     }
   },
   "Snowboarding": {
@@ -21694,6 +21806,32 @@
         ]
       ],
       "title": "Snowboarden"
+    },
+    "sv": {
+      "date": "1965 (Snurfer-prototyp)",
+      "place": "Michigan, USA",
+      "overview": [
+        "Snowboardåkning utvecklades ur experiment med att åka sidledes på snö. Sherman Poppens Snurfer-prototyp från 1965 var en viktig milstolpe, men inte den moderna snowboardens enda föregångare. Senare utrustning och organiserade tävlingar utvidgade disciplinen, som infördes i vinter-OS 1998 i Nagano."
+      ],
+      "rules": [
+        "Åkarna använder en bräda för att ta sig nedför snötäckt terräng. Tävlingsformer omfattar tidtagna lopp, snowboardcross och bedömda freestylegrenar som halfpipe och slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Snurfer-prototyp"
+        ],
+        [
+          "1998",
+          "Olympisk debut i Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian – Snowboardåkning",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
     }
   },
   "Bobsleigh": {
@@ -22123,6 +22261,32 @@
         ]
       ],
       "title": "Bobsleeën"
+    },
+    "sv": {
+      "date": "1897 (första klubben)",
+      "place": "St. Moritz, Schweiz",
+      "overview": [
+        "Bob utvecklades ur nöjesåkning med kälke i de schweiziska Alperna. Vintergäster bidrog till organiserade lopp och specialbyggda styrbara kälkar. St. Moritz Bobsleigh Club grundades 1897, och sporten ingick i de första vinterspelen 1924."
+      ],
+      "rules": [
+        "Besättningarna åker nedför en specialbyggd isbana i en styrbar bob. Startacceleration, styrning och jämna spårval påverkar sluttiden. Formaten omfattar tvåmannabob, fyrmannabob och monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Klubben i St. Moritz grundas"
+        ],
+        [
+          "1924",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Schweiziska nationalmuseet – Bobsportens födelse",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
     }
   },
   "Curling": {
@@ -22616,6 +22780,36 @@
         ]
       ],
       "title": "Curling"
+    },
+    "sv": {
+      "date": "1838 (formellt antagande av regler)",
+      "place": "Edinburgh, Skottland; äldre skotska traditioner",
+      "overview": [
+        "Curling utvecklades på frusna skotska vattendrag innan konstis fanns. Skotska klubbar organiserade spelet och nybyggare förde det till andra länder. Grand Caledonian Curling Club, grundad i Edinburgh 1838, antog formella regler som möjliggjorde enhetliga tävlingar."
+      ],
+      "rules": [
+        "Lagen låter stenar glida mot ett cirkulärt mål som kallas boet. Sopning kan påverka stenens färd. Efter varje omgång tilldelas poäng för stenar som ligger närmare mitten än motståndarnas närmaste sten."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Grand Caledonian Curling Club grundas"
+        ],
+        [
+          "1924",
+          "Olympisk tävling"
+        ],
+        [
+          "1998",
+          "Återkomst som medaljsport"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling – Historia",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
     }
   },
   "Diving": {
@@ -23045,6 +23239,32 @@
         ]
       ],
       "title": "Schoonspringen"
+    },
+    "sv": {
+      "date": "1904 (olympisk debut)",
+      "place": "Europa; St. Louis, USA (olympisk debut)",
+      "overview": [
+        "Modernt tävlingssimhopp utvecklades ur simning och europeiska gymnastiktraditioner. Den första OS-medverkan 1904 markerade övergången till internationellt erkänd tävling. Sporten utvecklade därefter standardiserade redskap, svårighetsgrader och bedömning."
+      ],
+      "rules": [
+        "Simhoppare utför akrobatiska rörelser från svikt eller plattform. Domarna bedömer utförande och svårighet; i synkroniserade grenar bedöms även samordning."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olympisk debut"
+        ],
+        [
+          "2000",
+          "Synkroniserade simhopp införs i OS-programmet"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics – Historia",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
     }
   },
   "Artistic swimming": {
@@ -23538,6 +23758,36 @@
         ]
       ],
       "title": "Artistiek zwemmen"
+    },
+    "sv": {
+      "date": "1923 (vattenbalettklubb)",
+      "place": "Chicago, USA; bredare internationella rötter",
+      "overview": [
+        "Konstsim utvecklades ur vattenbalett och vattenuppvisningar. Katherine Curtis grundade en klubb vid University of Chicago 1923, och hennes grupp uppträdde vid världsutställningen i Chicago 1934. Internationella mästerskap och olympiskt erkännande förvandlade uppvisningstraditionen till en bedömd sport."
+      ],
+      "rules": [
+        "Utövarna framför koreograferade vattenprogram till musik. Svårighet, utförande och konstnärlig presentation bedöms enligt tävlingsreglerna."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Vattenbalettklubb i Chicago"
+        ],
+        [
+          "1973",
+          "Världsmästerskap"
+        ],
+        [
+          "1984",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB – Konstsimmets historia",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
     }
   },
   "Water polo": {
@@ -23967,6 +24217,32 @@
         ]
       ],
       "title": "Waterpolo"
+    },
+    "sv": {
+      "date": "1900 (olympisk milstolpe)",
+      "place": "Storbritannien (moderna rötter); Paris, Frankrike (OS)",
+      "overview": [
+        "Vattenpolo utvecklades ur brittiska vattenbollspel under 1800-talet. Tidiga varianter skilde sig från dagens reglerade bassängsport. Internationell tävling främjade gemensamma regler, och herrarnas gren infördes vid OS i Paris 1900. Damernas olympiska tävling följde ett sekel senare."
+      ],
+      "rules": [
+        "Två lag försöker göra mål genom att kasta en boll i motståndarnas mål. Simning, passningar och försvarspositionering är viktiga; regelbrott och bollinnehavets längd regleras."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Herrarnas olympiska debut"
+        ],
+        [
+          "2000",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics – Historia",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
     }
   },
   "Rowing": {
@@ -24396,6 +24672,32 @@
         ]
       ],
       "title": "Roeien"
+    },
+    "sv": {
+      "date": "1829 (Oxford–Cambridge-kapplöpningen)",
+      "place": "England; äldre roddtraditioner världen över",
+      "overview": [
+        "Rodd har använts för transport och handel i årtusenden. Modern tävlingsrodd utvecklades i England, där den första roddtävlingen mellan Oxford och Cambridge hölls 1829. Internationell organisering inleddes i Turin 1892 och främjade standardiserade lopp och internationella regattor."
+      ],
+      "rules": [
+        "Besättningarna driver båtar med åror och sitter med ryggen i färdriktningen. I enkelårad rodd används en åra per roddare, i sculling två. Båtklasserna omfattar individuella grenar och laggrenar."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Första roddtävlingen Oxford–Cambridge"
+        ],
+        [
+          "1892",
+          "Internationellt förbund grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing – Historia",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
     }
   },
   "Surfing": {
@@ -24825,6 +25127,32 @@
         ]
       ],
       "title": "Surfen"
+    },
+    "sv": {
+      "date": "Uråldriga traditioner; 1964 (världsmästerskap)",
+      "place": "Polynesien, särskilt Hawaii; Manly, Australien (1964)",
+      "overview": [
+        "Vågsurfning har djupa rötter i polynesisk kultur, särskilt på Hawaii, och kan inte knytas till ett enskilt uppfinningsår. Moderna brädor, internationella resor och organiserade tävlingar utvidgade surfningen under 1900-talet. Mästerskapen i Manly 1964 var en internationell milstolpe."
+      ],
+      "rules": [
+        "Surfare rider på brytande vågor och bedöms i tävling efter manövrernas kvalitet, svårighet och utförande. Brädklasser och bedömningskriterier varierar mellan grenarna."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Världsmästerskap i Manly"
+        ],
+        [
+          "2021",
+          "Olympisk debut vid Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA – Världsmästerskapsserien",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
     }
   },
   "Windsurfing": {
@@ -25254,6 +25582,32 @@
         ]
       ],
       "title": "Windsurfen"
+    },
+    "sv": {
+      "date": "1960-talet (modern segelbrädeutveckling)",
+      "place": "USA och andra tidiga utvecklingscentrum",
+      "overview": [
+        "Vindsurfning växte fram ur experiment som kombinerade segling och brädåkning. Flera uppfinnare bidrog med tidiga konstruktioner, vilket gör en ensam upphovsman omstridd. Jim Drake och Hoyle Schweitzer lämnade in en amerikansk patentansökan 1968; kommersiell produktion hjälpte sporten att spridas internationellt."
+      ],
+      "rules": [
+        "Utövarna styr en bräda med ett rörligt segel. Tävlingsgrenarna omfattar bansegling, slalom, vågsegling och freestyle. Utrustningsklasser och regler varierar."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Drake och Schweitzers patentansökan"
+        ],
+        [
+          "1984",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall – Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
     }
   },
   "Kitesurfing": {
@@ -25683,6 +26037,32 @@
         ]
       ],
       "title": "Kitesurfen"
+    },
+    "sv": {
+      "date": "1984 (patentansökan för uppblåsbar drake)",
+      "place": "Frankrike; senare internationell utveckling",
+      "overview": [
+        "Drakdriven färd på vatten har flera föregångare. År 1984 lämnade de franska bröderna Bruno och Dominique Legaignoux in en patentansökan för en uppblåsbar drake som bidrog till att lösa problemet med att starta om draken från vattnet. Kommersiell utrustning kom under 1990-talet och tävlingsformerna spreds internationellt."
+      ],
+      "rules": [
+        "Åkarna använder en dragdrake för att färdas över vattnet på en bräda. Racing, freestyle och vågsurfning har olika format. Professionell undervisning och lämpliga förhållanden är viktiga för säkerheten."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Patentansökan för uppblåsbar drake"
+        ],
+        [
+          "1997",
+          "Kommersiell utrustning från Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines – Kitesurfningens historia",
+          "https://windlines.org/kite/"
+        ]
+      ]
     }
   },
   "Freediving": {
@@ -26048,6 +26428,28 @@
         ]
       ],
       "title": "Freediving"
+    },
+    "sv": {
+      "date": "Uråldrigt ursprung; 1992 (AIDA grundas)",
+      "place": "Medelhavet, Östasien, Stillahavsområdet och andra regioner",
+      "overview": [
+        "Dykning med andhållning har länge använts för insamling, fiske och andra praktiska ändamål i många kulturer. Rekordförsök och organiserade tävlingar under 1900-talet förvandlade delar av traditionen till tävlingsfridykning. AIDA grundades 1992 för att utveckla regler och tillsyn."
+      ],
+      "rules": [
+        "Bassänggrenar mäter tid eller sträcka; djupgrenar mäter djup enligt fastställda regler. Andhållningsdykning medför risk för medvetslöshet och drunkning och får aldrig utövas ensam; utbildad säkerhetspersonal är nödvändig."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "AIDA grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society – Färdighetsutveckling inom fridykning",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
     }
   },
   "Skateboarding": {
@@ -26477,6 +26879,32 @@
         ]
       ],
       "title": "Skateboarden"
+    },
+    "sv": {
+      "date": "1950-talet",
+      "place": "Kalifornien, USA",
+      "overview": [
+        "Skateboardåkning växte fram ur experiment med hjulförsedda brädor och Kaliforniens surfkultur. Surfare ville återskapa känslan av vågsurfning på land. Ingen enskild uppfinnare är säkert fastställd. Kommersiella brädor, förbättrade hjul och särskilda parker bidrog till en global sport."
+      ],
+      "rules": [
+        "Street- och parktävlingar belönar kontrollerade trick, svårighet och utförande. Skateboard gjorde olympisk debut vid Tokyo 2020, som hölls 2021."
+      ],
+      "timeline": [
+        [
+          "1950-talet",
+          "Tidig kommersiell utveckling"
+        ],
+        [
+          "2021",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian – Skateboards och uppfinningar",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
     }
   },
   "Mountaineering": {
@@ -26906,6 +27334,32 @@
         ]
       ],
       "title": "Alpinisme"
+    },
+    "sv": {
+      "date": "1786 (historisk bestigning)",
+      "place": "Mont Blanc, Alperna",
+      "overview": [
+        "Människor besteg berg av praktiska och kulturella skäl långt före fritidsalpinismen. Jacques Balmat och Michel-Gabriel Paccard nådde Mont Blancs topp 1786, en milstolpe i utforskningen av Alperna. Under 1800-talet bildades klubbar, bland annat Alpine Club 1857, som bidrog till att popularisera aktiviteten."
+      ],
+      "rules": [
+        "Alpinism kombinerar färd i bergsterräng, orientering och klättring. Den styrs inte av ett universellt tävlingsformat. Väder, höjd och terräng skapar allvarliga risker som kräver utbildning och professionellt omdöme."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Första dokumenterade bestigningen av Mont Blanc"
+        ],
+        [
+          "1857",
+          "Alpine Club grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club – Den första bestigningen av Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
     }
   },
   "Sport climbing": {
@@ -27335,6 +27789,32 @@
         ]
       ],
       "title": "Sportklimmen"
+    },
+    "sv": {
+      "date": "1985 (tävlingsmilstolpe)",
+      "place": "Bardonecchia, Italien",
+      "overview": [
+        "Sportklättring utvecklades ur klippklättring med ökande betoning på idrottslig prestation och standardiserade leder. SportRoccia-tävlingen 1985 markerade en vändpunkt i internationell tävling. Konstgjorda klätterväggar möjliggjorde därefter mer enhetliga tävlingar oberoende av naturlig terräng."
+      ],
+      "rules": [
+        "Ledklättring mäter hur långt man kommer på en led; speedklättring jämför tider; bouldering bedömer genomförandet av korta problem. Varje gren har egna poäng- och säkerhetsregler."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "SportRoccia-tävlingen"
+        ],
+        [
+          "2021",
+          "Olympisk debut vid Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOK – Klättermästerskapens historia",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
     }
   },
   "Bouldering": {
@@ -27764,6 +28244,32 @@
         ]
       ],
       "title": "Boulderen"
+    },
+    "sv": {
+      "date": "1998 (formellt erkännande som tävlingsgren)",
+      "place": "Internationella klätterkretsar; äldre rötter i Europa och USA",
+      "overview": [
+        "Bouldering började som klättring på korta klipproblem, både som träning och som självständig aktivitet. Dess exakta ursprung kan inte tillskrivas en enda person. Internationell tävling erkände bouldering som en egen gren 1998, följd av världscuptävlingar 1999."
+      ],
+      "rules": [
+        "Utövarna försöker klara korta, utmanande leder som kallas problem. Poängräkningen tar hänsyn till avklarade problem, mellangrepp och antal försök enligt formatet. Mattor och lämplig tillsyn minskar men eliminerar inte skaderisken."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Formellt erkännande som tävlingsgren"
+        ],
+        [
+          "1999",
+          "Första världscuptävlingarna i bouldering"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council – Tävlingsklättringens historia",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
     }
   },
   "Skydiving": {
@@ -28193,6 +28699,32 @@
         ]
       ],
       "title": "Parachutespringen"
+    },
+    "sv": {
+      "date": "1797 (dokumenterad fallskärmsmilstolpe)",
+      "place": "Paris, Frankrike",
+      "overview": [
+        "André-Jacques Garnerin genomförde en historisk fallskärmsnedstigning från en ballong den 22 oktober 1797. Detta var en milstolpe för fallskärmshoppning, inte början på modern tävlingshoppning. Under 1900-talet möjliggjorde flyg- och fallskärmsteknik organiserade fritids- och tävlingsgrenar."
+      ],
+      "rules": [
+        "Tävlingsgrenarna omfattar precisionslandning, formationshoppning och artistiska grenar. Aktiviteten medför allvarliga risker och kräver certifierad undervisning, lämplig utrustning och efterlevnad av luftfartsbestämmelser."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Garnerins dokumenterade nedstigning"
+        ],
+        [
+          "1900-talet",
+          "Organiserad fallskärmssport utvecklas"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI – 1797: det första moderna fallskärmshoppet",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
     }
   },
   "Paragliding": {
