@@ -71414,6 +71414,32 @@
           "https://www.fis-ski.com/freestyle-freeski"
         ]
       ]
+    },
+    "nl": {
+      "date": "Jaren 1960–1970; 1992 (olympisch medailledebuut)",
+      "place": "Noord-Amerika; Albertville, Frankrijk (1992)",
+      "overview": [
+        "Freestyleskiën ontstond uit expressief skiën en acrobatische wedstrijden in Noord-Amerika en Europa. Moguls werd in 1992 een olympisch medailleonderdeel, gevolgd door aerials in 1994. Latere wedstrijdvormen breidden de sport uit."
+      ],
+      "rules": [
+        "Moguls, aerials, skicross en freeski combineren tijdmeting, jurybeoordeling en wedstrijdpositie op verschillende manieren."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympisch medailledebuut moguls"
+        ],
+        [
+          "1994",
+          "Olympisch debuut aerials"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
     }
   },
   "Short track speed skating": {
@@ -71808,6 +71834,32 @@
         [
           "2022",
           "Ολυμπιακό ντεμπούτο μεικτής σκυταλοδρομίας"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1992 (olympisch medailledebuut)",
+      "place": "Noord-Amerika; Albertville, Frankrijk",
+      "overview": [
+        "Shorttrack ontwikkelde zich uit indoor schaatswedstrijden met massastart, vooral in Noord-Amerika. Internationale wedstrijden groeiden gedurende de twintigste eeuw. In 1992 werd het een olympische medaillesport."
+      ],
+      "rules": [
+        "Schaatsers rijden gezamenlijk op een compacte ovale ijsbaan. Individuele wedstrijden en aflossingen vereisen snelheid, positionering en naleving van contactregels."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympisch medailledebuut"
+        ],
+        [
+          "2022",
+          "Olympisch debuut gemengde aflossing"
         ]
       ],
       "sources": [
@@ -72218,6 +72270,32 @@
           "https://www.ibsf.org/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1928 (olympisch debuut)",
+      "place": "St. Moritz, Zwitserland",
+      "overview": [
+        "Skeleton ontstond uit recreatieve sledewedstrijden in de Zwitserse Alpen. De sport stond op de Winterspelen van 1928 en 1948 in St. Moritz en keerde in 2002 terug op het programma."
+      ],
+      "rules": [
+        "Atleten dalen op een speciale slee met het gezicht naar beneden en het hoofd vooruit een gekoelde baan af. De gezamenlijke tijden bepalen de uitslag."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Olympisch debuut"
+        ],
+        [
+          "2002",
+          "Olympische terugkeer"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
     }
   },
   "Luge": {
@@ -72620,6 +72698,32 @@
           "https://www.fil-luge.org/en/about-fil/history"
         ]
       ]
+    },
+    "nl": {
+      "date": "19e eeuw; 1964 (olympisch debuut)",
+      "place": "Europese Alpen; Innsbruck, Oostenrijk",
+      "overview": [
+        "Rodelen ontstond uit traditionele slederitten en georganiseerde Alpenwedstrijden. De internationale federatie FIL werd in 1957 opgericht en rodelen werd in 1964 olympisch."
+      ],
+      "rules": [
+        "Atleten dalen met de voeten vooruit op een slee een speciaal ontworpen baan af. De tijden over de voorgeschreven afdalingen bepalen de uitslag."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Oprichting FIL"
+        ],
+        [
+          "1964",
+          "Olympisch debuut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
     }
   },
   "Ski mountaineering": {
@@ -72962,6 +73066,28 @@
           "https://www.ismf-ski.org/"
         ]
       ]
+    },
+    "nl": {
+      "date": "20e eeuw (georganiseerde wedstrijden)",
+      "place": "Europese Alpen",
+      "overview": [
+        "Skialpinisme ontstond uit praktisch wintervervoer in de bergen en alpiene tochten. Georganiseerde duurwedstrijden en internationaal bestuur hielpen wedstrijdvormen vastleggen."
+      ],
+      "rules": [
+        "Atleten beklimmen en dalen bergparcoursen af op speciale ski’s, met sommige gedeelten te voet. Wedstrijdvormen verschillen; lawineveiligheid en bergveiligheid zijn essentieel."
+      ],
+      "timeline": [
+        [
+          "20e eeuw",
+          "Ontwikkeling georganiseerde wedstrijden"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
     }
   },
   "Ice climbing": {
@@ -73296,6 +73422,28 @@
         [
           "20th century",
           "Ανάπτυξη του αγωνιστικού κλάδου"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "20e eeuw",
+      "place": "Alpengebieden; internationale ontwikkeling",
+      "overview": [
+        "IJsklimmen ontwikkelde zich uit alpinisme op gletsjers en bevroren watervallen. Specialistische uitrusting en kunstmatige wedstrijdstructuren hielpen sportieve vormen ontstaan. De UIAA organiseert internationale wedstrijden."
+      ],
+      "rules": [
+        "Bij leadwedstrijden wordt de voortgang op een route beoordeeld, bij snelheidswedstrijden de tijd. Specialistische training en gecontroleerde veiligheidssystemen zijn essentieel."
+      ],
+      "timeline": [
+        [
+          "20e eeuw",
+          "Ontwikkeling als wedstrijddiscipline"
         ]
       ],
       "sources": [
@@ -73706,6 +73854,32 @@
           "https://worldbandy.com/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1891 (Engelse codificatie)",
+      "place": "Engeland; Noord-Europa",
+      "overview": [
+        "Bandy ontstond uit eerdere stok-en-balspelen op ijs. Engelse regels werden in 1891 vastgelegd; de sport raakte vooral in Noord-Europa ingeburgerd. De internationale federatie werd in 1955 opgericht."
+      ],
+      "rules": [
+        "Teams van elf schaatsen op een groot ijsveld en gebruiken sticks om een bal in het doel van de tegenstander te spelen."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Engelse regels vastgelegd"
+        ],
+        [
+          "1955",
+          "Oprichting internationale federatie"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
     }
   },
   "Inline skating": {
@@ -74040,6 +74214,28 @@
         [
           "1980s",
           "Ανάπτυξη των σύγχρονων πατινιών inline"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Jaren 1980 (moderne popularisering)",
+      "place": "Minnesota, VS; eerdere Europese ontwerpen",
+      "overview": [
+        "Inline skates bestonden al vóór de twintigste eeuw, maar moderne ontwerpen werden populair door verbeteringen van de gebroeders Olson in de jaren tachtig. Recreatief skaten ontwikkelde zich naast snelheids- en artistieke disciplines."
+      ],
+      "rules": [
+        "Schaatsers dragen schoenen met wielen in één lijn. Snelheids-, artistieke en agressieve disciplines hebben verschillende wedstrijdregels."
+      ],
+      "timeline": [
+        [
+          "Jaren 1980",
+          "Ontwikkeling moderne inline skates"
         ]
       ],
       "sources": [
@@ -74450,6 +74646,32 @@
           "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1935",
+      "place": "Chicago, VS",
+      "overview": [
+        "Roller derby begon in 1935 als commercieel duurrolschaatsspektakel van Leo Seltzer. Het groeide uit tot een contactsport voor teams. Een heropleving vanuit de gemeenschap in het begin van de 21e eeuw maakte wedstrijden op vlakke banen populair."
+      ],
+      "rules": [
+        "Teams rijden op een ovale baan. Aangewezen scorende spelers verdienen punten door tegenstanders reglementair te passeren, terwijl blockers hun teamgenoten ondersteunen binnen de contactregels."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Vroeg evenement in Chicago"
+        ],
+        [
+          "2005",
+          "WFTDA neemt huidige naam aan"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
     }
   },
   "Canyoning": {
@@ -74784,6 +75006,28 @@
         [
           "1970s",
           "Ανάπτυξη οργανωμένης ψυχαγωγικής διάσχισης φαραγγιών"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Jaren 1970 (georganiseerde recreatieve ontwikkeling)",
+      "place": "Spanje en Frankrijk",
+      "overview": [
+        "Het verkennen van kloven heeft oudere wortels in geografie en alpinisme. In de jaren zeventig begonnen berggidsen en speleologie-instructeurs recreatief canyoning te organiseren in de Sierra de Guara en de Zuid-Franse Alpen."
+      ],
+      "rules": [
+        "Deelnemers doorkruisen natuurlijke kloven door te wandelen, zwemmen en gecontroleerde touwtechnieken te gebruiken. Er is geen universele wedstrijdvorm. Professionele begeleiding en beoordeling van water- en weerrisico’s zijn essentieel."
+      ],
+      "timeline": [
+        [
+          "Jaren 1970",
+          "Ontwikkeling georganiseerd recreatief canyoning"
         ]
       ],
       "sources": [
@@ -75194,6 +75438,32 @@
           "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
         ]
       ]
+    },
+    "nl": {
+      "date": "1912 (olympisch debuut)",
+      "place": "Europese rijtradities; Stockholm, Zweden",
+      "overview": [
+        "Dressuur ontwikkelde zich uit klassieke rijkunst en cavalerietraining. De discipline werd in 1912 olympisch. In 1921 werd de FEI opgericht om de internationale paardensport te organiseren."
+      ],
+      "rules": [
+        "Paard en ruiter voeren voorgeschreven bewegingen uit. Juryleden beoordelen nauwkeurigheid, balans en harmonie; paardenwelzijn is fundamenteel."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisch debuut"
+        ],
+        [
+          "1921",
+          "Oprichting FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
     }
   },
   "Show jumping": {
@@ -75596,6 +75866,32 @@
           "https://www.fei.org/history/fei-world-championships/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1900 (vroege olympische springwedstrijden)",
+      "place": "Europa; Parijs, Frankrijk",
+      "overview": [
+        "Springconcours ontstond uit hinderniswedstrijden te paard. Springonderdelen verschenen op de Spelen van Parijs in 1900 en werden vanaf 1912 een vast olympisch onderdeel. Het eerste FEI-wereldkampioenschap springen vond in 1953 in Parijs plaats."
+      ],
+      "rules": [
+        "Paard en ruiter leggen een hindernisparcours af. Strafpunten en tijd bepalen de uitslag volgens de toepasselijke wedstrijdvorm."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Vroege olympische springwedstrijden"
+        ],
+        [
+          "1953",
+          "Eerste FEI-wereldkampioenschap springen"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
     }
   },
   "Eventing": {
@@ -75930,6 +76226,28 @@
         [
           "1912",
           "Ολυμπιακό ντεμπούτο"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1912",
+      "place": "Stockholm, Zweden",
+      "overview": [
+        "Eventing ontstond uit militaire proeven van veelzijdigheid en uithoudingsvermogen van paarden en ruiters. Het olympische debuut vond plaats in 1912. De moderne wedstrijd ontwikkelde zich tot drie elkaar aanvullende onderdelen."
+      ],
+      "rules": [
+        "Dressuur, crosscountry en springen toetsen verschillende vaardigheden. Strafpunten worden opgeteld; veterinaire controles en welzijnsregels beschermen de paarden."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisch debuut"
         ]
       ],
       "sources": [
@@ -76280,6 +76598,28 @@
           "https://polomuseum.org/history-of-polo/"
         ]
       ]
+    },
+    "nl": {
+      "date": "Oude oorsprong; exacte datum onzeker",
+      "place": "Azië; latere internationale ontwikkeling",
+      "overview": [
+        "Polo ontstond uit oude balspelen te paard in Azië. De exacte oorsprong is onzeker. Modern clubpolo verspreidde zich in de negentiende eeuw via India en Groot-Brittannië en ontwikkelde zich daarna internationaal."
+      ],
+      "rules": [
+        "Bij buitenpolo gebruiken twee teams van vier ruiters mallets om een bal in het doel van de tegenstander te spelen. Wedstrijden zijn verdeeld in perioden die chukka’s heten."
+      ],
+      "timeline": [
+        [
+          "19e eeuw",
+          "Uitbreiding modern clubpolo"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
     }
   },
   "Horse racing": {
@@ -76614,6 +76954,28 @@
         [
           "18th century",
           "Επέκταση των οργανωμένων βρετανικών ιπποδρομιών"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Oude oorsprong; 18e eeuw (Britse ontwikkeling)",
+      "place": "Wereldwijde oude tradities; Groot-Brittannië",
+      "overview": [
+        "Paardenrennen heeft oude voorlopers in vele samenlevingen. Georganiseerde races werden in de achttiende eeuw een belangrijk onderdeel van de Britse sportcultuur, met steeds formelere regels en bijeenkomsten."
+      ],
+      "rules": [
+        "Paarden strijden over een voorgeschreven afstand; de aankomstvolgorde bepaalt de uitslag. Vlakke races en hindernisrennen hebben afzonderlijke regels. Veterinair toezicht en dierenwelzijn zijn essentieel."
+      ],
+      "timeline": [
+        [
+          "18e eeuw",
+          "Uitbreiding georganiseerde Britse paardenrennen"
         ]
       ],
       "sources": [
@@ -77024,6 +77386,32 @@
           "https://academic.oup.com/edited-volume/63510/chapter/580711980"
         ]
       ]
+    },
+    "nl": {
+      "date": "1920 (olympische mijlpaal); 1983 (erkenning FEI)",
+      "place": "Europa; Antwerpen, België (1920)",
+      "overview": [
+        "Voltige ontstond uit gymnastische oefeningen te paard en rijtradities. Een verwante voltigewedstrijd verscheen op de Spelen van Antwerpen in 1920. De FEI erkende de moderne voltige in 1983."
+      ],
+      "rules": [
+        "Individuen of teams voeren gymnastische oefeningen uit op een paard dat onder leiding van een longeur in een cirkel beweegt. De jury beoordeelt uitvoering, artistieke presentatie en beweging van het paard."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympische voltigewedstrijd"
+        ],
+        [
+          "1983",
+          "Erkenning als FEI-discipline"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
     }
   },
   "Endurance riding": {
@@ -77358,6 +77746,28 @@
         [
           "1982",
           "Αναγνώριση του αγωνίσματος από τη FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1982 (erkenning FEI)",
+      "place": "Internationale ontwikkeling",
+      "overview": [
+        "Langeafstandsrijden heeft wortels in vervoer en militaire reizen. Moderne endurancewedstrijden ontwikkelden zich tot gereglementeerde uithoudingsproeven. De FEI erkende endurance in 1982."
+      ],
+      "rules": [
+        "Paard en ruiter leggen een vastgesteld langeafstandsparcours af. Veterinaire controles beoordelen of het paard verder kan. De eindtijd telt alleen in combinatie met naleving van welzijns- en wedstrijdregels."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Erkenning als FEI-discipline"
         ]
       ],
       "sources": [
@@ -77708,6 +78118,28 @@
           "https://www.fide.com/about-fide/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1924 (oprichting FIDE)",
+      "place": "India en Azië (vroege wortels); Parijs, Frankrijk (1924)",
+      "overview": [
+        "Schaken ontwikkelde zich uit eerdere Aziatische bordspelen en kreeg tegen het einde van de vijftiende eeuw in Europa grotendeels zijn moderne vorm. De internationale federatie FIDE werd in 1924 in Parijs opgericht."
+      ],
+      "rules": [
+        "Twee spelers verplaatsen stukken volgens afzonderlijke regels op een bord met 64 velden. Het doel is schaakmat; partijen kunnen ook in remise eindigen."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Oprichting FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
     }
   },
   "Go": {
@@ -78050,6 +78482,28 @@
           "https://intergofed.org/history/"
         ]
       ]
+    },
+    "nl": {
+      "date": "Oude oorsprong; 1982 (IGF)",
+      "place": "China; later Japan, Korea en wereldwijd",
+      "overview": [
+        "Go ontstond in het oude China en ontwikkelde verschillende tradities in Oost-Azië. De precieze uitvindingsdatum is onbekend. De internationale gofederatie werd in 1982 in Tokio opgericht."
+      ],
+      "rules": [
+        "Spelers plaatsen om beurten zwarte en witte stenen op een raster, meestal 19 bij 19. Het doel is gebied beheersen en vijandelijke stenen slaan volgens de toepasselijke telregels."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Oprichting IGF in Tokio"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
     }
   },
   "Esports": {
@@ -78384,6 +78838,28 @@
         [
           "1972",
           "Τουρνουά Spacewar στο Στάνφορντ"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1972 (vroeg gedocumenteerd toernooi)",
+      "place": "Stanford University, Californië, VS",
+      "overview": [
+        "Een vroeg gedocumenteerd videogametoernooi vond op 19 oktober 1972 plaats op Stanford, met Spacewar! Arcadecompetities, netwerkcomputers en online multiplayerspellen maakten later professionele competities en internationale wedstrijden mogelijk."
+      ],
+      "rules": [
+        "Individuen of teams spelen videogames volgens spelspecifieke regels. Fair play, controles tegen valsspelen, toernooivormen en spelerswelzijn zijn belangrijk."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Spacewar-toernooi op Stanford"
         ]
       ],
       "sources": [
@@ -78794,6 +79270,32 @@
           "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
         ]
       ]
+    },
+    "nl": {
+      "date": "Jaren 1970",
+      "place": "Bronx, New York, VS",
+      "overview": [
+        "Breaking ontstond in de Bronx als onderdeel van de hiphopcultuur, gevormd door muziek, dansgemeenschappen en creatieve battles. Georganiseerde internationale wedstrijden volgden. De discipline debuteerde op de Olympische Spelen van Parijs 2024."
+      ],
+      "rules": [
+        "Dansers strijden in battles, improviseren op muziek en tonen techniek, originaliteit, muzikaliteit en uitvoering. Beoordelingssystemen verschillen per evenement."
+      ],
+      "timeline": [
+        [
+          "Jaren 1970",
+          "Ontstaan van breaking"
+        ],
+        [
+          "2024",
+          "Olympisch debuut"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
     }
   },
   "DanceSport": {
@@ -79196,6 +79698,32 @@
           "https://www.worlddancesport.org/WDSF/History/History"
         ]
       ]
+    },
+    "nl": {
+      "date": "20e eeuw",
+      "place": "Europa; internationale ontwikkeling",
+      "overview": [
+        "Wedstrijdstijldansen ontwikkelde zich in de twintigste eeuw via dansscholen, clubs en internationale evenementen. Internationale organisaties harmoniseerden regels en jurering en ontwikkelden zich uiteindelijk tot de World DanceSport Federation."
+      ],
+      "rules": [
+        "Paren of groepen dansen op muziek. Standaard- en Latijns-Amerikaanse disciplines hebben eigen stijlen; juryleden beoordelen timing, techniek, coördinatie en presentatie."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Vroege televisiewedstrijd in Duitsland"
+        ],
+        [
+          "2012",
+          "Naam WDSF aangenomen"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
     }
   },
   "Sport aerobatics": {
@@ -79530,6 +80058,28 @@
         [
           "1960",
           "Πρώτο παγκόσμιο πρωτάθλημα της FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1960 (eerste wereldkampioenschap)",
+      "place": "Bratislava, Tsjecho-Slowakije (1960)",
+      "overview": [
+        "Kunstvliegen ontstond uit vroege luchtvaartdemonstraties en georganiseerd precisievliegen. De FAI organiseerde het eerste wereldkampioenschap kunstvliegen in Bratislava in 1960. Motor- en zweefkunstvliegen ontwikkelden afzonderlijke wedstrijdcategorieën."
+      ],
+      "rules": [
+        "Piloten voeren voorgeschreven of vrij samengestelde reeksen vliegfiguren uit in gereguleerd luchtruim. Juryleden beoordelen precisie en uitvoering. Professionele opleiding en luchtvaartveiligheid zijn essentieel."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Eerste FAI-wereldkampioenschap"
         ]
       ],
       "sources": [
@@ -79880,6 +80430,28 @@
           "https://airandspace.si.edu/explore/stories/air-racing"
         ]
       ]
+    },
+    "nl": {
+      "date": "1909 (vroege internationale mijlpaal)",
+      "place": "Reims, Frankrijk",
+      "overview": [
+        "Luchtraces ontstonden kort na de opkomst van de gemotoriseerde luchtvaart. De grote luchtvaartbijeenkomst bij Reims in 1909 omvatte snelheidswedstrijden. Latere evenementen stimuleerden verbeteringen in vliegtuigprestaties en speciale raceontwerpen."
+      ],
+      "rules": [
+        "Vliegtuigen strijden op aangewezen parcoursen of tegen de klok volgens specifieke wedstrijdregels. Vliegbevoegdheden, gecontroleerd luchtruim en veiligheidstoezicht zijn fundamenteel."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Luchtvaartbijeenkomst Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
     }
   },
   "Disc golf": {
@@ -80214,6 +80786,28 @@
         [
           "1976",
           "Ίδρυση της PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1976 (oprichting PDGA)",
+      "place": "Verenigde Staten",
+      "overview": [
+        "Discgolf ontstond uit recreatieve doelspelen met vliegende schijven. In de jaren zeventig ontstonden georganiseerde toernooien, speciale doelen en parcoursen. De Professional Disc Golf Association werd in 1976 opgericht."
+      ],
+      "rules": [
+        "Spelers werpen schijven naar aangewezen korven en proberen elke hole in zo weinig mogelijk worpen af te leggen. De laagste totaalscore wint doorgaans."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Oprichting PDGA"
         ]
       ],
       "sources": [
@@ -80684,6 +81278,36 @@
           "https://www.olympedia.org/sports/TOW"
         ]
       ]
+    },
+    "nl": {
+      "date": "1900 (olympisch debuut)",
+      "place": "Wereldwijde traditionele oorsprong; Parijs, Frankrijk (1900)",
+      "overview": [
+        "Touwtrekken kent lange tradities in vele culturen. Het stond van 1900 tot en met 1920 op het olympische programma. De internationale federatie TWIF werd in 1960 in Londen opgericht."
+      ],
+      "rules": [
+        "Teams trekken aan tegenovergestelde uiteinden van een touw om een gemarkeerd gedeelte voorbij een bepaalde lijn te bewegen. Wedstrijden hanteren gewichtsklassen, vastgelegde teamgroottes en veiligheidsregels."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisch debuut"
+        ],
+        [
+          "1920",
+          "Laatste olympische deelname"
+        ],
+        [
+          "1960",
+          "Oprichting TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
     }
   },
   "Trampolining": {
@@ -81138,6 +81762,36 @@
         [
           "2000",
           "Ολυμπιακό ντεμπούτο"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1964 (eerste wereldkampioenschappen)",
+      "place": "Londen, Verenigd Koninkrijk (1964)",
+      "overview": [
+        "Trampolinespringen is een andere benaming voor trampolinegymnastiek en geen afzonderlijke sport ten opzichte van het catalogusitem Trampoline. De eerste wereldkampioenschappen werden in 1964 in Londen gehouden. Het internationale bestuur werd in 1998 geïntegreerd in de FIG, gevolgd door olympische wedstrijden in 2000."
+      ],
+      "rules": [
+        "Atleten voeren gecontroleerde luchtoefeningen op een trampoline uit. De bredere wedstrijdgroep omvat individuele en synchrone trampoline, dubbele minitrampoline en tumbling. Deskundig toezicht is essentieel."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Eerste wereldkampioenschappen"
+        ],
+        [
+          "1998",
+          "Integratie in FIG"
+        ],
+        [
+          "2000",
+          "Olympisch debuut"
         ]
       ],
       "sources": [
