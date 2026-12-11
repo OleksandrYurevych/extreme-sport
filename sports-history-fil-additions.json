@@ -4222,5 +4222,673 @@
         ]
       ]
     }
+  },
+  "Aikido": {
+    "fil": {
+      "title": "Aikido",
+      "date": "Ika-20 siglo",
+      "place": "Japan",
+      "overview": [
+        "Binuo ni Morihei Ueshiba ang aikido mula sa mga tradisyon ng pakikipaglaban sa Japan at sa kaniyang pilosopiya ng pagkakaisa. Binuksan ang Kobukan dojo noong 1931. Kalaunan ay lumaganap ang sining sa iba't ibang bansa sa pamamagitan ng mga paaralan at samahan."
+      ],
+      "rules": [
+        "Binibigyang-diin ng maraming paaralan ang kooperatibong pagsasanay, balanse, kontroladong galaw at kagandahang-asal sa halip na kompetisyon. May mga estilong may kompetitibong format."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Itinatag ang Kobukan dojo"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "fil": {
+      "title": "Krav Maga",
+      "date": "Kalagitnaan ng ika-20 siglo",
+      "place": "Central Europe at Israel",
+      "overview": [
+        "Malaki ang papel ni Imi Lichtenfeld sa pagbuo ng Krav Maga, mula sa kaniyang karanasan sa pisikal na pagsasanay at pagtatanggol sa sarili. Umunlad ang sistema sa Israel at kalaunan ay pinalawak sa pagtuturo sa mga sibilyan."
+      ],
+      "rules": [
+        "Pangunahin itong sistema ng pagtatanggol sa sarili at hindi isang pamantayang kompetitibong isport. Nagkakaiba ang kurikulum ng mga paaralan; binibigyang-diin sa pinangangasiwaang pagsasanay ang kaligtasan at pag-iwas sa di-kinakailangang tunggalian."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Paglawak ng pagtuturo sa mga sibilyan"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "fil": {
+      "title": "Cheerleading",
+      "date": "1898 (maagang yugto ng organisasyon)",
+      "place": "Minnesota, USA",
+      "overview": [
+        "Umunlad ang organisadong cheerleading sa paligid ng mga isport sa pamantasan sa America. Iniuugnay ang University of Minnesota sa isang mahalagang maagang pangyayari noong 1898. Kalaunan, naging hiwalay na isport ang mga kompetitibong rutina; itinatag ang ICU noong 2004."
+      ],
+      "rules": [
+        "Gumaganap ang mga koponan ng magkakaugnay na rutina na may pagtalon, sayaw, tumbling at reguladong panggrupong elemento. Nag-iiba ang paghusga at mga kinakailangan sa kaligtasan ayon sa dibisyon."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Mahalagang yugto sa Minnesota"
+        ],
+        [
+          "2004",
+          "Itinatag ang ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "fil": {
+      "title": "Paglangoy sa bukas na tubig",
+      "date": "1991 (mahalagang yugto ng kampeonato sa mundo)",
+      "place": "Pandaigdigang pag-unlad",
+      "overview": [
+        "May mahabang kasaysayan ang mga karera sa paglangoy sa ilog, lawa at dagat. Isinama ang open water swimming sa pandaigdigang kampeonato sa aquatics noong 1991. Unang ginanap sa Olimpiko ang 10 km marathon swimming sa Beijing noong 2008."
+      ],
+      "rules": [
+        "Tinatapos ng mga manlalangoy ang minarkahang ruta sa likas na katubigan. Nakaaapekto sa pagganap ang nabigasyon, tibay at mga kondisyon; mahalaga ang organisadong suporta sa pagsagip."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Kampeonato sa mundo"
+        ],
+        [
+          "2008",
+          "Unang marathon swimming sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "fil": {
+      "title": "Canoe sprint",
+      "date": "1936 (unang medal event sa Olimpiko)",
+      "place": "Europe; Berlin, Germany (1936)",
+      "overview": [
+        "Umunlad ang kompetitibong pagsagwan sa payapang tubig mula sa mas lumang tradisyon ng canoe at kayak. Nagsimula ang pandaigdigang organisasyon noong 1924, sinundan ng medal event sa Olimpiko noong 1936 at unang kampeonato sa mundo sa Sweden noong 1938."
+      ],
+      "rules": [
+        "Nag-uunahan ang mga atleta sa mga itinakdang lane sa payapang tubig. Dalawa ang talim ng sagwan ng kayak, samantalang isa ang sa sprint canoe; nag-iiba ang klase ng bangka at distansiya."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Itinatag ang pandaigdigang pederasyon"
+        ],
+        [
+          "1936",
+          "Unang medal event sa Olimpiko"
+        ],
+        [
+          "1938",
+          "Unang kampeonato sa mundo"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "fil": {
+      "title": "Canoe slalom",
+      "date": "1933",
+      "place": "Switzerland",
+      "overview": [
+        "Lumitaw ang canoe slalom sa Switzerland bilang katumbas ng ski slalom para sa tag-init at umunlad bilang disiplina sa rumaragasang tubig. Nagsimula ang kampeonato sa mundo noong 1949. Lumitaw ito sa Olimpiko noong 1972 at permanenteng bumalik noong 1992."
+      ],
+      "rules": [
+        "Dumaraan ang mga tagasagwan sa sunod-sunod na gate sa rutang may umaagos na tubig. Oras at parusa ang nagtatakda ng resulta. Mahalaga ang mga nakalaang pasilidad at sinanay na tauhan sa kaligtasan."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Maagang paligsahan"
+        ],
+        [
+          "1949",
+          "Kampeonato sa mundo"
+        ],
+        [
+          "1972",
+          "Unang paglahok sa Olimpiko"
+        ],
+        [
+          "1992",
+          "Permanenteng pagbabalik sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
+  },
+  "Kayaking": {
+    "fil": {
+      "title": "Kayaking",
+      "date": "Tradisyonal na pinagmulan sa Arctic; 1866 (mahalagang yugto ng club)",
+      "place": "Mga rehiyon ng Arctic; London, UK (1866)",
+      "overview": [
+        "Malalim ang ugat ng kayak sa mga katutubong mamamayan ng Arctic, kabilang ang mga komunidad ng Inuit. Nakatulong ang libangang pagsagwan sa Europe noong ika-19 na siglo sa pagtatatag ng mga club; itinatag sa London ang Royal Canoe Club noong 1866. Kabilang sa makabagong kayaking ang paglilibot, kayaking sa dagat at mga kompetitibong disiplina."
+      ],
+      "rules": [
+        "Pinauusad ang kayak gamit ang sagwang may dalawang talim. Malaki ang pagkakaiba ng libangan at kompetitibong format; mahalaga ang pagsasanay, kagamitang pampalutang at angkop na kondisyon."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Itinatag ang Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "fil": {
+      "title": "Paglalayag",
+      "date": "1900",
+      "place": "Paris, France (unang paglahok sa Olimpiko)",
+      "overview": [
+        "Umunlad ang paglalayag mula sa praktikal na nabigasyon at libangang karera ng yate. Nagsimula ang paligsahan sa Olimpiko noong 1900, at itinatag ang pandaigdigang namamahalang organisasyon sa Paris noong 1907. Malaki ang naging pagbabago sa disenyo ng bangka at mga klase ng paligsahan."
+      ],
+      "rules": [
+        "Ginagamit ng mga tripulante ang lakas ng hangin upang sundan ang minarkahang ruta. Magkaiba ang pagmamarka sa fleet racing at match racing; sentral ang panahon at taktikal na pagpapasiya."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Unang paglahok sa Olimpiko"
+        ],
+        [
+          "1907",
+          "Itinatag ang pandaigdigang namamahalang organisasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "fil": {
+      "title": "Stand-up paddleboarding (SUP)",
+      "date": "2012 (mahalagang yugto ng kampeonato sa mundo)",
+      "place": "Hawaii at pandaigdigang pag-unlad",
+      "overview": [
+        "May mga naunang anyo sa iba't ibang kultura ang pagtayo sa board habang nagsasagwan. Malawak na iniugnay ang makabagong SUP sa kultura ng surfing sa Hawaii at umunlad ito bilang mga disiplina ng karera at pagsakay sa alon. Inorganisa ng ISA ang unang kampeonato sa mundo noong 2012."
+      ],
+      "rules": [
+        "Nakatayo ang atleta sa board at gumagamit ng sagwan. Sa karera, mahalaga ang bilis ng pagtatapos, samantalang sa SUP surfing ay sinusuri ang pagsakay sa alon. Mahalaga ang kagamitang pampalutang at angkop na kondisyon."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Unang kampeonato sa mundo ng ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "fil": {
+      "title": "Water skiing",
+      "date": "1922",
+      "place": "Lake Pepin, Minnesota, USA",
+      "overview": [
+        "Pinasimulan ni Ralph Samuelson ang makabagong water skiing sa Minnesota noong 1922. Nakatulong ang mga pagtatanghal sa pagpapalaganap nito sa sumunod na mga dekada, at umunlad ang organisadong kompetisyon kasabay ng libangang paggamit ng bangkang de-motor."
+      ],
+      "rules": [
+        "Hinihila ng bangka ang atletang nakasuot ng espesyal na ski. Kabilang sa tradisyonal na torneo ang slalom, tricks at jumping na may magkakaibang tuntunin sa puntos. Mahalaga ang itinakdang katubigan at sinanay na pangangasiwa."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Ipinakita ni Samuelson ang water skiing"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "fil": {
+      "title": "Wakeboarding",
+      "date": "1985 (mahalagang yugto ng pag-unlad)",
+      "place": "California, USA",
+      "overview": [
+        "Pinagsama ng wakeboarding ang impluwensiya ng surfing at water skiing. Binuo ni Tony Finn ang Skurfer noong 1985, isang mahalagang hakbang sa pag-unlad ng makabagong board. Itinatag ng mga sumunod na pagbabago sa kagamitan at paligsahan ang disiplina."
+      ],
+      "rules": [
+        "Sumasakay ang atleta sa board habang hinihila ng bangka o cable system. Sinusuri sa hinuhusgahang paligsahan ang kontroladong tricks at pagganap. Mahalaga ang kagamitang pangkaligtasan at pinangangasiwaang lugar."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Binuo ang Skurfer"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "fil": {
+      "title": "Paglangoy gamit ang palikpik",
+      "date": "1967 (mahalagang yugto ng kampeonato sa Europe)",
+      "place": "Angera, Italy",
+      "overview": [
+        "Umunlad ang finswimming kasabay ng mga isport sa ilalim ng tubig at pagpapahusay ng palikpik sa paglangoy. Isinama ito sa kampeonato sa mga gawaing ilalim ng tubig sa Europe noong 1967. Sumunod ang hiwalay na kampeonato sa finswimming sa Europe noong 1969."
+      ],
+      "rules": [
+        "Nag-uunahan ang mga atleta gamit ang mga palikpik o monofin sa pool at bukas na tubig. Nag-iiba ang tuntunin ayon sa disiplina. Nangangailangan ng sinanay na pangangasiwa sa kaligtasan ang mga paligsahan sa ilalim ng tubig."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Kampeonato sa mga gawaing ilalim ng tubig sa Europe"
+        ],
+        [
+          "1969",
+          "Hiwalay na kampeonato sa finswimming sa Europe"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "fil": {
+      "title": "Karera ng dragon boat",
+      "date": "Sinaunang tradisyon ng China; 1991 (IDBF)",
+      "place": "China; Hong Kong (pandaigdigang pederasyon)",
+      "overview": [
+        "May matagal nang tradisyon ng pista sa China ang karera ng dragon boat, na iniuugnay sa paggunita kay Qu Yuan. Umunlad ang makabagong pandaigdigang paligsahan noong ika-20 siglo. Itinatag ang IDBF sa Hong Kong noong 1991."
+      ],
+      "rules": [
+        "Sabay-sabay na nagsasagwan ang mga tripulante ng mahabang bangka sa magkakaugnay na ritmo, kasama ang tambolero at tagapagtimon. Nakadepende sa klase ang distansiya ng karera at bilang ng tripulante."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Itinatag ang IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "fil": {
+      "title": "Rafting",
+      "date": "Huling bahagi ng dekada 1980 (mahalagang yugto ng pandaigdigang kompetisyon)",
+      "place": "Pandaigdigang pag-unlad",
+      "overview": [
+        "Nauna ang paglalakbay sakay ng balsa sa libangang isport sa rumaragasang tubig. Pinalawak ng makabagong inflatable na bangka ang libangang paglalakbay sa ilog at lumitaw ang pandaigdigang mga paligsahan noong huling bahagi ng dekada 1980. Inaprubahan ng kongreso ng IRF ang pormal na pamantayan sa pagsasanay ng guide noong 1998."
+      ],
+      "rules": [
+        "Nagsasagwan ang mga tripulante ng inflatable na balsa sa ilog. Kabilang sa kompetitibong format ang sprint, slalom at downriver racing. Mahalaga ang kwalipikadong guide, angkop na kagamitan at pagpaplano sa kaligtasan."
+      ],
+      "timeline": [
+        [
+          "Late 1980s",
+          "Mga unang pandaigdigang paligsahan"
+        ],
+        [
+          "1998",
+          "Inaprubahan ang sistema ng pagsasanay ng guide ng IRF"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "fil": {
+      "title": "Squash",
+      "date": "Bandang 1830",
+      "place": "Harrow School, England",
+      "overview": [
+        "Umunlad ang squash mula sa mas matandang larong rackets sa Harrow School. Nagbigay ang mas malambot na bola ng ibang pagtalbog at humikayat ng natatanging estilo ng paglalaro. Noong 1967, binuo ang pandaigdigang pederasyon upang pamahalaan ang isport."
+      ],
+      "rules": [
+        "Nagsasalitan ang mga manlalaro sa pagpalo ng bola patungo sa harapang pader sa loob ng hangganan ng court. Maaaring tumama ang bola sa ibang pader at dapat maibalik bago ang ikalawang talbog nito sa sahig. Ginagamit ang rally scoring sa makabagong tuntunin."
+      ],
+      "timeline": [
+        [
+          "Around 1830",
+          "Maagang pag-unlad sa Harrow"
+        ],
+        [
+          "1967",
+          "Itinatag ang pandaigdigang pederasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "fil": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexico",
+      "overview": [
+        "Nagtayo si Enrique Corcuera ng nakasarang court sa Acapulco noong 1969, na nagmarka sa simula ng makabagong padel. Lumaganap ang laro sa Spain at iba pang bansa. Itinatag ang propesyonal na world tour noong 2005."
+      ],
+      "rules": [
+        "Karaniwang nilalaro ang padel nang dalawahan gamit ang solidong raketa sa nakasarang court. Bahagi ng laro ang mga pader sa ilalim ng tiyak na tuntunin at nakabatay sa tennis ang sistema ng puntos."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Ginawa ni Corcuera ang makabagong court"
+        ],
+        [
+          "2005",
+          "Itinatag ang Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "fil": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, USA",
+      "overview": [
+        "Binuo nina Joel Pritchard, Bill Bell at Barney McCallum ang pickleball noong 1965 bilang larong pampamilya. Pinagsasama nito ang mga elemento ng ilang isport na gumagamit ng raketa; kalaunan ay nagkaroon ng pamantayang tuntunin at organisadong torneo."
+      ],
+      "rules": [
+        "Gumagamit ang mga manlalaro sa singles o doubles ng solidong paddle at bolang may butas sa maliit na court. Naiiba ang laro dahil sa tuntunin ng dalawang talbog at lugar malapit sa net kung saan bawal ang volley."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Nilikha ang laro sa Bainbridge Island"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "fil": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, USA",
+      "overview": [
+        "Bumuo si Joe Sobek ng maikling raketang may mga string noong 1950 upang makalikha ng bagong panloob na laro sa court. Sumunod ang pandaigdigang organisasyon noong 1979."
+      ],
+      "rules": [
+        "Nagsasalitan ang mga manlalaro sa pagpalo ng bola sa harapang pader bago ang ikalawang talbog nito sa sahig."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Binuo ang raketa"
+        ],
+        [
+          "1979",
+          "Itinatag ang pandaigdigang pederasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "fil": {
+      "title": "Lawn bowls",
+      "date": "Gitnang Panahon; makabagong organisasyon noong ika-19 na siglo",
+      "place": "British Isles",
+      "overview": [
+        "Umunlad ang lawn bowls mula sa tradisyonal na mga larong bola sa Europe. Nakatulong ang mga club sa Britain sa pagpapanatili at pagtatakda ng pamantayan ng makabagong laro sa damuhan noong ika-19 na siglo."
+      ],
+      "rules": [
+        "Nagpapagulong ang mga manlalaro ng mga bolang idinisenyong lumiko patungo sa maliit na target na tinatawag na jack. Nakabatay ang puntos sa lapit sa jack."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Makabagong organisasyon ng mga club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "fil": {
+      "title": "Paglundag gamit ang ski",
+      "date": "Ika-19 na siglo; 1924 (Olimpiko)",
+      "place": "Norway; Chamonix, France (1924)",
+      "overview": [
+        "Umunlad ang ski jumping sa Norway mula sa tradisyonal na skiing at organisadong paligsahan sa pagtalon. Isinama ito sa unang Winter Olympics noong 1924. Umunlad ang kagamitan, disenyo ng burol at paghusga sa buong ika-20 siglo."
+      ],
+      "rules": [
+        "Pinagsasama sa resulta ang layo ng pagtalon at estilo, kasama ang mga tuntunin sa kompensasyon sa kaukulang paligsahan. Naglalaban ang mga atleta sa espesyal na mga burol."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Unang paglahok sa Olimpiko"
+        ],
+        [
+          "2014",
+          "Unang paglahok ng kababaihan sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "fil": {
+      "title": "Nordic combined",
+      "date": "1924 (unang paglahok sa Olimpiko)",
+      "place": "Norway; Chamonix, France",
+      "overview": [
+        "Nagmula ang Nordic combined sa mga paligsahan sa skiing sa Scandinavia na sumusubok sa pagtalon at tibay. Isinama ito sa unang Winter Olympics noong 1924. Pinagsasama ng makabagong format ang resulta ng dalawang magkaibang disiplina."
+      ],
+      "rules": [
+        "Naglalaban ang mga atleta sa ski jumping at cross-country skiing. Sa pursuit format, nakaaapekto ang puntos sa pagtalon sa pagkakasunod-sunod at pagitan ng oras ng pagsisimula."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "fil": {
+      "title": "Freestyle skiing",
+      "date": "Dekada 1960–1970; 1992 (unang medal event sa Olimpiko)",
+      "place": "North America; Albertville, France (1992)",
+      "overview": [
+        "Umunlad ang freestyle skiing mula sa ekspresibong skiing at akrobatikong paligsahan sa North America at Europe. Naging medal event sa Olimpiko ang moguls noong 1992 at sumunod ang aerials noong 1994. Pinalawak ng mga sumunod na format ang isport."
+      ],
+      "rules": [
+        "Gumagamit ang moguls, aerials, ski cross at freeski ng iba't ibang kombinasyon ng oras, hinuhusgahang pagganap at posisyon sa karera."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Unang medal event ng moguls sa Olimpiko"
+        ],
+        [
+          "1994",
+          "Unang paglahok ng aerials sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "fil": {
+      "title": "Short track speed skating",
+      "date": "1992 (unang medal event sa Olimpiko)",
+      "place": "North America; Albertville, France",
+      "overview": [
+        "Umunlad ang short track mula sa mga karera ng skating na sabay-sabay nagsisimula sa loob ng gusali, lalo na sa North America. Lumago ang pandaigdigang kompetisyon noong ika-20 siglo. Naging medal event ito sa Olimpiko noong 1992."
+      ],
+      "rules": [
+        "Sabay-sabay na nag-uunahan ang mga skater sa maliit na hugis-itlog na track sa yelo. Nangangailangan ng bilis, pagpoposisyon at pagsunod sa mga tuntunin sa contact ang indibidwal na karera at relay."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Unang medal event sa Olimpiko"
+        ],
+        [
+          "2022",
+          "Unang mixed relay sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "fil": {
+      "title": "Skeleton",
+      "date": "1928 (unang paglahok sa Olimpiko)",
+      "place": "St. Moritz, Switzerland",
+      "overview": [
+        "Umunlad ang skeleton mula sa libangang karera ng sled sa Swiss Alps. Lumitaw ito sa Winter Olympics noong 1928 at 1948 sa St. Moritz at bumalik sa programa noong 2002."
+      ],
+      "rules": [
+        "Bumababa ang mga atleta sa pinalamig na track nang nakadapa at nauuna ang ulo sa espesyal na sled. Ang pinagsamang oras ng mga takbo ang nagtatakda ng resulta."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Unang paglahok sa Olimpiko"
+        ],
+        [
+          "2002",
+          "Pagbabalik sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
   }
 }
