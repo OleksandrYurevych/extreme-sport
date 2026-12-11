@@ -1926,5 +1926,913 @@
         ]
       ]
     }
+  },
+  "Slacklining": {
+    "id": {
+      "title": "Slacklining",
+      "date": "Awal 1980-an",
+      "place": "Yosemite, California, Amerika Serikat",
+      "overview": [
+        "Slacklining muncul dari komunitas pemanjat di Yosemite sebagai praktik tersendiri di atas pita fleksibel. Berbeda dengan berjalan di atas tali tegang tradisional, pita elastis bergerak di bawah atlet. Penggunaan rekreasi meluas ke taman, lingkungan pendidikan, dan format kompetisi khusus."
+      ],
+      "rules": [
+        "Disiplin meliputi keseimbangan dan tricklining, dengan penilaian jarak atau penampilan sesuai format. Highlining merupakan varian tersendiri berisiko tinggi yang membutuhkan keahlian khusus dan sistem keselamatan."
+      ],
+      "timeline": [
+        [
+          "Awal 1980-an",
+          "Munculnya praktik slacklining sebagai disiplin tersendiri"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "id": {
+      "title": "Balap formula",
+      "date": "1950",
+      "place": "Silverstone, Britania Raya (putaran pertama kejuaraan F1)",
+      "overview": [
+        "Balap formula berkembang dari kompetisi Grand Prix awal dan menggunakan peraturan teknis yang menentukan mobil yang memenuhi syarat. FIA meluncurkan kejuaraan dunia Formula One pada 1950. Formula lain kemudian menyediakan tingkat kompetisi berbeda dan jalur pengembangan bagi pembalap."
+      ],
+      "rules": [
+        "Pembalap menggunakan mobil kursi tunggal yang dibuat khusus untuk berlomba di sirkuit yang diatur. Hasil bergantung pada posisi finis, dengan peraturan teknis dan olahraga yang mengatur setiap seri."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Kejuaraan dunia Formula One pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "id": {
+      "title": "Reli",
+      "date": "1911 (tonggak Monte Carlo)",
+      "place": "Monako dan Eropa",
+      "overview": [
+        "Reli awal menggabungkan navigasi dan perjalanan antartitik pemeriksaan. Reli Monte Carlo perdana pada 1911 menjadi tonggak disiplin ini. Tahapan khusus dengan pencatatan waktu yang diperkenalkan pada dekade berikutnya mengarahkan kompetisi pada kecepatan di jalan yang dikendalikan, dan kejuaraan internasional berkembang."
+      ],
+      "rules": [
+        "Pengemudi dan navigator bekerja sama melewati tahapan berwaktu. Waktu total terendah, termasuk penalti, biasanya menentukan pemenang. Mengemudi kompetitif harus dilakukan di lintasan yang diizinkan."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Reli Monte Carlo pertama"
+        ],
+        [
+          "1953",
+          "Kejuaraan reli internasional FIA awal"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "id": {
+      "title": "Balap gokar",
+      "date": "1950-an",
+      "place": "Amerika Serikat",
+      "overview": [
+        "Gokar modern berkembang dari kendaraan bermotor ringkas yang dibuat oleh penggemar di Amerika Serikat pada 1950-an. Sirkuit khusus dan kelas terorganisasi kemudian menjadikan gokar bentuk olahraga balap motor yang mudah diakses. Gokar menjadi lingkungan pelatihan penting bagi banyak pembalap sirkuit."
+      ],
+      "rules": [
+        "Pembalap berkompetisi dalam kendaraan terbuka ringan di sirkuit khusus. Kelas berbeda menurut usia, mesin, dan spesifikasi teknis; perlombaan berlangsung menurut peraturan olahraga dan keselamatan."
+      ],
+      "timeline": [
+        [
+          "1950-an",
+          "Perkembangan gokar modern"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "id": {
+      "title": "Drifting",
+      "date": "1970-an (akar Jepang); 2017 (tonggak FIA)",
+      "place": "Jepang",
+      "overview": [
+        "Drifting tumbuh dari budaya mobil Jepang dan berkembang menjadi kompetisi yang dinilai juri. Acara profesional memindahkan praktik ini ke lokasi yang terkendali, sementara seri internasional memperluas penontonnya. Pada 2017 FIA memperkenalkan peraturan terpadu dan Intercontinental Drifting Cup pertama di Tokyo."
+      ],
+      "rules": [
+        "Juri menilai pengendalian mobil saat meluncur menyamping menurut kriteria seperti jalur, sudut, dan pelaksanaan. Kompetisi solo dan tandem menggunakan aturan tertentu; kegiatan ini tidak boleh dilakukan di jalan umum."
+      ],
+      "timeline": [
+        [
+          "1970-an",
+          "Akar di Jepang"
+        ],
+        [
+          "2017",
+          "Intercontinental Drifting Cup FIA pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "id": {
+      "title": "Motokros",
+      "date": "1957 (kejuaraan dunia)",
+      "place": "Eropa",
+      "overview": [
+        "Motokros berkembang dari kompetisi sepeda motor off-road awal. Acara tim internasional membantu menyebarkan disiplin ini setelah Perang Dunia Kedua. Kejuaraan Eropa 500 cc memperoleh status kejuaraan dunia pada 1957, disusul kategori 250 cc pada 1962."
+      ],
+      "rules": [
+        "Pembalap berkompetisi di sirkuit off-road tertutup dengan medan tidak rata dan rintangan. Hasil bergantung pada posisi finis dan poin kejuaraan. Peralatan pelindung dan lokasi yang diatur sangat penting."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Kejuaraan dunia 500 cc"
+        ],
+        [
+          "1962",
+          "Kejuaraan dunia 250 cc"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "id": {
+      "title": "Balap motor jalan raya",
+      "date": "1949 (kejuaraan dunia Grand Prix)",
+      "place": "Eropa",
+      "overview": [
+        "Balap motor jalan raya muncul bersamaan dengan perkembangan awal rekayasa sepeda motor. Acara terorganisasi berkembang menjadi kompetisi Grand Prix internasional, dan FIM meluncurkan kejuaraan dunianya pada 1949. Kelas teknis dan sirkuit khusus kemudian membentuk balap motor modern."
+      ],
+      "rules": [
+        "Pembalap berkompetisi sepanjang jumlah putaran atau jarak lomba tertentu. Kategori teknis, kualifikasi, dan aturan keselamatan mengatur kompetisi. Balap Grand Prix modern dan kejuaraan berbasis motor produksi merupakan format berbeda."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Kejuaraan dunia Grand Prix balap motor jalan raya diluncurkan"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "id": {
+      "title": "Speedway motor",
+      "date": "1936 (final dunia pertama)",
+      "place": "Wembley, London, Britania Raya; akar internasional lebih awal",
+      "overview": [
+        "Speedway motor tumbuh dari balap lintasan tanah di beberapa negara pada awal abad ke-20. Kompetisi stadion terorganisasi menyebar luas, dan Wembley menjadi tuan rumah final dunia resmi pertama pada 1936. Kejuaraan internasional berkembang dengan sepeda motor khusus dan lomba pendek di lintasan oval."
+      ],
+      "rules": [
+        "Pembalap berkompetisi dalam babak pendek di lintasan oval berpermukaan lepas. Poin diberikan menurut urutan finis, dengan format kejuaraan yang menggabungkan beberapa babak."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Final dunia resmi pertama di Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "id": {
+      "title": "Balap drag",
+      "date": "1951 (NHRA didirikan)",
+      "place": "Amerika Serikat",
+      "overview": [
+        "Balap drag berkembang dari kontes akselerasi Amerika dan budaya hot rod. Wally Parks mendirikan NHRA pada 1951 untuk mengorganisasi kompetisi yang diatur dan mempromosikan standar keselamatan. Lintasan drag khusus dan kelas teknis membantu mengubah kontes informal menjadi olahraga yang diakui."
+      ],
+      "rules": [
+        "Kendaraan berkompetisi dalam akselerasi lurus sepanjang jarak tertentu. Sistem pencatatan waktu merekam performa dan menentukan hasil menurut aturan setiap kategori. Balapan harus berlangsung di lintasan drag yang diizinkan."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "NHRA didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "id": {
+      "title": "Balap ketahanan",
+      "date": "1923 (tonggak Le Mans)",
+      "place": "Le Mans, Prancis",
+      "overview": [
+        "Balap ketahanan menguji performa berkelanjutan dan keandalan mekanis, bukan sekadar kecepatan. Balapan 24 Jam Le Mans perdana berlangsung pada 26–27 Mei 1923. Seiring waktu, acara ini dan kejuaraan terkait mendorong perkembangan ketahanan kendaraan, efisiensi, dan strategi tim."
+      ],
+      "rules": [
+        "Tim berusaha menempuh jarak sejauh mungkin dalam waktu tertentu, sesuai aturan kelas. Pergantian pengemudi, pit stop, keandalan, dan pengelolaan balapan memengaruhi hasil."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "24 Jam Le Mans pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "id": {
+      "title": "Trial motor",
+      "date": "1964 (tantangan internasional); 1975 (kejuaraan dunia)",
+      "place": "Eropa, terutama Britania",
+      "overview": [
+        "Trial motor berkembang dari pengujian awal keandalan kendaraan dan pengendalian oleh pembalap di medan sulit. Tantangan internasional dibentuk pada 1964 dan kemudian menjadi kejuaraan Eropa. Status kejuaraan dunia menyusul pada 1975."
+      ],
+      "rules": [
+        "Pembalap melewati bagian rintangan bertanda dengan penekanan pada keseimbangan dan kendali, bukan kecepatan. Poin penalti diberikan untuk kesalahan seperti menyentuh tanah dengan kaki, sesuai aturan yang berlaku."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Tantangan internasional dibentuk"
+        ],
+        [
+          "1975",
+          "Kejuaraan dunia FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
+  },
+  "Road cycling": {
+    "id": {
+      "title": "Balap sepeda jalan raya",
+      "date": "1896 (tonggak Olimpiade)",
+      "place": "Eropa; Athena, Yunani (Olimpiade)",
+      "overview": [
+        "Balap sepeda jalan raya muncul dari perlombaan sepeda abad ke-19. Seiring perbaikan desain sepeda dan jalan, kontes jarak jauh semakin populer. Balap sepeda jalan raya tampil pada Olimpiade modern pertama tahun 1896, dan struktur kejuaraan internasional berkembang setelah pendirian UCI pada 1900."
+      ],
+      "rules": [
+        "Lomba jalan raya mengutamakan daya tahan, taktik, dan posisi dalam kelompok. Lomba waktu membandingkan waktu individu atau tim pada lintasan tertentu. Balap etape menggabungkan hasil selama beberapa hari."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut Olimpiade"
+        ],
+        [
+          "1900",
+          "UCI didirikan"
+        ],
+        [
+          "1921",
+          "Kejuaraan dunia jalan raya amatir UCI pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "id": {
+      "title": "Balap sepeda lintasan",
+      "date": "1893 (tonggak kejuaraan dunia)",
+      "place": "Chicago, Amerika Serikat; akar lebih awal di Eropa dan Amerika",
+      "overview": [
+        "Balap sepeda lintasan tumbuh dari perlombaan sepeda di lintasan oval yang dibuat khusus. Kejuaraan dunia tahun 1893 di Chicago menjadi tonggak internasional utama. Balap sepeda lintasan masuk program Olimpiade modern pada 1896 dan mengembangkan disiplin sprint serta daya tahan."
+      ],
+      "rules": [
+        "Pembalap berkompetisi di velodrom berbelok miring dengan sepeda khusus. Sprint, pursuit, lomba poin, dan nomor lain menguji kombinasi kecepatan, daya tahan, dan taktik yang berbeda."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Kejuaraan dunia lintasan di Chicago"
+        ],
+        [
+          "1896",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "id": {
+      "title": "Sepeda gunung",
+      "date": "1970-an (perkembangan modern); 1990 (kejuaraan dunia UCI)",
+      "place": "California, Amerika Serikat; tradisi off-road lebih luas",
+      "overview": [
+        "Bersepeda off-road telah ada sebelum sepeda gunung modern. Pada 1970-an komunitas pesepeda California membantu mengembangkan sepeda khusus untuk medan kasar. Kompetisi internasional berkembang dengan kejuaraan dunia sepeda gunung UCI pertama di Durango pada 1990 dan debut Olimpiade pada 1996."
+      ],
+      "rules": [
+        "Cross-country menggabungkan tanjakan dan turunan di berbagai medan. Downhill menekankan turunan dengan pencatatan waktu, sedangkan format lain seperti enduro menggabungkan beberapa bagian dengan aturan berbeda."
+      ],
+      "timeline": [
+        [
+          "1970-an",
+          "Perkembangan sepeda gunung modern"
+        ],
+        [
+          "1990",
+          "Kejuaraan dunia UCI di Durango"
+        ],
+        [
+          "1996",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "id": {
+      "title": "Balap BMX",
+      "date": "1970-an; 2008 (debut Olimpiade)",
+      "place": "California, Amerika Serikat",
+      "overview": [
+        "Bicycle motocross muncul ketika pesepeda muda meniru balap sepeda motor di lintasan tanah. Klub terorganisasi dan sepeda ringkas khusus membantu membentuk BMX sebagai disiplin kompetitif mandiri. BMX masuk program Olimpiade di Beijing pada 2008."
+      ],
+      "rules": [
+        "Pembalap berlomba bersama di lintasan pendek yang memiliki tikungan miring dan lompatan. Akselerasi, keseimbangan, dan pengendalian memengaruhi posisi finis. Peraturan kompetisi mewajibkan peralatan pelindung."
+      ],
+      "timeline": [
+        [
+          "1970-an",
+          "Balap BMX terorganisasi berkembang"
+        ],
+        [
+          "2008",
+          "Debut Olimpiade di Beijing"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "id": {
+      "title": "BMX gaya bebas",
+      "date": "Akhir 1970-an–1980-an; 2017 (kejuaraan dunia UCI)",
+      "place": "Amerika Serikat",
+      "overview": [
+        "BMX gaya bebas berkembang dari pesepeda yang mengeksplorasi trik di luar balap BMX. Berkendara di jalan, ramp, dan taman khusus mendorong gaya baru. UCI memperkenalkan kejuaraan internasional pada 2017; format park memulai debut Olimpiade di Tokyo 2020 yang berlangsung pada 2021."
+      ],
+      "rules": [
+        "Kompetisi gaya bebas menilai rangkaian gerakan berdasarkan kriteria seperti kesulitan, pelaksanaan, dan orisinalitas. Format park menggunakan ramp dan rintangan, sedangkan bentuk lain mencakup flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Tonggak kejuaraan dunia UCI"
+        ],
+        [
+          "2021",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "id": {
+      "title": "Cyclocross",
+      "date": "Awal abad ke-20; 1950 (kejuaraan dunia UCI)",
+      "place": "Prancis dan Eropa Barat",
+      "overview": [
+        "Cyclocross berkembang di Eropa dari balap sepeda di luar musim melintasi lapangan dan medan campuran. Disiplin ini menuntut pembalap beradaptasi dengan lumpur, rumput, dan rintangan alih-alih mengandalkan jalan beraspal. Organisasi internasional menghasilkan kejuaraan dunia UCI pertama di Paris pada 1950."
+      ],
+      "rules": [
+        "Pembalap menyelesaikan beberapa putaran sirkuit dengan permukaan campuran dan dapat turun dari sepeda untuk melewati rintangan. Hasil bergantung pada posisi lomba; pengendalian sepeda dan upaya berulang penting."
+      ],
+      "timeline": [
+        [
+          "Awal abad ke-20",
+          "Perkembangan cyclocross"
+        ],
+        [
+          "1950",
+          "Kejuaraan dunia UCI pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "id": {
+      "title": "Balap sepeda gravel",
+      "date": "Abad ke-21 (kompetisi modern); 2022 (kejuaraan dunia UCI)",
+      "place": "Amerika Serikat dan perkembangan internasional; Veneto, Italia (2022)",
+      "overview": [
+        "Bersepeda di jalan tanpa perkerasan sama tuanya dengan bersepeda jalan raya. Kompetisi gravel modern muncul sebagai format tersendiri melalui lomba ketahanan di jalan campuran dan pengembangan sepeda khusus. Kejuaraan dunia gravel UCI pertama berlangsung di Italia pada 2022."
+      ],
+      "rules": [
+        "Balap gravel menggabungkan jalan tanpa perkerasan, permukaan yang lebih mulus, dan berbagai jarak. Pilihan peralatan menyeimbangkan efisiensi, kenyamanan, dan pengendalian; dukungan serta aturan lomba dapat berbeda menurut acara."
+      ],
+      "timeline": [
+        [
+          "Abad ke-21",
+          "Perluasan acara gravel modern"
+        ],
+        [
+          "2022",
+          "Kejuaraan dunia gravel UCI pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "id": {
+      "title": "Speedway sepeda",
+      "date": "1940-an–1950-an (perkembangan terorganisasi modern)",
+      "place": "Britania Raya",
+      "overview": [
+        "Speedway sepeda berkembang dari perlombaan sepeda yang terinspirasi oleh speedway motor. Olahraga ini khususnya berkaitan dengan klub komunitas Britania selama dan setelah Perang Dunia Kedua. Lintasan yang dibuat khusus dan liga terorganisasi membantu mengubah balapan informal menjadi olahraga yang diatur."
+      ],
+      "rules": [
+        "Pembalap berkompetisi dalam babak pendek di lintasan oval ringkas dengan permukaan lepas. Sepeda khusus umumnya memiliki satu gigi dan tanpa rem. Posisi finis memperoleh poin menurut aturan kompetisi yang berlaku."
+      ],
+      "timeline": [
+        [
+          "1940-an–1950-an",
+          "Perkembangan klub Britania dan balapan terorganisasi"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "id": {
+      "title": "Lari cepat",
+      "date": "1896 (tonggak Olimpiade modern)",
+      "place": "Athena, Yunani; akar kuno di seluruh dunia",
+      "overview": [
+        "Lomba lari pendek telah ada sejak zaman kuno. Nomor 100 m dan 400 m dipertandingkan pada Olimpiade modern pertama tahun 1896. Lintasan baku, prosedur start, dan pencatatan waktu elektronik kemudian meningkatkan keterbandingan hasil."
+      ],
+      "rules": [
+        "Atlet berlomba pada jarak pendek, biasanya 100, 200, atau 400 meter di luar ruangan. Waktu finis menentukan hasil."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 m dan 400 m pada Olimpiade modern"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "id": {
+      "title": "Lari jarak menengah",
+      "date": "1896 (tonggak Olimpiade)",
+      "place": "Athena, Yunani; tradisi balap modern di Britania dan tempat lain",
+      "overview": [
+        "Lari jarak menengah berkembang melalui lomba lari terorganisasi, termasuk lomba dengan satuan jarak imperial Britania. Nomor 800 m dan 1500 m dimasukkan ke program Olimpiade 1896. Nomor 800 m putri masuk program Olimpiade pada 1928 dan kembali pada 1960."
+      ],
+      "rules": [
+        "Lomba seperti 800 m dan 1500 m menggabungkan kecepatan, daya tahan, dan penempatan posisi taktis. Pemenang adalah atlet pertama yang finis secara sah."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "800 m dan 1500 m putra pada Olimpiade"
+        ],
+        [
+          "1928",
+          "Debut Olimpiade 800 m putri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "id": {
+      "title": "Lari jarak jauh",
+      "date": "1912 (tonggak Olimpiade 5000 m dan 10000 m)",
+      "place": "Stockholm, Swedia; akar lebih awal di seluruh dunia",
+      "overview": [
+        "Lomba lari jarak jauh muncul dari banyak tradisi kompetisi ketahanan. Nomor 5000 m dan 10000 m menjadi nomor lintasan Olimpiade di Stockholm pada 1912. Kejuaraan internasional dan lintasan baku mendukung perkembangan balap jarak jauh modern."
+      ],
+      "rules": [
+        "Atlet mempertahankan tempo sepanjang jarak yang panjang, menyeimbangkan daya tahan dan perubahan kecepatan taktis. Balap lintasan dan jalan raya merupakan lingkungan kompetisi berbeda."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debut Olimpiade 5000 m dan 10000 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "id": {
+      "title": "Maraton",
+      "date": "1896 (maraton modern)",
+      "place": "Athena, Yunani",
+      "overview": [
+        "Maraton modern terinspirasi oleh legenda yang berkaitan dengan Marathon kuno, bukan oleh lomba Olimpiade kuno. Maraton Olimpiade modern pertama berlangsung pada 1896. Jarak yang digunakan di London pada 1908 menjadi dasar pembakuan jarak 42,195 km pada 1921."
+      ],
+      "rules": [
+        "Maraton merupakan lomba ketahanan sepanjang 42,195 kilometer pada lintasan yang diukur. Pengaturan tempo, persiapan, dan hidrasi yang sesuai penting. Maraton Olimpiade putri memulai debut pada 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Maraton Olimpiade pertama"
+        ],
+        [
+          "1921",
+          "Jarak dibakukan"
+        ],
+        [
+          "1984",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "id": {
+      "title": "Jalan cepat",
+      "date": "Abad ke-19 (kontes berjalan terorganisasi)",
+      "place": "Britania Raya; perkembangan internasional berikutnya",
+      "overview": [
+        "Jalan kompetitif berkembang dari pedestrianisme, yang populer di Britania abad ke-19 dan tempat lain. Jalan cepat masuk program Olimpiade modern sebagai nomor tersendiri pada 1908. Aturan internasional kemudian membedakannya dari lari."
+      ],
+      "rules": [
+        "Juri menilai apakah peserta mempertahankan kontak dengan tanah sebagaimana terlihat oleh mata manusia serta meluruskan kaki yang melangkah maju sesuai ketentuan. Pelanggaran dikenai penalti."
+      ],
+      "timeline": [
+        [
+          "Abad ke-19",
+          "Pertumbuhan pedestrianisme"
+        ],
+        [
+          "1908",
+          "Nomor jalan cepat tersendiri pada Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "id": {
+      "title": "Lari gawang",
+      "date": "1896 (tonggak Olimpiade 110 m)",
+      "place": "Britania (akar modern); Athena, Yunani (Olimpiade)",
+      "overview": [
+        "Lari gawang berkembang dalam atletik Britania abad ke-19. Nomor 110 m gawang putra tampil pada Olimpiade modern pertama tahun 1896. Standardisasi tinggi rintangan, jarak antarrintangan, dan aturan lajur kemudian mendukung kompetisi internasional."
+      ],
+      "rules": [
+        "Pelari melewati serangkaian gawang sambil berlomba melawan lawan. Jarak meliputi 100 m, 110 m, dan 400 m dengan spesifikasi yang berbeda menurut nomor."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut Olimpiade 110 m gawang putra"
+        ],
+        [
+          "1900",
+          "Debut Olimpiade 400 m gawang putra"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "id": {
+      "title": "Lari halang rintang (steeplechase)",
+      "date": "1920 (tonggak Olimpiade 3000 m)",
+      "place": "Britania Raya (akar); Antwerpen, Belgia (Olimpiade)",
+      "overview": [
+        "Nama steeplechase berasal dari lomba melintasi pedesaan di antara menara gereja. Nomor lintasan modern berkembang dari lomba rintangan, dengan format 3000 m putra tampil pada Olimpiade 1920. Nomor Olimpiade putri memulai debut pada 2008."
+      ],
+      "rules": [
+        "Nomor 3000 m menggabungkan lari ketahanan dengan rintangan tetap dan lompatan melewati kolam air. Berbeda dari lari gawang biasa, rintangannya bersifat kaku."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Format Olimpiade 3000 m"
+        ],
+        [
+          "2008",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "id": {
+      "title": "Lari lintas alam",
+      "date": "Abad ke-19 (kompetisi modern terorganisasi)",
+      "place": "Britania Raya",
+      "overview": [
+        "Lari lintas alam berkembang dari permainan kejar-kejaran di luar ruangan dan lomba klub di Britania. Kompetisi internasional meluas pada abad ke-20; kejuaraan dunia lintas alam IAAF pertama berlangsung pada 1973. Lintasan mempertahankan medan alami sebagai ciri utama."
+      ],
+      "rules": [
+        "Pelari berlomba di berbagai permukaan alami, sering dengan klasifikasi individu dan tim. Jarak dan kondisi lintasan berbeda antarkompetisi."
+      ],
+      "timeline": [
+        [
+          "Abad ke-19",
+          "Pertumbuhan lomba klub"
+        ],
+        [
+          "1973",
+          "Kejuaraan dunia lintas alam IAAF pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "id": {
+      "title": "Lompat jauh",
+      "date": "1896 (tonggak Olimpiade modern)",
+      "place": "Yunani kuno; Athena, Yunani (1896)",
+      "overview": [
+        "Lompat untuk mencapai jarak merupakan bagian dari pentatlon Yunani kuno, ketika atlet menggunakan pemberat genggam. Lompat jauh modern mengembangkan teknik berbeda dan masuk program Olimpiade putra pada 1896. Kompetisi Olimpiade putri dimulai pada 1948."
+      ],
+      "rules": [
+        "Atlet bertolak sebelum garis pelanggaran dan mendarat di bak pasir. Jarak dari garis tolakan ke bekas pendaratan terdekat menentukan hasil."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut Olimpiade putra"
+        ],
+        [
+          "1948",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "id": {
+      "title": "Lompat tinggi",
+      "date": "Awal abad ke-19; 1896 (Olimpiade)",
+      "place": "Skotlandia; Athena, Yunani (1896)",
+      "overview": [
+        "Kontes lompat tinggi populer di Skotlandia pada awal abad ke-19. Nomor putra masuk Olimpiade modern pada 1896 dan nomor putri pada 1928. Teknik Fosbury flop memperoleh perhatian dunia pada Olimpiade 1968 dan mengubah teknik olahraga ini."
+      ],
+      "rules": [
+        "Atlet bertolak dengan satu kaki untuk melewati mistar horizontal. Tiga kegagalan berturut-turut mengeliminasi peserta; tinggi sah terbesar merupakan hasil utama."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut Olimpiade putra"
+        ],
+        [
+          "1928",
+          "Debut Olimpiade putri"
+        ],
+        [
+          "1968",
+          "Fosbury flop memperoleh perhatian internasional"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "id": {
+      "title": "Lompat jangkit",
+      "date": "1896 (debut Olimpiade)",
+      "place": "Athena, Yunani; tradisi lompat Eropa lebih awal",
+      "overview": [
+        "Lompat jangkit berakar pada kontes lompat tradisional. Pada Olimpiade 1896 urutannya berbeda dari nomor modern. Urutan jingkat, langkah, dan lompat dibakukan pada 1908. Lompat jangkit putri menjadi nomor Olimpiade pada 1996."
+      ],
+      "rules": [
+        "Atlet melakukan jingkat, langkah, dan lompat secara berurutan sebelum mendarat di pasir. Jarak sah terbaik menentukan hasil."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut Olimpiade"
+        ],
+        [
+          "1908",
+          "Urutan modern dibakukan"
+        ],
+        [
+          "1996",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "id": {
+      "title": "Lompat galah",
+      "date": "1896 (tonggak Olimpiade modern)",
+      "place": "Eropa dan Amerika Utara; Athena, Yunani (1896)",
+      "overview": [
+        "Galah secara historis digunakan untuk melintasi rintangan alami. Lompat galah kompetitif untuk mencapai ketinggian berkembang menjadi nomor atletik modern dan tampil pada Olimpiade 1896. Peralihan dari galah kaku ke galah komposit fleksibel mengubah olahraga ini. Lompat galah Olimpiade putri dimulai pada 2000."
+      ],
+      "rules": [
+        "Atlet menggunakan galah khusus untuk melewati mistar horizontal dan mendarat di matras pelindung. Tinggi sah terbesar merupakan hasil utama. Pelatihan dan fasilitas khusus sangat penting."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut Olimpiade putra"
+        ],
+        [
+          "2000",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "id": {
+      "title": "Tolak peluru",
+      "date": "Abad ke-19 (perkembangan modern); 1896 (Olimpiade)",
+      "place": "Skotlandia; Athena, Yunani (1896)",
+      "overview": [
+        "Kontes menolak batu memiliki pendahulu kuno. Tolak peluru modern sebagian berkembang dari Scottish Highland Games, ketika peserta menolak benda berat dari belakang garis. Tolak peluru putra tampil pada Olimpiade 1896, dan putri pada 1948."
+      ],
+      "rules": [
+        "Atlet mendorong benda bulat berat dari bahu di dalam lingkaran bertanda. Jarak sah terjauh memenangkan lomba. Peralatan dan aturan lingkaran dibakukan menurut kategori."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut Olimpiade putra"
+        ],
+        [
+          "1948",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
   }
 }
