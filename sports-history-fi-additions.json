@@ -1,0 +1,1540 @@
+{
+  "Football": {
+    "fi": {
+      "title": "Jalkapallo",
+      "date": "1863 (nykyaikaiset säännöt)",
+      "place": "Lontoo, Englanti",
+      "overview": [
+        "Potkimiseen perustuvia pallopelejä esiintyi monissa yhteiskunnissa kauan ennen nykyjalkapalloa. Pelin kaikkien historiallisten muotojen keksijäksi ei voida osoittaa yhtä henkilöä.",
+        "1800-luvun Britanniassa koulut ja seurat pelasivat eri säännöillä. Football Associationin perustaminen Lontoossa vuonna 1863 loi yhteisen sääntöpohjan jalkapallolle erotuksena rugbyn kaltaisista peleistä.",
+        "Laji levisi seurojen, koulujen ja kansainvälisten kilpailujen kautta. Sen vetovoima perustuu yksinkertaiseen tavoitteeseen: pallon saamiseen vastustajan maaliin yksilötaidon ja joukkueen taktiikan avulla."
+      ],
+      "rules": [
+        "Kaksi joukkuetta pyrkii tekemään maaleja; tavallisessa ulkopelissä kummallakin on yksitoista pelaajaa. Kenttäpelaajat eivät yleensä saa tarkoituksellisesti koskettaa palloa kädellä."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Football Association perustetaan"
+        ],
+        [
+          "1970",
+          "Punaiset ja keltaiset kortit otetaan käyttöön FIFA:n MM-kisoissa"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — Historia",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — Historia of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "fi": {
+      "title": "Koripallo",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, Yhdysvallat",
+      "overview": [
+        "James Naismith kehitti koripallon vuonna 1891 nykyisessä Springfield Collegessa. Tehtävänä oli keksiä talvikauden liikunnanopetukseen sopiva sisäpeli.",
+        "Varhaisessa pelissä käytettiin korkealle asetettuja koreja ja lyhyttä sääntökokoelmaa. Pelissä korostuivat syöttäminen ja korinteko joidenkin ulkopelien fyysisten törmäysten sijaan.",
+        "Lajin levitessä välineet ja säännöt kehittyivät. Järjestetyt kilpailut muuttivat koululiikunnan kansainväliseksi joukkuelajiksi."
+      ],
+      "rules": [
+        "Joukkueet tekevät pisteitä heittämällä pallon korirenkaan läpi. Tavallisessa koko kentän pelissä on viisi pelaajaa joukkuetta kohden; 3x3 on erillinen kilpailumuoto."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith keksii koripallon"
+        ],
+        [
+          "1892",
+          "Alkuperäiset säännöt julkaistaan"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball Historia",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "fi": {
+      "title": "Lentopallo",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, Yhdysvallat",
+      "overview": [
+        "William G. Morgan kehitti lentopallon vuonna 1895 työskennellessään Holyoken YMCA:n liikunnanopetuksessa. Hän etsi peliä, jossa olisi vähemmän fyysistä kontaktia kuin koripallossa.",
+        "Alun perin Mintonette-niminen peli kehittyi kilpailulliseksi verkkopeliksi. Leviäminen eri maihin johti vähitellen yhteisten kansainvälisten sääntöjen käyttöönottoon.",
+        "FIVB:n perustaminen vuonna 1947 ja sisälentopallon ottaminen vuoden 1964 olympialaisiin olivat merkittäviä kansainvälisiä virstanpylväitä."
+      ],
+      "rules": [
+        "Verkon erottamat joukkueet pyrkivät saamaan pallon vastustajan kenttään. Sisälentopallossa on yleensä kuusi pelaajaa joukkuetta kohden, rantalentopallossa kaksi."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan kehittää pelin"
+        ],
+        [
+          "1947",
+          "FIVB perustetaan"
+        ],
+        [
+          "1964",
+          "Olympiadebyytti Tokiossa"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — Historia",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "fi": {
+      "title": "Nyrkkeily",
+      "date": "688 eaa. (antiikin olympiadebyytti)",
+      "place": "Olympia, antiikin Kreikka; vanhempia juuria muualla",
+      "overview": [
+        "Nyrkkitaistelu on nykyistä järjestäytynyttä urheilua vanhempaa. Sen ensimmäistä esiintymistä ei voida liittää yhteen vuoteen tai keksijään.",
+        "Nyrkkeily tuli antiikin olympialaisten ohjelmaan vuonna 688 eaa. Antiikin ottelut erosivat huomattavasti nykyisestä säännellystä nyrkkeilystä.",
+        "Nykyaikaisessa nyrkkeilyssä kehittyivät erät, painoluokat, käsineet ja tuomarointi. Laji tuli nykyaikaisiin olympialaisiin vuonna 1904."
+      ],
+      "rules": [
+        "Kaksi kilpailijaa käyttää sallittuja lyöntejä määriteltyjen sääntöjen mukaisesti. Tuomarit ja lääketieteelliset turvatoimet ovat olennaisia; säännöt vaihtelevat kilpailumuodon mukaan."
+      ],
+      "timeline": [
+        [
+          "688 eaa.",
+          "Nyrkkeily antiikin olympialaisissa"
+        ],
+        [
+          "1904",
+          "Nykyaikainen olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "fi": {
+      "title": "Yleisurheilu",
+      "date": "1896 (nykyaikaiset olympialaiset); 1912 (kansainvälinen liitto)",
+      "place": "Ateena, Kreikka; Tukholma, Ruotsi",
+      "overview": [
+        "Juokseminen, hyppääminen ja heittäminen ovat ihmisen perusliikkeitä, joilla on pitkä järjestettyjen kilpailujen historia. Antiikin yleisurheilua ei voida liittää yhteen keksijään.",
+        "Yleisurheilua järjestettiin ensimmäisissä nykyaikaisissa olympialaisissa Ateenassa vuonna 1896. Yhdenmukaiset mittaukset ja kilpailusäännöt tekivät tuloksista entistä vertailukelpoisempia.",
+        "Vuonna 1912 kansallisten liittojen edustajat perustivat Tukholmassa IAAF:n, joka tunnetaan nykyään nimellä World Athletics. Kansainvälinen hallinto edisti yhteisiä sääntöjä ja ennätysten hyväksymistä."
+      ],
+      "rules": [
+        "Yleisurheiluun kuuluu ratajuoksuja, hyppyjä, heittoja, moniotteluita, maantiejuoksua ja kilpakävelyä. Tulokset arvioidaan lajin mukaan ajan, matkan, korkeuden tai pisteiden perusteella."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ateenan nykyaikaiset olympialaiset"
+        ],
+        [
+          "1912",
+          "Kansainvälinen liitto perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Historia",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "fi": {
+      "title": "Judo",
+      "date": "1882",
+      "place": "Tokio, Japani",
+      "overview": [
+        "Jigoro Kano perusti Kodokan-judon vuonna 1882 ja kehitti vanhemmista japanilaisista jujutsuperinteistä kasvatuksellisen järjestelmän.",
+        "Kano korosti taistelun sijaan fyysistä kehitystä, älyllistä kasvatusta ja eettistä käyttäytymistä. Harjoittelu yhdistää muodolliset liikesarjat (kata) ja vapaan harjoittelun (randori).",
+        "Judo kehittyi kansainväliseksi kilpailulajiksi ja teki olympiadebyyttinsä Tokiossa vuonna 1964."
+      ],
+      "rules": [
+        "Kilpajudossa korostuvat heitot ja hallittu mattokamppailu; ottelun voi voittaa ipponilla. Säännöt rajoittavat vaarallisia tekniikoita."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Kodokan perustetaan"
+        ],
+        [
+          "1964",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — Historia",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "fi": {
+      "title": "Paini",
+      "date": "708 eaa. (antiikin olympialaisten virstanpylväs)",
+      "place": "Olympia, antiikin Kreikka; vanhempia perinteitä eri puolilla maailmaa",
+      "overview": [
+        "Paini on ikivanha fyysisen kilpailun muoto, jonka perinteitä tavataan monissa kulttuureissa. Sen keksimistä ei voida liittää yhteen henkilöön tai vuoteen.",
+        "Paini tuli antiikin olympialaisten ohjelmaan vuonna 708 eaa. Nykyaikaisessa järjestäytyneessä painissa kehittyivät myöhemmin yhtenäiset säännöt ja erilaiset tyylit.",
+        "Kreikkalais-roomalainen paini kuului Ateenan ensimmäisiin nykyaikaisiin olympialaisiin vuonna 1896. Vapaapainista tuli myöhemmin toinen merkittävä olympialaji."
+      ],
+      "rules": [
+        "Painijat pyrkivät hallitsemaan tai selättämään vastustajan tai voittamaan pisteillä. Kreikkalais-roomalainen paini ja vapaapaini eroavat sallittujen otteiden ja jalkojen käytön osalta."
+      ],
+      "timeline": [
+        [
+          "708 eaa.",
+          "Paini antiikin olympialaisissa"
+        ],
+        [
+          "1896",
+          "Kreikkalais-roomalainen paini nykyaikaisissa olympialaisissa"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — Historia",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "fi": {
+      "title": "Uinti",
+      "date": "1837 (järjestäytyneen kilpailun virstanpylväs)",
+      "place": "Britannia; ikivanhat juuret maailmanlaajuisesti",
+      "overview": [
+        "Uintia on käytetty selviytymiseen, liikkumiseen ja virkistykseen antiikista lähtien. Uinnilla itsellään ei ole yhtä perustamisajankohtaa.",
+        "National Swimming Society perustettiin Britanniassa vuonna 1837, mikä kuvastaa järjestäytyneen kilpauinnin syntyä 1800-luvulla.",
+        "Uinti kuului nykyaikaisiin olympialaisiin vuonna 1896. Kansainvälinen järjestäytyminen ja yhteiset kilpailusäännöt kehittyivät edelleen 1900-luvulla."
+      ],
+      "rules": [
+        "Allasuintiin kuuluu vapaa-, selkä-, rinta-, perhos- ja sekauintia. Avovesiuinti on erillinen kilpailumuoto."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Nykyaikainen olympiadebyytti"
+        ],
+        [
+          "1908",
+          "Kansainvälinen liitto perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming Historia",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "fi": {
+      "title": "Painonnosto",
+      "date": "1896 (nykyaikaisten olympialaisten virstanpylväs)",
+      "place": "Ateena, Kreikka; vanhempia voimaperinteitä eri puolilla maailmaa",
+      "overview": [
+        "Raskaiden esineiden nostamista voiman mittarina on harjoitettu vuosisatoja eri kulttuureissa. Voimakilpailujen alkuperä on paljon nykyistä levytankourheilua vanhempi.",
+        "Painonnosto kuului Ateenan ensimmäisiin nykyaikaisiin olympialaisiin vuonna 1896, jolloin kilpailumuodot erosivat nykyisistä.",
+        "Kansainvälisen hallinnon kehitys vuodesta 1905 lähtien sekä nostojen ja painoluokkien yhdenmukaistaminen tekivät painonnostosta tarkasti säännellyn urheilulajin."
+      ],
+      "rules": [
+        "Nykyaikainen olympiapainonnosto koostuu tempauksesta ja työnnöstä. Kilpailijat jaetaan painoluokkiin; parhaiden hyväksyttyjen nostojen yhteistulos ratkaisee."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ensimmäiset nykyaikaiset olympialaiset"
+        ],
+        [
+          "1905",
+          "Kansainvälisen liiton alkuvaiheet"
+        ],
+        [
+          "1913",
+          "Varhaiset painoluokat"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — Historia",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "fi": {
+      "title": "Tennis",
+      "date": "1870-luku (nykyaikainen nurmitennis)",
+      "place": "Iso-Britannia; keskiaikaiset eurooppalaiset edeltäjät",
+      "overview": [
+        "Nykyaikaisen tenniksen juuret ovat vanhemmissa eurooppalaisissa kenttäpeleissä, joissa palloa lyötiin kädellä tai mailalla.",
+        "Nurmitennis kehittyi 1800-luvun Britanniassa. Siirrettävät välineet ja julkaistut säännöt edistivät sen leviämistä 1870-luvulla. Wimbledonin turnaus alkoi vuonna 1877.",
+        "Kansainväliset turnaukset ja yhtenäiset säännöt auttoivat tekemään tenniksestä maailmanlaajuisen lajin. Kilpailumuotoja ovat kaksinpeli, nelinpeli ja sekanelinpeli."
+      ],
+      "rules": [
+        "Pelaajat lyövät pallon verkon yli vastustajan kenttään. Pisteytys koostuu pisteistä, peleistä ja eristä; alusta ja pelimuoto vaikuttavat taktiikkaan."
+      ],
+      "timeline": [
+        [
+          "1870-luku",
+          "Nurmitenniksen leviäminen"
+        ],
+        [
+          "1877",
+          "Ensimmäinen Wimbledonin mestaruusturnaus"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — Historia of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "fi": {
+      "title": "Kehonpainoharjoittelu (calisthenics)",
+      "date": "1800-luvun alku (dokumentoitu kasvatuksellinen liike)",
+      "place": "Britannia ja Eurooppa; vanhempia harjoitteluperinteitä maailmanlaajuisesti",
+      "overview": [
+        "Kehonpainoharjoittelulla ei ole yhtä keksijää. 1800-luvun Britanniassa calisthenics vakiintui tunnistettavaksi liikuntakasvatuksen menetelmäksi muun muassa Marian Masonin opetuksen kautta. Vanhempia harjoitteluperinteitä ei pidä sekoittaa nykyaikaisen kilpailulajin perustamiseen."
+      ],
+      "rules": [
+        "Nykyään käsite kattaa omalla kehonpainolla tehtäviä harjoituksia, kuten punnerruksia, leuanvetoja ja hallittuja pitoja. Kilpailullinen street workout on läheinen mutta erillinen kehityssuunta."
+      ],
+      "timeline": [
+        [
+          "1800-luku",
+          "Calisthenics kehittyy liikuntakasvatuksen järjestelmäksi"
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "fi": {
+      "title": "Akrobatia",
+      "date": "Pronssikausi (varhaiset taiteelliset todisteet); 1999 (FIG:n mestaruuskilpailujen virstanpylväs)",
+      "place": "Muinaiset kulttuurit; Gent, Belgia (1999)",
+      "overview": [
+        "Akrobaattisilla liikkeillä on syvät juuret esitystaiteessa ja liikuntakulttuurissa. Pronssikauden kuvat esittävät esimerkiksi härän yli hyppäämistä, mutta eivät osoita akrobatian yhtä syntypaikkaa. Sirkusesitykset, paritasapainoilu ja volttisarjat kehittyivät myöhemmin omiksi perinteikseen."
+      ],
+      "rules": [
+        "Kilpa-akrobatiavoimistelussa parit ja ryhmät esittävät musiikin tahdissa tasapaino-, dynaamisia ja yhdistelmäohjelmia. Tuomarit arvioivat suoritusta, vaikeutta ja taiteellisuutta. Gentissä järjestettiin vuonna 1999 FIG:n aikakauden ensimmäiset MM-kilpailut."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Ensimmäiset akrobatian MM-kilpailut FIG:n alaisuudessa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics Historia",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "fi": {
+      "title": "Telinevoimistelu",
+      "date": "1881 (liiton virstanpylväs); 1896 (olympialaiset)",
+      "place": "Eurooppa; Ateena, Kreikka (1896)",
+      "overview": [
+        "Nykyaikainen voimistelu kasvoi eurooppalaisista liikuntakasvatuksen perinteistä, joilla oli vanhempia edeltäjiä monissa kulttuureissa. Kansainvälinen liitto perustettiin vuonna 1881, ja telinevoimistelu kuului ensimmäisiin nykyaikaisiin olympialaisiin vuonna 1896. Välineet ja arvostelujärjestelmät yhdenmukaistuivat ajan mittaan."
+      ],
+      "rules": [
+        "Voimistelijat suorittavat telineillä liikesarjoja yhdistäen voiman, tasapainon, liikkuvuuden ja tarkkuuden. Miesten ja naisten ohjelmissa käytetään erilaisia telineitä; vaikeus ja suoritus pisteytetään."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Telinevoimistelu ensimmäisissä nykyaikaisissa olympialaisissa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Historia",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "fi": {
+      "title": "Karate",
+      "date": "1900-luvun alku (nykyaikainen leviäminen)",
+      "place": "Okinawa ja Japanin pääsaaret",
+      "overview": [
+        "Karate kehittyi okinawalaisista kamppailuperinteistä, kuten Te-nimellä tunnetusta harjoittelusta. Sen tarkkaa alkua ei voida liittää yhteen vuoteen. Gichin Funakoshi auttoi tuomaan lajin Japanin pääsaarille, ja järjestäytynyt opetus levisi myöhemmin kansainvälisesti."
+      ],
+      "rules": [
+        "Urheilukarate sisältää katan, jossa arvioidaan vakiintuneita liikesarjoja, ja kumiten eli hallitun kilpailuottelun. Säännöt ja pisteytys riippuvat järjestöstä."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA alkaa lähettää opettajia ulkomaille"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — Historia",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "fi": {
+      "title": "Vapaaottelu (MMA)",
+      "date": "1993 (UFC:n käynnistyminen, nykyinen tunnettuus)",
+      "place": "Yhdysvallat; vanhempia yhdistettyjä kamppailuperinteitä maailmanlaajuisesti",
+      "overview": [
+        "Vapaaottelu yhdistää useiden kamppailulajien tekniikoita. Aikaisempia kilpailuja oli eri maissa, joten vuosi 1993 ei merkitse yhdistetyn kamppailun keksimistä. UFC:n käynnistyminen vuonna 1993 toi nykyisen muodon laajempaan kansainväliseen tietoisuuteen. Seuraavan vuosikymmenen sääntömuutokset yhdenmukaistivat lajia."
+      ],
+      "rules": [
+        "MMA yhdistää pysty- ja mattokamppailua määriteltyjen kilpailusääntöjen puitteissa. Painoluokat, tuomarit ja lääketieteelliset turvatoimet erottavat säännellyn kilpailun hallitsemattomasta tappelusta."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "UFC käynnistyy"
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "fi": {
+      "title": "Rugby union (15 pelaajan rugby)",
+      "date": "1871 (ensimmäinen maaottelu)",
+      "place": "Britannia",
+      "overview": [
+        "Rugby kehittyi brittiläisestä koulujalkapallosta. Kertomus William Webb Ellisistä, joka poimi pallon vuonna 1823, on syntylegenda, ei varmasti dokumentoitu keksintö. Seurat omaksuivat vähitellen yhteisiä sääntöjä, mikä mahdollisti järjestetyt kilpailut.",
+        "Vuonna 1871 Skotlanti ja Englanti pelasivat ensimmäisen rugby unionin maaottelun. Vuoden 1895 jakautumisen jälkeen rugby union kehittyi erillään rugby leaguesta. Kansainvälinen kilpailu edisti pelin leviämistä Britannian ulkopuolelle."
+      ],
+      "rules": [
+        "Viidentoista pelaajan joukkueet kuljettavat palloa juosten, potkaisten ja taaksepäin syöttäen. Pisteitä saadaan maaleista eli try-suorituksista, lisäpistepotkuista, rangaistuspotkuista ja pudotuspotkumaaleista."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Perinteinen syntylegenda"
+        ],
+        [
+          "1871",
+          "Ensimmäinen maaottelu"
+        ],
+        [
+          "1895",
+          "Unionin ja leaguen jakautuminen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — Historia",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "fi": {
+      "title": "Baseball",
+      "date": "1845 (Knickerbocker-säännöt)",
+      "place": "New York, Yhdysvallat",
+      "overview": [
+        "Baseball syntyi vanhemmista maila- ja pallopeleistä. Yhtä keksijää ei voida osoittaa. New Yorkin Knickerbocker-seura hyväksyi kirjalliset säännöt syyskuussa 1845, mikä oli tärkeä askel nykyisen pelin kehityksessä.",
+        "Vuoden 1845 ottelutiedot osoittavat, miksi kuuluisaa vuoden 1846 ottelua ei pidä kutsua kaikkien aikojen ensimmäiseksi baseballotteluksi. Seurat, ammattilaisliigat ja yhtenäiset säännöt muovasivat myöhemmin lajia."
+      ],
+      "rules": [
+        "Kaksi joukkuetta vuorottelee lyönti- ja ulkovuoroissa. Lyöjät pyrkivät pesille ja tekemään juoksuja; ulkojoukkue tavoittelee paloja. Tavallisessa ammattilaisottelussa on yhdeksän vuoroparia."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Knickerbocker-säännöt hyväksytään"
+        ],
+        [
+          "1846",
+          "Dokumentoitu ottelu Elysian Fieldsillä"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "fi": {
+      "title": "Kriketti",
+      "date": "1744 (varhaiset kirjalliset säännöt)",
+      "place": "Englanti",
+      "overview": [
+        "Kriketti syntyi Englannissa ennen ensimmäisten virallisten sääntöjensä kirjoittamista. Vuoden 1744 sääntökokoelma ja myöhemmät uudistukset loivat pohjan yhdenmukaiselle kilpailulle.",
+        "Peli levisi kansainvälisesti matkustamisen, kaupan ja siirtomaavallan laajenemisen myötä. Vuonna 1844 Yhdysvallat ja Kanada pelasivat maaottelun, ja Englannin ja Australian vuoden 1877 ottelut tunnustetaan ensimmäisiksi testiotteluiksi."
+      ],
+      "rules": [
+        "Yhdentoista pelaajan joukkueet vuorottelevat lyönti- ja kenttävuoroissa. Juoksuja saadaan juoksemalla porttien välillä tai lyömällä pallo rajalle. Testikriketti, yhden päivän kriketti ja Twenty20 eroavat kestoltaan ja muodoltaan."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Varhaiset säännöt kirjataan"
+        ],
+        [
+          "1844",
+          "Yhdysvaltain ja Kanadan maaottelu"
+        ],
+        [
+          "1877",
+          "Ensimmäiset tunnustetut testiottelut"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "fi": {
+      "title": "Jääkiekko",
+      "date": "1875 (järjestetty sisäottelu)",
+      "place": "Montreal, Kanada",
+      "overview": [
+        "Jääkiekko kehittyi aikaisemmista jäällä pelatuista maila- ja pallopeleistä. Kehitystä ei voida selittää yhdellä keksinnöllä. Montrealin Victoria Skating Rinkissä pelattiin järjestetty sisäottelu 3. maaliskuuta 1875.",
+        "Säännöt ja seurat kehittyivät Kanadassa 1800-luvun lopulla. Kansainvälinen liitto perustettiin vuonna 1908, mikä loi organisatorisen perustan kansainväliselle jääkiekolle."
+      ],
+      "rules": [
+        "Joukkueet ohjaavat kiekon mailoilla vastustajan maaliin. Tavallisesti kummallakin puolella on viisi kenttäpelaajaa ja maalivahti; peliin kuuluvat vaihdot, rangaistukset ja kolme erää."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Järjestetty ottelu Montrealissa"
+        ],
+        [
+          "1908",
+          "Kansainvälinen liitto perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — Historia",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "fi": {
+      "title": "Käsipallo",
+      "date": "1900-luvun alku; olympiadebyytti 1936",
+      "place": "Pohjois- ja Keski-Eurooppa",
+      "overview": [
+        "Nykyaikainen käsipallo kehittyi eurooppalaisista pallopeleistä ja liikuntakasvatuksen perinteistä. Sekä ulko- että sisäpelimuodot syntyivät; koko kehitystä ei voida kuvata yhdellä päivämäärällä.",
+        "Kenttäkäsipalloa pelattiin Berliinin olympialaisissa vuonna 1936. Kansainvälinen liitto perustettiin vuonna 1946. Miesten sisäkäsipallo tuli olympiaohjelmaan Münchenissä vuonna 1972 ja naisten käsipallo vuonna 1976."
+      ],
+      "rules": [
+        "Sisäkäsipallossa joukkueessa on seitsemän pelaajaa maalivahti mukaan lukien. Pelaajat syöttävät, kuljettavat palloa pompottamalla ja heittävät vastustajan maaliin."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Kenttäkäsipallo olympialaisissa"
+        ],
+        [
+          "1946",
+          "IHF perustetaan"
+        ],
+        [
+          "1972",
+          "Miesten sisäkäsipallon olympiadebyytti"
+        ],
+        [
+          "1976",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "fi": {
+      "title": "Amerikkalainen jalkapallo",
+      "date": "1880-luku (nykyaikaiset säännöt)",
+      "place": "Yhdysvallat",
+      "overview": [
+        "Amerikkalainen jalkapallo kehittyi yliopistojen jalkapallo- ja rugbyperinteistä. Rutgersin ja Princetonin vuoden 1869 ottelu muistutti enemmän tavallista jalkapalloa kuin nykyistä amerikkalaista jalkapalloa.",
+        "Walter Camp auttoi muokkaamaan rugbyn kaltaista peliä 1880-luvulla ottamalla käyttöön oman pallonhallinta- ja yritysjärjestelmän. Ammattilaiskilpailu kehittyi myöhemmin urheiluseuroista."
+      ],
+      "rules": [
+        "Joukkueet etenevät juosten ja syöttäen tavoitellen touchdownia tai potkumaalia. Yritysten sarja rajoittaa etenemismahdollisuuksia."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Rutgersin ja Princetonin yliopisto-ottelu"
+        ],
+        [
+          "1880-luku",
+          "Campin sääntöuudistukset"
+        ],
+        [
+          "1892",
+          "Varhainen dokumentoitu ammattilaispalkkio"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "fi": {
+      "title": "Pöytätennis",
+      "date": "1800-luvun loppu; liiton virstanpylväs 1926",
+      "place": "Englanti; Berliini ja Lontoo (1926)",
+      "overview": [
+        "Pöytätennis kehittyi mailapelien sisämuunnelmana nurmitenniksen yleistyttyä 1800-luvun lopulla. Varhaiset välineet vaihtelivat huomattavasti.",
+        "Kansainvälinen järjestäytyminen vuonna 1926 loi yhteiset kilpailurakenteet ja ensimmäiset MM-kilpailut Lontoossa. Pöytätennis tuli olympialaisiin vuonna 1988."
+      ],
+      "rules": [
+        "Kaksin- ja nelinpelissä pelaajat lyövät kevyen pallon pöydän verkon yli. Kierre, sijoittelu ja reaktionopeus muovaavat taktiikkaa."
+      ],
+      "timeline": [
+        [
+          "1880-luku",
+          "Nurmitenniksen suosio edistää sisämuunnelmia"
+        ],
+        [
+          "1926",
+          "ITTF ja ensimmäiset MM-kilpailut"
+        ],
+        [
+          "1988",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — Historia of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "fi": {
+      "title": "Sulkapallo",
+      "date": "1800-luku; liiton virstanpylväs 1934",
+      "place": "Brittiläinen Intia ja Britannia",
+      "overview": [
+        "Vanhempia sulkapallon kaltaisia pelejä esiintyi useissa kulttuureissa. Nykyaikainen sulkapallo kehittyi 1800-luvun Brittiläisessä Intiassa ja Britanniassa pelatuista peleistä, eikä yhtä varmaa keksimisajankohtaa ole.",
+        "Kansainvälinen liitto perustettiin Lontoossa 5. heinäkuuta 1934. Sulkapallosta tuli mitalilaji vuoden 1992 olympialaisissa, ja liitto otti käyttöön nimen BWF vuonna 2006."
+      ],
+      "rules": [
+        "Pelaajat lyövät sulkapalloa mailoilla verkon yli. Kaksin- ja nelinpeli vaativat ketteryyttä, tarkkaa sijoittelua ja nopeita suunnanmuutoksia."
+      ],
+      "timeline": [
+        [
+          "1800-luku",
+          "Nykyaikainen peli kehittyy"
+        ],
+        [
+          "1934",
+          "Kansainvälinen liitto perustetaan"
+        ],
+        [
+          "1992",
+          "Olympiamitalilajin debyytti"
+        ],
+        [
+          "2006",
+          "BWF-nimi otetaan käyttöön"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief Historia of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "fi": {
+      "title": "Golf",
+      "date": "1457 (asiakirjatodiste); 1744 (kirjalliset säännöt)",
+      "place": "Skotlanti",
+      "overview": [
+        "Golfin tarkka keksimisajankohta on epävarma. Skotlannin parlamentin vuoden 1457 säädös, joka kielsi golfin ja jalkapallon, osoittaa golfin olleen jo tuolloin tunnettu.",
+        "Kirjalliset kilpailusäännöt laadittiin Edinburghissa vuonna 1744. Seurat ja kentät kehittivät myöhemmin yhteisiä käytäntöjä, kuten tutun 18 reiän kierroksen."
+      ],
+      "rules": [
+        "Pelaajat pyrkivät kiertämään kentän mahdollisimman vähillä lyönneillä. Lyöntipeli ja reikäpeli ovat erilaisia pisteytysmuotoja."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Skotlannin parlamentin asiakirja"
+        ],
+        [
+          "1744",
+          "Kirjalliset kilpailusäännöt"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "fi": {
+      "title": "Miekkailu",
+      "date": "1896 (nykyaikaisten olympialaisten virstanpylväs)",
+      "place": "Eurooppa; Ateena, Kreikka (olympialaiset)",
+      "overview": [
+        "Nykyaikainen urheilumiekkailu kasvoi historiallisesta miekkailutaidosta ja eurooppalaisista opetusperinteistä. Siirtyminen käytännön taistelusta säänneltyyn kilpailuun muutti välineitä ja pisteytystä.",
+        "Miekkailu kuului ensimmäisiin nykyaikaisiin olympialaisiin vuonna 1896. Kansainvälisen liiton perustaminen vuonna 1913 auttoi yhdenmukaistamaan sääntöjä ja kansainvälisiä kilpailuja."
+      ],
+      "rules": [
+        "Kilpamiekkailussa käytetään kolmea aselajia: florettia, kalpaa ja säilää. Hyväksytyt osuma-alueet ja pisteytys eroavat toisistaan; suojavarusteet ovat välttämättömiä."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Nykyaikainen olympiadebyytti"
+        ],
+        [
+          "1913",
+          "FIE perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — Historia",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  },
+  "Taekwondo": {
+    "fi": {
+      "title": "Taekwondo",
+      "date": "1900-luvun puoliväli",
+      "place": "Korea",
+      "overview": [
+        "Nykyaikainen taekwondo kehittyi korealaisissa kamppailukouluissa toisen maailmansodan jälkeen. Eri koulut edistivät teknistä ja organisatorista kehitystä; vanhemmat korealaiset kamppailuperinteet ovat osa lajin kulttuurista taustaa.",
+        "Kansainvälinen liitto perustettiin vuonna 1973. Soulin ja Barcelonan näytöslajiesiintymisten jälkeen taekwondosta tuli olympiamitalilaji Sydneyssä vuonna 2000."
+      ],
+      "rules": [
+        "Kilpailuottelussa korostuvat hallitut potkut ja lyönnit määriteltyjen pisteytyssääntöjen mukaisesti. Liikesarjat eli poomsae ovat toinen kilpailumuoto."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Kansainvälinen liitto perustetaan"
+        ],
+        [
+          "1988",
+          "Olympialaisten näytöslaji"
+        ],
+        [
+          "2000",
+          "Olympiamitalilajin debyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic Historia of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "fi": {
+      "title": "Sambo",
+      "date": "16. marraskuuta 1938 (virallinen tunnustaminen)",
+      "place": "Neuvostoliitto",
+      "overview": [
+        "Sambo syntyi aseettoman itsepuolustuksen ja kilpapainin järjestelmien kehittämisestä Neuvostoliitossa. Tekniikat perustuivat judoon ja erilaisiin alueellisiin painiperinteisiin. Kansainvälinen liitto pitää 16. marraskuuta 1938 virallisena perustamisajankohtana.",
+        "Ensimmäiset MM-kilpailut järjestettiin Teheranissa vuonna 1973. Itsenäinen kansainvälinen liitto perustettiin vuonna 1984 edistämään lajin kansainvälistä kehitystä."
+      ],
+      "rules": [
+        "Urheilusambossa käytetään heittoja, sidontoja ja sallittuja nivellukkoja. Combat sambossa on erilainen, myös lyöntejä sisältävä säännöstö; suojavarusteet ja tuomarointi ovat olennaisia."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Virallinen tunnustaminen"
+        ],
+        [
+          "1973",
+          "Ensimmäiset MM-kilpailut"
+        ],
+        [
+          "1984",
+          "FIAS perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — Historia of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "fi": {
+      "title": "Potkunyrkkeily",
+      "date": "1960–1970-luvut",
+      "place": "Japani ja Yhdysvallat",
+      "overview": [
+        "Nykyaikainen potkunyrkkeily syntyi useista säänneltyjen pystyotteluiden perinteistä. Japanilainen kehitys sai vaikutteita karatesta ja thainyrkkeilystä, kun taas amerikkalainen täyskontakti-karate kehitti omat kilpailumuotonsa. Yhtä yleistä perustamisajankohtaa ei ole.",
+        "Kansainväliset järjestöt auttoivat luomaan luokat, kilpailustandardit sekä erilliset kehä- ja tatamilajit. Eri ammattilais- ja amatöörijärjestöillä on edelleen omat sääntönsä."
+      ],
+      "rules": [
+        "Potkunyrkkeily yhdistää nyrkkeilylyönnit ja potkut. Sallitut tekniikat, kontaktin voimakkuus ja pisteytys vaihtelevat lajin mukaan."
+      ],
+      "timeline": [
+        [
+          "1960-luku",
+          "Japanilainen potkunyrkkeily kehittyy"
+        ],
+        [
+          "1970-luku",
+          "Amerikkalaiset täyskontaktikilpailut ja kansainvälinen järjestäytyminen laajenevat"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "fi": {
+      "title": "Thainyrkkeily (muay thai)",
+      "date": "Historialliset thaimaalaiset perinteet; 1993 (IFMA)",
+      "place": "Thaimaa",
+      "overview": [
+        "Thainyrkkeily kehittyi thaimaalaisista kamppailuperinteistä, joilla on historiallisia yhteyksiä sotilaskoulutukseen, juhliin ja paikallisiin kilpailuihin. Tarkkaa keksimisvuotta ei voida osoittaa. Nykyaikainen urheilukilpailu kehittyi kehien, ajastettujen erien ja välinestandardien myötä.",
+        "Stadionotteluista tuli tärkeä osa Thaimaan urheilukulttuuria 1900-luvulla. IFMA perustettiin vuonna 1993 koordinoimaan kansainvälisiä kilpailuja ja kehitystä."
+      ],
+      "rules": [
+        "Thainyrkkeilyssä sallitaan kilpailuluokan mukaan lyönnit, potkut, polvi- ja kyynärpääiskut sekä säännelty lähikamppailu. Wai Krun kaltaiset rituaalit heijastavat kulttuuriperintöä."
+      ],
+      "timeline": [
+        [
+          "1900-luku",
+          "Säännellyt stadionkilpailut kehittyvät"
+        ],
+        [
+          "1993",
+          "IFMA perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — Historia of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "fi": {
+      "title": "Brasilialainen jujutsu (BJJ)",
+      "date": "1900-luvun alku",
+      "place": "Brasilia; japanilaiset kamppailulajijuuret",
+      "overview": [
+        "Brasilialainen jujutsu syntyi japanilaisten paini- ja mattokamppailuperinteiden soveltamisesta Brasiliassa. Japanilaiset opettajat, kuten Mitsuyo Maeda, edistivät kehitystä muiden opettajien ja brasilialaisten harjoittelijoiden rinnalla. Historiantutkimus osoittaa toimintaa olleen ennen Maedan saapumista, joten lajia ei pidä liittää yhteen perustajaan.",
+        "Gracien perheellä oli merkittävä rooli lajin tunnetuksi tekemisessä. 1900-luvulla koulut ja turnaukset kehittivät oman kilpailukulttuurin, joka levisi myöhemmin kansainvälisesti."
+      ],
+      "rules": [
+        "Kilpailuissa korostuvat asennon hallinta ja luovutusotteet. Gi- ja no-gi-muodot eroavat vaatetuksen ja sallittujen otteiden osalta. Säännöt riippuvat iästä, vyöarvosta ja järjestöstä."
+      ],
+      "timeline": [
+        [
+          "1900-luvun alku",
+          "Japanilaisia kamppailulajeja opetetaan Brasiliassa"
+        ],
+        [
+          "1910-luku–1920-luku",
+          "Brasilialaiset koulut ja perinteet kehittyvät"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "fi": {
+      "title": "Sumopaini",
+      "date": "Ikivanhat juuret; 712 ja 720 (kirjalliset lähteet)",
+      "place": "Japani",
+      "overview": [
+        "Sumo juontaa juurensa japanilaiseen uskonnolliseen, seremonialliseen ja fyysiseen kulttuuriin. Varhaiset kronikat, kuten Kojiki ja Nihon Shoki, sisältävät legendaarisia voimakamppailuja. Ne osoittavat kulttuurista merkitystä, eivät tarkkaa keksimisajankohtaa.",
+        "Sumo liittyi maatalousrituaaleihin ja hoviseremonioihin. Edo-kaudella muodostui järjestäytyneitä ammattilaisryhmiä, jotka loivat perustan myöhemmälle ammattilaisurheilulle."
+      ],
+      "rules": [
+        "Painija voittaa sääntöjen mukaisesti pakottamalla vastustajan kehän ulkopuolelle tai saamalla tämän koskettamaan maata muulla ruumiinosalla kuin jalkapohjilla. Ammattilaissumossa on edelleen laajat seremoniat ja arvojärjestelmä."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Kojiki kootaan"
+        ],
+        [
+          "720",
+          "Nihon Shoki kootaan"
+        ],
+        [
+          "1603–1868",
+          "Edo-kauden ammattilaiskehitys"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — Historia",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "fi": {
+      "title": "Kehonrakennus",
+      "date": "1901 (nykyaikainen kilpailu)",
+      "place": "Lontoo, Iso-Britannia",
+      "overview": [
+        "1800-luvun liikuntakulttuuri auttoi luomaan kehonrakennuksesta lajin, joka keskittyy lihasten kehitykseen ja esittämiseen. Eugen Sandow järjesti merkittävän nykyaikaisen kehonrakennuskilpailun Royal Albert Hallissa 14. syyskuuta 1901. Myöhemmät kilpailut ja erikoistuneet järjestöt laajensivat lajia kansainvälisesti."
+      ],
+      "rules": [
+        "Toisin kuin painonnostossa, kehonrakennuskilpailuissa arvioidaan lihasten kehitystä, mittasuhteita, symmetriaa ja esittämistä nostetun painon sijaan. Arvosteluperusteet vaihtelevat sarjoittain."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition Lontoossa"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  },
+  "Powerlifting": {
+    "fi": {
+      "title": "Voimanosto",
+      "date": "1971–1973 (kansainväliset virstanpylväät)",
+      "place": "Yhdysvallat",
+      "overview": [
+        "Voimanosto kasvoi voimakilpailuista, joissa käytettiin olympiapainonnostosta poikkeavia nostoja. Kansainvälinen mestaruuskilpailu järjestettiin Yorkissa, Pennsylvaniassa, vuonna 1971. IPF perustettiin vuonna 1972; sen ensimmäiset viralliset MM-kilpailut järjestettiin Harrisburgissa vuonna 1973."
+      ],
+      "rules": [
+        "Kolme kilpailunostoa ovat jalkakyykky, penkkipunnerrus ja maastaveto. Kunkin noston parhaan hyväksytyn yrityksen yhteistulos ratkaisee sijoituksen asianomaisessa sarjassa."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "International Powerlifting Federation perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — Historia",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "fi": {
+      "title": "Voimamiesurheilu",
+      "date": "1977 (World's Strongest Man -kilpailun alku)",
+      "place": "Yhdysvallat; vanhempia voimaperinteitä maailmanlaajuisesti",
+      "overview": [
+        "Perinteiset voimannäytöt ovat järjestettyjä voimamieskilpailuja huomattavasti vanhempia. World's Strongest Man -kilpailu alkoi vuonna 1977, ja Bruce Wilhelm voitti ensimmäisen kilpailun. Muoto yhdisti erilaisia voimakoetuksia yhteen televisioituun kilpailuun ja auttoi tekemään lajia tunnetuksi."
+      ],
+      "rules": [
+        "Lajeihin voi kuulua raskaiden välineiden kantamista, vetämistä, punnertamista tai lastaamista. Tulokset perustuvat aikaan, matkaan, toistoihin tai painoon, ja eri lajien pisteet yhdistetään."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Ensimmäinen World's Strongest Man -kilpailu"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "fi": {
+      "title": "Kädenvääntö",
+      "date": "1970-luku (dokumentoidut kansainväliset mestaruuskilpailut)",
+      "place": "Useita maita; nykyaikaiset järjestetyt kilpailut Pohjois-Amerikassa ja muualla",
+      "overview": [
+        "Kädenvääntö on laajalle levinnyt perinteinen voimakilpailu, jolla ei ole yhtä tunnettua keksijää. 1970-luvun turnausasiakirjat osoittavat järjestettyjen kansainvälisten mestaruuskilpailujen kasvun. Erikoistuneet liitot kehittivät myöhemmin yhdenmukaiset pöydät, tuomaroinnin ja kilpailuluokat."
+      ],
+      "rules": [
+        "Vastustajat tarttuvat toistensa käteen pöydän ääressä ja pyrkivät painamaan vastustajan käden alas sääntöjen mukaisesti. Kilpailuissa erotetaan oikea ja vasen käsi sekä käytetään paino- tai ikäluokkia."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Dokumentoidut WAWF:n maailmanlaajuiset turnaukset"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "fi": {
+      "title": "Kahvakuulaurheilu",
+      "date": "1948 (järjestettyjen kilpailujen virstanpylväs)",
+      "place": "Moskova, Neuvostoliitto",
+      "overview": [
+        "Kahvakuulan nosto kehittyi vanhemmista voima- ja liikuntakulttuurin perinteistä. Moskovassa vuonna 1948 dokumentoitu neuvostoliittolainen kilpailu oli tärkeä vaihe järjestäytyneessä kehityksessä. Myöhempi standardointi toi aikarajoitetut sarjat ja painoluokat, ja kansainväliset kilpailut kehittyivät."
+      ],
+      "rules": [
+        "Perinteisiin lajeihin kuuluvat työntö, tempaus ja pitkä sykli. Urheilijat tekevät toistuvia nostoja aikarajan sisällä; säännöt vaihtelevat liiton ja kilpailun mukaan."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Järjestetty kahvakuulakilpailu Moskovassa"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — Historia",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "fi": {
+      "title": "Street workout (katuharjoittelu)",
+      "date": "2011 (ensimmäisten MM-kilpailujen virstanpylväs)",
+      "place": "Riika, Latvia; kansainvälisesti kehittynyt liike",
+      "overview": [
+        "Street workout kehittyi ulkona kehonpainolla harjoittelevissa yhteisöissä, jotka käyttivät julkisia tankoja ja muita välineitä. Yleisesti hyväksyttyä perustamisajankohtaa ei ole. Vuonna 2011 kansainvälinen mestaruuskilpailu ja yhdeksän maan osallistujien välinen sopimus merkitsivät järjestäytyneen kansainvälisen liikkeen muodostumista."
+      ],
+      "rules": [
+        "Kilpailumuotoja ovat freestyle-ohjelmat ja voimapohjaiset lajit. Arvostelussa voidaan huomioida tekninen vaikeus, suoritus, yhdistelmät ja toistot kilpailusääntöjen mukaisesti."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Ensimmäiset WSWCF:n MM-kilpailut ja kansainvälinen sopimus"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "fi": {
+      "title": "Toiminnallinen urheilu (functional fitness)",
+      "date": "2007 (CrossFit Games -virstanpylväs)",
+      "place": "Kalifornia, Yhdysvallat; laajemmat harjoitteluperinteet",
+      "overview": [
+        "Toiminnallinen harjoittelu on laaja lähestymistapa eikä yhden henkilön keksimä laji. Kilpailullinen functional fitness sai näkyvyyttä 2000-luvulla etenkin ensimmäisten CrossFit Games -kilpailujen myötä vuonna 2007. Muoto yhdisti erilaisia fyysisen suorituskyvyn testejä yhden liikkeen sijaan."
+      ],
+      "rules": [
+        "Lajit voivat yhdistää nostoja, voimistelua ja kestävyyssuorituksia. Urheilijat sijoitetaan ajan, toistojen, kuorman tai muiden määriteltyjen mittareiden perusteella; säännöt vaihtelevat järjestäjittäin."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Ensimmäiset CrossFit Games -kilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "fi": {
+      "title": "Parkour",
+      "date": "1990-luku",
+      "place": "Lisses ja Évry, Ranska",
+      "overview": [
+        "Nykyaikainen parkour kehittyi Pariisin esikaupungeissa 1990-luvulla ryhmissä, jotka tutkivat tehokasta liikkumista esteiden yli. David Belle ja Yamakasi-ryhmän jäsenet edistivät läheisiä liikkumisperinteitä. Elokuvat ja media tekivät harjoittelun myöhemmin tunnetuksi kansainvälisesti."
+      ],
+      "rules": [
+        "Parkouriin kuuluu juoksemista, hyppäämistä, esteiden ylittämistä ja kiipeämistä. Kilpailumuodoissa voidaan arvioida nopeutta tai freestyle-suoritusta, kun taas monet harjoittavat lajia ilman kilpailua."
+      ],
+      "timeline": [
+        [
+          "1990-luku",
+          "Kehitys Lissesissä ja Évryssä"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour Historia",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "fi": {
+      "title": "Taitoluistelu",
+      "date": "1882",
+      "place": "Wien, Itävalta",
+      "overview": [
+        "Luistelu kehittyi liikkumisesta ja virkistyksestä taiteelliseksi esitykseksi. Wienin kansainvälinen kilpailu vuonna 1882 ja ISU:n perustaminen vuonna 1892 auttoivat luomaan yhteisiä standardeja. Taitoluistelu kuului kesäolympialaisiin vuonna 1908 ennen ensimmäisiä talvikisoja vuonna 1924."
+      ],
+      "rules": [
+        "Yksinluistelussa, pariluistelussa ja jäätanssissa on omat tekniset elementtinsä ja arvostelukriteerinsä. Luistelijat yhdistävät terän hallinnan, askeleet ja koreografiset liikkeet."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "ISU perustetaan"
+        ],
+        [
+          "1908",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Historia",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "fi": {
+      "title": "Pikaluistelu",
+      "date": "1893 (viralliset MM-kilpailut)",
+      "place": "Amsterdam, Alankomaat; vanhempia pohjoiseurooppalaisia perinteitä",
+      "overview": [
+        "Luistelu jäätyneillä vesiväylillä palveli käytännön tarpeita vuosisatojen ajan. Alankomaiden pitkän matkan luisteluperinteet kuvaavat siirtymistä järjestettyihin kilpailuihin. Kansainvälisen hallinnon alettua vuonna 1892 Amsterdamissa järjestettiin ISU:n viralliset MM-kilpailut vuonna 1893."
+      ],
+      "rules": [
+        "Pitkän radan luistelijat kilpailevat kelloa vastaan tavallisesti 400 metrin soikealla radalla. Matkakilpailut testaavat vauhdinjakoa, tekniikkaa ja kestävyyttä; yhteislähtö on erilainen kilpailumuoto."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "ISU:n viralliset MM-kilpailut"
+        ],
+        [
+          "1924",
+          "Talviolympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "fi": {
+      "title": "Ampumahiihto",
+      "date": "1960 (nykyaikainen olympiadebyytti)",
+      "place": "Skandinavia (juuret); Squaw Valley, Yhdysvallat (olympiadebyytti)",
+      "overview": [
+        "Ampumahiihto kasvoi Pohjois-Euroopan metsästykseen ja sotilaalliseen liikkumiseen liittyvistä hiihtoperinteistä. Vuoden 1924 talviolympialaisten sotilaspartiohiihto oli nykyaikaisen kilpailun edeltäjä. Nykyaikainen yksilölaji teki olympiadebyyttinsä vuonna 1960; naisten olympialajit seurasivat vuonna 1992."
+      ],
+      "rules": [
+        "Urheilijat yhdistävät maastohiihdon ja tauluammunnan. Ohilaukauksista seuraa lajista riippuen aika- tai matkarangaistuksia. Muotoja ovat normaalimatka, pikakilpailu, takaa-ajo, yhteislähtö ja viesti."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Sotilaspartiohiihto Chamonix'ssa"
+        ],
+        [
+          "1960",
+          "Nykyaikainen olympiadebyytti"
+        ],
+        [
+          "1992",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic Historia",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "fi": {
+      "title": "Maastohiihto",
+      "date": "1800-luvun alku (järjestetyt kilpailut)",
+      "place": "Skandinavia",
+      "overview": [
+        "Suksia on käytetty liikkumiseen vuosituhansia. Skandinaaviset hiihtokilpailuperinteet kehittyivät järjestetyiksi kilpailuiksi 1800-luvun alkuun mennessä. FIS:n perustaminen Chamonix'ssa vuonna 1924 tuki kansainvälistä standardointia, ja maastohiihto kuului ensimmäisiin talviolympialaisiin."
+      ],
+      "rules": [
+        "Hiihtäjät liikkuvat vaihtelevassa lumisessa maastossa perinteisellä tai vapaalla tekniikalla. Kilpailuihin kuuluu sprinttejä, matkahiihtoja ja viestejä erilaisin lähtömuodoin."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Ensimmäiset talviolympialaiset ja FIS:n perustaminen"
+        ],
+        [
+          "1952",
+          "Naisten olympialajit"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "fi": {
+      "title": "Alppihiihto",
+      "date": "1911 (varhainen dokumentoitu syöksylaskukilpailu)",
+      "place": "Montana, Sveitsi",
+      "overview": [
+        "Alppihiihtokilpailut kehittyivät vuoristoalueiden harrastehiihdosta. Montanassa järjestettiin dokumentoitu syöksylaskukilpailu vuonna 1911 ja Mürrenissä pujottelukilpailu vuonna 1922. Alppihiihto tuli olympialaisiin vuonna 1936 yhdistettynä kilpailuna."
+      ],
+      "rules": [
+        "Laskijat laskevat merkittyjä ratoja kelloa vastaan. Syöksylaskussa ja supersuurpujottelussa korostuu nopeus; pujottelussa ja suurpujottelussa hallitut käännökset porttien läpi."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Syöksylaskukilpailu Montanassa"
+        ],
+        [
+          "1922",
+          "Pujottelu Mürrenissä"
+        ],
+        [
+          "1936",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "fi": {
+      "title": "Lumilautailu",
+      "date": "1965 (Snurfer-prototyyppi)",
+      "place": "Michigan, Yhdysvallat",
+      "overview": [
+        "Lumilautailu kehittyi kokeiluista, joissa laskettiin lumella sivuttain. Sherman Poppenin vuoden 1965 Snurfer-prototyyppi oli merkittävä virstanpylväs, ei modernin lumilaudan ainoa edeltäjä. Myöhemmät välineet ja järjestetyt kilpailut laajensivat lajia, joka tuli Naganon talviolympialaisiin vuonna 1998."
+      ],
+      "rules": [
+        "Laskijat käyttävät yhtä lautaa laskeutuakseen lumisessa maastossa. Kilpailumuotoja ovat aikakilpailut, lumilautacross ja arvosteltavat freestyle-lajit, kuten halfpipe ja slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Snurfer-prototyyppi"
+        ],
+        [
+          "1998",
+          "Olympiadebyytti Naganossa"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "fi": {
+      "title": "Rattikelkkailu",
+      "date": "1897 (ensimmäinen seura)",
+      "place": "St. Moritz, Sveitsi",
+      "overview": [
+        "Rattikelkkailu kehittyi Sveitsin Alppien harrastekelkkailusta. Talvimatkailijat edistivät järjestettyjen kilpailujen ja ohjattavien erikoiskelkkojen kehitystä. St. Moritz Bobsleigh Club perustettiin vuonna 1897, ja laji kuului ensimmäisiin talviolympialaisiin vuonna 1924."
+      ],
+      "rules": [
+        "Joukkueet laskevat tarkoitukseen rakennetun jääradan ohjattavalla kelkalla. Lähtökiihdytys, ohjaaminen ja sujuvat ajolinjat vaikuttavat aikaan. Kilpailumuotoja ovat kahden ja neljän hengen kelkat sekä monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "St. Moritzin seura perustetaan"
+        ],
+        [
+          "1924",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "fi": {
+      "title": "Curling",
+      "date": "1838 (sääntöjen virallinen hyväksyminen)",
+      "place": "Edinburgh, Skotlanti; vanhempia skotlantilaisia perinteitä",
+      "overview": [
+        "Curling kehittyi Skotlannin jäätyneillä vesiväylillä ennen tekojäätä. Skotlantilaiset seurat järjestivät peliä, ja siirtolaiset veivät sen muihin maihin. Edinburghissa vuonna 1838 perustettu Grand Caledonian Curling Club hyväksyi virallisesti yhdenmukaista kilpailua tukevat säännöt."
+      ],
+      "rules": [
+        "Joukkueet liu'uttavat kiviä kohti pyöreää maalialuetta eli pesää. Harjaaminen voi vaikuttaa kiven kulkuun. Pään lopussa pisteet määräytyvät omien kivien sijainnin perusteella suhteessa vastustajan lähimpään kiveen."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Grand Caledonian Curling Club perustetaan"
+        ],
+        [
+          "1924",
+          "Olympiakilpailu"
+        ],
+        [
+          "1998",
+          "Paluu mitalilajiksi"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — Historia",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "fi": {
+      "title": "Uimahypyt",
+      "date": "1904 (olympiadebyytti)",
+      "place": "Eurooppa; St. Louis, Yhdysvallat (olympiadebyytti)",
+      "overview": [
+        "Nykyaikaiset kilpauimahypyt kehittyivät uinnista ja eurooppalaisista voimisteluperinteistä. Ensimmäinen olympiaesiintyminen vuonna 1904 merkitsi siirtymistä kansainvälisesti tunnustettuun kilpailuun. Lajissa kehitettiin myöhemmin yhtenäiset välineet, vaikeusasteet ja arvostelu."
+      ],
+      "rules": [
+        "Hyppääjät suorittavat akrobaattisia liikkeitä ponnahduslaudoilta tai hyppytorneista. Tuomarit arvioivat suoritusta ja vaikeutta; parihypyissä arvioidaan lisäksi yhdenaikaisuutta."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olympiadebyytti"
+        ],
+        [
+          "2000",
+          "Parihypyt tulevat olympiaohjelmaan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Historia",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "fi": {
+      "title": "Taitouinti",
+      "date": "1923 (vesibalettiseura)",
+      "place": "Chicago, Yhdysvallat; laajemmat kansainväliset juuret",
+      "overview": [
+        "Taitouinti kehittyi vesibaletista ja vesiesityksistä. Katherine Curtis perusti Chicagon yliopistossa seuran vuonna 1923, ja hänen ryhmänsä esiintyi Chicagon maailmannäyttelyssä vuonna 1934. Kansainväliset mestaruuskilpailut ja olympiatunnustus muuttivat esitysperinteet arvosteltavaksi urheilulajiksi."
+      ],
+      "rules": [
+        "Urheilijat esittävät koreografisia vesiohjelmia musiikin tahdissa. Vaikeus, suoritus ja taiteellinen esittäminen arvioidaan kilpailusääntöjen mukaan."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Chicagon vesibalettiseura"
+        ],
+        [
+          "1973",
+          "MM-kilpailut"
+        ],
+        [
+          "1984",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — Historia of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "fi": {
+      "title": "Vesipallo",
+      "date": "1900 (olympialaisten virstanpylväs)",
+      "place": "Iso-Britannia (nykyaikaiset juuret); Pariisi, Ranska (olympialaiset)",
+      "overview": [
+        "Vesipallo kehittyi 1800-luvun brittiläisistä vedessä pelatuista pallopeleistä. Varhaiset muodot erosivat nykyisestä säännellystä allasurheilusta. Kansainväliset kilpailut edistivät yhteisiä sääntöjä, ja miesten laji oli mukana Pariisin olympialaisissa vuonna 1900. Naisten olympiakilpailu seurasi sata vuotta myöhemmin."
+      ],
+      "rules": [
+        "Kaksi joukkuetta pyrkii tekemään maaleja heittämällä pallon vastustajan maaliin. Uinti, syöttäminen ja puolustusasemat ovat keskeisiä; rikkeitä ja pallonhallinta-aikaa säännellään."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Miesten olympiadebyytti"
+        ],
+        [
+          "2000",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Historia",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  }
+}
