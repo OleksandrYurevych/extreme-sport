@@ -4400,5 +4400,682 @@
         ]
       ]
     }
+  },
+  "Kayaking": {
+    "sk": {
+      "title": "Kajakárstvo",
+      "date": "Tradičný arktický pôvod; 1866 (klubový míľnik)",
+      "place": "Arktické oblasti; Londýn, Spojené kráľovstvo (1866)",
+      "overview": [
+        "Kajaky majú hlboké korene medzi pôvodnými obyvateľmi Arktídy vrátane Inuitov. Rekreačné pádlovanie v Európe 19. storočia podporilo vznik klubov; Royal Canoe Club bol založený v Londýne v roku 1866. Moderné kajakárstvo zahŕňa turistiku, morský kajak a súťažné disciplíny."
+      ],
+      "rules": [
+        "Kajak sa poháňa dvojlistovým pádlom. Rekreačné a súťažné formáty sa výrazne líšia; dôležité sú výcvik, vztlakové pomôcky a vhodné podmienky."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Založenie Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "sk": {
+      "title": "Jachting",
+      "date": "1900",
+      "place": "Paríž, Francúzsko (olympijská premiéra)",
+      "overview": [
+        "Jachting sa vyvinul z praktickej plavby a rekreačných pretekov plachetníc. Olympijské súťaže sa začali v roku 1900 a medzinárodná riadiaca organizácia vznikla v Paríži v roku 1907. Konštrukcie lodí a súťažné triedy sa výrazne vyvíjali."
+      ],
+      "rules": [
+        "Posádky využívajú silu vetra na plavbu po vyznačenej trati. Preteky flotíl a súboje dvojíc majú odlišné systémy bodovania; zásadné sú počasie a taktické rozhodnutia."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympijská premiéra"
+        ],
+        [
+          "1907",
+          "Založenie medzinárodnej riadiacej organizácie"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "sk": {
+      "title": "Paddleboarding (SUP)",
+      "date": "2012 (míľnik majstrovstiev sveta)",
+      "place": "Havaj a medzinárodný vývoj",
+      "overview": [
+        "Pádlovanie v stoji na doske má predchodcov vo viacerých kultúrach. Moderný SUP sa výrazne spojil s havajskou surferskou kultúrou a vyvinul sa na pretekárske disciplíny a jazdu na vlnách. ISA usporiadala prvé majstrovstvá sveta v roku 2012."
+      ],
+      "rules": [
+        "Športovci stoja na doske a používajú pádlo. V pretekoch rozhoduje rýchlosť v cieli, pri SUP surfingu sa hodnotí jazda na vlnách. Dôležité sú vztlakové pomôcky a vhodné podmienky."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Prvé majstrovstvá sveta ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "sk": {
+      "title": "Vodné lyžovanie",
+      "date": "1922",
+      "place": "Jazero Pepin, Minnesota, USA",
+      "overview": [
+        "Ralph Samuelson bol priekopníkom moderného vodného lyžovania v Minnesote v roku 1922. Exhibície pomáhali aktivitu popularizovať v nasledujúcich desaťročiach a organizované súťaže sa rozvíjali spolu s rekreačnou motorovou plavbou."
+      ],
+      "rules": [
+        "Loď ťahá športovca na špeciálnych lyžiach. Tradičné turnajové disciplíny zahŕňajú slalom, triky a skoky s rôznymi pravidlami bodovania. Nevyhnutné sú vyhradené vodné plochy a vyškolený dohľad."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson predvádza vodné lyžovanie"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "sk": {
+      "title": "Wakeboarding",
+      "date": "1985 (vývojový míľnik)",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "Wakeboarding spojil vplyvy surfovania a vodného lyžovania. Tony Finn vytvoril Skurfer v roku 1985, čo bol významný krok vo vývoji moderných dosiek. Následné zmeny vybavenia a súťaže etablovali disciplínu."
+      ],
+      "rules": [
+        "Športovci jazdia na doske ťahanej loďou alebo káblovým vlekom. V hodnotených disciplínach sa posudzujú kontrolované triky a ich predvedenie. Dôležité sú bezpečnostné vybavenie a športoviská s dohľadom."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Vývoj Skurferu"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "sk": {
+      "title": "Plávanie s plutvami",
+      "date": "1967 (míľnik majstrovstiev Európy)",
+      "place": "Angera, Taliansko",
+      "overview": [
+        "Plávanie s plutvami sa vyvíjalo spolu s podvodnými športmi a zdokonaľovaním plutiev. Majstrovstvá Európy v podvodných aktivitách v roku 1967 zahŕňali plávanie s plutvami. Samostatné majstrovstvá Európy nasledovali v roku 1969."
+      ],
+      "rules": [
+        "Športovci pretekajú s plutvami alebo monoplutvou v bazénoch i na otvorenej vode. Pravidlá sa líšia podľa disciplíny. Podvodné preteky vyžadujú vyškolený bezpečnostný dohľad."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Majstrovstvá Európy v podvodných aktivitách"
+        ],
+        [
+          "1969",
+          "Samostatné majstrovstvá Európy v plávaní s plutvami"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "sk": {
+      "title": "Preteky dračích lodí",
+      "date": "Staroveké čínske tradície; 1991 (IDBF)",
+      "place": "Čína; Hongkong (medzinárodná federácia)",
+      "overview": [
+        "Preteky dračích lodí majú dlhoročnú tradíciu čínskych slávností spojených s pripomienkou básnika Čchü Jüana. Moderné medzinárodné súťaže sa rozvíjali v 20. storočí. IDBF bola založená v Hongkongu v roku 1991."
+      ],
+      "rules": [
+        "Posádky pádlujú v dlhých lodiach v koordinovanom rytme s bubeníkom a kormidelníkom. Pretekové vzdialenosti a veľkosti posádok závisia od triedy."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Založenie IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "sk": {
+      "title": "Rafting",
+      "date": "Koniec 80. rokov 20. storočia (míľnik medzinárodných súťaží)",
+      "place": "Medzinárodný vývoj",
+      "overview": [
+        "Cestovanie na pltiach predchádzalo rekreačným športom na divokej vode. Moderné nafukovacie člny rozšírili rekreačnú plavbu po riekach a medzinárodné raftingové súťaže vznikli koncom 80. rokov. Formálne štandardy výcviku sprievodcov schválil kongres IRF v roku 1998."
+      ],
+      "rules": [
+        "Posádky pádlujú na nafukovacích raftoch po riekach. Súťažné formáty zahŕňajú šprint, slalom a zjazd. Nevyhnutní sú kvalifikovaní sprievodcovia, vhodné vybavenie a bezpečnostné plánovanie."
+      ],
+      "timeline": [
+        [
+          "Koniec 80. rokov 20. storočia",
+          "Rané medzinárodné súťaže"
+        ],
+        [
+          "1998",
+          "Schválenie systému výcviku sprievodcov IRF"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "sk": {
+      "title": "Squash",
+      "date": "Okolo roku 1830",
+      "place": "Harrow School, Anglicko",
+      "overview": [
+        "Squash vznikol zo staršej hry rackets na škole Harrow. Mäkšia loptička sa odrážala inak a podporila svojbytný štýl hry. V roku 1967 vznikla medzinárodná federácia na riadenie tohto športu."
+      ],
+      "rules": [
+        "Hráči sa striedajú v úderoch loptičkou proti prednej stene v hraniciach kurtu. Loptička sa môže dotknúť ďalších stien a musí byť vrátená pred druhým odrazom od podlahy. Podľa moderných pravidiel sa boduje každá výmena."
+      ],
+      "timeline": [
+        [
+          "Okolo roku 1830",
+          "Raný vývoj na škole Harrow"
+        ],
+        [
+          "1967",
+          "Založenie medzinárodnej federácie"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "sk": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexiko",
+      "overview": [
+        "Enrique Corcuera vybudoval v roku 1969 uzavretý kurt v Acapulcu, čím položil základy moderného padelu. Hra sa rozšírila do Španielska a ďalších krajín. V roku 2005 vznikla profesionálna svetová séria."
+      ],
+      "rules": [
+        "Padel sa zvyčajne hrá vo štvorhre s plnými raketami na uzavretom kurte. Steny sú podľa osobitných pravidiel súčasťou hry a bodovanie vychádza z tenisu."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera vytvára moderný kurt"
+        ],
+        [
+          "2005",
+          "Založenie Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "sk": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, USA",
+      "overview": [
+        "Joel Pritchard, Bill Bell a Barney McCallum vytvorili pickleball v roku 1965 ako rodinnú rekreačnú hru. Spája prvky niekoľkých raketových športov a neskôr získal štandardizované pravidlá a organizované turnaje."
+      ],
+      "rules": [
+        "Jednotlivci alebo dvojice používajú plné rakety a dierovanú loptičku na malom kurte. Hru odlišuje pravidlo dvoch odrazov a zóna pri sieti, v ktorej nie je povolená hra z voleja."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Vznik hry na ostrove Bainbridge"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "sk": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, USA",
+      "overview": [
+        "Joe Sobek vyvinul v roku 1950 krátku raketu s výpletom, aby vytvoril novú halovú hru na kurte. Medzinárodná organizácia nasledovala v roku 1979."
+      ],
+      "rules": [
+        "Hráči sa striedajú v úderoch loptičkou proti prednej stene pred jej druhým odrazom od podlahy."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Vývoj rakety"
+        ],
+        [
+          "1979",
+          "Založenie medzinárodnej federácie"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "sk": {
+      "title": "Lawn bowls (kotúľanie gúľ na trávniku)",
+      "date": "Stredovek; moderná organizácia v 19. storočí",
+      "place": "Britské ostrovy",
+      "overview": [
+        "Lawn bowls sa vyvinulo z tradičných európskych hier s guľami. Britské kluby pomohli v 19. storočí zachovať a štandardizovať modernú hru na trávniku."
+      ],
+      "rules": [
+        "Hráči posielajú asymetrické gule po zakrivenej dráhe smerom k malej cieľovej guli nazývanej jack. Body sa udeľujú za blízkosť k cieľovej guli."
+      ],
+      "timeline": [
+        [
+          "19. storočie",
+          "Moderná klubová organizácia"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "sk": {
+      "title": "Skoky na lyžiach",
+      "date": "19. storočie; 1924 (olympijské hry)",
+      "place": "Nórsko; Chamonix, Francúzsko (1924)",
+      "overview": [
+        "Skoky na lyžiach sa v Nórsku vyvinuli z tradičného lyžovania a organizovaných skokanských súťaží. Do programu prvých zimných olympijských hier vstúpili v roku 1924. Vybavenie, konštrukcie mostíkov a hodnotenie sa vyvíjali počas celého 20. storočia."
+      ],
+      "rules": [
+        "Výsledky kombinujú dĺžku skoku a štýl, v príslušných súťažiach aj kompenzačné pravidlá. Športovci súťažia na špecializovaných mostíkoch."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympijská premiéra"
+        ],
+        [
+          "2014",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "sk": {
+      "title": "Severská kombinácia",
+      "date": "1924 (olympijská premiéra)",
+      "place": "Nórsko; Chamonix, Francúzsko",
+      "overview": [
+        "Severská kombinácia vznikla zo škandinávskych lyžiarskych súťaží preverujúcich skokanské schopnosti i vytrvalosť. Bola zaradená na prvé zimné olympijské hry v roku 1924. Moderné formáty kombinujú výsledky dvoch odlišných disciplín."
+      ],
+      "rules": [
+        "Športovci súťažia v skokoch na lyžiach a behu na lyžiach. V stíhacích formátoch ovplyvňuje bodový výsledok skokov poradie na štarte a časové odstupy."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "sk": {
+      "title": "Akrobatické lyžovanie",
+      "date": "60.–70. roky 20. storočia; 1992 (olympijská medailová premiéra)",
+      "place": "Severná Amerika; Albertville, Francúzsko (1992)",
+      "overview": [
+        "Akrobatické lyžovanie vyrástlo z výrazového lyžovania a akrobatických súťaží v Severnej Amerike a Európe. Jazda na bubnoch sa stala olympijskou medailovou disciplínou v roku 1992 a akrobatické skoky nasledovali v roku 1994. Neskoršie formáty šport rozšírili."
+      ],
+      "rules": [
+        "Jazda na bubnoch, akrobatické skoky, skikros a freeski disciplíny využívajú rôzne kombinácie merania času, hodnotenia výkonu a poradia v cieli."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympijská medailová premiéra jazdy na bubnoch"
+        ],
+        [
+          "1994",
+          "Olympijská premiéra akrobatických skokov"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "sk": {
+      "title": "Rýchlokorčuľovanie na krátkej dráhe (short track)",
+      "date": "1992 (olympijská medailová premiéra)",
+      "place": "Severná Amerika; Albertville, Francúzsko",
+      "overview": [
+        "Short track sa vyvíjal prostredníctvom halových korčuliarskych pretekov s hromadným štartom, najmä v Severnej Amerike. Medzinárodné súťaže sa rozvíjali počas 20. storočia. Olympijským medailovým športom sa stal v roku 1992."
+      ],
+      "rules": [
+        "Korčuliari pretekajú spoločne na malom ľadovom ovále. Individuálne preteky a štafety vyžadujú rýchlosť, vhodnú pozíciu a dodržiavanie pravidiel kontaktu."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympijská medailová premiéra"
+        ],
+        [
+          "2022",
+          "Olympijská premiéra zmiešanej štafety"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "sk": {
+      "title": "Skeleton",
+      "date": "1928 (olympijská premiéra)",
+      "place": "Svätý Moric, Švajčiarsko",
+      "overview": [
+        "Skeleton sa vyvinul z rekreačných pretekov na saniach vo švajčiarskych Alpách. Objavil sa na zimných olympijských hrách vo Svätom Morici v rokoch 1928 a 1948 a do programu sa vrátil v roku 2002."
+      ],
+      "rules": [
+        "Športovci schádzajú chladenú dráhu na špeciálnych saniach v ľahu na bruchu hlavou napred. Výsledky určuje súčet časov jázd."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Olympijská premiéra"
+        ],
+        [
+          "2002",
+          "Návrat na olympijské hry"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "sk": {
+      "title": "Sánkovanie",
+      "date": "19. storočie; 1964 (olympijská premiéra)",
+      "place": "Alpská Európa; Innsbruck, Rakúsko",
+      "overview": [
+        "Športové sánkovanie sa vyvinulo z tradičného sánkovania a organizovaných alpských pretekov. Medzinárodná federácia FIL bola založená v roku 1957 a sánkovanie vstúpilo na zimné olympijské hry v roku 1964."
+      ],
+      "rules": [
+        "Športovci schádzajú špeciálne navrhnutú dráhu na saniach nohami napred. Výsledky závisia od dosiahnutého času v predpísaných jazdách."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Založenie FIL"
+        ],
+        [
+          "1964",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "sk": {
+      "title": "Skialpinizmus",
+      "date": "20. storočie (organizované preteky)",
+      "place": "Európske Alpy",
+      "overview": [
+        "Skialpinizmus sa vyvinul z praktického zimného pohybu v horách a alpskej turistiky. Organizované vytrvalostné preteky a medzinárodná správa pomohli etablovať súťažné formáty."
+      ],
+      "rules": [
+        "Športovci stúpajú a schádzajú horské trate na špeciálnych lyžiach, niektoré úseky prekonávajú pešo. Pretekové formáty sa líšia; zásadná je lavínová a horská bezpečnosť."
+      ],
+      "timeline": [
+        [
+          "20. storočie",
+          "Rozvoj organizovaných pretekov"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "sk": {
+      "title": "Ľadolezenie",
+      "date": "20. storočie",
+      "place": "Alpské oblasti; medzinárodný vývoj",
+      "overview": [
+        "Ľadolezenie sa vyvinulo z horolezectva na ľadovcoch a zamrznutých vodopádoch. Špecializované vybavenie a umelé súťažné konštrukcie pomohli vytvoriť športové formáty. UIAA organizuje medzinárodné súťaže v ľadolezení."
+      ],
+      "rules": [
+        "Disciplíny na obťažnosť hodnotia postup na ceste, zatiaľ čo rýchlostné disciplíny porovnávajú časy dokončenia. Nevyhnutné sú odborný výcvik a kontrolované bezpečnostné systémy."
+      ],
+      "timeline": [
+        [
+          "20. storočie",
+          "Vývoj súťažnej disciplíny"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "sk": {
+      "title": "Bandy (hokej s loptičkou)",
+      "date": "1891 (anglická kodifikácia)",
+      "place": "Anglicko; severná Európa",
+      "overview": [
+        "Bandy sa vyvinulo zo starších hier s palicou a loptičkou na ľade. Anglické pravidlá boli kodifikované v roku 1891, zatiaľ čo šport sa výrazne etabloval v severských krajinách. Medzinárodná federácia vznikla v roku 1955."
+      ],
+      "rules": [
+        "Jedenásťčlenné tímy korčuľujú na veľkom ľadovom ihrisku a pomocou hokejok posielajú loptičku do súperovej brány."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Kodifikácia anglických pravidiel"
+        ],
+        [
+          "1955",
+          "Založenie medzinárodnej federácie"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "sk": {
+      "title": "Inline korčuľovanie",
+      "date": "80. roky 20. storočia (moderná popularizácia)",
+      "place": "Minnesota, USA; staršie európske konštrukcie",
+      "overview": [
+        "Inline korčule existovali už pred 20. storočím, ale moderné konštrukcie získali obľubu vďaka zdokonaleniam bratov Olsonovcov v 80. rokoch. Rekreačné korčuľovanie sa rozvíjalo spoločne s pretekárskymi a umeleckými disciplínami."
+      ],
+      "rules": [
+        "Korčuliari používajú obuv s kolieskami usporiadanými v jednom rade. Rýchlostné, umelecké a agresívne korčuľovanie majú odlišné súťažné pravidlá."
+      ],
+      "timeline": [
+        [
+          "80. roky 20. storočia",
+          "Vývoj moderných inline korčúľ"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "sk": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, USA",
+      "overview": [
+        "Roller derby sa začalo v roku 1935 ako komerčná vytrvalostná korčuliarska šou propagovaná Leom Seltzerom. Vyvinulo sa na kontaktný tímový šport. Oživenie zdola na začiatku 21. storočia spopularizovalo súťaže na plochej dráhe."
+      ],
+      "rules": [
+        "Tímy korčuľujú po oválnej dráhe. Určení bodujúci korčuliari získavajú body platným predchádzaním súperov, zatiaľ čo blokujúci hráči podporujú spoluhráčov v medziach pravidiel kontaktu."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Rané podujatie v Chicagu"
+        ],
+        [
+          "2005",
+          "WFTDA prijíma súčasný názov"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "sk": {
+      "title": "Kaňoning",
+      "date": "70. roky 20. storočia (organizovaný rekreačný vývoj)",
+      "place": "Španielsko a Francúzsko",
+      "overview": [
+        "Prieskum kaňonov má staršie korene v geografii a horolezectve. V 70. rokoch začali horskí sprievodcovia a inštruktori speleológie organizovať rekreačný kaňoning v pohorí Sierra de Guara a južných francúzskych Alpách."
+      ],
+      "rules": [
+        "Účastníci prechádzajú prírodnými tiesňavami pomocou pešieho pohybu, plávania a kontrolovaných lanových techník. Univerzálny súťažný formát neexistuje. Nevyhnutné je odborné vedenie a posúdenie rizík spojených s vodou a počasím."
+      ],
+      "timeline": [
+        [
+          "70. roky 20. storočia",
+          "Rozvoj organizovaného rekreačného kaňoningu"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
   }
 }
