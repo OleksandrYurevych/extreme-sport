@@ -4670,5 +4670,873 @@
         ]
       ]
     }
+  },
+  "Pickleball": {
+    "ms": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Pulau Bainbridge, Washington, Amerika Syarikat",
+      "overview": [
+        "Joel Pritchard, Bill Bell dan Barney McCallum membangunkan pickleball pada 1965 sebagai permainan rekreasi keluarga. Menggabungkan unsur beberapa sukan raket, permainan ini kemudian memperoleh peraturan piawai dan kejohanan teratur."
+      ],
+      "rules": [
+        "Pemain perseorangan atau beregu menggunakan pemukul padat dan bola berlubang di gelanggang kecil. Peraturan dua lantunan dan zon larangan voli berhampiran jaring membezakan permainan ini."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Permainan dicipta di Pulau Bainbridge"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "ms": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, Amerika Syarikat",
+      "overview": [
+        "Joe Sobek membangunkan raket pendek bertali pada 1950 untuk mencipta permainan gelanggang dalam dewan yang baharu. Organisasi antarabangsa menyusul pada 1979."
+      ],
+      "rules": [
+        "Pemain bergilir memukul bola ke dinding hadapan sebelum lantunan kedua di lantai."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Raket dibangunkan"
+        ],
+        [
+          "1979",
+          "Persekutuan antarabangsa ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "ms": {
+      "title": "Boling padang",
+      "date": "Zaman pertengahan; organisasi moden pada abad ke-19",
+      "place": "Kepulauan British",
+      "overview": [
+        "Boling padang berkembang daripada permainan bola tradisional Eropah. Kelab British membantu memelihara dan menyeragamkan permainan padang moden sepanjang abad ke-19."
+      ],
+      "rules": [
+        "Pemain menggolek bola yang mempunyai kecenderungan membelok ke arah bola sasaran kecil yang dipanggil jack. Mata diberikan berdasarkan kedekatan dengan jack."
+      ],
+      "timeline": [
+        [
+          "Abad ke-19",
+          "Organisasi kelab moden"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "ms": {
+      "title": "Lompat ski",
+      "date": "Abad ke-19; 1924 (Olimpik)",
+      "place": "Norway; Chamonix, Perancis (1924)",
+      "overview": [
+        "Lompat ski berkembang di Norway daripada ski tradisional dan pertandingan lompatan teratur. Ia menyertai Sukan Olimpik Musim Sejuk pertama pada 1924. Peralatan, reka bentuk bukit dan pengadilan berkembang sepanjang abad ke-20."
+      ],
+      "rules": [
+        "Keputusan menggabungkan jarak lompatan dan gaya, dengan peraturan pampasan dalam pertandingan berkaitan. Atlet bertanding di bukit khusus."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Penampilan sulung Olimpik"
+        ],
+        [
+          "2014",
+          "Penampilan sulung Olimpik wanita"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "ms": {
+      "title": "Gabungan Nordik",
+      "date": "1924 (penampilan sulung Olimpik)",
+      "place": "Norway; Chamonix, Perancis",
+      "overview": [
+        "Gabungan Nordik muncul daripada pertandingan ski Scandinavia yang menguji lompatan dan daya tahan. Ia dimasukkan dalam Olimpik Musim Sejuk pertama pada 1924. Format moden menggabungkan keputusan dua disiplin berbeza."
+      ],
+      "rules": [
+        "Atlet bertanding dalam lompat ski dan ski merentas desa. Dalam format kejar, mata lompatan mempengaruhi urutan permulaan dan selang masa."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "ms": {
+      "title": "Ski gaya bebas",
+      "date": "1960-an–1970-an; 1992 (penampilan sulung acara pingat Olimpik)",
+      "place": "Amerika Utara; Albertville, Perancis (1992)",
+      "overview": [
+        "Ski gaya bebas berkembang daripada ski ekspresif dan pertandingan akrobatik di Amerika Utara dan Eropah. Moguls menjadi acara pingat Olimpik pada 1992, disusuli aerials pada 1994. Format berikutnya meluaskan sukan ini."
+      ],
+      "rules": [
+        "Acara moguls, aerials, ski cross dan freeski menggunakan gabungan pemasaan, prestasi yang dinilai dan kedudukan perlumbaan yang berbeza."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Penampilan sulung acara pingat Olimpik moguls"
+        ],
+        [
+          "1994",
+          "Penampilan sulung Olimpik aerials"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "ms": {
+      "title": "Luncur laju ais trek pendek",
+      "date": "1992 (penampilan sulung acara pingat Olimpik)",
+      "place": "Amerika Utara; Albertville, Perancis",
+      "overview": [
+        "Trek pendek berkembang melalui perlumbaan luncur ais dalam dewan dengan permulaan beramai-ramai, terutama di Amerika Utara. Pertandingan antarabangsa berkembang sepanjang abad ke-20. Ia menjadi sukan pingat Olimpik pada 1992."
+      ],
+      "rules": [
+        "Peluncur berlumba bersama di trek ais bujur yang kecil. Perlumbaan individu dan berganti-ganti memerlukan kelajuan, kedudukan dan pematuhan peraturan sentuhan."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Penampilan sulung acara pingat Olimpik"
+        ],
+        [
+          "2022",
+          "Penampilan sulung Olimpik acara berganti-ganti campuran"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "ms": {
+      "title": "Skeleton",
+      "date": "1928 (penampilan sulung Olimpik)",
+      "place": "St. Moritz, Switzerland",
+      "overview": [
+        "Skeleton berkembang daripada perlumbaan kereta luncur rekreasi di Alps Switzerland. Ia tampil di Olimpik Musim Sejuk 1928 dan 1948 di St. Moritz serta kembali ke program pada 2002."
+      ],
+      "rules": [
+        "Atlet menuruni trek disejukkan dalam posisi meniarap dengan kepala di hadapan di atas kereta luncur khusus. Jumlah masa luncuran menentukan keputusan."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Penampilan sulung Olimpik"
+        ],
+        [
+          "2002",
+          "Kembali ke Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "ms": {
+      "title": "Luge",
+      "date": "Abad ke-19; 1964 (penampilan sulung Olimpik)",
+      "place": "Alps Eropah; Innsbruck, Austria",
+      "overview": [
+        "Luge berkembang daripada tradisi kereta luncur dan perlumbaan Alps teratur. Persekutuan antarabangsa FIL ditubuhkan pada 1957, dan luge menyertai Olimpik Musim Sejuk pada 1964."
+      ],
+      "rules": [
+        "Atlet menuruni trek reka bentuk khusus dengan kaki di hadapan di atas kereta luncur. Keputusan bergantung pada jumlah masa luncuran yang ditetapkan."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "FIL ditubuhkan"
+        ],
+        [
+          "1964",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "ms": {
+      "title": "Ski pendakian gunung",
+      "date": "Abad ke-20 (perlumbaan teratur)",
+      "place": "Alps Eropah",
+      "overview": [
+        "Ski pendakian gunung berkembang daripada perjalanan gunung musim sejuk dan jelajah Alps. Perlumbaan daya tahan teratur dan pentadbiran antarabangsa membantu membentuk format kompetitif."
+      ],
+      "rules": [
+        "Atlet mendaki dan menuruni laluan gunung menggunakan ski khusus, dengan beberapa bahagian ditempuh berjalan kaki. Format perlumbaan berbeza; keselamatan gunung dan runtuhan salji amat penting."
+      ],
+      "timeline": [
+        [
+          "Abad ke-20",
+          "Perlumbaan teratur berkembang"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "ms": {
+      "title": "Panjat ais",
+      "date": "Abad ke-20",
+      "place": "Wilayah Alps; perkembangan antarabangsa",
+      "overview": [
+        "Panjat ais berkembang daripada pendakian gunung di glasier dan air terjun beku. Peralatan khusus serta struktur pertandingan buatan membantu membentuk format sukan. UIAA menganjurkan pertandingan panjat ais antarabangsa."
+      ],
+      "rules": [
+        "Acara lead menilai kemajuan sepanjang laluan, manakala acara speed membandingkan masa penamat. Latihan pakar dan sistem keselamatan terkawal amat penting."
+      ],
+      "timeline": [
+        [
+          "Abad ke-20",
+          "Disiplin kompetitif berkembang"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "ms": {
+      "title": "Bandy",
+      "date": "1891 (kodifikasi England)",
+      "place": "England; Eropah Utara",
+      "overview": [
+        "Bandy berkembang daripada permainan kayu dan bola terdahulu yang dimainkan di atas ais. Peraturan England dikodifikasikan pada 1891, manakala sukan ini berkembang kukuh khususnya di negara Nordik. Persekutuan antarabangsa ditubuhkan pada 1955."
+      ],
+      "rules": [
+        "Pasukan sebelas pemain meluncur di padang ais besar dan menggunakan kayu untuk menggerakkan bola ke gawang lawan."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Peraturan England dikodifikasikan"
+        ],
+        [
+          "1955",
+          "Persekutuan antarabangsa ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "ms": {
+      "title": "Luncur roda sebaris",
+      "date": "1980-an (pemasyhuran moden)",
+      "place": "Minnesota, Amerika Syarikat; reka bentuk Eropah terdahulu",
+      "overview": [
+        "Kasut roda sebaris telah wujud sebelum abad ke-20, tetapi reka bentuk moden menjadi popular melalui penambahbaikan adik-beradik Olson pada 1980-an. Luncur rekreasi berkembang bersama disiplin perlumbaan dan artistik."
+      ],
+      "rules": [
+        "Peluncur menggunakan kasut dengan roda yang disusun dalam satu baris. Luncur laju, artistik dan agresif mempunyai peraturan pertandingan tersendiri."
+      ],
+      "timeline": [
+        [
+          "1980-an",
+          "Pembangunan kasut roda sebaris moden"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "ms": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, Amerika Syarikat",
+      "overview": [
+        "Roller derby bermula sebagai pertunjukan luncur daya tahan komersial yang dipromosikan Leo Seltzer pada 1935. Ia berkembang menjadi sukan berpasukan dengan sentuhan fizikal. Kebangkitan akar umbi pada awal abad ke-21 memasyhurkan pertandingan trek rata."
+      ],
+      "rules": [
+        "Pasukan meluncur mengelilingi trek bujur. Peluncur penjaring yang ditetapkan memperoleh mata dengan melepasi lawan secara sah, manakala penghalang menyokong rakan pasukan dalam batas peraturan sentuhan."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Acara awal Chicago"
+        ],
+        [
+          "2005",
+          "WFTDA menerima nama semasanya"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "ms": {
+      "title": "Penjelajahan ngarai",
+      "date": "1970-an (perkembangan rekreasi teratur)",
+      "place": "Sepanyol dan Perancis",
+      "overview": [
+        "Penjelajahan ngarai mempunyai akar lebih lama dalam geografi dan pendakian gunung. Pada 1970-an pemandu gunung dan pengajar penerokaan gua mula menganjurkan canyoning rekreasi di Sierra de Guara dan selatan Alps Perancis."
+      ],
+      "rules": [
+        "Peserta merentasi gaung semula jadi melalui berjalan kaki, berenang dan teknik tali terkawal. Tiada format pertandingan sejagat. Bimbingan profesional serta penilaian bahaya air dan cuaca amat penting."
+      ],
+      "timeline": [
+        [
+          "1970-an",
+          "Canyoning rekreasi teratur berkembang"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "ms": {
+      "title": "Dressage",
+      "date": "1912 (penampilan sulung Olimpik)",
+      "place": "Tradisi berkuda Eropah; Stockholm, Sweden",
+      "overview": [
+        "Dressage berkembang daripada seni berkuda klasik dan latihan pasukan berkuda. Ia menyertai program Olimpik pada 1912. FEI ditubuhkan pada 1921 untuk mengatur sukan ekuestrian antarabangsa."
+      ],
+      "rules": [
+        "Kuda dan penunggang melakukan pergerakan yang ditetapkan. Juri menilai ketepatan, imbangan dan keharmonian; kebajikan kuda merupakan asas."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Penampilan sulung Olimpik"
+        ],
+        [
+          "1921",
+          "FEI ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "ms": {
+      "title": "Lompat halangan berkuda",
+      "date": "1900 (acara lompatan Olimpik awal)",
+      "place": "Eropah; Paris, Perancis",
+      "overview": [
+        "Lompat halangan berkembang daripada pertandingan berkuda melepasi halangan. Acara lompatan tampil di Olimpik Paris pada 1900, dan disiplin ini menjadi acara Olimpik tetap mulai 1912. Kejohanan dunia lompat halangan FEI pertama berlangsung di Paris pada 1953."
+      ],
+      "rules": [
+        "Kuda dan penunggang melepasi laluan berhalangan. Penalti dan masa menentukan keputusan mengikut format berkenaan."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Acara lompatan Olimpik awal"
+        ],
+        [
+          "1953",
+          "Kejohanan dunia lompat halangan FEI pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "ms": {
+      "title": "Eventing berkuda",
+      "date": "1912",
+      "place": "Stockholm, Sweden",
+      "overview": [
+        "Eventing muncul daripada ujian ketenteraan terhadap kepelbagaian kebolehan dan daya tahan kuda serta penunggang. Penampilan sulung Olimpiknya berlaku pada 1912. Pertandingan moden berkembang menjadi tiga fasa yang saling melengkapi."
+      ],
+      "rules": [
+        "Dressage, merentas desa dan lompat halangan menguji kemahiran berlainan. Penalti digabungkan daripada semua fasa, dengan pemeriksaan veterinar dan peraturan kebajikan melindungi kuda."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "ms": {
+      "title": "Polo",
+      "date": "Asal purba; tarikh tepat tidak pasti",
+      "place": "Asia; perkembangan antarabangsa kemudian",
+      "overview": [
+        "Polo berkembang daripada permainan bola berkuda purba di Asia. Asal tepatnya tidak pasti. Polo kelab moden tersebar melalui India dan Britain sepanjang abad ke-19, kemudian berkembang di peringkat antarabangsa."
+      ],
+      "rules": [
+        "Dalam polo luar bangunan, dua pasukan empat penunggang menggunakan pemukul untuk mengarahkan bola ke gawang lawan. Perlawanan dibahagikan kepada tempoh yang dipanggil chukka."
+      ],
+      "timeline": [
+        [
+          "Abad ke-19",
+          "Polo kelab moden berkembang"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "ms": {
+      "title": "Lumba kuda",
+      "date": "Asal purba; abad ke-18 (perkembangan British)",
+      "place": "Tradisi purba seluruh dunia; Great Britain",
+      "overview": [
+        "Lumba kuda mempunyai pendahulu purba dalam banyak masyarakat. Perlumbaan teratur menjadi bahagian penting budaya sukan British pada abad ke-18, dengan peraturan dan acara perlumbaan yang semakin formal."
+      ],
+      "rules": [
+        "Kuda berlumba sepanjang jarak yang ditetapkan, dengan urutan penamat menentukan keputusan. Perlumbaan rata dan berhalangan mempunyai peraturan berasingan. Pengawasan veterinar dan kebajikan haiwan amat penting."
+      ],
+      "timeline": [
+        [
+          "Abad ke-18",
+          "Peluasan perlumbaan British teratur"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "ms": {
+      "title": "Gimnastik berkuda (vaulting)",
+      "date": "1920 (pencapaian Olimpik); 1983 (pengiktirafan FEI)",
+      "place": "Eropah; Antwerp, Belgium (1920)",
+      "overview": [
+        "Gimnastik berkuda berkembang daripada latihan gimnastik di atas kuda dan tradisi berkuda. Pertandingan vaulting berkaitan tampil di Olimpik Antwerp pada 1920. FEI mengiktiraf vaulting moden pada 1983."
+      ],
+      "rules": [
+        "Individu atau pasukan melakukan rutin gimnastik di atas kuda yang bergerak dalam bulatan di bawah kawalan pengendali tali. Pengadilan mempertimbangkan pelaksanaan, persembahan artistik dan pergerakan kuda."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Pertandingan vaulting Olimpik"
+        ],
+        [
+          "1983",
+          "Pengiktirafan disiplin oleh FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "ms": {
+      "title": "Tunggangan daya tahan",
+      "date": "1982 (pengiktirafan FEI)",
+      "place": "Perkembangan antarabangsa",
+      "overview": [
+        "Tunggangan kuda jarak jauh berakar pada pengangkutan dan perjalanan ketenteraan. Pertandingan daya tahan moden berkembang sebagai ujian stamina yang dikawal selia. FEI mengiktiraf disiplin daya tahan pada 1982."
+      ],
+      "rules": [
+        "Kuda dan penunggang menempuh laluan jarak jauh yang ditetapkan. Pemeriksaan veterinar menilai kecergasan kuda untuk meneruskan perjalanan. Masa penamat hanya bermakna bersama pematuhan peraturan kebajikan dan pertandingan."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Pengiktirafan disiplin oleh FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "ms": {
+      "title": "Catur",
+      "date": "1924 (FIDE ditubuhkan)",
+      "place": "India dan Asia (akar awal); Paris, Perancis (1924)",
+      "overview": [
+        "Catur berkembang daripada permainan papan Asia terdahulu dan memperoleh sebahagian besar bentuk modennya di Eropah menjelang akhir abad ke-15. Persekutuan antarabangsa FIDE ditubuhkan di Paris pada 1924."
+      ],
+      "rules": [
+        "Dua pemain menggerakkan buah catur mengikut peraturan tersendiri di papan 64 petak. Matlamatnya ialah skakmat; permainan juga boleh berakhir seri."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "FIDE ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "ms": {
+      "title": "Go",
+      "date": "Asal purba; 1982 (IGF)",
+      "place": "China; kemudian Jepun, Korea dan seluruh dunia",
+      "overview": [
+        "Go berasal dari China purba dan membangunkan tradisi tersendiri di seluruh Asia Timur. Tarikh tepat penciptaannya tidak diketahui. International Go Federation dibentuk di Tokyo pada 1982."
+      ],
+      "rules": [
+        "Pemain bergilir meletakkan batu hitam dan putih pada grid, biasanya 19 kali 19. Matlamatnya ialah menguasai wilayah dan menangkap batu lawan mengikut peraturan pemarkahan berkenaan."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "IGF dibentuk di Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "ms": {
+      "title": "E-sukan",
+      "date": "1972 (kejohanan awal terdokumen)",
+      "place": "Stanford University, California, Amerika Syarikat",
+      "overview": [
+        "Kejohanan permainan video awal yang didokumenkan berlangsung di Stanford pada 19 Oktober 1972, menampilkan Spacewar! Pertandingan arked, komputer berangkaian dan permainan berbilang pemain dalam talian kemudian menyokong liga profesional serta pertandingan antarabangsa."
+      ],
+      "rules": [
+        "Individu atau pasukan bertanding dalam permainan video mengikut peraturan khusus setiap permainan. Permainan adil, kawalan antipenipuan, format kejohanan dan kesejahteraan pemain penting."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Kejohanan Spacewar di Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "ms": {
+      "title": "Breaking",
+      "date": "1970-an",
+      "place": "Bronx, New York, Amerika Syarikat",
+      "overview": [
+        "Breaking berkembang di Bronx sebagai sebahagian budaya hip-hop, dibentuk oleh muzik, komuniti tarian dan pertarungan kreatif. Pertandingan antarabangsa teratur menyusul. Ia membuat penampilan sulung Olimpik di Paris 2024."
+      ],
+      "rules": [
+        "Penari bertanding dalam battle, berimprovisasi mengikut muzik serta menunjukkan teknik, keaslian, kepekaan muzik dan pelaksanaan. Sistem pengadilan berbeza mengikut acara."
+      ],
+      "timeline": [
+        [
+          "1970-an",
+          "Breaking muncul"
+        ],
+        [
+          "2024",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "ms": {
+      "title": "Sukan tarian",
+      "date": "Abad ke-20",
+      "place": "Eropah; perkembangan antarabangsa",
+      "overview": [
+        "Tarian ballroom kompetitif berkembang melalui sekolah tarian, kelab dan acara antarabangsa sepanjang abad ke-20. Organisasi antarabangsa menyelaraskan peraturan dan pengadilan, akhirnya berkembang menjadi World DanceSport Federation."
+      ],
+      "rules": [
+        "Pasangan atau kumpulan mempersembahkan tarian mengikut muzik. Disiplin Standard dan Latin mempunyai gaya tersendiri; juri menilai pemasaan, teknik, koordinasi dan persembahan."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Pertandingan awal disiarkan di televisyen Jerman"
+        ],
+        [
+          "2012",
+          "Nama WDSF diterima"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "ms": {
+      "title": "Aerobatik sukan",
+      "date": "1960 (kejohanan dunia pertama)",
+      "place": "Bratislava, Czechoslovakia (1960)",
+      "overview": [
+        "Aerobatik berkembang daripada demonstrasi penerbangan awal dan penerbangan ketepatan teratur. FAI mengadakan kejohanan dunia aerobatik pertamanya di Bratislava pada 1960. Aerobatik pesawat berenjin dan pesawat luncur membangunkan kategori pertandingan berasingan."
+      ],
+      "rules": [
+        "Juruterbang melakukan urutan figura udara yang ditetapkan atau digubah secara bebas di ruang udara terkawal. Juri menilai ketepatan dan pelaksanaan. Latihan profesional dan keperluan keselamatan penerbangan amat penting."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Kejohanan dunia FAI pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "ms": {
+      "title": "Perlumbaan udara",
+      "date": "1909 (pencapaian antarabangsa awal)",
+      "place": "Reims, Perancis",
+      "overview": [
+        "Perlumbaan udara muncul tidak lama selepas penerbangan berenjin. Perhimpunan penerbangan utama berhampiran Reims pada 1909 merangkumi pertandingan kelajuan. Acara kemudian menggalakkan penambahbaikan prestasi pesawat dan reka bentuk perlumbaan khusus."
+      ],
+      "rules": [
+        "Pesawat bertanding di laluan yang ditetapkan atau melawan masa mengikut peraturan khusus acara. Pelesenan penerbangan, ruang udara terkawal dan pengawasan keselamatan merupakan asas."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Perhimpunan penerbangan Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "ms": {
+      "title": "Golf cakera",
+      "date": "1976 (PDGA ditubuhkan)",
+      "place": "Amerika Syarikat",
+      "overview": [
+        "Golf cakera berkembang daripada permainan sasaran cakera terbang rekreasi. Kejohanan teratur muncul pada 1970-an bersama sasaran dan padang khusus. Professional Disc Golf Association ditubuhkan pada 1976."
+      ],
+      "rules": [
+        "Pemain membaling cakera ke arah bakul yang ditetapkan, dengan matlamat menyelesaikan setiap lubang menggunakan balingan sesedikit mungkin. Jumlah skor terendah biasanya menang."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "PDGA ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "ms": {
+      "title": "Tarik tali",
+      "date": "1900 (penampilan sulung Olimpik)",
+      "place": "Asal tradisional seluruh dunia; Paris, Perancis (1900)",
+      "overview": [
+        "Tarik tali mempunyai tradisi lama dalam banyak budaya. Ia tampil dalam program Olimpik dari 1900 hingga 1920. Tug of War International Federation ditubuhkan di London pada 1960."
+      ],
+      "rules": [
+        "Pasukan menarik hujung tali bertentangan untuk menggerakkan bahagian bertanda melepasi garisan tertentu. Pertandingan menggunakan kategori berat, saiz pasukan yang ditetapkan dan peraturan keselamatan."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Penampilan sulung Olimpik"
+        ],
+        [
+          "1920",
+          "Penampilan Olimpik terakhir"
+        ],
+        [
+          "1960",
+          "TWIF ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "ms": {
+      "title": "Trampolining (gimnastik trampolin)",
+      "date": "1964 (kejohanan dunia pertama)",
+      "place": "London, United Kingdom (1964)",
+      "overview": [
+        "Trampolining ialah nama lain bagi gimnastik trampolin, bukan sukan bebas daripada entri katalog Trampoline. Kejohanan dunia pertama berlangsung di London pada 1964. Pentadbiran antarabangsa disepadukan ke dalam FIG pada 1998, disusuli pertandingan Olimpik pada 2000."
+      ],
+      "rules": [
+        "Atlet melakukan rutin udara terkawal di atas trampolin. Keluarga pertandingan lebih luas merangkumi trampolin individu dan seirama, trampolin mini berkembar dan tumbling. Pengawasan pakar amat penting."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Kejohanan dunia pertama"
+        ],
+        [
+          "1998",
+          "Penyepaduan ke dalam FIG"
+        ],
+        [
+          "2000",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
