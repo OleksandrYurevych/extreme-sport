@@ -1026,5 +1026,905 @@
         ]
       ]
     }
+  },
+  "Powerlifting": {
+    "vi": {
+      "title": "Cử tạ sức mạnh (Powerlifting)",
+      "date": "1971–1973 (cột mốc quốc tế)",
+      "place": "Hoa Kỳ",
+      "overview": [
+        "Powerlifting phát triển từ các cuộc thi sức mạnh với những động tác nâng khác cử tạ Olympic. Một giải vô địch quốc tế diễn ra tại York, Pennsylvania năm 1971. IPF được thành lập năm 1972; giải vô địch thế giới chính thức đầu tiên diễn ra năm 1973 tại Harrisburg."
+      ],
+      "rules": [
+        "Ba động tác thi đấu là squat, đẩy ngực và deadlift. Tổng mức tạ tốt nhất thực hiện thành công ở mỗi động tác quyết định kết quả trong hạng thi đấu tương ứng."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Thành lập Liên đoàn Powerlifting Quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "vi": {
+      "title": "Thi đấu sức mạnh Strongman",
+      "date": "1977 (ra mắt World's Strongest Man)",
+      "place": "Hoa Kỳ; truyền thống sức mạnh lâu đời trên thế giới",
+      "overview": [
+        "Các kỳ công sức mạnh truyền thống có từ lâu trước thi đấu strongman có tổ chức. Cuộc thi World's Strongest Man bắt đầu năm 1977, với Bruce Wilhelm là nhà vô địch đầu tiên. Thể thức tập hợp nhiều thử thách sức mạnh trong một cuộc thi truyền hình và giúp phổ biến môn thể thao hiện đại."
+      ],
+      "rules": [
+        "Các nội dung có thể gồm mang, kéo, đẩy hoặc chất vật nặng. Kết quả phụ thuộc thời gian, khoảng cách, số lần lặp hoặc khối lượng; điểm các nội dung được cộng lại."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Cuộc thi World's Strongest Man đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "vi": {
+      "title": "Vật tay",
+      "date": "Thập niên 1970 (giải quốc tế được ghi nhận)",
+      "place": "Nhiều quốc gia; thi đấu hiện đại có tổ chức ở Bắc Mỹ và nơi khác",
+      "overview": [
+        "Vật tay là cuộc thi sức mạnh truyền thống phổ biến, không xác định được một người phát minh duy nhất. Hồ sơ giải đấu thập niên 1970 ghi nhận sự phát triển của các giải quốc tế có tổ chức. Các liên đoàn chuyên ngành sau đó chuẩn hóa bàn đấu, trọng tài và hạng thi đấu."
+      ],
+      "rules": [
+        "Hai đối thủ nắm tay nhau qua bàn và tìm cách ghì tay đối phương theo luật. Thi đấu phân biệt tay phải và trái, chia hạng cân hoặc độ tuổi."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Các giải thế giới WAWF được ghi nhận"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "vi": {
+      "title": "Môn nâng tạ ấm",
+      "date": "1948 (cột mốc thi đấu có tổ chức)",
+      "place": "Moskva, Liên Xô",
+      "overview": [
+        "Nâng tạ ấm phát triển từ các truyền thống sức mạnh và văn hóa thể chất lâu đời. Cuộc thi Liên Xô được ghi nhận tại Moskva năm 1948 đánh dấu giai đoạn quan trọng trong quá trình tổ chức. Việc chuẩn hóa sau đó đưa vào các hiệp tính giờ và hạng cân, cùng sự phát triển của các giải quốc tế."
+      ],
+      "rules": [
+        "Các nội dung cổ điển gồm jerk, snatch và long cycle. Vận động viên nâng lặp lại trong thời gian giới hạn; luật tùy liên đoàn và nội dung."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Cuộc thi nâng tạ ấm có tổ chức tại Moskva"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "vi": {
+      "title": "Thể dục đường phố",
+      "date": "2011 (cột mốc giải thế giới đầu tiên)",
+      "place": "Riga, Latvia; phong trào phát triển quốc tế",
+      "overview": [
+        "Street workout phát triển qua các cộng đồng tập trọng lượng cơ thể ngoài trời sử dụng xà công cộng và dụng cụ khác. Không có ngày thành lập được thống nhất toàn cầu. Năm 2011, một giải quốc tế và thỏa thuận giữa người tham gia từ chín quốc gia đánh dấu hình thành phong trào quốc tế có tổ chức."
+      ],
+      "rules": [
+        "Thể thức thi đấu gồm bài tự do và nội dung sức mạnh. Chấm điểm có thể xét độ khó kỹ thuật, thực hiện, tổ hợp và số lần lặp theo luật cuộc thi."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Giải thế giới WSWCF đầu tiên và thỏa thuận quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "vi": {
+      "title": "Thể lực chức năng",
+      "date": "2007 (cột mốc CrossFit Games)",
+      "place": "California, Hoa Kỳ; nguồn gốc tập luyện rộng hơn",
+      "overview": [
+        "Tập luyện chức năng là cách tiếp cận rộng chứ không phải môn thể thao có một người phát minh. Thi đấu thể lực chức năng được chú ý trong những năm 2000, nổi bật với CrossFit Games đầu tiên năm 2007. Thể thức kết hợp nhiều bài kiểm tra năng lực thể chất thay vì chuyên về một động tác."
+      ],
+      "rules": [
+        "Các nội dung có thể kết hợp nâng tạ, thể dục và thử thách sức bền. Xếp hạng dựa trên thời gian, số lần lặp, tải trọng hoặc phép đo xác định khác; luật tùy đơn vị tổ chức."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "CrossFit Games đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "vi": {
+      "title": "Parkour",
+      "date": "Thập niên 1990",
+      "place": "Lisses và Évry, Pháp",
+      "overview": [
+        "Parkour hiện đại phát triển ở ngoại ô Paris trong thập niên 1990 qua các nhóm tìm hiểu cách di chuyển hiệu quả vượt chướng ngại vật. David Belle và thành viên nhóm Yamakasi đóng góp vào các truyền thống vận động liên quan. Phim và truyền thông sau đó đưa hoạt động đến khán giả quốc tế."
+      ],
+      "rules": [
+        "Parkour gồm chạy, nhảy, vượt và leo chướng ngại vật. Thi đấu có thể đánh giá tốc độ hoặc biểu diễn tự do, trong khi nhiều người tập vận động không nhằm thi đấu."
+      ],
+      "timeline": [
+        [
+          "thập niên 1990",
+          "Phát triển tại Lisses và Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "vi": {
+      "title": "Trượt băng nghệ thuật",
+      "date": "1882",
+      "place": "Vienna, Áo",
+      "overview": [
+        "Trượt băng phát triển từ đi lại và giải trí thành biểu diễn nghệ thuật. Cuộc thi quốc tế tại Vienna năm 1882 và thành lập ISU năm 1892 góp phần thiết lập tiêu chuẩn chung. Trượt băng nghệ thuật xuất hiện tại Olympic mùa hè 1908, trước Olympic mùa đông đầu tiên năm 1924."
+      ],
+      "rules": [
+        "Đơn, đôi và khiêu vũ trên băng có các yếu tố kỹ thuật và tiêu chí chấm riêng. Vận động viên kết hợp kiểm soát cạnh lưỡi trượt, bước chân và chuyển động biên đạo."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Thành lập ISU"
+        ],
+        [
+          "1908",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "vi": {
+      "title": "Trượt băng tốc độ",
+      "date": "1893 (giải thế giới chính thức)",
+      "place": "Amsterdam, Hà Lan; truyền thống Bắc Âu lâu đời",
+      "overview": [
+        "Trượt băng trên đường thủy đóng băng phục vụ nhu cầu thực tế hàng thế kỷ. Truyền thống trượt đường dài Hà Lan minh họa quá trình chuyển sang đua có tổ chức. Sau khi quản lý quốc tế bắt đầu năm 1892, Amsterdam tổ chức giải thế giới chính thức của ISU năm 1893."
+      ],
+      "rules": [
+        "Vận động viên đường dài thi tính giờ trên đường hình bầu dục thường dài 400 m. Nội dung cự ly thử thách nhịp độ, kỹ thuật và sức bền; xuất phát đồng loạt có thể thức khác."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Giải thế giới chính thức ISU"
+        ],
+        [
+          "1924",
+          "Ra mắt Olympic mùa đông"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "vi": {
+      "title": "Hai môn phối hợp mùa đông",
+      "date": "1960 (ra mắt Olympic hiện đại)",
+      "place": "Scandinavia (nguồn gốc); Squaw Valley, Hoa Kỳ (Olympic)",
+      "overview": [
+        "Biathlon phát triển từ truyền thống trượt tuyết gắn với săn bắn và di chuyển quân sự ở Bắc Âu. Tuần tra quân sự tại Olympic mùa đông 1924 là tiền thân của thi đấu hiện đại. Nội dung cá nhân hiện đại ra mắt Olympic năm 1960, nội dung nữ tiếp nối năm 1992."
+      ],
+      "rules": [
+        "Vận động viên kết hợp trượt tuyết băng đồng và bắn bia. Bắn trượt chịu phạt thời gian hoặc quãng đường tùy nội dung. Thể thức gồm cá nhân, nước rút, truy đuổi, xuất phát đồng loạt và tiếp sức."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Tuần tra quân sự tại Chamonix"
+        ],
+        [
+          "1960",
+          "Ra mắt Olympic hiện đại"
+        ],
+        [
+          "1992",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "vi": {
+      "title": "Trượt tuyết băng đồng",
+      "date": "Đầu thế kỷ XIX (đua có tổ chức)",
+      "place": "Scandinavia",
+      "overview": [
+        "Ván trượt tuyết được dùng để di chuyển hàng nghìn năm. Truyền thống đua Scandinavia phát triển thành thi đấu có tổ chức vào đầu thế kỷ XIX. Thành lập FIS tại Chamonix năm 1924 hỗ trợ chuẩn hóa quốc tế; trượt tuyết băng đồng có mặt tại Olympic mùa đông đầu tiên đó."
+      ],
+      "rules": [
+        "Vận động viên di chuyển qua địa hình tuyết đa dạng bằng kỹ thuật cổ điển hoặc tự do. Có nội dung nước rút, cự ly và tiếp sức với các cách xuất phát khác nhau."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympic mùa đông đầu tiên và thành lập FIS"
+        ],
+        [
+          "1952",
+          "Nội dung nữ tại Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "vi": {
+      "title": "Trượt tuyết Alpine",
+      "date": "1911 (cuộc đua xuống dốc sớm được ghi nhận)",
+      "place": "Montana, Thụy Sĩ",
+      "overview": [
+        "Đua Alpine phát triển từ trượt tuyết giải trí tại vùng núi. Cuộc đua xuống dốc được ghi nhận tại Montana năm 1911, tiếp theo là slalom tại Mürren năm 1922. Trượt tuyết Alpine vào Olympic năm 1936 dưới dạng nội dung phối hợp."
+      ],
+      "rules": [
+        "Vận động viên xuống dốc trên đường đánh dấu và thi tính giờ. Downhill và super-G chú trọng tốc độ; slalom và giant slalom chú trọng các vòng cua có kiểm soát qua cổng."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Đua xuống dốc tại Montana"
+        ],
+        [
+          "1922",
+          "Slalom tại Mürren"
+        ],
+        [
+          "1936",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "vi": {
+      "title": "Trượt ván tuyết",
+      "date": "1965 (nguyên mẫu Snurfer)",
+      "place": "Michigan, Hoa Kỳ",
+      "overview": [
+        "Trượt ván tuyết phát triển từ thử nghiệm đứng ngang trên tuyết. Nguyên mẫu Snurfer năm 1965 của Sherman Poppen là cột mốc quan trọng, không phải tiền thân duy nhất của ván hiện đại. Thiết bị và giải có tổ chức sau đó mở rộng môn này, được đưa vào Olympic mùa đông tại Nagano năm 1998."
+      ],
+      "rules": [
+        "Người chơi dùng một ván xuống địa hình phủ tuyết. Thể thức gồm đua tính giờ, snowboard cross và nội dung tự do chấm điểm như halfpipe, slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Nguyên mẫu Snurfer"
+        ],
+        [
+          "1998",
+          "Ra mắt Olympic tại Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "vi": {
+      "title": "Đua xe trượt băng bobsleigh",
+      "date": "1897 (câu lạc bộ đầu tiên)",
+      "place": "St. Moritz, Thụy Sĩ",
+      "overview": [
+        "Bobsleigh phát triển từ trượt xe giải trí ở dãy Alps Thụy Sĩ. Du khách mùa đông góp phần hình thành đua có tổ chức và xe trượt chuyên dụng có thể điều khiển. Câu lạc bộ St. Moritz thành lập năm 1897; môn này có mặt tại Olympic mùa đông đầu tiên năm 1924."
+      ],
+      "rules": [
+        "Đội xuống đường băng chuyên dụng bằng xe trượt điều khiển được. Tăng tốc xuất phát, điều khiển và đường chạy mượt ảnh hưởng thời gian. Thể thức gồm xe hai người, bốn người và monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Thành lập câu lạc bộ St. Moritz"
+        ],
+        [
+          "1924",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "vi": {
+      "title": "Curling (ném đá trên băng)",
+      "date": "1838 (thông qua luật chính thức)",
+      "place": "Edinburgh, Scotland; truyền thống Scotland lâu đời",
+      "overview": [
+        "Curling phát triển trên đường thủy đóng băng ở Scotland trước khi có băng nhân tạo. Các câu lạc bộ Scotland tổ chức trò chơi và người định cư mang nó đến các quốc gia khác. Grand Caledonian Curling Club thành lập tại Edinburgh năm 1838, chính thức thông qua luật hỗ trợ thi đấu nhất quán."
+      ],
+      "rules": [
+        "Các đội trượt đá về mục tiêu hình tròn gọi là house. Quét băng có thể ảnh hưởng chuyển động của đá. Điểm được tính theo vị trí đá của đội so với viên gần tâm nhất của đối phương khi kết thúc mỗi lượt."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Thành lập Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Thi đấu Olympic"
+        ],
+        [
+          "1998",
+          "Trở lại làm môn tranh huy chương"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "vi": {
+      "title": "Nhảy cầu",
+      "date": "1904 (ra mắt Olympic)",
+      "place": "Châu Âu; St. Louis, Hoa Kỳ (Olympic)",
+      "overview": [
+        "Nhảy cầu thi đấu hiện đại phát triển từ bơi lội và truyền thống thể dục châu Âu. Lần xuất hiện đầu tại Olympic năm 1904 đánh dấu chuyển sang thi đấu được quốc tế công nhận. Môn này sau đó phát triển thiết bị chuẩn, độ khó và phương pháp chấm điểm."
+      ],
+      "rules": [
+        "Vận động viên thực hiện động tác nhào lộn từ cầu mềm hoặc bục cao. Trọng tài đánh giá kỹ thuật và độ khó; nội dung đồng bộ còn đánh giá sự phối hợp."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Ra mắt Olympic"
+        ],
+        [
+          "2000",
+          "Nhảy cầu đồng bộ vào chương trình Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "vi": {
+      "title": "Bơi nghệ thuật",
+      "date": "1923 (câu lạc bộ ballet nước)",
+      "place": "Chicago, Hoa Kỳ; nguồn gốc quốc tế rộng hơn",
+      "overview": [
+        "Bơi nghệ thuật phát triển từ ballet nước và biểu diễn dưới nước. Katherine Curtis thành lập câu lạc bộ tại Đại học Chicago năm 1923; nhóm của bà biểu diễn tại Hội chợ Thế giới Chicago năm 1934. Giải vô địch quốc tế và công nhận Olympic biến truyền thống biểu diễn thành môn thể thao chấm điểm."
+      ],
+      "rules": [
+        "Vận động viên thực hiện bài dưới nước được biên đạo theo nhạc. Độ khó, kỹ thuật và trình diễn nghệ thuật được đánh giá theo luật nội dung."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Câu lạc bộ ballet nước Chicago"
+        ],
+        [
+          "1973",
+          "Giải vô địch thế giới"
+        ],
+        [
+          "1984",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "vi": {
+      "title": "Bóng nước",
+      "date": "1900 (cột mốc Olympic)",
+      "place": "Anh (nguồn gốc hiện đại); Paris, Pháp (Olympic)",
+      "overview": [
+        "Bóng nước phát triển từ các trò chơi bóng dưới nước ở Anh thế kỷ XIX. Các phiên bản đầu khác môn thể thao trong bể có luật ngày nay. Thi đấu quốc tế thúc đẩy luật chung; nội dung nam xuất hiện tại Olympic Paris năm 1900. Thi đấu Olympic nữ tiếp nối một thế kỷ sau."
+      ],
+      "rules": [
+        "Hai đội tìm cách ghi bàn bằng ném bóng vào khung thành đối phương. Bơi, chuyền và chọn vị trí phòng thủ là thiết yếu; lỗi và thời gian kiểm soát bóng được quy định."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Ra mắt Olympic nam"
+        ],
+        [
+          "2000",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Rowing": {
+    "vi": {
+      "title": "Chèo thuyền rowing",
+      "date": "1829 (cuộc đua Oxford–Cambridge)",
+      "place": "Anh; truyền thống chèo thuyền lâu đời trên thế giới",
+      "overview": [
+        "Chèo thuyền phục vụ vận chuyển và thương mại hàng nghìn năm. Chèo thuyền thi đấu hiện đại phát triển ở Anh, nơi diễn ra cuộc đua Oxford–Cambridge đầu tiên năm 1829. Quản lý quốc tế bắt đầu tại Turin năm 1892, hỗ trợ chuẩn hóa đua và các giải quốc tế."
+      ],
+      "rules": [
+        "Đội dùng mái chèo đẩy thuyền, mặt quay ngược hướng di chuyển. Sweep rowing dùng một mái chèo mỗi người, sculling dùng hai. Các hạng thuyền gồm cá nhân và đồng đội."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Cuộc đua Oxford–Cambridge đầu tiên"
+        ],
+        [
+          "1892",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "vi": {
+      "title": "Lướt sóng",
+      "date": "Truyền thống cổ xưa; 1964 (giải thế giới)",
+      "place": "Polynesia, đặc biệt Hawaii; Manly, Australia (1964)",
+      "overview": [
+        "Lướt sóng có nguồn gốc sâu xa trong văn hóa Polynesia, đặc biệt Hawaii, và không thể quy cho một năm phát minh duy nhất. Ván hiện đại, đi lại quốc tế và giải có tổ chức mở rộng môn này trong thế kỷ XX. Giải tại Manly năm 1964 là cột mốc thi đấu quốc tế."
+      ],
+      "rules": [
+        "Người chơi lướt trên sóng vỡ; thi đấu đánh giá chất lượng, độ khó và kỹ thuật động tác. Loại ván và tiêu chí chấm thay đổi theo nội dung."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Giải thế giới tại Manly"
+        ],
+        [
+          "2021",
+          "Ra mắt Olympic Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "vi": {
+      "title": "Lướt ván buồm",
+      "date": "Thập niên 1960 (phát triển ván buồm hiện đại)",
+      "place": "Hoa Kỳ và các trung tâm phát triển sớm khác",
+      "overview": [
+        "Lướt ván buồm xuất hiện từ thử nghiệm kết hợp đi thuyền buồm và lướt ván. Nhiều nhà phát minh đóng góp thiết kế ban đầu nên việc quy cho một người còn tranh cãi. Jim Drake và Hoyle Schweitzer nộp đơn sáng chế tại Mỹ năm 1968; sản xuất thương mại giúp phổ biến quốc tế."
+      ],
+      "rules": [
+        "Vận động viên điều khiển ván bằng buồm di động. Nội dung thi đấu gồm đua theo tuyến, slalom, lướt sóng và tự do. Hạng thiết bị và luật khác nhau."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Đơn sáng chế của Drake và Schweitzer"
+        ],
+        [
+          "1984",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "vi": {
+      "title": "Lướt ván diều",
+      "date": "1984 (nộp đơn sáng chế diều bơm hơi)",
+      "place": "Pháp; phát triển quốc tế sau đó",
+      "overview": [
+        "Di chuyển trên nước bằng diều có nhiều tiền thân. Năm 1984, hai anh em Pháp Bruno và Dominique Legaignoux nộp đơn sáng chế thiết kế diều bơm hơi giúp giải quyết việc cất diều lại từ mặt nước. Thiết bị thương mại xuất hiện trong thập niên 1990 và thể thức thi đấu mở rộng quốc tế."
+      ],
+      "rules": [
+        "Người chơi dùng diều kéo để di chuyển trên nước bằng ván. Đua, tự do và lướt sóng có thể thức riêng. Hướng dẫn chuyên nghiệp và điều kiện phù hợp quan trọng đối với an toàn."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Nộp đơn sáng chế diều bơm hơi"
+        ],
+        [
+          "1997",
+          "Thiết bị Wipika thương mại"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "vi": {
+      "title": "Lặn tự do",
+      "date": "Nguồn gốc cổ xưa; 1992 (thành lập AIDA)",
+      "place": "Địa Trung Hải, Đông Á, Thái Bình Dương và các vùng khác",
+      "overview": [
+        "Lặn nín thở từ lâu phục vụ thu hoạch, đánh bắt và mục đích thực tế khác trong nhiều nền văn hóa. Nỗ lực lập kỷ lục và giải có tổ chức thế kỷ XX biến một phần truyền thống thành lặn tự do thi đấu. AIDA thành lập năm 1992 để phát triển luật và giám sát."
+      ],
+      "rules": [
+        "Nội dung trong bể đánh giá thời gian hoặc khoảng cách; nội dung độ sâu đánh giá độ sâu theo luật xác định. Lặn nín thở có nguy cơ mất ý thức và đuối nước, tuyệt đối không tập một mình; cần người giám sát an toàn được đào tạo."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Thành lập AIDA"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "vi": {
+      "title": "Trượt ván",
+      "date": "Thập niên 1950",
+      "place": "California, Hoa Kỳ",
+      "overview": [
+        "Trượt ván phát triển từ thử nghiệm ván có bánh xe và văn hóa lướt sóng California. Người lướt sóng muốn tái tạo cảm giác cưỡi sóng trên đất liền. Không xác định chắc chắn một người phát minh. Ván thương mại, bánh xe cải tiến và công viên chuyên dụng giúp môn này phát triển toàn cầu."
+      ],
+      "rules": [
+        "Thi đấu street và park đánh giá động tác có kiểm soát, độ khó và kỹ thuật. Trượt ván ra mắt Olympic Tokyo 2020 tổ chức năm 2021."
+      ],
+      "timeline": [
+        [
+          "thập niên 1950",
+          "Phát triển thương mại ban đầu"
+        ],
+        [
+          "2021",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "vi": {
+      "title": "Leo núi",
+      "date": "1786 (cuộc chinh phục lịch sử)",
+      "place": "Mont Blanc, dãy Alps",
+      "overview": [
+        "Con người leo núi vì mục đích thực tế và văn hóa từ lâu trước leo núi giải trí. Jacques Balmat và Michel-Gabriel Paccard lên đỉnh Mont Blanc năm 1786, một cột mốc khám phá Alps. Thế kỷ XIX chứng kiến thành lập các câu lạc bộ, gồm Alpine Club năm 1857, giúp phổ biến hoạt động."
+      ],
+      "rules": [
+        "Leo núi kết hợp di chuyển qua địa hình núi, định hướng và leo trèo. Không có một thể thức thi đấu chung. Thời tiết, độ cao và địa hình gây nguy hiểm nghiêm trọng, cần đào tạo và phán đoán chuyên môn."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Cuộc chinh phục Mont Blanc đầu tiên được ghi nhận"
+        ],
+        [
+          "1857",
+          "Thành lập Alpine Club"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "vi": {
+      "title": "Leo núi thể thao",
+      "date": "1985 (cột mốc thi đấu)",
+      "place": "Bardonecchia, Ý",
+      "overview": [
+        "Leo núi thể thao phát triển từ leo vách đá, ngày càng chú trọng thành tích và tuyến leo chuẩn hóa. Sự kiện SportRoccia năm 1985 đánh dấu bước ngoặt thi đấu quốc tế. Tường nhân tạo sau đó cho phép tổ chức giải nhất quán hơn, không phụ thuộc địa hình tự nhiên."
+      ],
+      "rules": [
+        "Leo lead đo mức tiến trên tuyến; leo tốc độ so sánh thời gian; bouldering đánh giá hoàn thành tuyến ngắn. Mỗi nội dung có tiêu chuẩn chấm điểm và an toàn riêng."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Cuộc thi SportRoccia"
+        ],
+        [
+          "2021",
+          "Ra mắt Olympic Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "vi": {
+      "title": "Leo khối đá (Bouldering)",
+      "date": "1998 (công nhận thi đấu chính thức)",
+      "place": "Cộng đồng leo núi quốc tế; nguồn gốc sớm ở châu Âu và Hoa Kỳ",
+      "overview": [
+        "Bouldering bắt đầu từ leo các tuyến đá ngắn, vừa để tập luyện vừa là hoạt động độc lập. Không thể gán nguồn gốc chính xác cho một người. Thi đấu quốc tế công nhận bouldering là nội dung riêng năm 1998, tiếp theo là các giải World Cup năm 1999."
+      ],
+      "rules": [
+        "Vận động viên thử các tuyến ngắn và khó gọi là problem. Điểm xét tuyến hoàn thành, điểm nắm trung gian và số lần thử theo thể thức. Đệm và giám sát phù hợp giảm nhưng không loại bỏ nguy cơ chấn thương."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Công nhận thi đấu chính thức"
+        ],
+        [
+          "1999",
+          "Các giải World Cup bouldering đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "vi": {
+      "title": "Nhảy dù",
+      "date": "1797 (cột mốc nhảy dù được ghi nhận)",
+      "place": "Paris, Pháp",
+      "overview": [
+        "André-Jacques Garnerin thực hiện cú hạ xuống bằng dù từ khinh khí cầu lịch sử ngày 22 tháng 10 năm 1797. Đây là cột mốc nhảy dù, không phải khởi đầu thi đấu hiện đại. Trong thế kỷ XX, công nghệ hàng không và dù cho phép hình thành nội dung giải trí và thể thao có tổ chức."
+      ],
+      "rules": [
+        "Các nội dung gồm hạ cánh chính xác, nhảy dù đội hình và biểu diễn nghệ thuật. Hoạt động có nguy cơ nghiêm trọng, đòi hỏi đào tạo được chứng nhận, trang bị phù hợp và tuân thủ quy định hàng không."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Cú hạ dù của Garnerin được ghi nhận"
+        ],
+        [
+          "thế kỷ XX",
+          "Phát triển thể thao nhảy dù có tổ chức"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "vi": {
+      "title": "Dù lượn",
+      "date": "Thập niên 1970 (phát triển hiện đại)",
+      "place": "Châu Âu, đặc biệt Pháp; nguồn gốc công nghệ quốc tế",
+      "overview": [
+        "Dù lượn phát triển từ công nghệ dù và thử nghiệm bay tự do cá nhân. Trong thập niên 1970 và các thập niên sau, cánh bơm khí cải tiến cho phép hoạt động phát triển độc lập với nhảy dù truyền thống. Các câu lạc bộ và tổ chức quốc tế thúc đẩy đào tạo và thi đấu."
+      ],
+      "rules": [
+        "Phi công bay bằng cánh mềm nhẹ không động cơ. Thể thức thi đấu gồm bay đường dài và hạ cánh chính xác. Đánh giá thời tiết, đào tạo đủ chuẩn và sử dụng vùng trời theo quy định là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "thập niên 1970",
+          "Phát triển nhanh của bay tự do hiện đại"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "vi": {
+      "title": "Bay tàu lượn treo",
+      "date": "Thập niên 1960–1970",
+      "place": "Australia, Hoa Kỳ và các trung tâm phát triển khác",
+      "overview": [
+        "Tàu lượn treo có nguồn gốc từ thử nghiệm hàng không ban đầu. Giữa thế kỷ XX, thiết kế cánh mềm mới giúp tàu lượn cá nhân nhẹ thực tế hơn. John Dickenson là một trong các nhà tiên phong quan trọng. Hoạt động lan rộng quốc tế trong thập niên 1970."
+      ],
+      "rules": [
+        "Tàu lượn treo là phương tiện bay không động cơ thường được điều khiển bằng dịch chuyển trọng lượng phi công. Thi đấu có thể gồm cự ly và bay đường dài. Bay đòi hỏi đào tạo chuyên biệt và điều kiện môi trường phù hợp."
+      ],
+      "timeline": [
+        [
+          "thập niên 1960",
+          "Phát triển tàu lượn treo hiện đại"
+        ],
+        [
+          "thập niên 1970",
+          "Mở rộng quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "vi": {
+      "title": "Nhảy dù BASE",
+      "date": "1978 (phổ biến hiện đại)",
+      "place": "California, Hoa Kỳ",
+      "overview": [
+        "Nhảy BASE phát triển từ việc hạ xuống bằng dù từ vật thể cố định thay vì máy bay. Những ví dụ sớm hơn có trước phong trào hiện đại. Phim của Carl Boenish ghi lại các cú nhảy ở California năm 1978 giúp hoạt động được biết đến rộng rãi và góp phần hình thành bản sắc riêng."
+      ],
+      "rules": [
+        "Tên gọi chỉ các tòa nhà, ăng-ten, nhịp cầu và địa hình tự nhiên. Khác thể thao nhảy dù thông thường, hoạt động có rủi ro đặc biệt nghiêm trọng và hạn chế pháp lý. Tổng quan lịch sử này không phải hướng dẫn thực hành."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish ghi lại môn đang hình thành"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "vi": {
+      "title": "Trượt ván cát",
+      "date": "Giữa đến cuối thế kỷ XX (phát triển hiện đại)",
+      "place": "Hoa Kỳ, Nam Mỹ và các khu vực khác",
+      "overview": [
+        "Trượt xuống sườn cát có nguồn gốc lịch sử chưa rõ. Các tuyên bố về trượt ván cát cổ đại chưa được xác lập chắc chắn. Trượt ván trên đụn cát hiện đại phát triển ở nhiều vùng trong thế kỷ XX, gồm tây nam Hoa Kỳ, sau đó phổ biến ở Nam Mỹ và nơi khác."
+      ],
+      "rules": [
+        "Người chơi xuống dốc cát bằng ván thiết kế chuyên dụng. Giải có tổ chức có thể đánh giá tốc độ hoặc động tác theo luật địa phương. Nắng nóng, địa hình và ngã là các nguy cơ quan trọng."
+      ],
+      "timeline": [
+        [
+          "thập niên 1960–thập niên 1970",
+          "Hoạt động giải trí hiện đại phát triển"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
   }
 }
