@@ -4670,5 +4670,873 @@
         ]
       ]
     }
+  },
+  "Pickleball": {
+    "vi": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Đảo Bainbridge, Washington, Hoa Kỳ",
+      "overview": [
+        "Joel Pritchard, Bill Bell và Barney McCallum phát triển pickleball năm 1965 như một trò giải trí gia đình. Kết hợp các yếu tố của nhiều môn dùng vợt, trò chơi sau đó có luật chuẩn hóa và các giải đấu có tổ chức."
+      ],
+      "rules": [
+        "Người chơi đơn hoặc đôi sử dụng vợt mặt đặc và bóng có lỗ trên sân nhỏ. Quy tắc hai lần nảy và vùng cấm vô lê gần lưới là đặc điểm riêng của trò chơi."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Trò chơi được sáng tạo trên đảo Bainbridge"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "vi": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, Hoa Kỳ",
+      "overview": [
+        "Joe Sobek phát triển một loại vợt ngắn có dây đan năm 1950 để tạo ra trò chơi sân trong nhà mới. Tổ chức quốc tế hình thành năm 1979."
+      ],
+      "rules": [
+        "Người chơi luân phiên đánh bóng vào tường trước khi bóng nảy trên sàn lần thứ hai."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Phát triển vợt"
+        ],
+        [
+          "1979",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "vi": {
+      "title": "Bowls trên cỏ",
+      "date": "Thời trung cổ; tổ chức hiện đại trong thế kỷ XIX",
+      "place": "Quần đảo Anh",
+      "overview": [
+        "Bowls trên cỏ phát triển từ các trò chơi bóng truyền thống châu Âu. Các câu lạc bộ Anh giúp bảo tồn và chuẩn hóa trò chơi trên cỏ hiện đại trong thế kỷ XIX."
+      ],
+      "rules": [
+        "Người chơi lăn các quả bóng có trọng tâm lệch về phía bóng mục tiêu nhỏ gọi là jack. Điểm được tính theo độ gần với jack."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XIX",
+          "Tổ chức câu lạc bộ hiện đại"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "vi": {
+      "title": "Nhảy trượt tuyết",
+      "date": "Thế kỷ XIX; 1924 (Olympic)",
+      "place": "Na Uy; Chamonix, Pháp (1924)",
+      "overview": [
+        "Nhảy trượt tuyết phát triển tại Na Uy từ trượt tuyết truyền thống và các cuộc thi nhảy có tổ chức. Môn vào Olympic mùa đông đầu tiên năm 1924. Thiết bị, thiết kế dốc nhảy và phương pháp chấm điểm phát triển trong suốt thế kỷ XX."
+      ],
+      "rules": [
+        "Kết quả kết hợp khoảng cách nhảy và phong cách, với quy tắc bù điểm ở các cuộc thi phù hợp. Vận động viên thi đấu trên dốc chuyên dụng."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Ra mắt Olympic"
+        ],
+        [
+          "2014",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "vi": {
+      "title": "Hai môn phối hợp Bắc Âu",
+      "date": "1924 (ra mắt Olympic)",
+      "place": "Na Uy; Chamonix, Pháp",
+      "overview": [
+        "Hai môn phối hợp Bắc Âu xuất hiện từ các cuộc thi trượt tuyết Scandinavia thử thách cả khả năng nhảy và sức bền. Môn được đưa vào Olympic mùa đông đầu tiên năm 1924. Thể thức hiện đại kết hợp kết quả của hai nội dung riêng."
+      ],
+      "rules": [
+        "Vận động viên thi nhảy trượt tuyết và trượt tuyết băng đồng. Trong thể thức truy đuổi, điểm nhảy ảnh hưởng thứ tự xuất phát và chênh lệch thời gian."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "vi": {
+      "title": "Trượt tuyết tự do",
+      "date": "Thập niên 1960–1970; 1992 (ra mắt tranh huy chương Olympic)",
+      "place": "Bắc Mỹ; Albertville, Pháp (1992)",
+      "overview": [
+        "Trượt tuyết tự do phát triển từ trượt tuyết biểu cảm và các cuộc thi nhào lộn ở Bắc Mỹ và châu Âu. Moguls trở thành nội dung tranh huy chương Olympic năm 1992, aerials tiếp nối năm 1994. Các thể thức sau đó mở rộng môn này."
+      ],
+      "rules": [
+        "Moguls, aerials, ski cross và freeski sử dụng các kết hợp khác nhau giữa tính giờ, chấm điểm biểu diễn và thứ hạng về đích."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Moguls ra mắt tranh huy chương Olympic"
+        ],
+        [
+          "1994",
+          "Aerials ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "vi": {
+      "title": "Trượt băng tốc độ đường ngắn",
+      "date": "1992 (ra mắt tranh huy chương Olympic)",
+      "place": "Bắc Mỹ; Albertville, Pháp",
+      "overview": [
+        "Trượt băng đường ngắn phát triển qua các cuộc đua trong nhà xuất phát đồng loạt, đặc biệt ở Bắc Mỹ. Thi đấu quốc tế mở rộng trong thế kỷ XX. Môn trở thành nội dung tranh huy chương Olympic năm 1992."
+      ],
+      "rules": [
+        "Các vận động viên đua cùng nhau trên đường băng hình bầu dục nhỏ. Thi cá nhân và tiếp sức đòi hỏi tốc độ, lựa chọn vị trí và tuân thủ luật tiếp xúc."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Ra mắt tranh huy chương Olympic"
+        ],
+        [
+          "2022",
+          "Tiếp sức hỗn hợp ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "vi": {
+      "title": "Trượt xe nằm sấp Skeleton",
+      "date": "1928 (ra mắt Olympic)",
+      "place": "St. Moritz, Thụy Sĩ",
+      "overview": [
+        "Skeleton phát triển từ đua xe trượt giải trí ở dãy Alps Thụy Sĩ. Môn xuất hiện tại Olympic mùa đông 1928 và 1948 ở St. Moritz, rồi trở lại chương trình năm 2002."
+      ],
+      "rules": [
+        "Vận động viên nằm sấp, đầu hướng về phía trước trên xe trượt chuyên dụng, xuống đường đua được làm lạnh. Tổng thời gian các lượt quyết định kết quả."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Ra mắt Olympic"
+        ],
+        [
+          "2002",
+          "Trở lại Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "vi": {
+      "title": "Trượt xe nằm ngửa Luge",
+      "date": "Thế kỷ XIX; 1964 (ra mắt Olympic)",
+      "place": "Vùng Alps châu Âu; Innsbruck, Áo",
+      "overview": [
+        "Luge phát triển từ trượt xe truyền thống và các cuộc đua có tổ chức ở Alps. Liên đoàn quốc tế FIL thành lập năm 1957; luge vào Olympic mùa đông năm 1964."
+      ],
+      "rules": [
+        "Vận động viên xuống đường đua thiết kế chuyên dụng bằng xe trượt với chân hướng về phía trước. Kết quả dựa trên thời gian của các lượt quy định."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Thành lập FIL"
+        ],
+        [
+          "1964",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "vi": {
+      "title": "Leo núi bằng ván trượt tuyết",
+      "date": "Thế kỷ XX (đua có tổ chức)",
+      "place": "Dãy Alps châu Âu",
+      "overview": [
+        "Leo núi bằng ván trượt phát triển từ việc di chuyển thực tế trên núi vào mùa đông và du ngoạn Alps. Các cuộc đua sức bền có tổ chức và quản lý quốc tế giúp xác lập thể thức thi đấu."
+      ],
+      "rules": [
+        "Vận động viên lên và xuống tuyến núi bằng ván trượt chuyên dụng, một số đoạn đi bộ. Thể thức đua khác nhau; an toàn trước tuyết lở và hiểm nguy miền núi là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XX",
+          "Phát triển đua có tổ chức"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "vi": {
+      "title": "Leo băng",
+      "date": "Thế kỷ XX",
+      "place": "Vùng Alps; phát triển quốc tế",
+      "overview": [
+        "Leo băng phát triển từ leo núi trên sông băng và thác nước đóng băng. Thiết bị chuyên dụng và công trình thi đấu nhân tạo giúp hình thành các thể thức thể thao. UIAA tổ chức các cuộc thi leo băng quốc tế."
+      ],
+      "rules": [
+        "Nội dung lead đánh giá mức tiến trên tuyến leo, còn nội dung tốc độ so sánh thời gian hoàn thành. Huấn luyện chuyên biệt và hệ thống an toàn có kiểm soát là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XX",
+          "Phát triển nội dung thi đấu"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "vi": {
+      "title": "Bandy (khúc côn cầu bóng trên băng)",
+      "date": "1891 (chuẩn hóa luật ở Anh)",
+      "place": "Anh; Bắc Âu",
+      "overview": [
+        "Bandy phát triển từ các trò dùng gậy và bóng trên băng trước đó. Luật Anh được chuẩn hóa năm 1891, trong khi môn này đặc biệt phát triển tại các nước Bắc Âu. Liên đoàn quốc tế được thành lập năm 1955."
+      ],
+      "rules": [
+        "Các đội 11 người trượt trên sân băng lớn và dùng gậy đưa bóng vào khung thành đối phương."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Chuẩn hóa luật Anh"
+        ],
+        [
+          "1955",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "vi": {
+      "title": "Trượt patin một hàng bánh",
+      "date": "Thập niên 1980 (phổ biến hiện đại)",
+      "place": "Minnesota, Hoa Kỳ; thiết kế châu Âu trước đó",
+      "overview": [
+        "Patin một hàng bánh đã tồn tại trước thế kỷ XX, nhưng thiết kế hiện đại trở nên phổ biến nhờ cải tiến của anh em nhà Olson trong thập niên 1980. Trượt giải trí phát triển cùng các nội dung đua và nghệ thuật."
+      ],
+      "rules": [
+        "Người trượt dùng giày có bánh xe xếp thành một hàng. Trượt tốc độ, nghệ thuật và mạo hiểm có luật thi đấu riêng."
+      ],
+      "timeline": [
+        [
+          "thập niên 1980",
+          "Phát triển patin một hàng bánh hiện đại"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "vi": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, Hoa Kỳ",
+      "overview": [
+        "Roller derby bắt đầu như một chương trình trượt patin sức bền thương mại do Leo Seltzer quảng bá năm 1935. Môn phát triển thành thể thao đồng đội có tiếp xúc. Phong trào phục hưng từ cộng đồng đầu thế kỷ XXI phổ biến thi đấu trên đường phẳng."
+      ],
+      "rules": [
+        "Các đội trượt quanh đường hình bầu dục. Người ghi điểm được chỉ định kiếm điểm bằng cách vượt đối thủ hợp lệ, còn người chắn hỗ trợ đồng đội trong phạm vi luật tiếp xúc."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Sự kiện ban đầu tại Chicago"
+        ],
+        [
+          "2005",
+          "WFTDA thông qua tên hiện tại"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "vi": {
+      "title": "Vượt hẻm núi",
+      "date": "Thập niên 1970 (phát triển giải trí có tổ chức)",
+      "place": "Tây Ban Nha và Pháp",
+      "overview": [
+        "Thám hiểm hẻm núi có nguồn gốc lâu đời trong địa lý và leo núi. Trong thập niên 1970, hướng dẫn viên miền núi và người dạy thám hiểm hang động bắt đầu tổ chức vượt hẻm núi giải trí ở Sierra de Guara và phía nam dãy Alps thuộc Pháp."
+      ],
+      "rules": [
+        "Người tham gia đi qua hẻm núi tự nhiên bằng đi bộ, bơi và kỹ thuật dây có kiểm soát. Không có thể thức thi đấu chung. Hướng dẫn chuyên nghiệp và đánh giá nguy hiểm từ nước, thời tiết là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "thập niên 1970",
+          "Phát triển vượt hẻm núi giải trí có tổ chức"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "vi": {
+      "title": "Cưỡi ngựa nghệ thuật",
+      "date": "1912 (ra mắt Olympic)",
+      "place": "Truyền thống cưỡi ngựa châu Âu; Stockholm, Thụy Điển",
+      "overview": [
+        "Cưỡi ngựa nghệ thuật phát triển từ kỹ thuật cưỡi ngựa cổ điển và huấn luyện kỵ binh. Môn vào chương trình Olympic năm 1912. FEI thành lập năm 1921 để tổ chức thể thao cưỡi ngựa quốc tế."
+      ],
+      "rules": [
+        "Ngựa và người cưỡi thực hiện các động tác quy định. Trọng tài đánh giá độ chính xác, thăng bằng và hài hòa; phúc lợi ngựa là nền tảng."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Ra mắt Olympic"
+        ],
+        [
+          "1921",
+          "Thành lập FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "vi": {
+      "title": "Cưỡi ngựa vượt rào",
+      "date": "1900 (nội dung nhảy Olympic ban đầu)",
+      "place": "Châu Âu; Paris, Pháp",
+      "overview": [
+        "Cưỡi ngựa vượt rào phát triển từ các cuộc thi vượt chướng ngại trên lưng ngựa. Nội dung nhảy xuất hiện tại Olympic Paris năm 1900 và trở thành nội dung Olympic thường xuyên từ năm 1912. Giải thế giới vượt rào FEI đầu tiên diễn ra ở Paris năm 1953."
+      ],
+      "rules": [
+        "Ngựa và người cưỡi vượt một tuyến chướng ngại. Điểm phạt và thời gian quyết định kết quả theo thể thức áp dụng."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Nội dung nhảy Olympic ban đầu"
+        ],
+        [
+          "1953",
+          "Giải thế giới vượt rào FEI đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "vi": {
+      "title": "Cưỡi ngựa ba môn phối hợp",
+      "date": "1912",
+      "place": "Stockholm, Thụy Điển",
+      "overview": [
+        "Eventing xuất hiện từ các bài kiểm tra quân sự về sự đa năng và sức bền của ngựa và người cưỡi. Môn ra mắt Olympic năm 1912. Thi đấu hiện đại phát triển thành ba giai đoạn bổ trợ nhau."
+      ],
+      "rules": [
+        "Cưỡi ngựa nghệ thuật, vượt địa hình và vượt rào kiểm tra các kỹ năng khác nhau. Điểm phạt được cộng qua các giai đoạn; kiểm tra thú y và quy định phúc lợi bảo vệ ngựa."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "vi": {
+      "title": "Polo cưỡi ngựa",
+      "date": "Nguồn gốc cổ xưa; chưa rõ niên đại chính xác",
+      "place": "Châu Á; phát triển quốc tế sau đó",
+      "overview": [
+        "Polo phát triển từ các trò chơi bóng trên lưng ngựa cổ xưa ở châu Á. Nguồn gốc chính xác chưa rõ. Polo câu lạc bộ hiện đại lan qua Ấn Độ và Anh trong thế kỷ XIX, rồi phát triển quốc tế."
+      ],
+      "rules": [
+        "Trong polo ngoài trời, hai đội mỗi đội bốn người cưỡi dùng vồ đưa bóng vào khung thành đối phương. Trận đấu chia thành các hiệp gọi là chukka."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XIX",
+          "Polo câu lạc bộ hiện đại mở rộng"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "vi": {
+      "title": "Đua ngựa",
+      "date": "Nguồn gốc cổ xưa; thế kỷ XVIII (phát triển ở Anh)",
+      "place": "Truyền thống cổ xưa toàn cầu; Anh",
+      "overview": [
+        "Đua ngựa có tiền thân cổ xưa ở nhiều xã hội. Đua có tổ chức trở thành phần quan trọng của văn hóa thể thao Anh trong thế kỷ XVIII, với luật lệ và các cuộc đua ngày càng chính thức."
+      ],
+      "rules": [
+        "Ngựa thi đấu trên cự ly quy định, thứ tự về đích quyết định kết quả. Đua đường phẳng và đua vượt chướng ngại có quy định riêng. Giám sát thú y và phúc lợi động vật là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XVIII",
+          "Mở rộng đua ngựa có tổ chức ở Anh"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "vi": {
+      "title": "Thể dục trên lưng ngựa",
+      "date": "1920 (cột mốc Olympic); 1983 (FEI công nhận)",
+      "place": "Châu Âu; Antwerp, Bỉ (1920)",
+      "overview": [
+        "Thể dục trên lưng ngựa phát triển từ các bài tập thể dục khi cưỡi và truyền thống cưỡi ngựa. Một cuộc thi liên quan xuất hiện tại Olympic Antwerp năm 1920. FEI công nhận vaulting hiện đại năm 1983."
+      ],
+      "rules": [
+        "Cá nhân hoặc đội biểu diễn bài thể dục trên ngựa di chuyển theo vòng tròn dưới sự điều khiển của người giữ dây dắt. Chấm điểm xét kỹ thuật, biểu diễn nghệ thuật và chuyển động của ngựa."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Thi thể dục trên lưng ngựa tại Olympic"
+        ],
+        [
+          "1983",
+          "FEI công nhận nội dung"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "vi": {
+      "title": "Cưỡi ngựa sức bền",
+      "date": "1982 (FEI công nhận)",
+      "place": "Phát triển quốc tế",
+      "overview": [
+        "Cưỡi ngựa đường dài bắt nguồn từ vận chuyển và di chuyển quân sự. Thi đấu sức bền hiện đại phát triển thành các bài kiểm tra thể lực có quy định. FEI công nhận môn này năm 1982."
+      ],
+      "rules": [
+        "Ngựa và người cưỡi hoàn thành tuyến dài xác định. Kiểm tra thú y đánh giá khả năng tiếp tục của ngựa. Thời gian về đích chỉ có ý nghĩa khi đồng thời tuân thủ quy định phúc lợi và thi đấu."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "FEI công nhận nội dung"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "vi": {
+      "title": "Cờ vua",
+      "date": "1924 (thành lập FIDE)",
+      "place": "Ấn Độ và châu Á (nguồn gốc sớm); Paris, Pháp (1924)",
+      "overview": [
+        "Cờ vua phát triển từ các trò chơi bàn cờ châu Á trước đó và có phần lớn hình thức hiện đại ở châu Âu vào cuối thế kỷ XV. Liên đoàn quốc tế FIDE được thành lập tại Paris năm 1924."
+      ],
+      "rules": [
+        "Hai người di chuyển các quân theo luật riêng trên bàn 64 ô. Mục tiêu là chiếu hết; ván đấu cũng có thể kết thúc hòa."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Thành lập FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "vi": {
+      "title": "Cờ vây",
+      "date": "Nguồn gốc cổ xưa; 1982 (IGF)",
+      "place": "Trung Quốc; sau đó là Nhật Bản, Hàn Quốc và thế giới",
+      "overview": [
+        "Cờ vây bắt nguồn từ Trung Quốc cổ đại và phát triển các truyền thống riêng khắp Đông Á. Chưa rõ ngày phát minh chính xác. Liên đoàn Cờ vây Quốc tế được thành lập tại Tokyo năm 1982."
+      ],
+      "rules": [
+        "Người chơi luân phiên đặt quân đen và trắng trên lưới, thường là 19×19. Mục tiêu là kiểm soát lãnh thổ và bắt quân đối phương theo luật tính điểm áp dụng."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Thành lập IGF tại Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "vi": {
+      "title": "Thể thao điện tử",
+      "date": "1972 (giải đấu sớm được ghi nhận)",
+      "place": "Đại học Stanford, California, Hoa Kỳ",
+      "overview": [
+        "Một giải trò chơi điện tử sớm được ghi nhận diễn ra tại Stanford ngày 19 tháng 10 năm 1972, với trò Spacewar! Các cuộc thi máy arcade, máy tính nối mạng và trò chơi trực tuyến nhiều người sau đó hỗ trợ phát triển giải chuyên nghiệp và thi đấu quốc tế."
+      ],
+      "rules": [
+        "Cá nhân hoặc đội thi đấu trò chơi điện tử theo luật riêng của từng trò. Tinh thần công bằng, kiểm soát gian lận, thể thức giải và sức khỏe người chơi đều quan trọng."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Giải Spacewar tại Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "vi": {
+      "title": "Nhảy Breaking",
+      "date": "Thập niên 1970",
+      "place": "Bronx, New York, Hoa Kỳ",
+      "overview": [
+        "Breaking phát triển tại Bronx như một phần của văn hóa hip-hop, được định hình bởi âm nhạc, cộng đồng nhảy và các cuộc đấu sáng tạo. Các cuộc thi quốc tế có tổ chức tiếp nối. Môn ra mắt Olympic tại Paris 2024."
+      ],
+      "rules": [
+        "Vũ công thi đấu đối kháng, ứng biến theo nhạc và thể hiện kỹ thuật, sáng tạo, cảm nhạc và khả năng thực hiện. Hệ thống chấm điểm thay đổi theo sự kiện."
+      ],
+      "timeline": [
+        [
+          "thập niên 1970",
+          "Breaking xuất hiện"
+        ],
+        [
+          "2024",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "vi": {
+      "title": "Khiêu vũ thể thao",
+      "date": "Thế kỷ XX",
+      "place": "Châu Âu; phát triển quốc tế",
+      "overview": [
+        "Khiêu vũ ballroom thi đấu phát triển qua các trường nhảy, câu lạc bộ và sự kiện quốc tế trong thế kỷ XX. Các tổ chức quốc tế hợp nhất luật và phương pháp chấm điểm, cuối cùng phát triển thành Liên đoàn Khiêu vũ Thể thao Thế giới."
+      ],
+      "rules": [
+        "Các cặp hoặc nhóm biểu diễn điệu nhảy theo nhạc. Nhóm Standard và Latin có phong cách riêng; trọng tài đánh giá nhịp, kỹ thuật, phối hợp và trình diễn."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Cuộc thi truyền hình sớm tại Đức"
+        ],
+        [
+          "2012",
+          "Thông qua tên WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "vi": {
+      "title": "Bay nhào lộn thể thao",
+      "date": "1960 (giải thế giới đầu tiên)",
+      "place": "Bratislava, Tiệp Khắc (1960)",
+      "overview": [
+        "Bay nhào lộn phát triển từ các buổi trình diễn hàng không ban đầu và bay chính xác có tổ chức. FAI tổ chức giải vô địch nhào lộn thế giới đầu tiên tại Bratislava năm 1960. Bay nhào lộn có động cơ và tàu lượn phát triển thành các hạng thi đấu riêng."
+      ],
+      "rules": [
+        "Phi công thực hiện chuỗi động tác trên không theo quy định hoặc tự biên soạn trong vùng trời có quản lý. Trọng tài đánh giá độ chính xác và thực hiện. Đào tạo chuyên nghiệp và yêu cầu an toàn hàng không là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Giải thế giới FAI đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "vi": {
+      "title": "Đua máy bay",
+      "date": "1909 (cột mốc quốc tế ban đầu)",
+      "place": "Reims, Pháp",
+      "overview": [
+        "Đua máy bay xuất hiện ngay sau khi hàng không có động cơ ra đời. Cuộc gặp hàng không lớn gần Reims năm 1909 có các cuộc thi tốc độ. Những sự kiện sau đó thúc đẩy cải tiến hiệu suất máy bay và thiết kế đua chuyên dụng."
+      ],
+      "rules": [
+        "Máy bay thi đấu trên tuyến chỉ định hoặc tính giờ theo luật từng sự kiện. Giấy phép hàng không, vùng trời có kiểm soát và giám sát an toàn là nền tảng."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Cuộc gặp hàng không Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "vi": {
+      "title": "Golf đĩa bay",
+      "date": "1976 (thành lập PDGA)",
+      "place": "Hoa Kỳ",
+      "overview": [
+        "Golf đĩa bay phát triển từ các trò ném đĩa giải trí vào mục tiêu. Các giải có tổ chức xuất hiện trong thập niên 1970, cùng mục tiêu và sân chuyên dụng. Hiệp hội Golf Đĩa bay Chuyên nghiệp thành lập năm 1976."
+      ],
+      "rules": [
+        "Người chơi ném đĩa về phía giỏ chỉ định, nhằm hoàn thành mỗi hố bằng ít lần ném nhất. Tổng điểm thấp nhất thường thắng."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Thành lập PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "vi": {
+      "title": "Kéo co",
+      "date": "1900 (ra mắt Olympic)",
+      "place": "Nguồn gốc truyền thống toàn cầu; Paris, Pháp (1900)",
+      "overview": [
+        "Kéo co có truyền thống lâu đời ở nhiều nền văn hóa. Môn có mặt trong chương trình Olympic từ năm 1900 đến 1920. Liên đoàn Kéo co Quốc tế được thành lập tại Luân Đôn năm 1960."
+      ],
+      "rules": [
+        "Các đội kéo hai đầu dây ngược nhau để đưa đoạn đánh dấu qua vạch quy định. Thi đấu có hạng cân, số người mỗi đội xác định và quy định an toàn."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Ra mắt Olympic"
+        ],
+        [
+          "1920",
+          "Lần cuối xuất hiện tại Olympic"
+        ],
+        [
+          "1960",
+          "Thành lập TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "vi": {
+      "title": "Nhảy bạt nhún",
+      "date": "1964 (giải thế giới đầu tiên)",
+      "place": "Luân Đôn, Vương quốc Anh (1964)",
+      "overview": [
+        "Trampolining là tên gọi khác của thể dục bạt nhún, không phải môn độc lập với mục Trampoline trong danh mục. Giải thế giới đầu tiên diễn ra tại Luân Đôn năm 1964. Quản lý quốc tế được tích hợp vào FIG năm 1998, tiếp theo là thi đấu Olympic năm 2000."
+      ],
+      "rules": [
+        "Vận động viên thực hiện bài trên không có kiểm soát trên bạt nhún. Nhóm nội dung thi đấu rộng hơn gồm bạt nhún cá nhân và đồng bộ, bạt nhún đôi cỡ nhỏ và tumbling. Giám sát chuyên môn là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Giải thế giới đầu tiên"
+        ],
+        [
+          "1998",
+          "Tích hợp vào FIG"
+        ],
+        [
+          "2000",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
