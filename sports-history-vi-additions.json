@@ -2834,5 +2834,941 @@
         ]
       ]
     }
+  },
+  "Discus throw": {
+    "vi": {
+      "title": "Ném đĩa",
+      "date": "Hy Lạp cổ đại; 1896 (cột mốc Olympic hiện đại)",
+      "place": "Hy Lạp cổ đại; Athens, Hy Lạp (1896)",
+      "overview": [
+        "Ném đĩa có mặt trong năm môn phối hợp Hy Lạp cổ đại. Nội dung này được khôi phục tại Olympic hiện đại đầu tiên năm 1896, mặc dù dụng cụ và kỹ thuật hiện đại khác thời cổ. Ném đĩa nữ là một trong những nội dung điền kinh nữ Olympic đầu tiên năm 1928."
+      ],
+      "rules": [
+        "Vận động viên ném dụng cụ hình đĩa từ vòng tròn đánh dấu vào khu vực quy định. Cú ném hợp lệ xa nhất quyết định kết quả. Thi đấu diễn ra trong khu vực ném được bảo vệ."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic hiện đại nam"
+        ],
+        [
+          "1928",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "vi": {
+      "title": "Ném lao",
+      "date": "1908 (ra mắt Olympic hiện đại)",
+      "place": "Hy Lạp cổ đại (nguồn gốc lịch sử); Luân Đôn, Anh (1908)",
+      "overview": [
+        "Ném lao bắt nguồn từ săn bắn và các cuộc thi thể thao cổ đại, gồm năm môn phối hợp Hy Lạp. Nội dung nam Olympic hiện đại được đưa vào năm 1908, nữ năm 1932. Các thay đổi thiết kế dụng cụ sau đó làm thay đổi đặc tính bay và kỷ lục thi đấu."
+      ],
+      "rules": [
+        "Vận động viên ném lao thể thao chuẩn hóa từ đường chạy đà vào khu vực đánh dấu. Cú ném hợp lệ xa nhất thắng. Khu vực thi đấu tuân thủ quy trình an toàn nghiêm ngặt."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Ra mắt Olympic nam"
+        ],
+        [
+          "1932",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "vi": {
+      "title": "Ném búa",
+      "date": "1900 (ra mắt Olympic)",
+      "place": "Quần đảo Anh (nguồn gốc truyền thống); Paris, Pháp (1900)",
+      "overview": [
+        "Ném búa phát triển từ các cuộc thi sức mạnh truyền thống ở quần đảo Anh. Những truyền thuyết về cuộc thi ném xa xưa hơn không nên được coi là ngày thành lập đã xác nhận. Nội dung nam hiện đại vào Olympic năm 1900, nữ năm 2000."
+      ],
+      "rules": [
+        "Dụng cụ thể thao gồm quả cầu kim loại, dây và tay cầm. Vận động viên thi ném xa trong vòng tròn quy định có lồng bảo vệ."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Ra mắt Olympic nam"
+        ],
+        [
+          "2000",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "vi": {
+      "title": "Mười môn phối hợp",
+      "date": "1911 (thể thức hiện đại); 1912 (ra mắt Olympic)",
+      "place": "Châu Âu; Stockholm, Thụy Điển (1912)",
+      "overview": [
+        "Thi đấu nhiều môn điền kinh có tiền thân cổ đại, nổi bật là năm môn phối hợp Hy Lạp. Thể thức mười môn hiện đại được thi đấu năm 1911 và vào Olympic Stockholm năm 1912, nơi Jim Thorpe giành chiến thắng. Bảng điểm phát triển để so sánh thành tích giữa các nội dung."
+      ],
+      "rules": [
+        "Mười môn phối hợp ngoài trời gồm mười nội dung chạy, nhảy và ném trong hai ngày. Thành tích được quy đổi thành điểm; tổng điểm cao nhất thắng."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Thi đấu thể thức hiện đại"
+        ],
+        [
+          "1912",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
+  },
+  "Heptathlon": {
+    "vi": {
+      "title": "Bảy môn phối hợp",
+      "date": "1981 (kỷ lục thế giới nữ được công nhận đầu tiên); 1984 (Olympic)",
+      "place": "Điền kinh quốc tế; Los Angeles, Hoa Kỳ (1984)",
+      "overview": [
+        "Bảy môn phối hợp nữ ngoài trời phát triển từ năm môn phối hợp trước đó. Kỷ lục thế giới nữ đầu tiên được IAAF công nhận được lập năm 1981. Nội dung này thay thế năm môn phối hợp nữ tại Olympic Los Angeles năm 1984. Bảy môn phối hợp nam trong nhà là thể thức riêng."
+      ],
+      "rules": [
+        "Bảy môn phối hợp nữ ngoài trời kết hợp chạy rào, nhảy cao, đẩy tạ, 200m, nhảy xa, ném lao và 800m trong hai ngày. Kết quả được quy đổi và cộng điểm."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Kỷ lục thế giới nữ được công nhận đầu tiên"
+        ],
+        [
+          "1984",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
+  },
+  "Triathlon": {
+    "vi": {
+      "title": "Ba môn phối hợp",
+      "date": "1974 (cột mốc thi đấu hiện đại)",
+      "place": "San Diego, California, Hoa Kỳ",
+      "overview": [
+        "Các cuộc thi sức bền nhiều môn trước đó tồn tại ở nhiều quốc gia. Sự kiện San Diego năm 1974 trở thành cột mốc quan trọng của triathlon hiện đại. Tổ chức quốc tế hình thành năm 1989; môn này vào chương trình Olympic Sydney năm 2000."
+      ],
+      "rules": [
+        "Vận động viên lần lượt bơi, đạp xe và chạy. Thời gian chuyển tiếp được tính vào thời gian thi. Các cự ly nước rút, tiêu chuẩn và dài hơn có quy định khác nhau."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Cuộc thi San Diego"
+        ],
+        [
+          "1989",
+          "Thành lập liên đoàn quốc tế"
+        ],
+        [
+          "2000",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "vi": {
+      "title": "Hai môn phối hợp chạy và đạp xe",
+      "date": "1990 (giải thế giới đầu tiên)",
+      "place": "Cathedral City, California, Hoa Kỳ",
+      "overview": [
+        "Duathlon phát triển thành thể thức nhiều môn kết hợp chạy và đạp xe, không có chặng bơi. Giải thế giới đầu tiên năm 1990 là cột mốc tổ chức quan trọng; cự ly vô địch tiêu chuẩn được xác lập năm 1994."
+      ],
+      "rules": [
+        "Vận động viên chạy, đạp xe rồi chạy tiếp. Thể thức tiêu chuẩn gồm chạy 10km, đạp xe 40km và chạy 5km; còn có thể thức ngắn hơn và địa hình."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Giải thế giới đầu tiên"
+        ],
+        [
+          "1994",
+          "Xác lập cự ly vô địch tiêu chuẩn"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "vi": {
+      "title": "Năm môn phối hợp hiện đại",
+      "date": "1912",
+      "place": "Stockholm, Thụy Điển",
+      "overview": [
+        "Pierre de Coubertin thúc đẩy phiên bản hiện đại của quan niệm cổ đại về thử thách vận động viên qua nhiều môn. Nội dung Olympic 1912 gồm đấu kiếm, bắn súng, bơi, cưỡi ngựa và chạy. Sau Paris 2024, đua vượt chướng ngại thay thế cưỡi ngựa; thể thức sửa đổi được áp dụng tại giải cấp cao UIPM năm 2025."
+      ],
+      "rules": [
+        "Thể thức hiện tại kết hợp đấu kiếm, vượt chướng ngại, bơi, chạy và bắn laser, hai nội dung cuối kết hợp thành Laser Run. Kết quả các môn quyết định thành tích chung."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Ra mắt Olympic"
+        ],
+        [
+          "2024",
+          "Kỳ Olympic cuối cùng có cưỡi ngựa"
+        ],
+        [
+          "2025",
+          "Thi đấu cấp cao áp dụng vượt chướng ngại"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "vi": {
+      "title": "Chạy đường mòn",
+      "date": "2007 (giải thế giới đầu tiên); truyền thống lâu đời hơn",
+      "place": "Phát triển quốc tế",
+      "overview": [
+        "Chạy trên đường mòn tự nhiên có từ lâu trước thể thao hiện đại. Môn này phát triển qua các cuộc đua núi và sức bền; IAU tổ chức giải thế giới trail đầu tiên năm 2007. ITRA thành lập năm 2013; chạy đường mòn được IAAF chính thức công nhận năm 2015."
+      ],
+      "rules": [
+        "Vận động viên chạy chủ yếu trên địa hình tự nhiên, thường có thay đổi độ cao đáng kể. Cự ly, địa hình, hỗ trợ và thiết bị bắt buộc tùy luật cuộc đua."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Giải thế giới trail đầu tiên"
+        ],
+        [
+          "2013",
+          "Thành lập ITRA"
+        ],
+        [
+          "2015",
+          "IAAF công nhận"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "vi": {
+      "title": "Đua vượt chướng ngại vật",
+      "date": "Thập niên 1980–1990 (thể thức thi đấu hiện đại)",
+      "place": "Phát triển quốc tế; không có nơi khai sinh duy nhất",
+      "overview": [
+        "Các cuộc thi vượt chướng ngại dựa trên huấn luyện thể chất quân sự, trò chơi ngoài trời và đua sức bền. Các cuộc đua mạo hiểm ngắn hơn trong thập niên 1980 và 1990 giúp hình thành đường đua có chướng ngại nhân tạo. Các giải thương mại sau đó mở rộng người tham gia; tổ chức quốc tế phát triển thể thức thi đấu."
+      ],
+      "rules": [
+        "Người thi chạy và vượt chướng ngại thử thách thăng bằng, lực nắm, phối hợp và sức bền. Cự ly, hình phạt và cách tính điểm tùy cuộc đua. Cơ sở có giám sát và chuẩn bị phù hợp quan trọng cho an toàn."
+      ],
+      "timeline": [
+        [
+          "thập niên 1980–thập niên 1990",
+          "Phát triển thể thức đua vượt chướng ngại hiện đại"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "vi": {
+      "title": "Chạy định hướng",
+      "date": "1893–1897 (các cuộc thi công khai sớm được ghi nhận)",
+      "place": "Áo và Na Uy",
+      "overview": [
+        "Định hướng bằng bản đồ có nguồn gốc thực tiễn và quân sự lâu đời. Nghiên cứu do IOF công bố xác định cuộc đua định hướng xe đạp công khai tại Vienna năm 1893, trước cuộc thi định hướng đi bộ được biết đến tại Oslo năm 1897. IOF thành lập tại Copenhagen năm 1961."
+      ],
+      "rules": [
+        "Vận động viên di chuyển giữa các điểm kiểm tra bằng bản đồ và la bàn nếu được phép. Tốc độ và lựa chọn tuyến quan trọng trong hầu hết thể thức; các thể thức khác chú trọng độ chính xác định hướng."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Cuộc đua định hướng xe đạp được ghi nhận tại Vienna"
+        ],
+        [
+          "1897",
+          "Cuộc thi định hướng đi bộ công khai tại Oslo"
+        ],
+        [
+          "1961",
+          "Thành lập IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  },
+  "Adventure racing": {
+    "vi": {
+      "title": "Đua mạo hiểm",
+      "date": "1989 (cột mốc đua thám hiểm hiện đại)",
+      "place": "New Zealand; nguồn gốc quốc tế rộng hơn",
+      "overview": [
+        "Đua mạo hiểm xuất hiện từ các chuyến thám hiểm sức bền, thi định hướng và sự kiện nhiều môn. Các cuộc đua hoang dã trước đó đã tồn tại, nhưng Raid Gauloises khởi động tại New Zealand năm 1989 giúp xác lập thể thức đua thám hiểm hiện đại. Các hệ thống giải quốc tế phát triển sau đó."
+      ],
+      "rules": [
+        "Đội hoặc cá nhân hoàn thành tuyến kết hợp định hướng và nhiều hoạt động, thường gồm đi bộ đường dài, xe đạp địa hình và chèo thuyền. Phối hợp, sức bền và quyết định an toàn là quan trọng; mỗi giải có luật riêng."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Khởi động Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
+  },
+  "Rhythmic gymnastics": {
+    "vi": {
+      "title": "Thể dục nghệ thuật",
+      "date": "1963 (giải thế giới đầu tiên)",
+      "place": "Châu Âu; Budapest, Hungary (1963)",
+      "overview": [
+        "Thể dục nghệ thuật phát triển từ truyền thống giáo dục vận động, múa và thể dục biểu cảm châu Âu. Giải thế giới đầu tiên diễn ra tại Budapest năm 1963, khi môn này trở thành một phần của FIG. Nội dung cá nhân vào Olympic năm 1984, đồng đội năm 1996."
+      ],
+      "rules": [
+        "Vận động viên kết hợp chuyển động biên đạo với dụng cụ như vòng, bóng, chùy và dải lụa. Trọng tài đánh giá độ khó, nghệ thuật và kỹ thuật thực hiện theo bộ luật áp dụng."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Giải vô địch thế giới đầu tiên"
+        ],
+        [
+          "1984",
+          "Ra mắt Olympic cá nhân"
+        ],
+        [
+          "1996",
+          "Ra mắt Olympic đồng đội"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "vi": {
+      "title": "Thể dục bạt nhún",
+      "date": "Thế kỷ XX; 2000 (ra mắt Olympic)",
+      "place": "Hoa Kỳ (phát triển dụng cụ hiện đại); Sydney, Australia (2000)",
+      "overview": [
+        "Thể dục bạt nhún hiện đại phát triển qua cải tiến dụng cụ đàn hồi và tập nhào lộn có tổ chức trong thế kỷ XX. Thi đấu quốc tế xác lập bạt nhún thành nội dung thể dục riêng. Nội dung cá nhân ra mắt Olympic Sydney năm 2000."
+      ],
+      "rules": [
+        "Vận động viên thực hiện chuỗi động tác trên không có kiểm soát trên bạt nhún. Chấm điểm xét độ khó, thực hiện và các phép đo riêng của nội dung. Bạt nhún đồng bộ là thể thức riêng."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XX",
+          "Phát triển bạt nhún thi đấu"
+        ],
+        [
+          "2000",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "vi": {
+      "title": "Thể dục aerobic",
+      "date": "1995 (giải thế giới FIG đầu tiên)",
+      "place": "Phát triển quốc tế; Paris, Pháp (1995)",
+      "overview": [
+        "Thể dục aerobic phát triển từ tập luyện theo nhạc và aerobic thi đấu. FIG tổ chức giải thế giới đầu tiên năm 1995 và chính thức công nhận nội dung năm 1996. Sự phát triển này hình thành hệ thống chấm điểm và thi đấu quốc tế có cấu trúc."
+      ],
+      "rules": [
+        "Vận động viên biểu diễn chuỗi vận động cường độ cao liên tục theo nhạc, kết hợp yếu tố khó, phối hợp và nghệ thuật. Thể thức cá nhân và nhóm được đánh giá theo bộ luật tương ứng."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Giải thế giới FIG đầu tiên"
+        ],
+        [
+          "1996",
+          "FIG chính thức công nhận nội dung"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
+  },
+  "Archery": {
+    "vi": {
+      "title": "Bắn cung",
+      "date": "1900 (ra mắt Olympic); 1931 (liên đoàn)",
+      "place": "Nguồn gốc cổ xưa toàn cầu; Paris, Pháp (1900)",
+      "overview": [
+        "Bắn cung có nguồn gốc cổ xưa trong săn bắn và truyền thống văn hóa nhiều vùng. Thi bắn bia có tổ chức phát triển thành thể thao hiện đại. Bắn cung xuất hiện tại Olympic Paris năm 1900; liên đoàn quốc tế thành lập năm 1931 và môn này trở lại chương trình Olympic lâu dài năm 1972."
+      ],
+      "rules": [
+        "Bắn cung thể thao đánh giá độ chính xác với mục tiêu trong điều kiện có quy định. Bắn bia, bắn cung địa hình và thể thức khác có hệ thống điểm riêng. Cần giám sát đủ chuẩn và cơ sở thể thao chuyên dụng."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Ra mắt Olympic"
+        ],
+        [
+          "1931",
+          "Thành lập liên đoàn quốc tế"
+        ],
+        [
+          "1972",
+          "Trở lại Olympic lâu dài"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "vi": {
+      "title": "Bắn súng thể thao",
+      "date": "1896 (cột mốc Olympic); 1907 (liên đoàn)",
+      "place": "Châu Âu; Zurich, Thụy Sĩ (1907)",
+      "overview": [
+        "Thi bắn bia có tổ chức phát triển qua các câu lạc bộ và giải quốc gia trước Olympic hiện đại. Bắn súng có mặt tại Athens năm 1896. Năm 1907, các đại biểu họp ở Zurich thành lập liên đoàn quốc tế hiện mang tên ISSF, hỗ trợ quy định chung và giải quốc tế."
+      ],
+      "rules": [
+        "Bắn súng thể thao là thi đấu độ chính xác tại cơ sở được cấp phép, dưới giám sát và luật an toàn nghiêm ngặt. Các nội dung Olympic gồm súng trường, súng ngắn và súng săn với hệ thống điểm riêng."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic hiện đại"
+        ],
+        [
+          "1907",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "vi": {
+      "title": "Phi tiêu",
+      "date": "1925 (Hiệp hội Phi tiêu Quốc gia)",
+      "place": "Anh",
+      "overview": [
+        "Phi tiêu hiện đại phát triển từ trò ném mục tiêu giải trí ở Anh. Các giải quán rượu và nhà máy bia mở rộng đầu thế kỷ XX, tạo nhu cầu luật thống nhất. Hiệp hội Phi tiêu Quốc gia thành lập năm 1925; các giải quốc gia sau đó giúp trò chơi trở thành môn thể thao khán giả có tổ chức."
+      ],
+      "rules": [
+        "Người chơi ném phi tiêu vào bảng đánh số. Trong thể thức 501 phổ biến, người chơi giảm điểm ban đầu về đúng 0, thường kết thúc bằng ô đôi. Các thể thức khác có luật riêng."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Thành lập Hiệp hội Phi tiêu Quốc gia"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "vi": {
+      "title": "Bida carom",
+      "date": "1923 (cột mốc liên đoàn quốc tế)",
+      "place": "Châu Âu; nguồn gốc sớm còn tranh cãi",
+      "overview": [
+        "Bida là nhóm môn thể thao dùng cơ phát triển qua nhiều thế kỷ ở châu Âu. Bida carom hiện đại và bida lỗ phát triển bàn và hệ thống tính điểm khác nhau. Liên đoàn bida nghiệp dư quốc tế UIFAB thành lập năm 1923; UMB, tổ chức kế nhiệm trong carom, thành lập năm 1959."
+      ],
+      "rules": [
+        "Trong carom, người chơi ghi điểm qua các tiếp xúc quy định giữa bi trên bàn không lỗ. Bida ba băng là một thể thức chính. Bida lỗ và snooker có luật riêng."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Thành lập UIFAB"
+        ],
+        [
+          "1959",
+          "Thành lập UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "vi": {
+      "title": "Snooker",
+      "date": "1875 (niên đại nguồn gốc theo truyền thống)",
+      "place": "Jabalpur, Ấn Độ",
+      "overview": [
+        "Snooker thường được truy về các sĩ quan quân đội Anh tại Jabalpur, Ấn Độ, khoảng năm 1875, khi họ thử nghiệm trò dùng cơ hiện có và thêm bi màu. Trò chơi lan đến Anh và phát triển thành thi đấu chuyên nghiệp. Joe Davis là nhân vật trung tâm của các giải chuyên nghiệp ban đầu."
+      ],
+      "rules": [
+        "Người chơi dùng bi cái đưa bi đỏ và bi màu vào lỗ theo trình tự quy định. Mỗi bi có giá trị điểm riêng. Điểm cao hơn thắng một ván; trận đấu gồm số ván xác định."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Nguồn gốc tại Ấn Độ theo niên đại truyền thống"
+        ],
+        [
+          "1927",
+          "Joe Davis thắng giải chuyên nghiệp thời kỳ đầu"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "vi": {
+      "title": "Bida lỗ",
+      "date": "Thế kỷ XIX (phát triển hiện đại ở Mỹ)",
+      "place": "Hoa Kỳ; nguồn gốc môn dùng cơ châu Âu",
+      "overview": [
+        "Bida lỗ Mỹ phát triển từ nhiều trò thế kỷ XIX, gồm bida 15 bi. Cải tiến dụng cụ và tiêu chuẩn thi đấu hỗ trợ sự mở rộng. Bida 8 bi và 9 bi hiện đại xuất hiện thành thể thức riêng đầu thế kỷ XX; 9 bi thường được xác định vào khoảng năm 1920."
+      ],
+      "rules": [
+        "Người chơi dùng cơ điều khiển bi cái chạm bi mục tiêu và đưa chúng vào lỗ. Bida 8 bi và 9 bi có trình tự mục tiêu và điều kiện thắng khác nhau."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XIX",
+          "Phát triển bida lỗ Mỹ"
+        ],
+        [
+          "Khoảng 1920",
+          "Xuất hiện bida 9 bi"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "vi": {
+      "title": "Bowling",
+      "date": "1895 (cột mốc tổ chức bowling 10 pin)",
+      "place": "New York, Hoa Kỳ; truyền thống bowling châu Âu lâu đời",
+      "overview": [
+        "Các trò lăn bóng về phía pin hoặc mục tiêu có từ lâu trước bowling hiện đại. Bowling 10 pin phát triển ở Hoa Kỳ từ truyền thống trước đó. American Bowling Congress được tổ chức tại New York năm 1895, thúc đẩy chuẩn hóa luật và dụng cụ."
+      ],
+      "rules": [
+        "Trong bowling 10 pin, người chơi lăn bóng trên làn để làm đổ mười pin. Một ván có mười lượt; strike và spare mang điểm thưởng. Biến thể khác sử dụng dụng cụ và cách tính điểm khác."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Tổ chức American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "vi": {
+      "title": "Bocce",
+      "date": "1947 (cột mốc giải đấu Ý)",
+      "place": "Ý; truyền thống trò chơi bóng lâu đời",
+      "overview": [
+        "Bocce thuộc nhóm rộng các trò chơi bóng truyền thống phát triển quanh Địa Trung Hải và nơi khác. Trò chơi Ý hiện đại lan rộng qua cộng đồng và di cư. Năm 1947, các đội quanh Rivoli gần Turin hình thành giải đấu Ý, đánh dấu giai đoạn tổ chức chính thức quan trọng."
+      ],
+      "rules": [
+        "Người chơi lăn hoặc ném bóng về phía bóng mục tiêu nhỏ gọi là pallino. Điểm phụ thuộc khoảng cách đến mục tiêu cuối lượt. Các nội dung bocce khác nhau có quy định sân và ném riêng."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Giải đấu Ý đầu tiên hình thành quanh Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "vi": {
+      "title": "Bi sắt Pétanque",
+      "date": "1907–1910 (nguồn gốc truyền thống và cuộc thi đầu tiên)",
+      "place": "La Ciotat, Provence, Pháp",
+      "overview": [
+        "Pétanque phát triển từ các trò chơi bóng vùng Provence đầu thế kỷ XX. Theo truyền thống, môn này xuất hiện năm 1907; danh mục di sản văn hóa Pháp xác định cuộc thi đầu tiên tại La Ciotat năm 1910. Liên đoàn quốc gia thành lập năm 1945."
+      ],
+      "rules": [
+        "Người chơi ném bi kim loại từ vòng tròn đánh dấu về phía bi mục tiêu nhỏ bằng gỗ. Đội ghi điểm cho các bi gần mục tiêu hơn bi gần nhất của đối phương. Độ chính xác và bố trí chiến thuật là trọng tâm."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Niên đại nguồn gốc truyền thống"
+        ],
+        [
+          "1910",
+          "Cuộc thi đầu tiên ghi trong danh mục di sản"
+        ],
+        [
+          "1945",
+          "Thành lập liên đoàn quốc gia"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
+  },
+  "Croquet": {
+    "vi": {
+      "title": "Croquet",
+      "date": "1856 (đăng ký luật)",
+      "place": "Ireland và Anh",
+      "overview": [
+        "Nguồn gốc chính xác của croquet hiện đại còn tranh cãi. Trò chơi lan từ Ireland sang Anh trong thế kỷ XIX; Isaac Spratt đăng ký mô tả bằng văn bản tại Luân Đôn năm 1856. All England Croquet Club thành lập tại Wimbledon năm 1868."
+      ],
+      "rules": [
+        "Người chơi dùng vồ đánh bóng qua các vòng trên sân cỏ. Association croquet và golf croquet có cơ cấu lượt và luật chiến thuật khác nhau. Điểm dựa trên việc hoàn thành mục tiêu quy định."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt đăng ký luật thành văn"
+        ],
+        [
+          "1868",
+          "Thành lập All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
+  },
+  "Rugby league": {
+    "vi": {
+      "title": "Rugby 13 người",
+      "date": "1895",
+      "place": "Huddersfield, Anh",
+      "overview": [
+        "Các câu lạc bộ rugby miền bắc Anh thành lập Northern Rugby Football Union ngày 29 tháng 8 năm 1895 sau bất đồng về bồi thường cho cầu thủ nghỉ làm. Bộ luật mới dần phát triển quy tắc riêng và lan rộng quốc tế."
+      ],
+      "rules": [
+        "Đội 13 người tìm cách ghi try và goal. Quyền kiểm soát bóng bị giới hạn bởi số lần tackle."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Thành lập Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "vi": {
+      "title": "Bóng bầu dục Canada",
+      "date": "Thế kỷ XIX; 1958 (CFL)",
+      "place": "Canada",
+      "overview": [
+        "Bóng bầu dục Canada phát triển từ trò kiểu rugby ở trường học và câu lạc bộ Canada. Thi đấu khu vực hình thành quy ước riêng. Năm 1958, các giải sáng lập miền đông và miền tây hợp nhất thành Canadian Football League."
+      ],
+      "rules": [
+        "Thể thức Canada thông thường có 12 người mỗi đội và ba lượt tấn công để tiến 10 yard. Ghi điểm gồm touchdown và field goal."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Thành lập CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "vi": {
+      "title": "Bóng mềm",
+      "date": "1887 (nguồn gốc truyền thống)",
+      "place": "Chicago, Hoa Kỳ",
+      "overview": [
+        "Bóng mềm theo truyền thống bắt nguồn từ một trận bóng chày trong nhà do George Hancock tổ chức tại Chicago năm 1887. Phiên bản ngoài trời và dụng cụ chuẩn hóa phát triển sau đó. Bóng mềm fastpitch trở thành môn Olympic năm 1996."
+      ],
+      "rules": [
+        "Các đội luân phiên đánh bóng và phòng thủ. Ném bóng từ dưới tay phân biệt bóng mềm với bóng chày; fastpitch và slowpitch dùng quy định khác nhau."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Nguồn gốc truyền thống tại Chicago"
+        ],
+        [
+          "1996",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
+  },
+  "Field hockey": {
+    "vi": {
+      "title": "Khúc côn cầu trên cỏ",
+      "date": "1876 (luật hiện đại)",
+      "place": "Vương quốc Anh",
+      "overview": [
+        "Các trò dùng gậy và bóng có tiền thân cổ xưa. Khúc côn cầu trên cỏ hiện đại phát triển tại các câu lạc bộ Anh, với luật thành văn năm 1876. Tổ chức quốc tế hình thành khi FIH được thành lập năm 1924."
+      ],
+      "rules": [
+        "Các đội dùng gậy di chuyển bóng và ghi bàn. Thể thức ngoài trời tiêu chuẩn có 11 người mỗi đội; khúc côn cầu trong nhà là thể thức riêng."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Soạn luật hiện đại"
+        ],
+        [
+          "1924",
+          "Thành lập FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
+  },
+  "Lacrosse": {
+    "vi": {
+      "title": "Lacrosse",
+      "date": "Nhiều thế kỷ trước khi tiếp xúc với người châu Âu; thập niên 1860 (chuẩn hóa luật)",
+      "place": "Các dân tộc bản địa Bắc Mỹ; Montreal, Canada",
+      "overview": [
+        "Lacrosse bắt nguồn từ các dân tộc bản địa Bắc Mỹ, mang ý nghĩa văn hóa và nghi lễ. William George Beers sau đó góp phần chuẩn hóa phiên bản thi đấu hiện đại tại Canada. Giải thế giới nam đầu tiên diễn ra ở Toronto năm 1967."
+      ],
+      "rules": [
+        "Người chơi mang, chuyền và bắt bóng bằng gậy có lưới, tìm cách ghi bàn vào khung thành đối phương. Thể thức field, box và sixes khác nhau."
+      ],
+      "timeline": [
+        [
+          "thập niên 1860",
+          "Phát triển luật hiện đại"
+        ],
+        [
+          "1967",
+          "Giải vô địch thế giới nam"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "vi": {
+      "title": "Bóng đá trong nhà (Futsal)",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani phát triển thể thức bóng đá trong nhà tại Uruguay năm 1930. Trò chơi lan qua Nam Mỹ rồi khắp thế giới. FIFA tổ chức giải thế giới đầu tiên năm 1989 tại Hà Lan."
+      ],
+      "rules": [
+        "Năm người mỗi đội thi trên sân cứng với bóng ít nảy. Thể thức chú trọng kiểm soát bóng gần, chuyền nhanh và thay người."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani phát triển futsal"
+        ],
+        [
+          "1989",
+          "Giải thế giới FIFA đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "vi": {
+      "title": "Bóng đá bãi biển",
+      "date": "1992 (chuẩn hóa hiện đại)",
+      "place": "Truyền thống bãi biển Brazil; phát triển quốc tế",
+      "overview": [
+        "Bóng đá bãi biển không chính thức đã tồn tại nhiều thập kỷ, đặc biệt có truyền thống mạnh ở Brazil. Thi đấu chuẩn hóa hiện đại phát triển đầu thập niên 1990. Giải quốc tế tại Miami năm 1993 tăng mức độ chú ý; FIFA Beach Soccer World Cup bắt đầu năm 2005."
+      ],
+      "rules": [
+        "Đội năm người thi chân trần trên cát. Trận đấu gồm ba hiệp; mặt sân khuyến khích kiểm soát bóng đặc trưng và chơi bóng trên không."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Giải quốc tế tại Miami"
+        ],
+        [
+          "2005",
+          "FIFA Beach Soccer World Cup đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
   }
 }
