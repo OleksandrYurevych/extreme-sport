@@ -1,0 +1,813 @@
+{
+  "Football": {
+    "hu": {
+      "title": "Labdarúgás",
+      "date": "1863 (modern szabályok)",
+      "place": "London, Anglia",
+      "overview": [
+        "A labda rúgásán alapuló játékok számos társadalomban már jóval a modern labdarúgás előtt léteztek. A játék valamennyi történelmi változatának nem ismerjük egyetlen dokumentált feltalálóját.",
+        "A 19. századi Nagy-Britanniában az iskolák és klubok különböző szabályok szerint játszottak. A Football Association 1863-as londoni megalapítása egységes keretet teremtett a rögbijellegű játékoktól eltérő labdarúgás számára.",
+        "A sport klubok, iskolák és nemzetközi versenyek révén terjedt el. Célja a labda ellenfél kapujába juttatása, az egyéni technika és a csapattaktika ötvözésével."
+      ],
+      "rules": [
+        "Két csapat próbál gólt szerezni; a szabadtéri játék szabványos változatában csapatonként tizenegy játékos szerepel. A mezőnyjátékosok általában nem érinthetik szándékosan kézzel a labdát."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "A Football Association megalapítása"
+        ],
+        [
+          "1970",
+          "A piros és sárga lapok bevezetése a FIFA-világbajnokságon"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "hu": {
+      "title": "Kosárlabda",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, USA",
+      "overview": [
+        "James Naismith 1891-ben alkotta meg a kosárlabdát a ma Springfield College néven ismert intézményben. Feladata egy téli testnevelésre alkalmas teremsport megalkotása volt.",
+        "Az eredeti játék magasra helyezett kosarakat és rövid szabálygyűjteményt alkalmazott. A passzolást és a pontszerzést hangsúlyozta egyes szabadtéri játékok fizikai ütközései helyett.",
+        "A kosárlabda terjedésével a felszerelés és a szabályok is fejlődtek. A szervezett versenyek az iskolai játékot nemzetközi csapatsporttá alakították."
+      ],
+      "rules": [
+        "A csapatok a labda magasra helyezett kosárba dobásával szereznek pontokat. A hagyományos játékban csapatonként öt játékos szerepel; a 3x3 önálló versenyforma."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith megalkotja a kosárlabdát"
+        ],
+        [
+          "1892",
+          "Az eredeti szabályok közzététele"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "hu": {
+      "title": "Röplabda",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, USA",
+      "overview": [
+        "William G. Morgan 1895-ben alkotta meg a röplabdát a holyoke-i YMCA testnevelőjeként. A kosárlabdánál kisebb fizikai érintkezéssel járó játékot keresett.",
+        "Az eredetileg Mintonette néven ismert játék háló feletti versennyé fejlődött. Nemzetközi terjedése ösztönözte a közös szabályok elfogadását.",
+        "Az FIVB 1947-es megalapítása és a teremröplabda 1964-es olimpiai bemutatkozása a nemzetközi fejlődés fontos mérföldkövei voltak."
+      ],
+      "rules": [
+        "A hálóval elválasztott csapatok az ellenfél térfelének talajára próbálják juttatni a labdát. A teremröplabdában általában hat, a strandröplabdában két játékos szerepel csapatonként."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan megalkotja a játékot"
+        ],
+        [
+          "1947",
+          "Az FIVB megalapítása"
+        ],
+        [
+          "1964",
+          "Olimpiai bemutatkozás Tokióban"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "hu": {
+      "title": "Ökölvívás",
+      "date": "Kr. e. 688 (ókori olimpiai bemutatkozás)",
+      "place": "Olümpia, ókori Görögország; másutt is régebbi gyökerek",
+      "overview": [
+        "Az ököllel vívott küzdelmek megelőzték a modern szervezett sportot. Első megjelenésük nem köthető egyetlen évhez vagy feltalálóhoz.",
+        "Az ökölvívás Kr. e. 688-ban került az ókori olimpiai játékok programjába. Az akkori küzdelmek jelentősen különböztek a mai szabályozott ökölvívástól.",
+        "A modern ökölvívás kialakította a menetek, súlycsoportok, kesztyűk és bíráskodás rendszerét. A modern olimpián 1904-ben jelent meg."
+      ],
+      "rules": [
+        "Két ellenfél a meghatározott szabályok szerint engedélyezett ökölütéseket alkalmaz. A mérkőzésvezető és az egészségügyi biztosítás nélkülözhetetlen; a szabályok versenyformánként eltérnek."
+      ],
+      "timeline": [
+        [
+          "Kr. e. 688",
+          "Ökölvívás az ókori olimpián"
+        ],
+        [
+          "1904",
+          "Modern olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "hu": {
+      "title": "Atlétika",
+      "date": "1896 (modern olimpia); 1912 (nemzetközi szövetség)",
+      "place": "Athén, Görögország; Stockholm, Svédország",
+      "overview": [
+        "A futás, ugrás és dobás alapvető emberi mozgásformák, szervezett versenyeik hosszú múltra tekintenek vissza. Az ókori atlétika nem tulajdonítható egyetlen feltalálónak.",
+        "Az atlétika az első modern olimpiai játékok része volt Athénban, 1896-ban. A mérés és a szabályok egységesítése lehetővé tette az eredmények pontosabb összehasonlítását.",
+        "1912-ben a nemzeti szövetségek képviselői Stockholmban megalapították az IAAF-ot, a mai World Athletics szervezetet. A nemzetközi irányítás elősegítette az egységes szabályok és a rekordok elismerését."
+      ],
+      "rules": [
+        "Az atlétika pályafutást, ugrásokat, dobásokat és lökéseket, összetett versenyeket, országúti futást és sportgyaloglást foglal magában. Az eredményeket időben, távolságban, magasságban vagy pontokban mérik."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olimpiai játékok Athénban"
+        ],
+        [
+          "1912",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "hu": {
+      "title": "Dzsúdó (cselgáncs)",
+      "date": "1882",
+      "place": "Tokió, Japán",
+      "overview": [
+        "Kanó Dzsigoró 1882-ben alapította meg a Kódókan dzsúdót, és a régebbi japán dzsúdzsucu hagyományokból oktatási rendszert alakított ki.",
+        "Kanó a küzdelmet nem öncélnak tekintette; a testi fejlődést, a szellemi nevelést és az etikus magatartást hangsúlyozta. Az edzés a kötött formagyakorlatokat (kata) és a szabad gyakorlást (randori) ötvözi.",
+        "A dzsúdó nemzetközi versenysporttá fejlődött, és 1964-ben Tokióban mutatkozott be az olimpián."
+      ],
+      "rules": [
+        "A versenydzsúdó a dobásokat és a kontrollált küzdelmet hangsúlyozza; ipponnal azonnali győzelem érhető el. A szabályok korlátozzák a veszélyes technikákat."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "A Kódókan megalapítása"
+        ],
+        [
+          "1964",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "hu": {
+      "title": "Birkózás",
+      "date": "Kr. e. 708 (ókori olimpiai mérföldkő)",
+      "place": "Olümpia, ókori Görögország; régebbi hagyományok világszerte",
+      "overview": [
+        "A birkózás a testi vetélkedés ősi formája, számos kultúrában saját hagyományokkal. Eredete nem köthető egyetlen személyhez vagy évhez.",
+        "A birkózás Kr. e. 708-ban jelent meg az ókori olimpiai játékok programjában. A modern szervezett birkózás később egységes szabályokat és különböző fogásnemeket kapott.",
+        "A kötöttfogású birkózás az első modern olimpia része volt Athénban, 1896-ban. A szabadfogás később további jelentős olimpiai szakággá vált."
+      ],
+      "rules": [
+        "A birkózók az ellenfél kontrollálására, két vállra fektetésére vagy pontozásos győzelemre törekednek. A kötött- és szabadfogás az engedélyezett fogásokban és a lábak használatában különbözik."
+      ],
+      "timeline": [
+        [
+          "Kr. e. 708",
+          "Birkózás az ókori olimpián"
+        ],
+        [
+          "1896",
+          "Kötöttfogású birkózás a modern olimpián"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "hu": {
+      "title": "Úszás",
+      "date": "1837 (a szervezett versenyek mérföldköve)",
+      "place": "Nagy-Britannia; ősi gyökerek világszerte",
+      "overview": [
+        "Az úszás az ókortól a túlélést, a közlekedést és a kikapcsolódást szolgálta. Magának az úszásnak nincs egyetlen keletkezési dátuma.",
+        "A National Swimming Society 1837-ben alakult Nagy-Britanniában, ami a 19. századi szervezett versenyúszás kialakulását tükrözte.",
+        "Az úszás 1896-ban a modern olimpia része volt. A nemzetközi szervezetek és a közös versenyszabályok a 20. század során tovább fejlődtek."
+      ],
+      "rules": [
+        "A medencés úszás szakágai közé tartozik a gyors-, hát-, mell-, pillangó- és vegyes úszás. A nyílt vízi úszás önálló versenyforma."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Modern olimpiai bemutatkozás"
+        ],
+        [
+          "1908",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "hu": {
+      "title": "Súlyemelés",
+      "date": "1896 (modern olimpiai mérföldkő)",
+      "place": "Athén, Görögország; régebbi erősport-hagyományok világszerte",
+      "overview": [
+        "Nehéz tárgyak emelése erőpróbaként évszázadok óta létezik különböző kultúrákban. Az erőversenyek jóval régebbiek a modern súlyzós sportnál.",
+        "A súlyemelés az első modern olimpiai játékok programjába került Athénban, 1896-ban, amikor a versenyformák még eltértek a maiaktól.",
+        "A nemzetközi szervezet 1905-től történő fejlődése, valamint az emelések és súlycsoportok későbbi egységesítése szigorúan szabályozott sporttá alakította a súlyemelést."
+      ],
+      "rules": [
+        "A modern olimpiai súlyemelés a szakítást és a lökést foglalja magában. A sportolók súlycsoportokban versenyeznek; a legjobb érvényes kísérletek összege dönt."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Az első modern olimpiai játékok"
+        ],
+        [
+          "1905",
+          "A nemzetközi szövetség kezdetei"
+        ],
+        [
+          "1913",
+          "Az első súlycsoportok"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "hu": {
+      "title": "Tenisz",
+      "date": "A 19. század 1870-es évei (modern lawn tennis)",
+      "place": "Nagy-Britannia; középkori európai előzmények",
+      "overview": [
+        "A modern tenisz régebbi európai udvari játékokból ered, amelyekben a labdát kézzel vagy ütővel ütötték vissza.",
+        "A lawn tennis a 19. századi Nagy-Britanniában fejlődött ki; a hordozható felszerelés és a közzétett szabályok az 1870-es években segítették terjedését. Wimbledon 1877-ben indult.",
+        "A nemzetközi tornák és az egységes szabályok világméretű sporttá tették a teniszt. A versenyformák közé tartozik az egyes, a páros és a vegyes páros."
+      ],
+      "rules": [
+        "A játékosok a háló fölött az ellenfél térfelére ütik a labdát. A pontozás pontokból, játékokból és játszmákból áll; a borítás és a versenyforma befolyásolja a taktikát."
+      ],
+      "timeline": [
+        [
+          "1870-es évek",
+          "A lawn tennis elterjedése"
+        ],
+        [
+          "1877",
+          "Az első wimbledoni bajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "hu": {
+      "title": "Kaliszténika",
+      "date": "A 19. század eleje (dokumentált oktatási irányzat)",
+      "place": "Nagy-Britannia és Európa; régebbi testedzési hagyományok világszerte",
+      "overview": [
+        "A saját testsúllyal végzett testedzésnek nincs egyetlen feltalálója. A 19. századi Nagy-Britanniában a kaliszténika a testnevelés önálló megközelítésévé vált, többek között Marian Mason oktatói munkájának köszönhetően. A régebbi testedzési hagyományokat nem szabad összetéveszteni a modern versenyszakág kialakulásával."
+      ],
+      "rules": [
+        "Ma a fogalom olyan saját testsúlyos gyakorlatokat foglal magában, mint a fekvőtámasz, a húzódzkodás és a kontrollált statikus tartások. A versenyszerű street workout rokon, de különálló irányzat."
+      ],
+      "timeline": [
+        [
+          "19. század",
+          "A kaliszténika testnevelési rendszerré fejlődik."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "hu": {
+      "title": "Akrobatika",
+      "date": "Bronzkor (korai művészeti ábrázolások); 1999 (FIG-világbajnoki mérföldkő)",
+      "place": "Ókori kultúrák; Gent, Belgium (1999)",
+      "overview": [
+        "Az akrobatikus mozgás mély gyökerekkel rendelkezik az előadóművészetben és a testkultúrában. A bronzkori ábrázolások például bikák átugrását mutatják, de nem határoznak meg egyetlen keletkezési helyet. A cirkuszi előadások, páros egyensúlyozás és akrobatikus ugrások később különféle hagyományokká fejlődtek."
+      ],
+      "rules": [
+        "A versenyszerű sportakrobatikában párosok és csoportok zenére egyensúlyi, dinamikus és kombinált gyakorlatokat mutatnak be. A bírók a kivitelezést, a nehézséget és a művészi előadást értékelik. Gent 1999-ben rendezte az első világbajnokságot a FIG korszakában."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Az első FIG égisze alatti akrobatikai világbajnokság."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "hu": {
+      "title": "Szertorna",
+      "date": "1881 (szövetségi mérföldkő); 1896 (olimpia)",
+      "place": "Európa; Athén, Görögország (1896)",
+      "overview": [
+        "A modern torna az európai testnevelési hagyományokból nőtt ki, számos kultúrában régebbi előzményekkel. A nemzetközi szövetség 1881-ben alakult, a szertorna pedig 1896-ban bekerült az első modern olimpia programjába. A szereket és a pontozást fokozatosan egységesítették."
+      ],
+      "rules": [
+        "A sportolók szereken bemutatott gyakorlatokban ötvözik az erőt, az egyensúlyt, a hajlékonyságot és a pontosságot. A férfi és női program szerei eltérnek; a nehézséget és a kivitelezést értékelik."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Szertorna az első modern olimpiai játékokon."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "hu": {
+      "title": "Karate",
+      "date": "A 20. század eleje (modern elterjedés)",
+      "place": "Okinava és Japán fő szigetei",
+      "overview": [
+        "A karate az okinavai harcművészeti hagyományokból, köztük a Te néven ismert gyakorlatokból fejlődött ki. Pontos kezdete nem köthető egyetlen évhez. Funakosi Gicsin segített bemutatni a szakágat Japán fő szigetein, majd a szervezett oktatás nemzetközileg is elterjedt."
+      ],
+      "rules": [
+        "A sportkarate a szabványos formagyakorlatok értékelésén alapuló katát és a kontrollált versenyküzdelmet, a kumitét foglalja magában. A szabályok és a pontozás szervezetenként eltérnek."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "A JKA oktatókat kezd külföldre küldeni."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "hu": {
+      "title": "Kevert harcművészetek (MMA)",
+      "date": "1993 (az UFC létrejötte, modern népszerűsítés)",
+      "place": "USA; régebbi vegyes küzdelmi hagyományok világszerte",
+      "overview": [
+        "A kevert harcművészetek több küzdősport technikáit ötvözik. Korábbi versenyek különböző országokban is léteztek, ezért 1993 nem a vegyes küzdelem feltalálásának éve. Az UFC 1993-as létrejötte szélesebb nemzetközi figyelmet irányított a modern formátumra. A következő évtized szabályozási változásai segítették a sport egységesítését."
+      ],
+      "rules": [
+        "Az MMA ütőtechnikákat és birkózást kombinál meghatározott versenyszabályok szerint. A súlycsoportok, a bíráskodás és az egészségügyi biztosítás megkülönböztetik a szabályozott versenyeket a kontrollálatlan küzdelemtől."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Az UFC létrejötte."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "hu": {
+      "title": "Rögbi (rugby union)",
+      "date": "1871 (első nemzetközi mérkőzés)",
+      "place": "Nagy-Britannia",
+      "overview": [
+        "A rögbi a brit iskolai futballból fejlődött ki. Az a történet, amely szerint William Webb Ellis 1823-ban felkapta a labdát, alapítási legenda, nem megbízhatóan dokumentált feltalálás. A klubok fokozatosan közös szabályokat fogadtak el, lehetővé téve a szervezett versenyeket.",
+        "1871-ben Skócia és Anglia játszotta az első nemzetközi rugby union mérkőzést. Az 1895-ös szakadás után a rugby union a rugby league-től külön fejlődött. A nemzetközi versenyek elősegítették a játék brit határokon túli terjedését."
+      ],
+      "rules": [
+        "A tizenöt fős csapatok futással, rúgással és hátrafelé passzolással haladnak a labdával. Pontot céllal, jutalomrúgással, büntetőrúgással és ejtett rúgásból szerzett góllal lehet szerezni."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Hagyományos alapítási legenda"
+        ],
+        [
+          "1871",
+          "Az első nemzetközi mérkőzés"
+        ],
+        [
+          "1895",
+          "Szétválás union és league változatra"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "hu": {
+      "title": "Baseball",
+      "date": "1845 (Knickerbocker-szabályok)",
+      "place": "New York, USA",
+      "overview": [
+        "A baseball régebbi ütős-labdás játékokból alakult ki. Nem határozható meg egyetlen feltalálója. A New York-i Knickerbocker klub 1845 szeptemberében írásos szabályokat fogadott el, ami a modern játék fejlődésének fontos mérföldköve.",
+        "Az 1845-ös játékokról szóló feljegyzések mutatják, miért nem nevezhető a híres 1846-os mérkőzés a legelső baseballmérkőzésnek. A sportot később klubok, profi ligák és egységes szabályok alakították."
+      ],
+      "rules": [
+        "Két csapat felváltva üt és védekezik a mezőnyben. Az ütők a bázisok elérésére és futások szerzésére, a védelem a kiejtésekre törekszik. A szabványos profi mérkőzés kilenc inningből áll."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "A Knickerbocker-szabályok elfogadása"
+        ],
+        [
+          "1846",
+          "Dokumentált mérkőzés az Elysian Fields pályán"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "hu": {
+      "title": "Krikett",
+      "date": "1744 (korai írásos szabályok)",
+      "place": "Anglia",
+      "overview": [
+        "A krikett Angliában alakult ki az első hivatalos szabályok leírása előtt. Az 1744-es szabálygyűjtemény és későbbi módosításai megteremtették az egységes versenyek alapját.",
+        "A játék utazás, kereskedelem és gyarmati terjeszkedés révén terjedt el nemzetközileg. 1844-ben az USA és Kanada nemzetközi mérkőzést játszott, az 1877-es angol–ausztrál találkozókat pedig az első tesztmérkőzésekként ismerik el."
+      ],
+      "rules": [
+        "A tizenegy fős csapatok felváltva ütnek és védekeznek. Futáspontokat a kapuk közötti futással vagy a labda pályahatáron túlra ütésével szereznek. A tesztkrikett, az egynapos krikett és a Twenty20 időtartama és formátuma eltér."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "A korai szabályok leírása"
+        ],
+        [
+          "1844",
+          "USA–Kanada nemzetközi mérkőzés"
+        ],
+        [
+          "1877",
+          "Az első elismert tesztmérkőzések"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "hu": {
+      "title": "Jégkorong",
+      "date": "1875 (szervezett fedett pályás mérkőzés)",
+      "place": "Montréal, Kanada",
+      "overview": [
+        "A jégkorong régebbi, jégen játszott ütős-labdás játékokból alakult ki. Fejlődése nem tulajdonítható egyetlen találmánynak. 1875. március 3-án szervezett fedett pályás mérkőzést rendeztek a montréali Victoria Skating Rink pályán.",
+        "A szabályok és klubok a 19. század végén Kanadában fejlődtek. A nemzetközi szövetség 1908-ban alakult, megteremtve a nemzetközi jégkorongversenyek intézményi alapját."
+      ],
+      "rules": [
+        "A csapatok ütőkkel juttatják a korongot az ellenfél kapujába. A szabványos játékban oldalanként öt mezőnyjátékos és egy kapus szerepel; a játék cseréket, büntetéseket és három harmadot foglal magában."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Szervezett mérkőzés Montréalban"
+        ],
+        [
+          "1908",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "hu": {
+      "title": "Kézilabda",
+      "date": "A 20. század eleje; olimpiai bemutatkozás 1936-ban",
+      "place": "Észak- és Közép-Európa",
+      "overview": [
+        "A modern kézilabda európai labdajátékokból és testnevelési hagyományokból fejlődött ki. Szabadtéri és teremváltozatok alakultak ki; egyetlen dátum nem fedi le a teljes fejlődést.",
+        "A szabadtéri kézilabda 1936-ban Berlinben jelent meg az olimpián. A nemzetközi szövetség 1946-ban alakult. A férfi teremkézilabda 1972-ben Münchenben került az olimpiai programba, a női 1976-ban követte."
+      ],
+      "rules": [
+        "A teremkézilabdában csapatonként hét játékos szerepel a kapussal együtt. A játékosok passzolnak, labdát vezetnek és az ellenfél kapujára lőnek."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Szabadtéri kézilabda az olimpián"
+        ],
+        [
+          "1946",
+          "Az IHF megalapítása"
+        ],
+        [
+          "1972",
+          "A férfi teremkézilabda olimpiai bemutatkozása"
+        ],
+        [
+          "1976",
+          "A női kézilabda olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "hu": {
+      "title": "Amerikai futball",
+      "date": "1880-as évek (modern szabályok)",
+      "place": "USA",
+      "overview": [
+        "Az amerikai futball az amerikai egyetemek labdarúgó- és rögbihagyományaiból fejlődött ki. Az 1869-es Rutgers–Princeton találkozó közelebb állt a labdarúgáshoz, mint a mai amerikai futballhoz.",
+        "Walter Camp az 1880-as években a labdabirtoklás és a kísérletek eltérő rendszerének bevezetésével segítette a rögbijellegű játék átalakítását. A profi versenyek később sportklubokból alakultak ki."
+      ],
+      "rules": [
+        "A csapatok futással és passzolással haladnak a labdával, touchdown vagy mezőnygól szerzésére törekedve. A kísérletek sorozata korlátozza az előrehaladási lehetőségeket."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Rutgers–Princeton egyetemi mérkőzés"
+        ],
+        [
+          "1880-as évek",
+          "Camp szabályreformjai"
+        ],
+        [
+          "1892",
+          "Korai dokumentált profi játékosdíjazás"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "hu": {
+      "title": "Asztalitenisz",
+      "date": "A 19. század vége; 1926 (szövetségi mérföldkő)",
+      "place": "Anglia; Berlin és London (1926)",
+      "overview": [
+        "Az asztalitenisz az ütős játékok beltéri változataként jött létre, miután a lawn tennis a 19. század végén népszerűvé vált. A korai felszerelések jelentősen különböztek egymástól.",
+        "Az 1926-os nemzetközi szerveződés közös versenystruktúrákat és az első londoni világbajnokságot hozta létre. Az asztalitenisz 1988-ban került az olimpia programjába."
+      ],
+      "rules": [
+        "Az egyes és páros játékosok könnyű labdát ütnek át az asztalon elhelyezett háló fölött. A taktikát a pörgetés, a labda elhelyezése és a reakciósebesség befolyásolja."
+      ],
+      "timeline": [
+        [
+          "1880-as évek",
+          "A lawn tennis népszerűsége beltéri változatokat ösztönöz"
+        ],
+        [
+          "1926",
+          "ITTF és az első világbajnokság"
+        ],
+        [
+          "1988",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "hu": {
+      "title": "Tollaslabda",
+      "date": "19. század; 1934 (szövetségi mérföldkő)",
+      "place": "Brit India és Nagy-Britannia",
+      "overview": [
+        "A tollas labdával játszott régebbi játékok több kultúrában is léteztek. A modern tollaslabda a 19. században Brit Indiában és Nagy-Britanniában fejlődött ki, nem egyetlen megbízhatóan dokumentált évben.",
+        "A nemzetközi szövetség 1934. július 5-én alakult Londonban. A tollaslabda 1992-ben lett olimpiai érmes sportág, a szövetség pedig 2006-ban vette fel a BWF nevet."
+      ],
+      "rules": [
+        "A játékosok ütővel juttatják át a tollas labdát a háló fölött. Az egyes és páros játék mozgékonyságot, pontos elhelyezést és gyors irányváltásokat igényel."
+      ],
+      "timeline": [
+        [
+          "19. század",
+          "A modern játék fejlődése"
+        ],
+        [
+          "1934",
+          "A nemzetközi szövetség megalapítása"
+        ],
+        [
+          "1992",
+          "Olimpiai bemutatkozás érmes sportágként"
+        ],
+        [
+          "2006",
+          "A BWF név elfogadása"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "hu": {
+      "title": "Golf",
+      "date": "1457 (írásos emlék); 1744 (írott szabályok)",
+      "place": "Skócia",
+      "overview": [
+        "A golf pontos eredete bizonytalan. A golfot és labdarúgást tiltó 1457-es skót parlamenti törvény bizonyítja, hogy a golf már akkor ismert volt.",
+        "Írásos versenyszabályok 1744-ben jelentek meg Edinburgh-ban. A klubok és pályák később közös szokásokat alakítottak ki, köztük a jól ismert tizennyolc lyukú kört."
+      ],
+      "rules": [
+        "A játékosok a lehető legkevesebb ütéssel igyekeznek teljesíteni a pályát. Az ütésszám szerinti játék és a lyukankénti mérkőzés eltérő értékelési mód."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "A skót parlament feljegyzése"
+        ],
+        [
+          "1744",
+          "Írásos versenyszabályok"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "hu": {
+      "title": "Vívás",
+      "date": "1896 (modern olimpiai mérföldkő)",
+      "place": "Európa; Athén, Görögország (olimpia)",
+      "overview": [
+        "A modern sportvívás a történelmi vívásból és az európai oktatási hagyományokból nőtt ki. A gyakorlati harcról a szabályozott versenyekre való áttérés a felszerelés és a pontozás változásával járt.",
+        "A vívás 1896-ban az első modern olimpia része volt. A nemzetközi szövetség 1913-as megalapítása segítette a szabályok és nemzetközi versenyek összehangolását."
+      ],
+      "rules": [
+        "A versenyvívás három fegyverneme a tőr, a párbajtőr és a kard. Az érvényes találati felületek és a pontozási szabályok eltérnek; a védőfelszerelés nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olimpiai bemutatkozás"
+        ],
+        [
+          "1913",
+          "A FIE megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  }
+}
