@@ -2834,5 +2834,941 @@
         ]
       ]
     }
+  },
+  "Discus throw": {
+    "ms": {
+      "title": "Lempar cakera",
+      "date": "Yunani purba; 1896 (pencapaian Olimpik moden)",
+      "place": "Yunani purba; Athens, Greece (1896)",
+      "overview": [
+        "Lempar cakera termasuk dalam pentatlon Yunani purba. Disiplin ini dihidupkan semula pada Olimpik moden pertama pada 1896, walaupun peralatan dan teknik moden berbeza daripada amalan purba. Lempar cakera wanita ialah antara acara olahraga wanita pertama di Olimpik 1928."
+      ],
+      "rules": [
+        "Atlet membaling alat berbentuk cakera dari bulatan bertanda ke sektor tertentu. Balingan sah terjauh menentukan keputusan. Pertandingan berlangsung di kawasan balingan terlindung."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Penampilan sulung Olimpik moden lelaki"
+        ],
+        [
+          "1928",
+          "Penampilan sulung Olimpik wanita"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "ms": {
+      "title": "Rejam lembing",
+      "date": "1908 (penampilan sulung Olimpik moden)",
+      "place": "Yunani purba (akar sejarah); London, United Kingdom (1908)",
+      "overview": [
+        "Rejam lembing berakar pada pemburuan dan pertandingan olahraga purba, termasuk pentatlon Yunani. Acara Olimpik lelaki moden diperkenalkan pada 1908; wanita menyusul pada 1932. Reka bentuk semula peralatan kemudian mengubah ciri penerbangan dan rekod pertandingan."
+      ],
+      "rules": [
+        "Atlet merejam lembing sukan piawai dari landasan awalan ke sektor bertanda. Rejaman sah terjauh menang. Prosedur keselamatan ketat mengawal kawasan pertandingan."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Penampilan sulung Olimpik lelaki"
+        ],
+        [
+          "1932",
+          "Penampilan sulung Olimpik wanita"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "ms": {
+      "title": "Baling tukul besi",
+      "date": "1900 (penampilan sulung Olimpik)",
+      "place": "Kepulauan British (akar tradisional); Paris, Perancis (1900)",
+      "overview": [
+        "Baling tukul besi berkembang daripada pertandingan kekuatan tradisional di Kepulauan British. Kisah legenda tentang pertandingan balingan yang lebih lama tidak harus dianggap sebagai tarikh penubuhan yang disahkan. Acara lelaki moden menyertai Olimpik pada 1900; wanita menyusul pada 2000."
+      ],
+      "rules": [
+        "Alat sukan terdiri daripada bola logam, dawai dan pemegang. Atlet bertanding untuk mencapai jarak terjauh dalam bulatan balingan terkawal dan sangkar keselamatan."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Penampilan sulung Olimpik lelaki"
+        ],
+        [
+          "2000",
+          "Penampilan sulung Olimpik wanita"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "ms": {
+      "title": "Dekatlon",
+      "date": "1911 (format moden); 1912 (penampilan sulung Olimpik)",
+      "place": "Eropah; Stockholm, Sweden (1912)",
+      "overview": [
+        "Pertandingan olahraga gabungan mempunyai pendahulu purba, khususnya pentatlon Yunani. Format moden sepuluh acara dipertandingkan pada 1911 dan menyertai Olimpik Stockholm pada 1912, apabila Jim Thorpe menang. Jadual pemarkahan berkembang untuk membandingkan prestasi pelbagai acara."
+      ],
+      "rules": [
+        "Dekatlon luar bangunan merangkumi sepuluh acara larian, lompatan dan balingan selama dua hari. Prestasi ditukar kepada mata dan jumlah tertinggi menang."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Format moden dipertandingkan"
+        ],
+        [
+          "1912",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
+  },
+  "Heptathlon": {
+    "ms": {
+      "title": "Heptatlon",
+      "date": "1981 (rekod dunia wanita pertama yang disahkan); 1984 (Olimpik)",
+      "place": "Olahraga antarabangsa; Los Angeles, Amerika Syarikat (1984)",
+      "overview": [
+        "Heptatlon wanita luar bangunan berkembang daripada pentatlon terdahulu. Rekod dunia heptatlon wanita pertama yang disahkan IAAF dicatat pada 1981. Acara ini menggantikan pentatlon wanita di Olimpik Los Angeles pada 1984. Heptatlon lelaki dalam dewan ialah format tujuh acara tersendiri."
+      ],
+      "rules": [
+        "Heptatlon wanita menggabungkan lari berpagar, lompat tinggi, lontar peluru, 200 m, lompat jauh, rejam lembing dan 800 m selama dua hari. Keputusan ditukar kepada mata dan dijumlahkan."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Rekod dunia wanita pertama yang disahkan"
+        ],
+        [
+          "1984",
+          "Penampilan sulung Olimpik wanita"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
+  },
+  "Triathlon": {
+    "ms": {
+      "title": "Triatlon",
+      "date": "1974 (pencapaian pertandingan moden)",
+      "place": "San Diego, California, Amerika Syarikat",
+      "overview": [
+        "Pertandingan daya tahan pelbagai sukan terdahulu telah wujud di beberapa negara. Acara San Diego pada 1974 menjadi pencapaian penting triatlon moden. Organisasi antarabangsa menyusul pada 1989 dan triatlon menyertai program Olimpik Sydney pada 2000."
+      ],
+      "rules": [
+        "Atlet berenang, berbasikal dan berlari secara berturutan. Masa pertukaran termasuk dalam masa perlumbaan. Acara pecut, standard dan jarak lebih jauh mempunyai peraturan berbeza."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Pertandingan San Diego"
+        ],
+        [
+          "1989",
+          "Persekutuan antarabangsa ditubuhkan"
+        ],
+        [
+          "2000",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "ms": {
+      "title": "Duatlon",
+      "date": "1990 (kejohanan dunia pertama)",
+      "place": "Cathedral City, California, Amerika Syarikat",
+      "overview": [
+        "Duatlon berkembang sebagai format pelbagai sukan yang menggabungkan larian dan berbasikal tanpa renang. Kejohanan dunia pertama pada 1990 ialah pencapaian institusi penting, dan jarak standard kejohanan ditetapkan pada 1994."
+      ],
+      "rules": [
+        "Atlet berlari, berbasikal dan berlari semula. Format standard ialah larian 10 km, berbasikal 40 km dan larian 5 km; format lebih pendek dan luar jalan turut wujud."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Kejohanan dunia pertama"
+        ],
+        [
+          "1994",
+          "Jarak standard kejohanan ditetapkan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "ms": {
+      "title": "Pentatlon moden",
+      "date": "1912",
+      "place": "Stockholm, Sweden",
+      "overview": [
+        "Pierre de Coubertin mempromosikan versi moden konsep purba menguji atlet dalam pelbagai disiplin. Acara Olimpik 1912 merangkumi lawan pedang, menembak, renang, berkuda dan larian. Selepas Paris 2024, perlumbaan halangan menggantikan berkuda; format baharu menyertai pertandingan senior UIPM pada 2025."
+      ],
+      "rules": [
+        "Format semasa menggabungkan lawan pedang, perlumbaan halangan, renang, larian dan tembakan laser, dengan dua yang terakhir digabungkan dalam Laser Run. Keputusan semua disiplin menentukan hasil keseluruhan."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Penampilan sulung Olimpik"
+        ],
+        [
+          "2024",
+          "Edisi Olimpik terakhir dengan berkuda"
+        ],
+        [
+          "2025",
+          "Pertandingan senior menerima perlumbaan halangan"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "ms": {
+      "title": "Larian denai",
+      "date": "2007 (kejohanan dunia pertama); tradisi lebih awal",
+      "place": "Perkembangan antarabangsa",
+      "overview": [
+        "Berlari di denai semula jadi telah lama wujud sebelum sukan moden. Disiplin ini berkembang melalui perlumbaan gunung dan daya tahan; IAU menganjurkan kejohanan dunia denai pertama pada 2007. ITRA ditubuhkan pada 2013 dan larian denai mendapat pengiktirafan rasmi dalam IAAF pada 2015."
+      ],
+      "rules": [
+        "Atlet berlari terutamanya di rupa bumi semula jadi, sering dengan perubahan ketinggian yang besar. Jarak, rupa bumi, sokongan dan peralatan wajib berbeza mengikut peraturan perlumbaan."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Kejohanan dunia denai pertama"
+        ],
+        [
+          "2013",
+          "ITRA ditubuhkan"
+        ],
+        [
+          "2015",
+          "Pengiktirafan oleh IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "ms": {
+      "title": "Perlumbaan berhalangan",
+      "date": "1980-an–1990-an (format pertandingan moden)",
+      "place": "Perkembangan antarabangsa; tiada satu tempat asal",
+      "overview": [
+        "Pertandingan halangan mengambil unsur latihan fizikal tentera, permainan luar dan perlumbaan daya tahan. Perlumbaan pengembaraan pendek pada 1980-an dan 1990-an membantu membentuk laluan dengan halangan binaan. Siri komersial kemudian meluaskan penyertaan dan badan antarabangsa membangunkan format pertandingan."
+      ],
+      "rules": [
+        "Peserta berlari dan melepasi halangan yang menguji imbangan, genggaman, koordinasi dan daya tahan. Jarak, penalti dan pemarkahan berbeza mengikut perlumbaan. Kemudahan yang diawasi dan persediaan sesuai penting untuk keselamatan."
+      ],
+      "timeline": [
+        [
+          "1980-an–1990-an",
+          "Perkembangan format perlumbaan halangan moden"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "ms": {
+      "title": "Orienteering",
+      "date": "1893–1897 (pertandingan awam awal terdokumen)",
+      "place": "Austria dan Norway",
+      "overview": [
+        "Navigasi menggunakan peta mempunyai akar praktikal dan ketenteraan lebih lama. Penyelidikan terbitan IOF mengenal pasti perlumbaan navigasi basikal awam di Vienna pada 1893, mendahului acara orienteering berjalan kaki awam yang diketahui di Oslo pada 1897. IOF ditubuhkan di Copenhagen pada 1961."
+      ],
+      "rules": [
+        "Atlet menavigasi antara titik kawalan menggunakan peta dan, jika dibenarkan, kompas. Kelajuan dan pilihan laluan penting dalam kebanyakan format; format lain menekankan ketepatan navigasi."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Perlumbaan navigasi basikal terdokumen di Vienna"
+        ],
+        [
+          "1897",
+          "Pertandingan orienteering berjalan kaki awam di Oslo"
+        ],
+        [
+          "1961",
+          "IOF ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  },
+  "Adventure racing": {
+    "ms": {
+      "title": "Perlumbaan pengembaraan",
+      "date": "1989 (pencapaian perlumbaan ekspedisi moden)",
+      "place": "New Zealand; akar antarabangsa lebih luas",
+      "overview": [
+        "Perlumbaan pengembaraan muncul daripada ekspedisi daya tahan, pertandingan navigasi dan acara pelbagai sukan. Perlumbaan alam liar terdahulu telah wujud, tetapi Raid Gauloises yang dilancarkan di New Zealand pada 1989 membantu membentuk format perlumbaan ekspedisi moden. Siri perlumbaan antarabangsa kemudian berkembang."
+      ],
+      "rules": [
+        "Pasukan atau individu menempuh laluan yang menggabungkan navigasi dan pelbagai aktiviti, sering termasuk mendaki, berbasikal bukit dan mendayung. Kerjasama, daya tahan dan keputusan selamat penting; setiap acara mempunyai peraturan khusus."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Raid Gauloises dilancarkan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
+  },
+  "Rhythmic gymnastics": {
+    "ms": {
+      "title": "Gimnastik berirama",
+      "date": "1963 (kejohanan dunia pertama)",
+      "place": "Eropah; Budapest, Hungary (1963)",
+      "overview": [
+        "Gimnastik berirama berkembang daripada pendidikan pergerakan, tarian dan tradisi gimnastik ekspresif Eropah. Kejohanan dunia pertama berlangsung di Budapest pada 1963, apabila disiplin ini menjadi sebahagian FIG. Gimnastik berirama individu menyertai Olimpik pada 1984, disusuli pertandingan kumpulan pada 1996."
+      ],
+      "rules": [
+        "Ahli gimnastik menggabungkan pergerakan berkoreografi dengan peralatan seperti gelung, bola, belantan dan reben. Juri menilai kesukaran, kesenian dan pelaksanaan mengikut kod berkenaan."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Kejohanan dunia pertama"
+        ],
+        [
+          "1984",
+          "Penampilan sulung Olimpik individu"
+        ],
+        [
+          "1996",
+          "Penampilan sulung Olimpik kumpulan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "ms": {
+      "title": "Gimnastik trampolin",
+      "date": "Abad ke-20; 2000 (penampilan sulung Olimpik)",
+      "place": "Amerika Syarikat (pembangunan peralatan moden); Sydney, Australia (2000)",
+      "overview": [
+        "Gimnastik trampolin moden berkembang melalui penambahbaikan peralatan lantunan dan latihan akrobatik teratur pada abad ke-20. Pertandingan antarabangsa membentuk trampolin sebagai disiplin gimnastik tersendiri. Acara individunya membuat penampilan sulung Olimpik di Sydney pada 2000."
+      ],
+      "rules": [
+        "Atlet melakukan siri elemen udara terkawal di atas trampolin. Pemarkahan mempertimbangkan kesukaran, pelaksanaan dan ukuran khusus acara lain. Trampolin seirama ialah format pertandingan berasingan."
+      ],
+      "timeline": [
+        [
+          "Abad ke-20",
+          "Perkembangan trampolin kompetitif"
+        ],
+        [
+          "2000",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "ms": {
+      "title": "Gimnastik aerobik",
+      "date": "1995 (kejohanan dunia FIG pertama)",
+      "place": "Perkembangan antarabangsa; Paris, Perancis (1995)",
+      "overview": [
+        "Gimnastik aerobik berkembang daripada amalan senaman dengan muzik dan aerobik kompetitif. FIG menganjurkan kejohanan dunia pertamanya pada 1995 dan mengiktiraf disiplin ini secara rasmi pada 1996. Perkembangan ini mewujudkan sistem pengadilan dan pertandingan antarabangsa berstruktur."
+      ],
+      "rules": [
+        "Atlet melakukan siri pergerakan berintensiti tinggi berterusan dengan muzik, menggabungkan elemen kesukaran, koordinasi dan persembahan artistik. Format individu dan kumpulan dinilai mengikut kod berkenaan."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Kejohanan dunia FIG pertama"
+        ],
+        [
+          "1996",
+          "Pengiktirafan rasmi disiplin FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
+  },
+  "Archery": {
+    "ms": {
+      "title": "Memanah",
+      "date": "1900 (penampilan sulung Olimpik); 1931 (persekutuan)",
+      "place": "Akar purba di seluruh dunia; Paris, Perancis (1900)",
+      "overview": [
+        "Memanah mempunyai akar purba dalam pemburuan dan tradisi budaya pelbagai wilayah. Pertandingan sasaran teratur berkembang menjadi sukan moden. Memanah muncul di Olimpik Paris pada 1900; persekutuan antarabangsa ditubuhkan pada 1931 dan memanah kembali secara tetap ke program Olimpik pada 1972."
+      ],
+      "rules": [
+        "Sukan memanah menilai ketepatan terhadap sasaran dalam keadaan terkawal. Format sasaran, padang dan lain-lain mempunyai sistem pemarkahan berlainan. Pengawasan berkelayakan dan kemudahan sukan khusus amat penting."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Penampilan sulung Olimpik"
+        ],
+        [
+          "1931",
+          "Persekutuan antarabangsa ditubuhkan"
+        ],
+        [
+          "1972",
+          "Kembali secara tetap ke Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "ms": {
+      "title": "Sukan menembak",
+      "date": "1896 (pencapaian Olimpik); 1907 (persekutuan)",
+      "place": "Eropah; Zurich, Switzerland (1907)",
+      "overview": [
+        "Pertandingan menembak sasaran teratur berkembang melalui kelab dan pertandingan kebangsaan sebelum Olimpik moden. Menembak tampil di Sukan Athens pada 1896. Pada 1907, perwakilan yang bermesyuarat di Zurich menubuhkan persekutuan antarabangsa yang kini dikenali sebagai ISSF, menyokong peraturan bersama dan kejohanan antarabangsa."
+      ],
+      "rules": [
+        "Sukan menembak ialah pertandingan ketepatan di kemudahan yang dibenarkan di bawah pengawasan dan peraturan keselamatan ketat. Disiplin Olimpik merangkumi acara senapang, pistol dan senapang patah dengan sistem pemarkahan tersendiri."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Penampilan sulung Olimpik moden"
+        ],
+        [
+          "1907",
+          "Persekutuan antarabangsa ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "ms": {
+      "title": "Dart",
+      "date": "1925 (National Darts Association)",
+      "place": "England",
+      "overview": [
+        "Dart moden berkembang daripada permainan sasaran rekreasi Britain. Liga pub dan kilang bir meluas pada awal abad ke-20, mewujudkan keperluan peraturan konsisten. National Darts Association ditubuhkan pada 1925, dan kejohanan kebangsaan kemudian membantu permainan ini menjadi sukan tontonan teratur."
+      ],
+      "rules": [
+        "Pemain membaling dart ke papan bernombor. Dalam format 501 yang lazim, pemain mengurangkan mata permulaan hingga tepat sifar, biasanya dengan menamatkan pada petak double. Format berlainan mempunyai peraturan tersendiri."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "National Darts Association ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "ms": {
+      "title": "Biliard",
+      "date": "1923 (pencapaian persekutuan antarabangsa)",
+      "place": "Eropah; asal lebih awal dipertikaikan",
+      "overview": [
+        "Biliard ialah keluarga sukan kiu yang berkembang selama berabad-abad di Eropah. Biliard karom moden dan permainan poket membangunkan meja serta sistem pemarkahan berlainan. Persekutuan biliard amatur antarabangsa UIFAB ditubuhkan pada 1923; UMB, penggantinya dalam biliard karom, ditubuhkan pada 1959."
+      ],
+      "rules": [
+        "Dalam disiplin karom, pemain menjaringkan mata melalui sentuhan bola yang ditetapkan di atas meja tanpa poket. Biliard tiga kusyen ialah satu format utama. Biliard poket dan snuker mempunyai peraturan tersendiri."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "UIFAB ditubuhkan"
+        ],
+        [
+          "1959",
+          "UMB ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "ms": {
+      "title": "Snuker",
+      "date": "1875 (tarikh asal tradisional)",
+      "place": "Jabalpur, India",
+      "overview": [
+        "Snuker lazimnya dikaitkan dengan pegawai tentera British di Jabalpur, India, sekitar 1875, yang bereksperimen dengan permainan kiu sedia ada dan bola berwarna tambahan. Permainan tersebar ke Britain dan berkembang menjadi pertandingan profesional. Joe Davis menjadi tokoh utama kejohanan profesional awal."
+      ],
+      "rules": [
+        "Pemain menggunakan bola kiu untuk memasukkan bola merah dan berwarna mengikut urutan ditetapkan. Setiap bola mempunyai nilai mata. Skor lebih tinggi memenangi frame, dan perlawanan terdiri daripada bilangan frame tertentu."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Asal tradisional di India"
+        ],
+        [
+          "1927",
+          "Joe Davis memenangi kejohanan profesional awal"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "ms": {
+      "title": "Biliard pool",
+      "date": "Abad ke-19 (perkembangan moden Amerika)",
+      "place": "Amerika Syarikat; akar sukan kiu Eropah",
+      "overview": [
+        "Biliard poket Amerika berkembang melalui beberapa permainan abad ke-19, termasuk pool lima belas bola. Penambahbaikan peralatan dan piawaian pertandingan menyokong peluasan sukan ini. Eight-ball dan nine-ball moden muncul sebagai format tersendiri pada awal abad ke-20; nine-ball lazimnya bertarikh sekitar 1920."
+      ],
+      "rules": [
+        "Pemain menggunakan kiu untuk mengarahkan bola kiu ke bola sasaran dan memasukkannya ke poket. Eight-ball dan nine-ball mempunyai urutan sasaran dan syarat kemenangan berlainan."
+      ],
+      "timeline": [
+        [
+          "Abad ke-19",
+          "Perkembangan biliard poket Amerika"
+        ],
+        [
+          "Sekitar 1920",
+          "Kemunculan nine-ball"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "ms": {
+      "title": "Boling",
+      "date": "1895 (pencapaian organisasi tenpin)",
+      "place": "New York, Amerika Syarikat; tradisi boling Eropah lebih lama",
+      "overview": [
+        "Permainan menggolek bola ke arah pin atau sasaran telah wujud lama sebelum boling moden. Boling sepuluh pin berkembang di Amerika Syarikat daripada tradisi terdahulu. American Bowling Congress ditubuhkan di New York pada 1895, menggalakkan penyeragaman peraturan dan peralatan."
+      ],
+      "rules": [
+        "Dalam boling sepuluh pin, pemain menggolek bola di lorong untuk menjatuhkan sepuluh pin. Satu permainan terdiri daripada sepuluh frame; strike dan spare memperoleh bonus. Varian lain menggunakan peralatan dan pemarkahan berbeza."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "American Bowling Congress ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "ms": {
+      "title": "Bocce",
+      "date": "1947 (pencapaian liga Itali)",
+      "place": "Itali; tradisi permainan bola lebih lama",
+      "overview": [
+        "Bocce tergolong dalam keluarga besar permainan bola tradisional yang berkembang di sekitar Mediterranean dan tempat lain. Permainan Itali moden tersebar melalui komuniti dan migrasi. Pada 1947 pasukan sekitar Rivoli, berhampiran Turin, membentuk liga Itali, menandakan peringkat penting organisasi formal."
+      ],
+      "rules": [
+        "Pemain menggolek atau membaling bola ke arah bola sasaran kecil yang dipanggil pallino. Mata bergantung pada jarak ke sasaran pada akhir pusingan. Disiplin bocce berbeza menggunakan peraturan gelanggang dan balingan tertentu."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Liga Itali pertama dibentuk sekitar Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "ms": {
+      "title": "Petanque",
+      "date": "1907–1910 (asal tradisional dan pertandingan pertama)",
+      "place": "La Ciotat, Provence, Perancis",
+      "overview": [
+        "Petanque berkembang daripada permainan bola Provence pada awal abad ke-20. Kisah tradisional meletakkan kemunculannya pada 1907; inventori warisan budaya Perancis mengenal pasti pertandingan pertama di La Ciotat pada 1910. Persekutuan kebangsaan ditubuhkan pada 1945."
+      ],
+      "rules": [
+        "Pemain membaling bola logam dari bulatan bertanda ke arah bola sasaran kayu kecil. Pasukan mendapat mata untuk bola yang lebih dekat dengan sasaran daripada bola lawan terdekat. Ketepatan dan penempatan taktikal penting."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Tarikh asal tradisional"
+        ],
+        [
+          "1910",
+          "Pertandingan pertama tercatat dalam inventori warisan"
+        ],
+        [
+          "1945",
+          "Persekutuan kebangsaan ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
+  },
+  "Croquet": {
+    "ms": {
+      "title": "Kroket",
+      "date": "1856 (peraturan berdaftar)",
+      "place": "Ireland dan England",
+      "overview": [
+        "Asal tepat kroket moden masih dipertikaikan. Permainan tersebar dari Ireland ke England pada abad ke-19, dan Isaac Spratt mendaftarkan penerangan bertulis permainan di London pada 1856. All England Croquet Club ditubuhkan di Wimbledon pada 1868."
+      ],
+      "rules": [
+        "Pemain memukul bola menggunakan pemukul melalui gelung di padang rumput. Kroket persatuan dan kroket golf menggunakan struktur giliran dan peraturan taktikal berlainan. Pemarkahan bergantung pada pencapaian objektif ditetapkan."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt mendaftarkan peraturan bertulis"
+        ],
+        [
+          "1868",
+          "All England Croquet Club ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
+  },
+  "Rugby league": {
+    "ms": {
+      "title": "Ragbi liga",
+      "date": "1895",
+      "place": "Huddersfield, England",
+      "overview": [
+        "Kelab ragbi utara England membentuk Northern Rugby Football Union pada 29 Ogos 1895 selepas pertikaian tentang pampasan pemain yang kehilangan waktu bekerja. Kod baharu beransur-ansur membangunkan peraturan tersendiri dan tersebar di peringkat antarabangsa."
+      ],
+      "rules": [
+        "Pasukan tiga belas pemain cuba menjaringkan try dan gol. Penguasaan bola dihadkan oleh kiraan terjahan."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Northern Union ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "ms": {
+      "title": "Bola sepak Kanada",
+      "date": "Abad ke-19; 1958 (CFL)",
+      "place": "Kanada",
+      "overview": [
+        "Bola sepak Kanada berkembang daripada permainan ala ragbi di sekolah dan kelab Kanada. Pertandingan serantau membangunkan konvensyen berasingan. Pada 1958 liga pengasas timur dan barat bergabung sebagai Canadian Football League."
+      ],
+      "rules": [
+        "Permainan Kanada lazim menggunakan dua belas pemain setiap pasukan dan tiga down untuk mara sepuluh ela. Pemarkahan merangkumi touchdown dan field goal."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "CFL dibentuk"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "ms": {
+      "title": "Sofbol",
+      "date": "1887 (asal tradisional)",
+      "place": "Chicago, Amerika Syarikat",
+      "overview": [
+        "Sofbol secara tradisional dikaitkan dengan permainan besbol dalam dewan yang dianjurkan George Hancock di Chicago pada 1887. Versi luar dan peralatan piawai kemudian berkembang. Sofbol fastpitch menjadi sukan Olimpik pada 1996."
+      ],
+      "rules": [
+        "Pasukan bergilir-gilir memukul dan memadang. Balingan bawah tangan membezakan sofbol daripada besbol; fastpitch dan slowpitch menggunakan peraturan berlainan."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Asal tradisional di Chicago"
+        ],
+        [
+          "1996",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
+  },
+  "Field hockey": {
+    "ms": {
+      "title": "Hoki padang",
+      "date": "1876 (peraturan moden)",
+      "place": "United Kingdom",
+      "overview": [
+        "Permainan kayu dan bola mempunyai pendahulu purba. Hoki padang moden berkembang di kelab British, dengan peraturan bertulis pada 1876. Organisasi antarabangsa menyusul dengan penubuhan FIH pada 1924."
+      ],
+      "rules": [
+        "Pasukan menggunakan kayu untuk menggerakkan bola dan menjaringkan gol. Hoki padang standard menggunakan sebelas pemain setiap pasukan; hoki dalam dewan berbeza."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Peraturan moden digubal"
+        ],
+        [
+          "1924",
+          "FIH ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
+  },
+  "Lacrosse": {
+    "ms": {
+      "title": "Lakros",
+      "date": "Berabad-abad sebelum hubungan Eropah; 1860-an (kodifikasi)",
+      "place": "Masyarakat peribumi Amerika Utara; Montreal, Kanada",
+      "overview": [
+        "Lakros berasal daripada masyarakat peribumi Amerika Utara dan mempunyai kepentingan budaya serta istiadat. William George Beers kemudian membantu mengkodifikasikan versi kompetitif moden di Kanada. Kejohanan dunia lelaki pertama berlangsung di Toronto pada 1967."
+      ],
+      "rules": [
+        "Pemain membawa, menghantar dan menangkap bola menggunakan kayu berjaring serta cuba menjaringkan gol ke gawang lawan. Format field, box dan sixes berbeza."
+      ],
+      "timeline": [
+        [
+          "1860-an",
+          "Peraturan moden dibangunkan"
+        ],
+        [
+          "1967",
+          "Kejohanan dunia lelaki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "ms": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani membangunkan format bola sepak dalam dewan di Uruguay pada 1930. Permainan tersebar ke seluruh Amerika Selatan dan kemudian dunia. FIFA menganjurkan kejohanan dunia pertamanya pada 1989 di Belanda."
+      ],
+      "rules": [
+        "Lima pemain setiap pasukan bertanding di gelanggang keras menggunakan bola lantunan rendah. Format ini menekankan kawalan rapat, hantaran pantas dan pertukaran pemain."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani membangunkan futsal"
+        ],
+        [
+          "1989",
+          "Kejohanan dunia FIFA pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "ms": {
+      "title": "Bola sepak pantai",
+      "date": "1992 (kodifikasi moden)",
+      "place": "Tradisi pantai Brazil; perkembangan antarabangsa",
+      "overview": [
+        "Bola sepak pantai tidak formal telah wujud selama beberapa dekad, dengan tradisi amat kukuh di Brazil. Pertandingan moden piawai berkembang pada awal 1990-an. Kejohanan antarabangsa di Miami pada 1993 meningkatkan perhatian; Piala Dunia Bola Sepak Pantai FIFA bermula pada 2005."
+      ],
+      "rules": [
+        "Pasukan lima pemain bertanding tanpa kasut di pasir. Perlawanan terdiri daripada tiga tempoh; permukaan pasir menggalakkan kawalan bola dan permainan udara tersendiri."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Kejohanan antarabangsa di Miami"
+        ],
+        [
+          "2005",
+          "Piala Dunia Bola Sepak Pantai FIFA pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
   }
 }
