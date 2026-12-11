@@ -3770,5 +3770,905 @@
         ]
       ]
     }
+  },
+  "Beach volleyball": {
+    "vi": {
+      "title": "Bóng chuyền bãi biển",
+      "date": "Thập niên 1910–1930; 1996 (Olympic)",
+      "place": "Hawaii và California, Hoa Kỳ",
+      "overview": [
+        "Bóng chuyền bãi biển xuất hiện từ việc thích nghi bóng chuyền trong nhà với môi trường ngoài trời. Các trận sớm trên bãi biển Hawaii và thi đấu hai người sau đó tại California giúp định hình môn này. Môn trở thành nội dung tranh huy chương tại Olympic Atlanta năm 1996."
+      ],
+      "rules": [
+        "Hai người mỗi đội thi đấu trên cát qua lưới. Các đội thường được chạm bóng tối đa ba lần để trả bóng, kể cả lần chạm chắn bóng."
+      ],
+      "timeline": [
+        [
+          "thập niên 1910–thập niên 1930",
+          "Phát triển ban đầu trên bãi biển"
+        ],
+        [
+          "1996",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "vi": {
+      "title": "Bóng lưới Netball",
+      "date": "Thập niên 1890",
+      "place": "Vương quốc Anh; nguồn gốc bóng rổ Mỹ",
+      "overview": [
+        "Netball phát triển từ các biến thể bóng rổ ban đầu trong thập niên 1890. Các trường đào tạo thể chất Anh giúp hình thành trò chơi riêng, phổ biến rộng qua trường học và các nước Khối Thịnh vượng chung. Tổ chức quốc tế cho phép thi đấu vô địch thường xuyên."
+      ],
+      "rules": [
+        "Bảy người mỗi đội đảm nhiệm vị trí xác định trên sân. Người chơi chuyền thay vì dẫn bóng; các cầu thủ được chỉ định ném bóng qua vòng đặt cao để ghi bàn."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Trò chơi riêng biệt ban đầu hình thành"
+        ],
+        [
+          "1963",
+          "Giải vô địch thế giới đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "vi": {
+      "title": "Khúc côn cầu sàn",
+      "date": "Thập niên 1970; 1986 (IFF)",
+      "place": "Thụy Điển",
+      "overview": [
+        "Floorball hiện đại phát triển tại Thụy Điển trong thập niên 1970 với gậy nhẹ và bóng nhựa. Thụy Điển, Phần Lan và Thụy Sĩ thành lập Liên đoàn Floorball Quốc tế năm 1986. Các giải thế giới tiếp nối trong thập niên 1990."
+      ],
+      "rules": [
+        "Các đội thi trong nhà với năm cầu thủ sân và một thủ môn mỗi bên. Người chơi dùng gậy đưa bóng nhựa có lỗ vào khung thành."
+      ],
+      "timeline": [
+        [
+          "thập niên 1970",
+          "Trò chơi hiện đại phát triển"
+        ],
+        [
+          "1986",
+          "Thành lập IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
+  },
+  "Sepak takraw": {
+    "vi": {
+      "title": "Cầu mây",
+      "date": "1965 (cột mốc thi đấu khu vực)",
+      "place": "Đông Nam Á",
+      "overview": [
+        "Các trò truyền thống đá quả cầu đan phát triển khắp Đông Nam Á. Phiên bản qua lưới hiện đại được tổ chức tại Thái Lan và Malaya trong thập niên 1930. Luật khu vực và liên đoàn châu Á giúp cầu mây trở thành môn tranh huy chương tại SEAP Games 1965."
+      ],
+      "rules": [
+        "Các đội đưa cầu qua lưới bằng các bộ phận cơ thể được phép, ngoại trừ tay và cánh tay. Thể thức regu thường có ba người mỗi bên."
+      ],
+      "timeline": [
+        [
+          "thập niên 1930",
+          "Xuất hiện các biến thể hiện đại có tổ chức"
+        ],
+        [
+          "1965",
+          "SEAP Games và liên đoàn châu Á"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "vi": {
+      "title": "Kabaddi",
+      "date": "Thế kỷ XX (tổ chức hiện đại); 1990 (Asian Games)",
+      "place": "Nam Á, đặc biệt Ấn Độ",
+      "overview": [
+        "Kabaddi phát triển từ các cuộc thi đồng đội truyền thống Nam Á. Tổ chức quốc gia và luật thành văn giúp phát triển thi đấu hiện đại. Môn này vào Asian Games năm 1990; tổ chức quốc tế mở rộng với World Cup đầu tiên tại Mumbai năm 2004."
+      ],
+      "rules": [
+        "Trong thể thức tiêu chuẩn, người tấn công vào nửa sân đối phương để chạm người phòng thủ và trở về an toàn theo luật. Người phòng thủ tìm cách ngăn họ. Hai đội luân phiên tấn công và tích lũy điểm."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Môn tranh huy chương Asian Games"
+        ],
+        [
+          "2004",
+          "Cột mốc World Cup và liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "vi": {
+      "title": "Bóng bầu dục luật Úc",
+      "date": "1859 (luật thành văn)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Các trận sớm tại Melbourne năm 1858 diễn ra trước khi luật chính thức đầu tiên được viết tháng 5 năm 1859. Trò chơi phát triển thành bộ luật bóng đá Úc riêng qua các câu lạc bộ và giải khu vực. Thi đấu toàn quốc sau đó tập hợp các đội khắp đất nước."
+      ],
+      "rules": [
+        "Người chơi di chuyển bóng bầu dục bằng đá hoặc đánh bóng bằng tay. Bắt bóng trực tiếp từ cú đá đủ điều kiện có thể được hưởng mark. Goal và behind có giá trị điểm khác nhau."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Các trận sớm được ghi nhận"
+        ],
+        [
+          "1859",
+          "Luật chính thức đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "vi": {
+      "title": "Bóng đá Gaelic",
+      "date": "1884–1885 (chuẩn hóa hiện đại)",
+      "place": "Ireland",
+      "overview": [
+        "Các trò bóng đá truyền thống Ireland có trước bộ luật hiện đại. Việc thành lập Hiệp hội Thể thao Gaelic tại Thurles năm 1884 hỗ trợ bảo tồn và tổ chức các trò tiêu khiển dân tộc. Luật thành văn phát triển trong mùa đông tiếp theo và giúp thiết lập thi đấu chung giữa câu lạc bộ."
+      ],
+      "rules": [
+        "Các đội di chuyển bóng tròn bằng đá, mang bóng và chuyền tay được phép. Có thể ghi điểm qua xà ngang hoặc vào khung thành theo luật thi đấu."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Thành lập GAA"
+        ],
+        [
+          "1885",
+          "Chuẩn hóa luật ban đầu"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "vi": {
+      "title": "Hurling",
+      "date": "Nguồn gốc Ireland cổ xưa; 1884 (tổ chức hiện đại)",
+      "place": "Ireland",
+      "overview": [
+        "Hurling có nguồn gốc sâu xa trong văn hóa Ireland, với tư liệu lịch sử ghi nhận nhiều hình thức địa phương. Trong thế kỷ XIX, nỗ lực phục hưng trò chơi dẫn đến tổ chức câu lạc bộ. Thành lập GAA năm 1884 và luật chính thức sau đó giúp chuyển truyền thống khu vực thành môn thể thao quốc gia hiện đại."
+      ],
+      "rules": [
+        "Người chơi dùng gậy gỗ hurley đánh quả bóng nhỏ gọi là sliotar. Ghi điểm vào khung thành hoặc trên xà ngang; thi đấu có tổ chức yêu cầu mũ bảo hộ."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Thành lập GAA"
+        ],
+        [
+          "1885",
+          "Luật chính thức ban đầu"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Ultimate": {
+    "vi": {
+      "title": "Ultimate Frisbee",
+      "date": "1968 (trận đầu tiên được biết đến)",
+      "place": "Maplewood, New Jersey, Hoa Kỳ",
+      "overview": [
+        "Học sinh trường Columbia High School phát triển trò chơi đồng đội dùng đĩa bay cuối thập niên 1960. Trận đầu tiên được biết đến diễn ra năm 1968. Các đội đại học và giải quốc tế sau đó mở rộng sự tham gia, chú trọng trách nhiệm của người chơi và tinh thần công bằng."
+      ],
+      "rules": [
+        "Đội ghi điểm bằng cách bắt đĩa trong vùng cuối sân đối phương. Người giữ đĩa không được chạy cùng đĩa. Spirit of the Game nhấn mạnh công bằng và tự điều hành trận đấu."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Trận đầu tiên được biết đến"
+        ],
+        [
+          "1986",
+          "Giải thế giới đội tuyển quốc gia do WFDF bảo trợ"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "vi": {
+      "title": "Vật cổ điển Greco-Roman",
+      "date": "Thế kỷ XIX; 1896 (ra mắt Olympic)",
+      "place": "Châu Âu lục địa; Athens, Hy Lạp (1896)",
+      "overview": [
+        "Mặc dù có tên như vậy, vật Greco-Roman hiện đại xuất hiện từ truyền thống đấu vật châu Âu chứ không trực tiếp tái tạo thi đấu cổ đại. Môn có mặt tại Olympic hiện đại đầu tiên năm 1896 và trở lại chương trình lâu dài năm 1908."
+      ],
+      "rules": [
+        "Đô vật tìm cách thắng bằng ghì vai hoặc điểm. Nắm giữ dưới thắt lưng và chủ động dùng chân chống đối thủ bị cấm trong phong cách này."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic hiện đại"
+        ],
+        [
+          "1908",
+          "Trở lại Olympic lâu dài"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "vi": {
+      "title": "Vật tự do",
+      "date": "1904 (ra mắt Olympic)",
+      "place": "Anh và Bắc Mỹ; St. Louis, Hoa Kỳ (1904)",
+      "overview": [
+        "Vật tự do hiện đại phát triển từ nhiều truyền thống vật khóa, đáng chú ý là catch wrestling tại Anh và Bắc Mỹ. Môn xuất hiện tại Olympic St. Louis năm 1904. Luật quốc tế sau đó phân biệt vật tự do với vật cổ điển; vật tự do nữ vào Olympic năm 2004."
+      ],
+      "rules": [
+        "Đô vật ghi điểm qua quật ngã có kiểm soát, làm lộ lưng và động tác được phép khác, hoặc thắng bằng ghì vai. Khác vật cổ điển, vật tự do cho phép tấn công liên quan đến chân theo luật."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Ra mắt Olympic nam"
+        ],
+        [
+          "2004",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "vi": {
+      "title": "Kiếm đạo Kendo",
+      "date": "1952 (liên đoàn hậu chiến); 1970 (liên đoàn quốc tế)",
+      "place": "Nhật Bản",
+      "overview": [
+        "Kendo phát triển từ các trường kiếm thuật Nhật Bản. Tập bằng kiếm tre và giáp bảo hộ hình thành qua nhiều thế kỷ. Liên đoàn Kendo Toàn Nhật Bản thành lập năm 1952, hỗ trợ phục hưng hậu chiến; liên đoàn quốc tế và giải thế giới đầu tiên tiếp nối năm 1970."
+      ],
+      "rules": [
+        "Người tập thi đấu với kiếm tre và giáp bảo hộ, tìm cách thực hiện đòn hợp lệ theo luật thể thao nghiêm ngặt. Lễ nghi, kỷ luật và thực hành có kiểm soát là trọng tâm truyền thống."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Thành lập Liên đoàn Kendo Toàn Nhật Bản"
+        ],
+        [
+          "1970",
+          "FIK và giải thế giới đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "vi": {
+      "title": "Wushu",
+      "date": "Nguồn gốc Trung Quốc cổ xưa; 1990 (liên đoàn quốc tế)",
+      "place": "Trung Quốc",
+      "overview": [
+        "Wushu bao gồm nhiều môn võ Trung Quốc với lịch sử lâu đời về rèn luyện thể chất, văn hóa và biểu diễn. Trong thế kỷ XX, thể thức thi đấu chuẩn hóa phát triển. Giải mời quốc tế diễn ra tại Tây An năm 1985; IWUF thành lập năm 1990."
+      ],
+      "rules": [
+        "Wushu thể thao hiện đại gồm taolu, bài biểu diễn chấm điểm, và sanda, thi đối kháng có luật. Yêu cầu kỹ thuật, cách tính điểm và quy định an toàn khác nhau giữa hai nội dung."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Giải mời quốc tế tại Tây An"
+        ],
+        [
+          "1990",
+          "Thành lập IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
+  },
+  "Savate": {
+    "vi": {
+      "title": "Savate (quyền Anh Pháp)",
+      "date": "Thế kỷ XIX",
+      "place": "Pháp",
+      "overview": [
+        "Quyền Anh Pháp phát triển từ truyền thống đối kháng phổ biến ở Pháp và các trường quyền Anh thế kỷ XIX. Tổ chức quốc tế hình thành với việc lập liên đoàn năm 1985."
+      ],
+      "rules": [
+        "Các trận thể thao sử dụng đòn đấm và đá có quy định, trang bị bảo hộ và hạng cân. Assaut chú trọng tiếp xúc có kiểm soát; combat cho phép tiếp xúc mạnh hơn theo luật."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "vi": {
+      "title": "Capoeira",
+      "date": "Thời thuộc địa; 2014 (UNESCO công nhận)",
+      "place": "Brazil",
+      "overview": [
+        "Capoeira phát triển trong các cộng đồng người Brazil gốc Phi, kết hợp biểu đạt võ thuật, âm nhạc, chuyển động và bản sắc văn hóa. Ngày khởi nguồn chính xác chưa rõ. UNESCO ghi danh vòng tròn capoeira năm 2014."
+      ],
+      "rules": [
+        "Người tham gia tương tác trong vòng gọi là roda cùng âm nhạc và ca hát. Các phong cách và thể thức thi đấu khác nhau; thực hành văn hóa không giới hạn ở thể thao."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "UNESCO ghi danh vòng tròn capoeira"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "vi": {
+      "title": "Pankration",
+      "date": "648 TCN",
+      "place": "Olympia, Hy Lạp cổ đại",
+      "overview": [
+        "Pankration cổ đại kết hợp vật và quyền Anh, được đưa vào lễ hội Olympic năm 648 TCN. Những hình thức phục hưng thể thao hiện đại khác cuộc đấu cổ đại và sử dụng quy định an toàn đương đại."
+      ],
+      "rules": [
+        "Các thể thức hiện đại kết hợp đánh đứng và vật có quy định. Luật tùy tổ chức quản lý; thực hành cổ đại không phải tiêu chuẩn an toàn hiện đại."
+      ],
+      "timeline": [
+        [
+          "648 TCN",
+          "Ra mắt Olympic cổ đại"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
+  },
+  "Aikido": {
+    "vi": {
+      "title": "Aikido (Hiệp khí đạo)",
+      "date": "Thế kỷ XX",
+      "place": "Nhật Bản",
+      "overview": [
+        "Morihei Ueshiba phát triển aikido từ truyền thống võ Nhật Bản và triết lý hòa hợp của ông. Võ đường Kobukan mở cửa năm 1931. Môn võ sau đó lan rộng quốc tế qua trường phái và hiệp hội."
+      ],
+      "rules": [
+        "Nhiều trường phái chú trọng tập luyện hợp tác, thăng bằng, chuyển động có kiểm soát và lễ nghi hơn thi đấu. Một số phong cách có thể thức thi đấu."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Thành lập võ đường Kobukan"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "vi": {
+      "title": "Krav Maga",
+      "date": "Giữa thế kỷ XX",
+      "place": "Trung Âu và Israel",
+      "overview": [
+        "Imi Lichtenfeld có vai trò trung tâm trong phát triển Krav Maga, dựa vào kinh nghiệm rèn luyện thể chất và tự vệ. Hệ thống phát triển tại Israel và sau đó mở rộng sang hướng dẫn dân sự."
+      ],
+      "rules": [
+        "Krav Maga chủ yếu là hệ thống tự vệ chứ không phải môn thi đấu chuẩn hóa. Chương trình tùy trường; tập luyện có giám sát chú trọng an toàn và tránh xung đột không cần thiết."
+      ],
+      "timeline": [
+        [
+          "thập niên 1960",
+          "Mở rộng sang hướng dẫn dân sự"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "vi": {
+      "title": "Cổ vũ thể thao",
+      "date": "1898 (cột mốc tổ chức ban đầu)",
+      "place": "Minnesota, Hoa Kỳ",
+      "overview": [
+        "Cổ vũ có tổ chức phát triển quanh thể thao đại học Mỹ. Đại học Minnesota gắn với một sự kiện sớm quan trọng năm 1898. Các bài thi sau đó phát triển thành môn thể thao độc lập; ICU thành lập năm 2004."
+      ],
+      "rules": [
+        "Các đội biểu diễn bài phối hợp gồm nhảy, múa, nhào lộn và yếu tố nhóm có quy định. Yêu cầu chấm điểm và an toàn thay đổi theo hạng."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Cột mốc Minnesota"
+        ],
+        [
+          "2004",
+          "Thành lập ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "vi": {
+      "title": "Bơi nước mở",
+      "date": "1991 (cột mốc giải thế giới)",
+      "place": "Phát triển quốc tế",
+      "overview": [
+        "Các cuộc đua bơi trên sông, hồ và biển có lịch sử lâu đời. Bơi nước mở vào giải vô địch thế giới các môn dưới nước năm 1991. Bơi marathon Olympic 10km ra mắt tại Bắc Kinh năm 2008."
+      ],
+      "rules": [
+        "Vận động viên bơi hết tuyến đánh dấu trong vùng nước tự nhiên. Định hướng, sức bền và điều kiện ảnh hưởng thành tích; hỗ trợ cứu hộ có tổ chức là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Giải vô địch thế giới"
+        ],
+        [
+          "2008",
+          "Ra mắt bơi marathon Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "vi": {
+      "title": "Đua canoe nước tĩnh",
+      "date": "1936 (ra mắt tranh huy chương Olympic)",
+      "place": "Châu Âu; Berlin, Đức (1936)",
+      "overview": [
+        "Thi chèo nước tĩnh phát triển từ truyền thống canoe và kayak lâu đời hơn. Tổ chức quốc tế bắt đầu năm 1924, thi tranh huy chương Olympic tiếp nối năm 1936 và giải thế giới đầu tiên diễn ra tại Thụy Điển năm 1938."
+      ],
+      "rules": [
+        "Vận động viên đua trong làn quy định trên nước tĩnh. Mái chèo kayak có hai lưỡi, mái chèo canoe sprint có một; hạng thuyền và cự ly khác nhau."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Thành lập liên đoàn quốc tế"
+        ],
+        [
+          "1936",
+          "Ra mắt tranh huy chương Olympic"
+        ],
+        [
+          "1938",
+          "Giải thế giới đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "vi": {
+      "title": "Chèo canoe vượt cổng",
+      "date": "1933",
+      "place": "Thụy Sĩ",
+      "overview": [
+        "Canoe slalom xuất hiện tại Thụy Sĩ như phiên bản mùa hè của trượt tuyết slalom và phát triển thành môn nước xiết. Giải thế giới bắt đầu năm 1949. Môn xuất hiện tại Olympic 1972 và trở lại lâu dài năm 1992."
+      ],
+      "rules": [
+        "Người chèo vượt chuỗi cổng trên tuyến nước chảy. Thời gian và hình phạt quyết định kết quả. Cơ sở chuyên dụng và nhân viên an toàn được đào tạo rất quan trọng."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Thi đấu ban đầu"
+        ],
+        [
+          "1949",
+          "Giải vô địch thế giới"
+        ],
+        [
+          "1972",
+          "Ra mắt Olympic"
+        ],
+        [
+          "1992",
+          "Trở lại Olympic lâu dài"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
+  },
+  "Kayaking": {
+    "vi": {
+      "title": "Chèo thuyền kayak",
+      "date": "Nguồn gốc Bắc Cực truyền thống; 1866 (cột mốc câu lạc bộ)",
+      "place": "Vùng Bắc Cực; Luân Đôn, Anh (1866)",
+      "overview": [
+        "Kayak có nguồn gốc sâu xa trong các dân tộc bản địa Bắc Cực, gồm cộng đồng Inuit. Chèo giải trí ở châu Âu thế kỷ XIX giúp hình thành các câu lạc bộ; Royal Canoe Club thành lập tại Luân Đôn năm 1866. Kayak hiện đại gồm du ngoạn, chèo biển và các nội dung thi đấu."
+      ],
+      "rules": [
+        "Kayak được đẩy bằng mái chèo hai lưỡi. Thể thức giải trí và thi đấu rất khác nhau; đào tạo, thiết bị nổi và điều kiện phù hợp rất quan trọng."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Thành lập Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "vi": {
+      "title": "Đua thuyền buồm",
+      "date": "1900",
+      "place": "Paris, Pháp (ra mắt Olympic)",
+      "overview": [
+        "Thuyền buồm thể thao phát triển từ hàng hải thực tế và đua du thuyền giải trí. Thi đấu Olympic bắt đầu năm 1900; cơ quan quản lý quốc tế thành lập tại Paris năm 1907. Thiết kế thuyền và hạng thi đấu đã thay đổi đáng kể."
+      ],
+      "rules": [
+        "Các đội sử dụng sức gió đi qua tuyến đánh dấu. Đua hạm đội và đua đối kháng dùng thể thức tính điểm khác nhau; thời tiết và quyết định chiến thuật là trọng tâm."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Ra mắt Olympic"
+        ],
+        [
+          "1907",
+          "Thành lập cơ quan quản lý quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "vi": {
+      "title": "Chèo ván đứng (SUP)",
+      "date": "2012 (cột mốc giải thế giới)",
+      "place": "Hawaii và phát triển quốc tế",
+      "overview": [
+        "Đứng trên ván và chèo có tiền thân trong nhiều nền văn hóa. SUP hiện đại gắn rộng rãi với văn hóa lướt sóng Hawaii và phát triển thành nội dung đua và lướt sóng. ISA tổ chức giải thế giới đầu tiên năm 2012."
+      ],
+      "rules": [
+        "Vận động viên đứng trên ván và dùng mái chèo. Đua đánh giá tốc độ về đích, còn SUP lướt sóng đánh giá cưỡi sóng. Thiết bị nổi và điều kiện phù hợp rất quan trọng."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Giải thế giới ISA đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "vi": {
+      "title": "Trượt nước",
+      "date": "1922",
+      "place": "Hồ Pepin, Minnesota, Hoa Kỳ",
+      "overview": [
+        "Ralph Samuelson tiên phong trượt nước hiện đại tại Minnesota năm 1922. Các buổi trình diễn giúp phổ biến hoạt động trong những thập niên sau; thi đấu có tổ chức phát triển cùng thuyền máy giải trí."
+      ],
+      "rules": [
+        "Thuyền kéo vận động viên trên ván trượt chuyên dụng. Nội dung giải truyền thống gồm slalom, kỹ thuật và nhảy, với luật tính điểm khác nhau. Vùng nước chỉ định và giám sát được đào tạo là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson trình diễn trượt nước"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "vi": {
+      "title": "Lướt ván kéo Wakeboard",
+      "date": "1985 (cột mốc phát triển)",
+      "place": "California, Hoa Kỳ",
+      "overview": [
+        "Wakeboarding kết hợp ảnh hưởng từ lướt sóng và trượt nước. Tony Finn phát triển Skurfer năm 1985, bước quan trọng trong tiến hóa ván hiện đại. Thay đổi thiết bị và các cuộc thi sau đó xác lập môn này."
+      ],
+      "rules": [
+        "Vận động viên đứng trên ván khi được thuyền hoặc hệ thống cáp kéo. Nội dung chấm điểm đánh giá động tác có kiểm soát và kỹ thuật. Thiết bị an toàn và địa điểm có giám sát rất quan trọng."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Phát triển Skurfer"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "vi": {
+      "title": "Bơi chân vịt",
+      "date": "1967 (cột mốc giải châu Âu)",
+      "place": "Angera, Ý",
+      "overview": [
+        "Bơi chân vịt phát triển cùng thể thao dưới nước và cải tiến chân vịt bơi. Giải vô địch hoạt động dưới nước châu Âu năm 1967 có nội dung bơi chân vịt. Giải bơi chân vịt châu Âu riêng tiếp nối năm 1969."
+      ],
+      "rules": [
+        "Vận động viên đua bằng chân vịt đôi hoặc đơn trong bể và nước mở. Luật tùy nội dung. Các nội dung dưới nước yêu cầu giám sát an toàn được đào tạo."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Giải vô địch hoạt động dưới nước châu Âu"
+        ],
+        [
+          "1969",
+          "Giải bơi chân vịt châu Âu riêng"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "vi": {
+      "title": "Đua thuyền rồng",
+      "date": "Truyền thống Trung Quốc cổ xưa; 1991 (IDBF)",
+      "place": "Trung Quốc; Hong Kong (liên đoàn quốc tế)",
+      "overview": [
+        "Đua thuyền rồng có truyền thống lễ hội lâu đời ở Trung Quốc, gắn với tưởng niệm Khuất Nguyên. Thi đấu quốc tế hiện đại phát triển trong thế kỷ XX. IDBF thành lập tại Hong Kong năm 1991."
+      ],
+      "rules": [
+        "Các đội chèo thuyền dài theo nhịp phối hợp, có người đánh trống và người lái. Cự ly đua và số người tùy hạng."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Thành lập IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "vi": {
+      "title": "Chèo bè vượt thác",
+      "date": "Cuối thập niên 1980 (cột mốc thi đấu quốc tế)",
+      "place": "Phát triển quốc tế",
+      "overview": [
+        "Đi bè có trước thể thao nước xiết giải trí. Thuyền bơm hơi hiện đại mở rộng du ngoạn sông; các sự kiện rafting quốc tế xuất hiện cuối thập niên 1980. Tiêu chuẩn đào tạo hướng dẫn viên chính thức được đại hội IRF thông qua năm 1998."
+      ],
+      "rules": [
+        "Các đội chèo bè bơm hơi trên sông. Thể thức thi đấu gồm nước rút, slalom và đua xuôi dòng. Hướng dẫn viên đủ chuẩn, thiết bị phù hợp và kế hoạch an toàn là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "Cuối thập niên 1980",
+          "Các sự kiện quốc tế ban đầu"
+        ],
+        [
+          "1998",
+          "Thông qua hệ thống đào tạo hướng dẫn viên IRF"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "vi": {
+      "title": "Bóng quần",
+      "date": "Khoảng 1830",
+      "place": "Trường Harrow, Anh",
+      "overview": [
+        "Squash phát triển từ trò rackets lâu đời tại trường Harrow. Bóng mềm hơn tạo độ nảy khác và khuyến khích lối chơi riêng. Năm 1967, liên đoàn quốc tế được thành lập để quản lý môn này."
+      ],
+      "rules": [
+        "Người chơi luân phiên đánh bóng vào tường trước trong giới hạn sân. Bóng có thể chạm các tường khác và phải được trả trước khi nảy sàn lần hai. Các ván áp dụng tính điểm theo từng pha theo luật hiện đại."
+      ],
+      "timeline": [
+        [
+          "Khoảng 1830",
+          "Phát triển ban đầu tại Harrow"
+        ],
+        [
+          "1967",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "vi": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexico",
+      "overview": [
+        "Enrique Corcuera xây sân kín tại Acapulco năm 1969, đánh dấu khởi đầu padel hiện đại. Trò chơi lan sang Tây Ban Nha và các nước khác. Hệ thống giải thế giới chuyên nghiệp được thành lập năm 2005."
+      ],
+      "rules": [
+        "Padel thường chơi đôi với vợt đặc trên sân kín. Tường là một phần của cuộc chơi theo luật cụ thể; cách tính điểm dựa trên quần vợt."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera tạo sân hiện đại"
+        ],
+        [
+          "2005",
+          "Thành lập Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
   }
 }
