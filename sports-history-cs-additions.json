@@ -1536,5 +1536,686 @@
         ]
       ]
     }
+  },
+  "Rowing": {
+    "cs": {
+      "title": "Veslování",
+      "date": "1829 (závod Oxford–Cambridge)",
+      "place": "Anglie; starší veslařské tradice po celém světě",
+      "overview": [
+        "Veslování slouží k dopravě a obchodu po tisíciletí. Moderní soutěžní veslování se rozvíjelo v Anglii, kde se roku 1829 konal první závod Oxford–Cambridge. Mezinárodní správa vznikla v Turíně roku 1892 a podpořila standardizaci závodů a mezinárodní regaty."
+      ],
+      "rules": [
+        "Posádky pohánějí lodě vesly a sedí zády ke směru jízdy. Při nepárovém veslování používá každý závodník jedno veslo, při párovém dvě. Lodní třídy zahrnují závody jednotlivců i posádek."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "První závod Oxford–Cambridge"
+        ],
+        [
+          "1892",
+          "Založení mezinárodní federace"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "cs": {
+      "title": "Surfování",
+      "date": "Starověké tradice; 1964 (mistrovství světa)",
+      "place": "Polynésie, zejména Havaj; Manly, Austrálie (1964)",
+      "overview": [
+        "Jízda na vlnách má hluboké kořeny v polynéské kultuře, zejména na Havaji, a nelze jí přiřadit jediný rok vzniku. Moderní prkna, mezinárodní cestování a organizované soutěže rozšířily surfování během 20. století. Šampionát v Manly roku 1964 byl mezníkem mezinárodních soutěží."
+      ],
+      "rules": [
+        "Surfaři jezdí na lámajících se vlnách; v soutěžích se hodnotí kvalita, obtížnost a provedení manévrů. Třídy prken a hodnoticí kritéria se liší podle disciplíny."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Mistrovství světa v Manly"
+        ],
+        [
+          "2021",
+          "Olympijská premiéra na hrách Tokio 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "cs": {
+      "title": "Windsurfing",
+      "date": "60. léta 20. století (vývoj moderního plováku s plachtou)",
+      "place": "USA a další raná centra vývoje",
+      "overview": [
+        "Windsurfing vznikl z pokusů spojit plachtění a jízdu na prkně. K raným konstrukcím přispělo několik vynálezců, takže připsání jedinému autorovi je sporné. Jim Drake a Hoyle Schweitzer podali roku 1968 patentovou přihlášku v USA; komerční výroba pomohla sport rozšířit do světa."
+      ],
+      "rules": [
+        "Sportovci řídí plovák pomocí pohyblivé plachty. Soutěžní disciplíny zahrnují závody na trati, slalom, jízdu na vlnách a freestyle. Třídy vybavení a pravidla se liší."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Patentová přihláška Drakea a Schweitzera"
+        ],
+        [
+          "1984",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "cs": {
+      "title": "Kitesurfing",
+      "date": "1984 (podání patentové přihlášky na nafukovacího draka)",
+      "place": "Francie; pozdější mezinárodní vývoj",
+      "overview": [
+        "Pohyb po vodě pomocí tažného draka má několik předchůdců. Roku 1984 podali francouzští bratři Bruno a Dominique Legaignouxovi patentovou přihlášku na nafukovacího draka, který pomohl vyřešit problém opětovného vzletu z vody. Komerční vybavení se objevilo v 90. letech a soutěžní formáty se rozšířily mezinárodně."
+      ],
+      "rules": [
+        "Jezdci používají tažného draka k pohybu po vodě na prkně. Závody, freestyle a jízda na vlnách mají odlišné formáty. Pro bezpečnost jsou důležité odborná výuka a vhodné podmínky."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Podání patentové přihlášky na nafukovacího draka"
+        ],
+        [
+          "1997",
+          "Komerční vybavení Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "cs": {
+      "title": "Nádechové potápění (freediving)",
+      "date": "Starověké kořeny; 1992 (založení AIDA)",
+      "place": "Středomoří, východní Asie, Tichomoří a další oblasti",
+      "overview": [
+        "Potápění se zadrženým dechem dlouho sloužilo sběru, rybolovu a dalším praktickým účelům v mnoha kulturách. Pokusy o rekordy a organizované soutěže ve 20. století proměnily část této tradice v soutěžní freediving. AIDA vznikla roku 1992 s cílem rozvíjet pravidla a dohled."
+      ],
+      "rules": [
+        "Bazénové disciplíny hodnotí délku zadržení dechu nebo vzdálenost; hloubkové disciplíny dosaženou hloubku podle pravidel. Hrozí ztráta vědomí a utonutí; nikdy se nesmí trénovat o samotě a nezbytný je vyškolený bezpečnostní dohled."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Založení AIDA"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "cs": {
+      "title": "Skateboarding",
+      "date": "50. léta 20. století",
+      "place": "Kalifornie, USA",
+      "overview": [
+        "Skateboarding vznikl z pokusů s prkny na kolečkách a kalifornské surfařské kultury. Surfaři chtěli napodobit pocit jízdy na vlnách na souši. Jediný vynálezce není spolehlivě doložen. Komerční prkna, zdokonalená kolečka a specializované parky pomohly vytvořit světový sport."
+      ],
+      "rules": [
+        "Soutěže street a park hodnotí kontrolované triky, obtížnost a provedení. Skateboarding měl olympijskou premiéru na hrách Tokio 2020 konaných roku 2021."
+      ],
+      "timeline": [
+        [
+          "50. léta",
+          "Raný komerční rozvoj"
+        ],
+        [
+          "2021",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "cs": {
+      "title": "Horolezectví",
+      "date": "1786 (historický výstup)",
+      "place": "Mont Blanc, Alpy",
+      "overview": [
+        "Lidé vystupovali na hory z praktických a kulturních důvodů dlouho před rekreačním horolezectvím. Jacques Balmat a Michel-Gabriel Paccard dosáhli vrcholu Mont Blancu roku 1786, což byl mezník alpského průzkumu. V 19. století vznikaly kluby včetně Alpine Clubu roku 1857, které pomohly horolezectví popularizovat."
+      ],
+      "rules": [
+        "Horolezectví spojuje pohyb horským terénem, orientaci a lezení. Neřídí se jediným univerzálním soutěžním formátem. Počasí, nadmořská výška a terén představují vážná rizika vyžadující výcvik a odborný úsudek."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "První doložený výstup na Mont Blanc"
+        ],
+        [
+          "1857",
+          "Založení Alpine Clubu"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "cs": {
+      "title": "Sportovní lezení",
+      "date": "1985 (soutěžní mezník)",
+      "place": "Bardonecchia, Itálie",
+      "overview": [
+        "Sportovní lezení se vyvinulo ze skalního lezení se vzrůstajícím důrazem na sportovní výkon a standardizované cesty. Soutěž SportRoccia roku 1985 znamenala zlom v mezinárodních soutěžích. Umělé stěny následně umožnily jednotnější soutěže nezávislé na přírodním terénu."
+      ],
+      "rules": [
+        "Lezení na obtížnost měří postup na cestě; lezení na rychlost porovnává čas; bouldering hodnotí zdolání krátkých problémů. Každá disciplína má vlastní bodování a bezpečnostní normy."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Soutěž SportRoccia"
+        ],
+        [
+          "2021",
+          "Olympijská premiéra na hrách Tokio 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "cs": {
+      "title": "Bouldering",
+      "date": "1998 (formální uznání soutěžní disciplíny)",
+      "place": "Mezinárodní lezecká komunita; starší kořeny v Evropě a USA",
+      "overview": [
+        "Bouldering začal jako lezení krátkých skalních problémů, a to jako trénink i samostatná aktivita. Jeho přesný původ nelze připsat jedné osobě. Mezinárodní soutěže uznaly bouldering jako samostatnou disciplínu roku 1998; roku 1999 následovaly závody Světového poháru."
+      ],
+      "rules": [
+        "Sportovci se pokoušejí zdolat krátké náročné cesty zvané problémy. Bodování zohledňuje dokončené problémy, mezilehlé chyty a pokusy podle formátu. Dopadové matrace a vhodný dohled riziko zranění snižují, ale neodstraňují."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Formální uznání soutěžní disciplíny"
+        ],
+        [
+          "1999",
+          "První závody Světového poháru v boulderingu"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "cs": {
+      "title": "Sportovní parašutismus",
+      "date": "1797 (doložený mezník parašutismu)",
+      "place": "Paříž, Francie",
+      "overview": [
+        "André-Jacques Garnerin uskutečnil 22. října 1797 historický seskok padákem z balonu. Šlo o mezník parašutismu, nikoli počátek moderního soutěžního sportu. Ve 20. století umožnil rozvoj letectví a padákové techniky organizované rekreační i sportovní disciplíny."
+      ],
+      "rules": [
+        "Soutěžní disciplíny zahrnují přesnost přistání, skupinové seskoky a umělecké disciplíny. Aktivita nese vážná rizika a vyžaduje certifikovanou výuku, vhodné vybavení a dodržování leteckých předpisů."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Garnerinův doložený seskok"
+        ],
+        [
+          "20. století",
+          "Rozvoj organizovaného parašutistického sportu"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "cs": {
+      "title": "Paragliding",
+      "date": "70. léta 20. století (moderní vývoj)",
+      "place": "Evropa, zejména Francie; mezinárodní technologické kořeny",
+      "overview": [
+        "Paragliding se vyvinul z padákové techniky a pokusů o osobní volný let. V 70. letech a následujících desetiletích umožnila zdokonalená nafukovací křídla samostatný rozvoj mimo běžný parašutismus. Kluby a mezinárodní organizace podporovaly výcvik a soutěže."
+      ],
+      "rules": [
+        "Piloti létají na lehkých pružných křídlech bez motoru. Soutěžní formáty zahrnují přelety a závody v přesnosti. Nezbytné jsou posouzení počasí, kvalifikovaný výcvik a dodržování pravidel vzdušného prostoru."
+      ],
+      "timeline": [
+        [
+          "70. léta",
+          "Rychlý rozvoj moderního volného létání"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "cs": {
+      "title": "Závěsné létání",
+      "date": "60.–70. léta 20. století",
+      "place": "Austrálie, USA a další centra vývoje",
+      "overview": [
+        "Závěsné létání má kořeny v raných leteckých experimentech. V polovině 20. století nové konstrukce pružných křídel zlepšily praktičnost lehkých osobních kluzáků. John Dickenson patřil mezi významné průkopníky. Aktivita se mezinárodně rozšířila během 70. let."
+      ],
+      "rules": [
+        "Závěsné kluzáky jsou bezmotorová letadla obvykle řízená přesunem hmotnosti pilota. Soutěže mohou zahrnovat vzdálenost a přeletové úlohy. Létání vyžaduje specializovaný výcvik a vhodné podmínky prostředí."
+      ],
+      "timeline": [
+        [
+          "60. léta",
+          "Vývoj moderních závěsných kluzáků"
+        ],
+        [
+          "70. léta",
+          "Mezinárodní rozšíření"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "cs": {
+      "title": "BASE jumping",
+      "date": "1978 (moderní popularizace)",
+      "place": "Kalifornie, USA",
+      "overview": [
+        "BASE jumping se vyvinul ze seskoků padákem z pevných objektů místo letadel. Modernímu hnutí předcházely starší příklady. Filmy Carla Boenishe dokumentující seskoky v Kalifornii roku 1978 pomohly zvýšit povědomí o aktivitě a utvářet její identitu."
+      ],
+      "rules": [
+        "Název odkazuje na budovy, antény, mostní konstrukce a přírodní terénní útvary. Na rozdíl od běžného parašutistického sportu je tato aktivita spojena s mimořádně závažnými riziky a právními omezeními. Tento historický přehled není praktickým návodem."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish dokumentuje vznikající disciplínu"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "cs": {
+      "title": "Sandboarding",
+      "date": "Polovina až konec 20. století (moderní vývoj)",
+      "place": "USA, Jižní Amerika a další oblasti",
+      "overview": [
+        "Klouzání po písečných svazích má nejistý historický původ. Tvrzení o starověkém sandboardingu nejsou spolehlivě doložena. Moderní jízda na prkně po dunách se rozvíjela během 20. století v několika oblastech včetně jihozápadu USA a později získala oblibu v Jižní Americe i jinde."
+      ],
+      "rules": [
+        "Jezdci sjíždějí písečné svahy na speciálních prknech. Organizované soutěže mohou hodnotit rychlost nebo manévry podle místních pravidel. Mezi významná rizika patří horko, terén a pády."
+      ],
+      "timeline": [
+        [
+          "60.–70. léta",
+          "Rozmach moderní rekreační aktivity"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
+  },
+  "Slacklining": {
+    "cs": {
+      "title": "Slackline",
+      "date": "Počátek 80. let 20. století",
+      "place": "Yosemite, Kalifornie, USA",
+      "overview": [
+        "Slackline vznikla v lezeckých komunitách v Yosemite jako samostatná aktivita na pružném popruhu. Na rozdíl od tradiční chůze po laně se pružný popruh pod sportovcem pohybuje. Rekreační využití se rozšířilo do parků, vzdělávacího prostředí a specializovaných soutěžních formátů."
+      ],
+      "rules": [
+        "Disciplíny zahrnují balancování a trickline; podle formátu se hodnotí vzdálenost nebo provedení. Highline je samostatnou vysoce rizikovou variantou vyžadující odborné zkušenosti a bezpečnostní systémy."
+      ],
+      "timeline": [
+        [
+          "Počátek 80. let",
+          "Vznik samostatné disciplíny slackline"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "cs": {
+      "title": "Formulové závody",
+      "date": "1950",
+      "place": "Silverstone, Spojené království (první závod šampionátu F1)",
+      "overview": [
+        "Formulové závody se vyvinuly z raných soutěží Grand Prix a používají technické předpisy určující způsobilé vozy. FIA zahájila roku 1950 mistrovství světa Formule 1. Další formule následně nabídly různé úrovně soutěže a možnosti rozvoje jezdců."
+      ],
+      "rules": [
+        "Jezdci závodí ve speciálně konstruovaných jednomístných vozech na regulovaných okruzích. Výsledky závisejí na pořadí v cíli; každou sérii upravují technické a sportovní předpisy."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "První mistrovství světa Formule 1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "cs": {
+      "title": "Rallye",
+      "date": "1911 (mezník Monte Carlo)",
+      "place": "Monako a Evropa",
+      "overview": [
+        "Rané rallye spojovaly navigaci a cestu mezi kontrolními body. První Rallye Monte Carlo roku 1911 se stala mezníkem disciplíny. Měřené rychlostní zkoušky zavedené v pozdějších desetiletích posunuly soutěž k rychlosti na kontrolovaných komunikacích a vznikly mezinárodní šampionáty."
+      ],
+      "rules": [
+        "Jezdec a spolujezdec spolupracují během měřených zkoušek. Vítězí zpravidla nejnižší celkový čas včetně penalizací. Soutěžní jízda patří na schválené tratě."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "První Rallye Monte Carlo"
+        ],
+        [
+          "1953",
+          "Raný mezinárodní šampionát FIA v rallye"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "cs": {
+      "title": "Motokáry",
+      "date": "50. léta 20. století",
+      "place": "USA",
+      "overview": [
+        "Moderní karting se vyvinul z kompaktních motorových vozidel stavěných nadšenci v USA v 50. letech. Specializované okruhy a organizované třídy následně vytvořily dostupnou formu soutěžního motoristického sportu. Karting se stal důležitým tréninkovým prostředím mnoha okruhových závodníků."
+      ],
+      "rules": [
+        "Jezdci soutěží v lehkých otevřených vozidlech na vyhrazených okruzích. Třídy se liší věkem, motorem a technickými parametry; závody podléhají sportovním a bezpečnostním předpisům."
+      ],
+      "timeline": [
+        [
+          "50. léta",
+          "Vývoj moderních motokár"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "cs": {
+      "title": "Driftování",
+      "date": "70. léta 20. století (japonské kořeny); 2017 (mezník FIA)",
+      "place": "Japonsko",
+      "overview": [
+        "Driftování vyrostlo z japonské automobilové kultury a vyvinulo se v hodnocenou soutěž. Profesionální závody přesunuly aktivitu do kontrolovaných areálů a mezinárodní série rozšířily její publikum. Roku 2017 zavedla FIA jednotná pravidla a uspořádala první Intercontinental Drifting Cup v Tokiu."
+      ],
+      "rules": [
+        "Rozhodčí hodnotí řízenou jízdu bokem podle kritérií, jako jsou stopa, úhel a provedení. Samostatné i tandemové soutěže mají stanovená pravidla; aktivita se nesmí provádět na veřejných komunikacích."
+      ],
+      "timeline": [
+        [
+          "70. léta",
+          "Japonské kořeny"
+        ],
+        [
+          "2017",
+          "První FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "cs": {
+      "title": "Motokros",
+      "date": "1957 (mistrovství světa)",
+      "place": "Evropa",
+      "overview": [
+        "Motokros se vyvinul z raných terénních motocyklových soutěží. Mezinárodní týmové závody pomohly disciplínu rozšířit po druhé světové válce. Evropský šampionát třídy 500 cm³ získal roku 1957 status mistrovství světa; třída 250 cm³ následovala roku 1962."
+      ],
+      "rules": [
+        "Jezdci soutěží na uzavřených terénních okruzích s nerovnostmi a překážkami. Výsledky závisejí na pořadí v cíli a mistrovských bodech. Nezbytné jsou ochranné vybavení a regulované areály."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Mistrovství světa třídy 500 cm³"
+        ],
+        [
+          "1962",
+          "Mistrovství světa třídy 250 cm³"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "cs": {
+      "title": "Silniční závody motocyklů",
+      "date": "1949 (mistrovství světa Grand Prix)",
+      "place": "Evropa",
+      "overview": [
+        "Silniční závody vznikaly spolu s raným motocyklovým inženýrstvím. Organizované akce se vyvinuly v mezinárodní soutěže Grand Prix a FIM zahájila roku 1949 mistrovství světa. Technické třídy a specializované okruhy následně formovaly moderní motocyklové závody."
+      ],
+      "rules": [
+        "Jezdci soutěží na stanovený počet kol nebo závodní vzdálenost. Soutěž upravují technické kategorie, kvalifikace a bezpečnostní pravidla. Moderní závody Grand Prix a šampionáty sériových motocyklů jsou odlišné formáty."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Zahájení mistrovství světa silničních motocyklů Grand Prix"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "cs": {
+      "title": "Plochá dráha",
+      "date": "1936 (první světové finále)",
+      "place": "Wembley, Londýn, Spojené království; starší mezinárodní kořeny",
+      "overview": [
+        "Motocyklová plochá dráha vyrostla ze závodů na nezpevněných tratích v několika zemích na počátku 20. století. Organizované stadionové soutěže se široce rozšířily a Wembley hostilo roku 1936 první oficiální světové finále. Mezinárodní šampionáty se rozvíjely kolem specializovaných strojů a krátkých oválných závodů."
+      ],
+      "rules": [
+        "Jezdci soutěží v krátkých rozjížďkách na oválných tratích se sypkým povrchem. Body se přidělují podle pořadí v cíli; mistrovské formáty kombinují více rozjížděk."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "První oficiální světové finále ve Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "cs": {
+      "title": "Závody dragsterů",
+      "date": "1951 (založení NHRA)",
+      "place": "USA",
+      "overview": [
+        "Drag racing se vyvinul z amerických akceleračních soutěží a kultury hot rodů. Wally Parks založil roku 1951 NHRA s cílem organizovat regulované soutěže a podporovat bezpečnostní normy. Vyhrazené tratě a technické třídy pomohly proměnit neformální soutěže v uznávaný sport."
+      ],
+      "rules": [
+        "Vozidla soutěží ve zrychlení na rovné trati o stanovené délce. Časomíra zaznamenává výkon a určuje výsledky podle pravidel příslušné kategorie. Závody se musí konat na schválených tratích."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Založení NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "cs": {
+      "title": "Vytrvalostní automobilové závody",
+      "date": "1923 (mezník Le Mans)",
+      "place": "Le Mans, Francie",
+      "overview": [
+        "Vytrvalostní závody prověřují dlouhodobý výkon a mechanickou spolehlivost, nikoli jen rychlost. První závod 24 hodin Le Mans se konal 26.–27. května 1923. Postupem času tento podnik a související šampionáty podporovaly vývoj odolnosti vozidel, účinnosti a týmové strategie."
+      ],
+      "rules": [
+        "Týmy se snaží ujet co největší vzdálenost ve stanoveném čase v souladu s pravidly třídy. Výsledek ovlivňují střídání jezdců, zastávky v boxech, spolehlivost a řízení závodu."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "První závod 24 hodin Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "cs": {
+      "title": "Motocyklový trial",
+      "date": "1964 (mezinárodní soutěž); 1975 (mistrovství světa)",
+      "place": "Evropa, zejména Británie",
+      "overview": [
+        "Motocyklový trial se vyvinul z raných zkoušek spolehlivosti strojů a ovládání motocyklu v náročném terénu. Mezinárodní soutěž vznikla roku 1964 a později se stala mistrovstvím Evropy. Status mistrovství světa následoval roku 1975."
+      ],
+      "rules": [
+        "Jezdci překonávají vyznačené úseky s překážkami, s důrazem na rovnováhu a kontrolu místo rychlosti. Za chyby, například dotek země nohou, se podle příslušných pravidel udělují trestné body."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Založení mezinárodní soutěže"
+        ],
+        [
+          "1975",
+          "Mistrovství světa FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
   }
 }
