@@ -1,0 +1,1030 @@
+{
+  "Football": {
+    "id": {
+      "title": "Sepak bola",
+      "date": "1863 (aturan modern)",
+      "place": "London, Inggris",
+      "overview": [
+        "Permainan bola dengan tendangan telah ada dalam berbagai masyarakat jauh sebelum sepak bola modern. Tidak ada satu penemu yang terdokumentasi untuk semua bentuk historis permainan ini.",
+        "Di Britania abad ke-19, sekolah dan klub bermain menurut aturan berbeda. Pembentukan Football Association di London pada 1863 menetapkan kerangka aturan bersama bagi sepak bola asosiasi, berbeda dari permainan bergaya rugbi.",
+        "Olahraga ini menyebar melalui klub, sekolah, dan kompetisi internasional. Daya tariknya bertumpu pada tujuan sederhana: memasukkan bola ke gawang lawan dengan memadukan teknik individu dan taktik tim."
+      ],
+      "rules": [
+        "Dua tim berusaha mencetak gol; permainan luar ruangan standar menggunakan sebelas pemain per tim. Pemain selain penjaga gawang umumnya tidak boleh sengaja memainkan bola dengan tangan."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Pembentukan Football Association"
+        ],
+        [
+          "1970",
+          "Kartu merah dan kuning diperkenalkan pada Piala Dunia FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "id": {
+      "title": "Bola basket",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, Amerika Serikat",
+      "overview": [
+        "James Naismith mengembangkan bola basket pada 1891 di lembaga yang kini dikenal sebagai Springfield College. Tugasnya adalah merancang kegiatan dalam ruangan yang sesuai untuk pendidikan jasmani pada musim dingin.",
+        "Permainan awal menggunakan keranjang yang dipasang tinggi dan seperangkat aturan singkat. Permainan ini menekankan operan dan perolehan angka, bukan benturan fisik yang khas pada beberapa permainan luar ruangan.",
+        "Seiring penyebaran bola basket, peralatan dan aturan berkembang. Kompetisi terorganisasi membantu mengubah kegiatan sekolah menjadi olahraga tim internasional."
+      ],
+      "rules": [
+        "Tim mencetak angka dengan menembakkan bola melalui ring yang dipasang tinggi. Format standar lapangan penuh menggunakan lima pemain per tim; 3x3 merupakan format kompetisi tersendiri."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith menciptakan bola basket"
+        ],
+        [
+          "1892",
+          "Aturan asli diterbitkan"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "id": {
+      "title": "Bola voli",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, Amerika Serikat",
+      "overview": [
+        "William G. Morgan menciptakan bola voli pada 1895 ketika bekerja di bidang pendidikan jasmani di YMCA Holyoke. Ia mencari permainan dengan kontak fisik lebih sedikit daripada bola basket.",
+        "Awalnya bernama Mintonette, kegiatan ini berkembang menjadi permainan kompetitif dengan net. Penyebarannya ke berbagai negara akhirnya mendorong penerapan aturan internasional bersama.",
+        "Pendirian FIVB pada 1947 dan masuknya bola voli dalam ruangan ke Olimpiade 1964 merupakan tonggak penting perkembangan internasional olahraga ini."
+      ],
+      "rules": [
+        "Tim yang dipisahkan oleh net berusaha menjatuhkan bola di lapangan lawan. Bola voli dalam ruangan biasanya menggunakan enam pemain per tim; voli pantai menggunakan dua."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan menciptakan permainan"
+        ],
+        [
+          "1947",
+          "FIVB didirikan"
+        ],
+        [
+          "1964",
+          "Debut Olimpiade di Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "id": {
+      "title": "Tinju",
+      "date": "688 SM (debut Olimpiade kuno)",
+      "place": "Olympia, Yunani kuno; akar lebih awal di tempat lain",
+      "overview": [
+        "Pertarungan menggunakan kepalan tangan mendahului olahraga modern terorganisasi. Kemunculan pertamanya tidak dapat dikaitkan dengan satu tahun atau penemu tertentu.",
+        "Tinju masuk program Olimpiade kuno pada 688 SM. Pertandingan kuno sangat berbeda dari tinju kontemporer yang diatur.",
+        "Tinju modern mengembangkan sistem ronde, kelas berat, sarung tangan, dan perwasitan. Olahraga ini tampil pada Olimpiade modern tahun 1904."
+      ],
+      "rules": [
+        "Dua peserta menggunakan pukulan yang diizinkan berdasarkan aturan tertentu. Wasit dan perlindungan medis sangat penting; aturan berbeda menurut format kompetisi."
+      ],
+      "timeline": [
+        [
+          "688 SM",
+          "Tinju pada Olimpiade kuno"
+        ],
+        [
+          "1904",
+          "Debut Olimpiade modern"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "id": {
+      "title": "Atletik",
+      "date": "1896 (Olimpiade modern); 1912 (federasi internasional)",
+      "place": "Athena, Yunani; Stockholm, Swedia",
+      "overview": [
+        "Berlari, melompat, dan melempar adalah gerakan dasar manusia dengan sejarah kompetisi terorganisasi yang panjang. Atletik kuno tidak dapat dikaitkan dengan satu penemu.",
+        "Atletik dipertandingkan pada Olimpiade modern pertama di Athena tahun 1896. Pengembangan standar pengukuran dan aturan kompetisi membuat hasil semakin dapat dibandingkan.",
+        "Pada 1912, perwakilan federasi nasional mendirikan IAAF di Stockholm, organisasi yang kini dikenal sebagai World Athletics. Tata kelola internasional mendukung aturan bersama dan pengakuan rekor."
+      ],
+      "rules": [
+        "Atletik meliputi lomba lintasan, lompat, lempar, nomor gabungan, lari jalan raya, dan jalan cepat. Hasil dinilai berdasarkan waktu, jarak, tinggi, atau angka sesuai nomor."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiade modern Athena"
+        ],
+        [
+          "1912",
+          "Federasi internasional didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "id": {
+      "title": "Judo",
+      "date": "1882",
+      "place": "Tokyo, Jepang",
+      "overview": [
+        "Jigoro Kano mendirikan judo Kodokan pada 1882 dengan mengembangkan sistem pendidikan dari tradisi jujutsu Jepang yang lebih tua.",
+        "Alih-alih menganggap pertarungan sebagai tujuan akhir, Kano menekankan perkembangan fisik, pendidikan intelektual, dan perilaku etis. Latihan memadukan bentuk terstruktur (kata) dan latihan bebas (randori).",
+        "Judo berkembang menjadi olahraga kompetitif internasional dan memulai debut Olimpiade di Tokyo pada 1964."
+      ],
+      "rules": [
+        "Judo kompetitif menekankan bantingan dan pergulatan terkendali, dengan kemenangan melalui ippon. Aturan membatasi teknik berbahaya."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Pendirian Kodokan"
+        ],
+        [
+          "1964",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "id": {
+      "title": "Gulat",
+      "date": "708 SM (tonggak Olimpiade kuno)",
+      "place": "Olympia, Yunani kuno; tradisi lebih awal di seluruh dunia",
+      "overview": [
+        "Gulat merupakan bentuk kompetisi fisik kuno dengan tradisi yang ditemukan dalam berbagai budaya. Penemuan pertamanya tidak dapat dikaitkan dengan satu orang atau tahun.",
+        "Gulat muncul dalam program Olimpiade kuno pada 708 SM. Gulat modern terorganisasi kemudian mengembangkan aturan baku dan gaya yang berbeda.",
+        "Gulat Yunani-Romawi tampil di Athena 1896, Olimpiade modern pertama. Gulat gaya bebas kemudian menjadi disiplin Olimpiade utama lainnya."
+      ],
+      "rules": [
+        "Pegulat berusaha mengendalikan atau menjepit lawan, atau menang melalui angka. Gaya Yunani-Romawi dan gaya bebas berbeda dalam pegangan dan penggunaan kaki yang diizinkan."
+      ],
+      "timeline": [
+        [
+          "708 SM",
+          "Gulat pada Olimpiade kuno"
+        ],
+        [
+          "1896",
+          "Gulat Yunani-Romawi pada Olimpiade modern"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "id": {
+      "title": "Renang",
+      "date": "1837 (tonggak kompetisi terorganisasi)",
+      "place": "Britania; akar kuno di seluruh dunia",
+      "overview": [
+        "Renang digunakan untuk bertahan hidup, transportasi, dan rekreasi sejak zaman kuno. Renang sendiri tidak memiliki satu tanggal pendirian.",
+        "National Swimming Society didirikan di Britania pada 1837, mencerminkan munculnya renang kompetitif terorganisasi pada abad ke-19.",
+        "Renang tampil pada Olimpiade modern 1896. Organisasi internasional dan aturan kompetisi bersama berkembang lebih lanjut pada abad ke-20."
+      ],
+      "rules": [
+        "Renang kolam meliputi gaya bebas, punggung, dada, kupu-kupu, dan ganti. Renang perairan terbuka merupakan format kompetisi tersendiri."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Debut Olimpiade modern"
+        ],
+        [
+          "1908",
+          "Federasi internasional didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "id": {
+      "title": "Angkat besi",
+      "date": "1896 (tonggak Olimpiade modern)",
+      "place": "Athena, Yunani; tradisi kekuatan lebih awal di seluruh dunia",
+      "overview": [
+        "Mengangkat benda berat untuk menguji kekuatan telah ada selama berabad-abad dalam berbagai budaya. Asal-usul kompetisi kekuatan jauh lebih tua daripada olahraga barbel modern.",
+        "Angkat besi dimasukkan ke Olimpiade modern pertama di Athena pada 1896, ketika format kompetisinya berbeda dari yang digunakan saat ini.",
+        "Perkembangan tata kelola internasional sejak 1905 dan standardisasi angkatan serta kelas berat kemudian mengubah angkat besi menjadi olahraga dengan aturan yang ketat."
+      ],
+      "rules": [
+        "Angkat besi Olimpiade modern terdiri atas snatch serta clean and jerk. Atlet bertanding dalam kelas berat, dengan hasil ditentukan oleh total angkatan terbaik yang berhasil pada kedua jenis angkatan."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiade modern pertama"
+        ],
+        [
+          "1905",
+          "Awal federasi internasional"
+        ],
+        [
+          "1913",
+          "Kelas berat badan awal"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "id": {
+      "title": "Tenis",
+      "date": "1870-an (tenis lapangan modern)",
+      "place": "Britania Raya; pendahulu di Eropa abad pertengahan",
+      "overview": [
+        "Tenis modern berakar pada permainan lapangan Eropa yang lebih awal, termasuk permainan ketika pemain memukul bola dengan tangan atau raket.",
+        "Tenis lapangan berkembang di Britania abad ke-19. Peralatan portabel dan aturan yang diterbitkan membantu penyebarannya pada 1870-an. Wimbledon dimulai pada 1877.",
+        "Turnamen internasional dan aturan baku membantu tenis menjadi olahraga global. Format kompetisinya meliputi tunggal, ganda, dan ganda campuran."
+      ],
+      "rules": [
+        "Pemain memukul bola melewati net ke lapangan lawan. Sistem skor menggunakan poin, gim, dan set; permukaan lapangan serta format memengaruhi taktik."
+      ],
+      "timeline": [
+        [
+          "1870-an",
+          "Penyebaran tenis lapangan"
+        ],
+        [
+          "1877",
+          "Kejuaraan Wimbledon pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "id": {
+      "title": "Kalistenik",
+      "date": "Awal abad ke-19 (gerakan pendidikan terdokumentasi)",
+      "place": "Britania dan Eropa; tradisi latihan lebih tua di seluruh dunia",
+      "overview": [
+        "Latihan berat badan tidak memiliki satu penemu. Di Britania abad ke-19, kalistenik menjadi pendekatan pendidikan jasmani yang dikenal, termasuk melalui pengajaran Marian Mason. Tradisi latihan yang lebih awal tidak boleh disamakan dengan pendirian disiplin kompetitif modern."
+      ],
+      "rules": [
+        "Kini istilah ini mencakup latihan dengan berat badan, termasuk push-up, pull-up, dan posisi statis terkendali. Street workout kompetitif merupakan perkembangan terkait tetapi berbeda."
+      ],
+      "timeline": [
+        [
+          "Abad ke-19",
+          "Kalistenik berkembang sebagai sistem pendidikan jasmani."
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "id": {
+      "title": "Akrobatik",
+      "date": "Zaman Perunggu (bukti seni awal); 1999 (tonggak kejuaraan FIG)",
+      "place": "Budaya kuno; Gent, Belgia (1999)",
+      "overview": [
+        "Gerakan akrobatik berakar kuat dalam pertunjukan dan budaya jasmani. Gambar Zaman Perunggu menggambarkan aksi seperti melompati banteng, tetapi tidak menetapkan satu tempat kelahiran akrobatik. Pertunjukan sirkus, keseimbangan berpasangan, dan tumbling kemudian berkembang menjadi tradisi berbeda."
+      ],
+      "rules": [
+        "Senam akrobatik kompetitif menggunakan pasangan dan kelompok yang menampilkan rangkaian keseimbangan, dinamis, dan gabungan dengan musik. Juri menilai pelaksanaan, kesulitan, dan artistik. Pada 1999 Gent menjadi tuan rumah kejuaraan dunia pertama pada era FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Kejuaraan dunia akrobatik pertama di bawah FIG."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "id": {
+      "title": "Senam artistik",
+      "date": "1881 (tonggak federasi); 1896 (Olimpiade)",
+      "place": "Eropa; Athena, Yunani (1896)",
+      "overview": [
+        "Senam modern tumbuh dari tradisi pendidikan jasmani Eropa, dengan pendahulu yang lebih tua di banyak budaya. Federasi internasional didirikan pada 1881, dan senam artistik dimasukkan ke Olimpiade modern pertama pada 1896. Seiring waktu, peralatan dan sistem penjurian dibakukan."
+      ],
+      "rules": [
+        "Atlet melakukan rangkaian gerakan pada peralatan, memadukan kekuatan, keseimbangan, kelenturan, dan ketepatan. Program putra dan putri menggunakan peralatan berbeda; kesulitan dan pelaksanaan dinilai."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Senam artistik pada Olimpiade modern pertama."
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "id": {
+      "title": "Karate",
+      "date": "Awal abad ke-20 (penyebaran modern)",
+      "place": "Okinawa dan daratan utama Jepang",
+      "overview": [
+        "Karate berkembang dari tradisi bela diri Okinawa, termasuk praktik yang dikenal sebagai Te. Awal mulanya tidak dapat dikaitkan dengan satu tahun tertentu. Gichin Funakoshi membantu memperkenalkannya ke daratan utama Jepang, dan pengajaran terorganisasi kemudian menyebar secara internasional."
+      ],
+      "rules": [
+        "Karate olahraga meliputi kata, yaitu penilaian rangkaian gerakan baku, dan kumite, yaitu pertarungan kompetitif terkendali. Aturan dan penilaian bergantung pada organisasi."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA mulai mengirim instruktur ke luar negeri."
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "id": {
+      "title": "Seni bela diri campuran (MMA)",
+      "date": "1993 (peluncuran UFC, popularisasi modern)",
+      "place": "Amerika Serikat; tradisi pertarungan campuran lebih awal di seluruh dunia",
+      "overview": [
+        "Seni bela diri campuran memadukan teknik dari berbagai disiplin pertarungan. Pertandingan terdahulu telah ada di berbagai negara, sehingga 1993 bukan tahun penemuan pertarungan campuran itu sendiri. Peluncuran UFC pada 1993 membawa format modern ke perhatian internasional yang lebih luas. Perubahan regulasi pada dekade berikutnya membantu membakukan olahraga ini."
+      ],
+      "rules": [
+        "MMA memadukan pukulan dan pergulatan dalam aturan kompetisi tertentu. Kelas berat, wasit, dan perlindungan medis membedakan pertandingan teratur dari pertarungan tak terkendali."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Peluncuran UFC."
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "id": {
+      "title": "Rugbi union",
+      "date": "1871 (pertandingan internasional pertama)",
+      "place": "Britania",
+      "overview": [
+        "Rugbi berkembang dari sepak bola sekolah di Britania. Kisah William Webb Ellis mengambil bola pada 1823 merupakan legenda pendirian, bukan penemuan yang terdokumentasi secara meyakinkan. Klub secara bertahap mengadopsi aturan bersama sehingga kompetisi terorganisasi dimungkinkan.",
+        "Pada 1871 Skotlandia dan Inggris memainkan pertandingan rugbi union internasional pertama. Rugbi union berkembang terpisah dari rugbi league setelah perpecahan 1895. Kompetisi internasional membantu menyebarkan permainan ke luar Britania."
+      ],
+      "rules": [
+        "Tim beranggotakan lima belas pemain membawa bola maju dengan berlari, menendang, dan mengoper ke belakang. Try, konversi, penalti, dan drop goal menyumbang angka."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Legenda pendirian tradisional"
+        ],
+        [
+          "1871",
+          "Pertandingan internasional pertama"
+        ],
+        [
+          "1895",
+          "Perpecahan antara union dan league"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "id": {
+      "title": "Bisbol",
+      "date": "1845 (aturan Knickerbocker)",
+      "place": "New York, Amerika Serikat",
+      "overview": [
+        "Bisbol muncul dari permainan pemukul dan bola yang lebih awal. Tidak ada satu penemu yang dapat dipastikan. Klub New York Knickerbocker mengadopsi aturan tertulis pada September 1845, tonggak penting perkembangan permainan modern.",
+        "Catatan pertandingan pada 1845 menunjukkan mengapa pertandingan terkenal tahun 1846 tidak seharusnya disebut pertandingan bisbol pertama sepanjang sejarah. Klub, liga profesional, dan aturan baku kemudian membentuk olahraga ini."
+      ],
+      "rules": [
+        "Dua tim bergantian memukul dan menjaga lapangan. Pemukul berusaha mencapai base dan mencetak run; tim penjaga berusaha menghasilkan out. Pertandingan profesional standar terdiri atas sembilan inning."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Aturan Knickerbocker diadopsi"
+        ],
+        [
+          "1846",
+          "Pertandingan terdokumentasi di Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "id": {
+      "title": "Kriket",
+      "date": "1744 (aturan tertulis awal)",
+      "place": "Inggris",
+      "overview": [
+        "Kriket berasal dari Inggris sebelum aturan formal pertamanya ditulis. Kode 1744 dan revisi selanjutnya menetapkan dasar kompetisi yang konsisten.",
+        "Permainan menyebar secara internasional melalui perjalanan, perdagangan, dan perluasan kolonial. Pada 1844 Amerika Serikat dan Kanada memainkan pertandingan internasional, dan pertandingan Inggris–Australia tahun 1877 diakui sebagai pertandingan Test pertama."
+      ],
+      "rules": [
+        "Tim beranggotakan sebelas pemain bergantian memukul dan menjaga lapangan. Run dicetak dengan berlari di antara wicket atau memukul bola hingga batas lapangan. Kriket Test, satu hari, dan Twenty20 berbeda dalam durasi dan format."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Aturan awal ditulis"
+        ],
+        [
+          "1844",
+          "Pertandingan internasional AS–Kanada"
+        ],
+        [
+          "1877",
+          "Pertandingan Test pertama yang diakui"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "id": {
+      "title": "Hoki es",
+      "date": "1875 (pertandingan dalam ruangan terorganisasi)",
+      "place": "Montreal, Kanada",
+      "overview": [
+        "Hoki es berkembang dari permainan tongkat dan bola yang lebih awal di atas es. Perkembangannya tidak dapat dikaitkan dengan satu penemuan. Pertandingan dalam ruangan terorganisasi berlangsung di Victoria Skating Rink Montreal pada 3 Maret 1875.",
+        "Aturan dan klub berkembang di Kanada pada akhir abad ke-19. Federasi internasional didirikan pada 1908, memberikan landasan kelembagaan bagi kompetisi hoki internasional."
+      ],
+      "rules": [
+        "Tim menggunakan stik untuk mengarahkan puck ke gawang lawan. Permainan standar menggunakan lima pemain lapangan dan satu penjaga gawang per tim, dengan pergantian pemain, penalti, dan tiga periode."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Pertandingan terorganisasi di Montreal"
+        ],
+        [
+          "1908",
+          "Federasi internasional didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "id": {
+      "title": "Bola tangan",
+      "date": "Awal abad ke-20; debut Olimpiade 1936",
+      "place": "Eropa Utara dan Tengah",
+      "overview": [
+        "Bola tangan modern berkembang dari permainan bola dan tradisi pendidikan jasmani Eropa. Format luar dan dalam ruangan muncul; tidak ada satu tanggal yang mencakup seluruh perkembangannya.",
+        "Bola tangan lapangan tampil di Berlin pada 1936. Federasi internasional didirikan pada 1946. Bola tangan dalam ruangan putra masuk program Olimpiade di München pada 1972, disusul putri pada 1976."
+      ],
+      "rules": [
+        "Tim dalam ruangan memiliki tujuh pemain termasuk penjaga gawang. Pemain mengoper, menggiring, dan menembak bola ke gawang lawan."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Bola tangan lapangan pada Olimpiade"
+        ],
+        [
+          "1946",
+          "IHF didirikan"
+        ],
+        [
+          "1972",
+          "Debut Olimpiade dalam ruangan putra"
+        ],
+        [
+          "1976",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "id": {
+      "title": "Sepak bola Amerika",
+      "date": "1880-an (aturan modern)",
+      "place": "Amerika Serikat",
+      "overview": [
+        "Sepak bola Amerika berkembang dari tradisi sepak bola asosiasi dan rugbi di perguruan tinggi Amerika. Pertandingan Rutgers–Princeton tahun 1869 lebih menyerupai sepak bola daripada permainan gridiron masa kini.",
+        "Walter Camp membantu mengubah permainan bergaya rugbi pada 1880-an, memperkenalkan sistem penguasaan bola dan down yang khas. Kompetisi profesional kemudian berkembang dari klub atletik."
+      ],
+      "rules": [
+        "Tim membawa bola maju dengan berlari dan mengoper untuk mencetak touchdown atau field goal. Serangkaian down membatasi kesempatan untuk maju."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Pertandingan perguruan tinggi Rutgers–Princeton"
+        ],
+        [
+          "1880-an",
+          "Reformasi aturan Camp"
+        ],
+        [
+          "1892",
+          "Pembayaran profesional awal yang terdokumentasi"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "id": {
+      "title": "Tenis meja",
+      "date": "Akhir abad ke-19; 1926 (tonggak federasi)",
+      "place": "Inggris; Berlin dan London (1926)",
+      "overview": [
+        "Tenis meja berkembang sebagai adaptasi permainan raket dalam ruangan setelah tenis lapangan populer pada akhir abad ke-19. Peralatan awal sangat bervariasi.",
+        "Organisasi internasional pada 1926 menetapkan struktur kompetisi bersama dan kejuaraan dunia pertama di London. Tenis meja masuk Olimpiade pada 1988."
+      ],
+      "rules": [
+        "Pemain tunggal dan ganda memukul bola ringan melewati net di atas meja. Putaran bola, penempatan, dan kecepatan reaksi membentuk taktik."
+      ],
+      "timeline": [
+        [
+          "1880-an",
+          "Popularitas tenis lapangan mendorong variasi dalam ruangan"
+        ],
+        [
+          "1926",
+          "ITTF dan kejuaraan dunia pertama"
+        ],
+        [
+          "1988",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "id": {
+      "title": "Bulu tangkis",
+      "date": "Abad ke-19; 1934 (tonggak federasi)",
+      "place": "India Britania dan Britania",
+      "overview": [
+        "Permainan kok yang lebih awal telah ada dalam sejumlah budaya. Bulu tangkis modern berkembang melalui permainan abad ke-19 di India Britania dan Britania, bukan dari satu tanggal penemuan yang dapat dipastikan.",
+        "Federasi internasional didirikan di London pada 5 Juli 1934. Bulu tangkis menjadi cabang perebutan medali Olimpiade 1992, dan federasi mengadopsi nama BWF pada 2006."
+      ],
+      "rules": [
+        "Pemain menggunakan raket untuk memukul kok melewati net. Tunggal dan ganda memerlukan kelincahan, penempatan yang tepat, dan perubahan arah yang cepat."
+      ],
+      "timeline": [
+        [
+          "Abad ke-19",
+          "Permainan modern berkembang"
+        ],
+        [
+          "1934",
+          "Federasi internasional didirikan"
+        ],
+        [
+          "1992",
+          "Debut perebutan medali Olimpiade"
+        ],
+        [
+          "2006",
+          "Nama BWF diadopsi"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "id": {
+      "title": "Golf",
+      "date": "1457 (bukti dokumenter); 1744 (aturan tertulis)",
+      "place": "Skotlandia",
+      "overview": [
+        "Penemuan golf yang tepat tidak diketahui. Undang-undang parlemen Skotlandia tahun 1457 yang melarang golf dan sepak bola menunjukkan bahwa golf sudah dikenal saat itu.",
+        "Aturan tertulis untuk kompetisi muncul di Edinburgh pada 1744. Klub dan lapangan kemudian mengembangkan konvensi bersama, termasuk putaran delapan belas lubang yang dikenal sekarang."
+      ],
+      "rules": [
+        "Pemain berusaha menyelesaikan lapangan dengan pukulan sesedikit mungkin. Stroke play dan match play merupakan format penilaian berbeda."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Catatan parlemen Skotlandia"
+        ],
+        [
+          "1744",
+          "Aturan kompetisi tertulis"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "id": {
+      "title": "Anggar",
+      "date": "1896 (tonggak Olimpiade modern)",
+      "place": "Eropa; Athena, Yunani (Olimpiade)",
+      "overview": [
+        "Anggar olahraga modern tumbuh dari ilmu pedang historis dan tradisi pengajaran Eropa. Peralihan dari pertarungan praktis ke kompetisi yang diatur melibatkan perubahan peralatan dan penilaian.",
+        "Anggar tampil pada Olimpiade modern pertama tahun 1896. Pendirian federasi internasional pada 1913 membantu mengoordinasikan aturan dan kompetisi internasional."
+      ],
+      "rules": [
+        "Anggar kompetitif memiliki tiga jenis senjata: floret, épée, dan sabel. Area sasaran sah dan ketentuan penilaiannya berbeda; peralatan pelindung sangat penting."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debut Olimpiade modern"
+        ],
+        [
+          "1913",
+          "FIE didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  },
+  "Taekwondo": {
+    "id": {
+      "title": "Taekwondo",
+      "date": "Pertengahan abad ke-20",
+      "place": "Korea",
+      "overview": [
+        "Taekwondo modern berkembang di sekolah bela diri Korea setelah Perang Dunia Kedua. Berbagai sekolah berkontribusi pada perkembangan teknik dan kelembagaannya; tradisi pertarungan Korea yang lebih tua merupakan bagian dari latar budayanya.",
+        "Federasi internasional didirikan pada 1973. Setelah tampil sebagai demonstrasi di Seoul dan Barcelona, taekwondo menjadi cabang perebutan medali Olimpiade di Sydney pada 2000."
+      ],
+      "rules": [
+        "Pertarungan kompetitif menekankan tendangan dan pukulan terkendali menurut aturan penilaian tertentu. Bentuk gerakan, yang dikenal sebagai poomsae, merupakan disiplin lain."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Federasi internasional didirikan"
+        ],
+        [
+          "1988",
+          "Demonstrasi Olimpiade"
+        ],
+        [
+          "2000",
+          "Debut perebutan medali Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "id": {
+      "title": "Sambo",
+      "date": "16 November 1938 (pengakuan resmi)",
+      "place": "Uni Soviet",
+      "overview": [
+        "Sambo muncul dari pengembangan sistem bela diri tanpa senjata dan gulat kompetitif di Uni Soviet. Tekniknya mengambil unsur judo dan berbagai tradisi gulat daerah. Federasi internasional menganggap 16 November 1938 sebagai tonggak pendirian resminya.",
+        "Kejuaraan dunia pertama berlangsung di Teheran pada 1973. Federasi internasional independen didirikan pada 1984, mendukung perkembangan internasional disiplin ini."
+      ],
+      "rules": [
+        "Sambo olahraga menggunakan bantingan, pegangan, dan kuncian sendi yang diizinkan. Sambo tempur memiliki aturan berbeda yang mencakup pukulan; peralatan pelindung dan perwasitan sangat penting."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Pengakuan resmi"
+        ],
+        [
+          "1973",
+          "Kejuaraan dunia pertama"
+        ],
+        [
+          "1984",
+          "FIAS didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "id": {
+      "title": "Kickboxing",
+      "date": "1960-an–1970-an",
+      "place": "Jepang dan Amerika Serikat",
+      "overview": [
+        "Kickboxing modern muncul melalui beberapa tradisi kompetisi pukulan dan tendangan yang diatur. Perkembangan di Jepang mengambil unsur karate dan Muay Thai, sedangkan karate full-contact Amerika mengembangkan format kompetisinya sendiri. Tidak ada satu tanggal pendirian universal.",
+        "Organisasi internasional membantu menetapkan kategori, standar kompetisi, serta disiplin ring dan tatami yang terpisah. Berbagai organisasi profesional dan amatir mempertahankan aturan berbeda."
+      ],
+      "rules": [
+        "Kickboxing memadukan pukulan tinju dan tendangan. Teknik yang diizinkan, intensitas kontak, dan penilaian bervariasi menurut disiplin."
+      ],
+      "timeline": [
+        [
+          "1960-an",
+          "Perkembangan kickboxing Jepang"
+        ],
+        [
+          "1970-an",
+          "Perluasan kompetisi full-contact Amerika dan organisasi internasional"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "id": {
+      "title": "Muay Thai",
+      "date": "Tradisi historis Thailand; 1993 (IFMA)",
+      "place": "Thailand",
+      "overview": [
+        "Muay Thai berkembang dari tradisi bela diri Thailand, dengan kaitan historis pada pelatihan militer, festival, dan pertandingan lokal. Tahun penemuan yang tepat tidak dapat dipastikan. Kompetisi olahraga modern berkembang melalui penggunaan ring, ronde berbatas waktu, dan standar peralatan.",
+        "Kompetisi stadion menjadi bagian penting budaya olahraga Thailand pada abad ke-20. IFMA didirikan pada 1993 untuk mengoordinasikan kompetisi dan pengembangan internasional."
+      ],
+      "rules": [
+        "Muay Thai mengizinkan pukulan, tendangan, lutut, siku, dan clinch yang diatur sesuai kategori kompetisi. Ritual seperti Wai Kru mencerminkan warisan budayanya."
+      ],
+      "timeline": [
+        [
+          "Abad ke-20",
+          "Perkembangan kompetisi stadion yang diatur"
+        ],
+        [
+          "1993",
+          "IFMA didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "id": {
+      "title": "Jiu-jitsu Brasil",
+      "date": "Awal abad ke-20",
+      "place": "Brasil; akar seni bela diri Jepang",
+      "overview": [
+        "Jiu-jitsu Brasil muncul melalui adaptasi tradisi pergulatan Jepang di Brasil. Instruktur Jepang termasuk Mitsuyo Maeda berkontribusi pada perkembangannya bersama pengajar dan praktisi Brasil lainnya. Penelitian sejarah menemukan aktivitas sebelum kedatangan Maeda, sehingga olahraga ini tidak seharusnya dikaitkan dengan satu pendiri.",
+        "Keluarga Gracie berperan penting dalam popularisasi disiplin ini. Pada abad ke-20, sekolah dan turnamen mengembangkan budaya kompetisi yang khas, kemudian menyebar secara internasional."
+      ],
+      "rules": [
+        "Kompetisi menekankan pengendalian posisi dan submission. Format gi dan no-gi berbeda dalam pakaian dan pegangan yang diizinkan. Aturan bergantung pada usia, peringkat, dan organisasi."
+      ],
+      "timeline": [
+        [
+          "Awal 1900-an",
+          "Awal pengajaran bela diri Jepang di Brasil"
+        ],
+        [
+          "1910-an–1920-an",
+          "Perkembangan sekolah dan tradisi Brasil"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "id": {
+      "title": "Sumo",
+      "date": "Asal-usul kuno; 712 dan 720 (catatan tertulis)",
+      "place": "Jepang",
+      "overview": [
+        "Sumo berakar dalam budaya keagamaan, seremonial, dan jasmani Jepang. Kronik awal, termasuk Kojiki dan Nihon Shoki, memuat pertandingan kekuatan legendaris. Kisah ini menunjukkan arti budaya, bukan tanggal penemuan yang tepat.",
+        "Sumo berkaitan dengan ritual pertanian dan upacara istana. Selama zaman Edo, kelompok profesional terorganisasi berkembang dan membentuk landasan olahraga profesional berikutnya."
+      ],
+      "rules": [
+        "Pegulat menang dengan memaksa lawan keluar dari lingkaran atau membuat bagian tubuh selain telapak kaki menyentuh tanah, sesuai aturan. Sumo profesional mempertahankan upacara yang terperinci dan sistem peringkat."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Kojiki disusun"
+        ],
+        [
+          "720",
+          "Nihon Shoki disusun"
+        ],
+        [
+          "1603–1868",
+          "Perkembangan profesional zaman Edo"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "id": {
+      "title": "Binaraga",
+      "date": "1901 (kompetisi modern)",
+      "place": "London, Britania Raya",
+      "overview": [
+        "Budaya jasmani abad ke-19 membantu membentuk binaraga sebagai disiplin yang berfokus pada perkembangan otot dan penampilan. Eugen Sandow menyelenggarakan kompetisi fisik modern besar di Royal Albert Hall pada 14 September 1901. Kompetisi dan organisasi khusus berikutnya memperluas olahraga ini secara internasional."
+      ],
+      "rules": [
+        "Berbeda dari angkat besi, kompetisi fisik menilai perkembangan otot, proporsi, simetri, dan penampilan, bukan berat yang diangkat. Kriteria penilaian berbeda menurut divisi."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition di London"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  }
+}
