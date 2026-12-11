@@ -1,0 +1,647 @@
+{
+  "Football": {
+    "sw": {
+      "title": "Mpira wa miguu",
+      "date": "1863 (kanuni za kisasa)",
+      "place": "London, Uingereza",
+      "overview": [
+        "Michezo ya kupiga mpira kwa miguu ilikuwepo katika jamii nyingi muda mrefu kabla ya soka la kisasa. Hakuna mvumbuzi mmoja aliyethibitishwa wa aina zote za kihistoria za mchezo huo.",
+        "Katika Uingereza ya karne ya 19, shule na vilabu vilitumia kanuni tofauti. Kuanzishwa kwa Football Association jijini London mwaka 1863 kuliweka msingi wa pamoja wa soka, tofauti na michezo ya aina ya raga.",
+        "Mchezo ulienea kupitia vilabu, shule na mashindano ya kimataifa. Mvuto wake unatokana na lengo rahisi: kuingiza mpira langoni mwa wapinzani kwa kuchanganya ufundi binafsi na mbinu za timu."
+      ],
+      "rules": [
+        "Timu mbili hujaribu kufunga mabao; mchezo wa kawaida wa nje una wachezaji 11 kila upande. Kwa kawaida wachezaji wa uwanjani hawaruhusiwi kushika mpira kwa mkono kimakusudi."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Kuanzishwa kwa Football Association"
+        ],
+        [
+          "1970",
+          "Kadi nyekundu na za njano zilianzishwa katika Kombe la Dunia la FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "sw": {
+      "title": "Mpira wa kikapu",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, Marekani",
+      "overview": [
+        "James Naismith alibuni mpira wa kikapu mwaka 1891 katika taasisi inayojulikana leo kama Springfield College. Lengo lilikuwa kuunda shughuli ya ndani inayofaa elimu ya viungo wakati wa majira ya baridi.",
+        "Mchezo wa awali ulitumia vikapu vilivyoinuliwa na kanuni chache. Ulisisitiza kupasiana mpira na kufunga badala ya migongano ya mwili iliyokuwa kawaida katika baadhi ya michezo ya nje.",
+        "Kadiri mchezo ulivyoenea, vifaa na kanuni zilibadilika. Mashindano yaliyopangwa yalisaidia kugeuza shughuli ya shule kuwa mchezo wa timu wa kimataifa."
+      ],
+      "rules": [
+        "Timu hupata pointi kwa kutupa mpira kupitia pete iliyoinuliwa. Muundo wa kawaida wa uwanja mzima una wachezaji watano kwa timu; 3x3 ni muundo tofauti wa mashindano."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith abuni mpira wa kikapu"
+        ],
+        [
+          "1892",
+          "Kanuni za awali zachapishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "sw": {
+      "title": "Mpira wa wavu",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, Marekani",
+      "overview": [
+        "William G. Morgan alibuni mpira wa wavu mwaka 1895 alipokuwa akifanya kazi ya elimu ya viungo katika YMCA ya Holyoke. Alitaka mchezo wenye mgusano mdogo wa mwili kuliko mpira wa kikapu.",
+        "Shughuli hiyo, iliyoitwa Mintonette hapo awali, ilikua kuwa mchezo wa ushindani wa wavu. Kuenea kwake katika nchi mbalimbali kulihimiza kupitishwa kwa kanuni za pamoja za kimataifa.",
+        "Kuanzishwa kwa FIVB mwaka 1947 na kujumuishwa kwa mpira wa wavu wa ukumbini katika Olimpiki za 1964 kulikuwa hatua muhimu za maendeleo ya kimataifa."
+      ],
+      "rules": [
+        "Timu zilizotenganishwa na wavu hujaribu kuangusha mpira kwenye uwanja wa mpinzani. Kwa kawaida mchezo wa ukumbini una wachezaji sita kila upande; wa ufukweni una wawili."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan abuni mchezo"
+        ],
+        [
+          "1947",
+          "FIVB yaanzishwa"
+        ],
+        [
+          "1964",
+          "Mchezo wa kwanza wa Olimpiki mjini Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "sw": {
+      "title": "Ndondi",
+      "date": "688 KK (mwanzo katika Olimpiki za kale)",
+      "place": "Olympia, Ugiriki ya kale; mizizi ya awali kwingineko",
+      "overview": [
+        "Mapambano ya ngumi yalikuwepo kabla ya michezo ya kisasa iliyopangwa. Hakuna mwaka au mvumbuzi mmoja anayeweza kutajwa kwa uhakika kuwa chanzo chake.",
+        "Ndondi ziliingia katika mpango wa Olimpiki za kale mwaka 688 KK. Mashindano ya kale yalitofautiana sana na ndondi za sasa zinazodhibitiwa.",
+        "Ndondi za kisasa zilikuza mfumo wa raundi, madaraja ya uzito, glavu na waamuzi. Zilijumuishwa katika Olimpiki za kisasa mwaka 1904."
+      ],
+      "rules": [
+        "Washindani wawili hutumia ngumi zinazoruhusiwa chini ya kanuni maalumu. Waamuzi na ulinzi wa kitabibu ni muhimu; kanuni hutofautiana kulingana na muundo wa mashindano."
+      ],
+      "timeline": [
+        [
+          "688 BCE",
+          "Ndondi katika Olimpiki za kale"
+        ],
+        [
+          "1904",
+          "Mwanzo katika Olimpiki za kisasa"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "sw": {
+      "title": "Riadha",
+      "date": "1896 (Olimpiki za kisasa); 1912 (shirikisho la kimataifa)",
+      "place": "Athens, Ugiriki; Stockholm, Uswidi",
+      "overview": [
+        "Kukimbia, kuruka na kutupa ni mienendo ya msingi ya binadamu yenye historia ndefu ya mashindano yaliyopangwa. Riadha za kale haziwezi kuhusishwa na mvumbuzi mmoja.",
+        "Riadha zilishindaniwa katika Olimpiki za kwanza za kisasa jijini Athens mwaka 1896. Vipimo sanifu na kanuni za mashindano zilifanya matokeo yaweze kulinganishwa zaidi.",
+        "Mwaka 1912 wawakilishi wa mashirikisho ya kitaifa walianzisha IAAF mjini Stockholm, shirika linalojulikana sasa kama World Athletics. Utawala wa kimataifa uliunga mkono kanuni za pamoja na utambuzi wa rekodi."
+      ],
+      "rules": [
+        "Riadha zinajumuisha mbio za uwanjani, miruko, mitupo, mashindano ya pamoja, mbio za barabarani na kutembea kwa mashindano. Matokeo hupimwa kwa muda, umbali, kimo au pointi kulingana na tukio."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiki za kisasa za Athens"
+        ],
+        [
+          "1912",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "sw": {
+      "title": "Judo",
+      "date": "1882",
+      "place": "Tokyo, Japani",
+      "overview": [
+        "Jigoro Kano alianzisha Kodokan judo mwaka 1882, akikuza mfumo wa elimu kutokana na mapokeo ya zamani ya jujutsu ya Japani.",
+        "Badala ya kuona mapambano kuwa lengo lenyewe, Kano alisisitiza ukuaji wa mwili, elimu ya akili na maadili. Mazoezi yanachanganya mifumo iliyopangwa (kata) na mazoezi huru (randori).",
+        "Judo ilikua kuwa mchezo wa kimataifa wa ushindani na kuingia Olimpiki mjini Tokyo mwaka 1964."
+      ],
+      "rules": [
+        "Judo ya mashindano inasisitiza mbinu za kurusha na kushindana kwa udhibiti, huku ushindi ukiwezekana kwa ippon. Kanuni zinazuia mbinu hatari."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Kuanzishwa kwa Kodokan"
+        ],
+        [
+          "1964",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "sw": {
+      "title": "Mieleka",
+      "date": "708 KK (hatua katika Olimpiki za kale)",
+      "place": "Olympia, Ugiriki ya kale; mapokeo ya awali duniani",
+      "overview": [
+        "Mieleka ni aina ya kale ya mashindano ya mwili, yenye mapokeo katika tamaduni nyingi. Haiwezekani kuhusisha uvumbuzi wake wa kwanza na mtu au mwaka mmoja.",
+        "Mieleka ilijumuishwa katika Olimpiki za kale mwaka 708 KK. Baadaye mieleka ya kisasa iliyopangwa ilikuza kanuni sanifu na mitindo tofauti.",
+        "Mieleka ya Kigiriki-Kirumi ilishindaniwa Athens mwaka 1896 katika Olimpiki za kwanza za kisasa. Baadaye mieleka ya mtindo huru ikawa taaluma nyingine kuu ya Olimpiki."
+      ],
+      "rules": [
+        "Washindani hulenga kumdhibiti au kumlaza mpinzani mabega kwenye mkeka, au kushinda kwa pointi. Mitindo ya Kigiriki-Kirumi na huru hutofautiana katika mishiko inayoruhusiwa na matumizi ya miguu."
+      ],
+      "timeline": [
+        [
+          "708 BCE",
+          "Mieleka katika Olimpiki za kale"
+        ],
+        [
+          "1896",
+          "Mieleka ya Kigiriki-Kirumi katika Olimpiki za kisasa"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "sw": {
+      "title": "Kuogelea",
+      "date": "1837 (hatua ya mashindano yaliyopangwa)",
+      "place": "Uingereza; mizizi ya kale duniani",
+      "overview": [
+        "Kuogelea kumetumika kwa kuishi, usafiri na burudani tangu zamani. Hakuna tarehe moja ya kuanzishwa kwa kuogelea kwenyewe.",
+        "National Swimming Society ilianzishwa Uingereza mwaka 1837, ikiakisi kuibuka kwa mashindano ya kuogelea yaliyopangwa katika karne ya 19.",
+        "Kuogelea kulijumuishwa katika Olimpiki za kisasa mwaka 1896. Utaratibu wa kimataifa na kanuni za pamoja ziliendelea kukua katika karne ya 20."
+      ],
+      "rules": [
+        "Kuogelea kwenye bwawa kunajumuisha mitindo huru, mgongo, kifua, kipepeo na mchanganyiko. Kuogelea katika maji ya wazi ni muundo tofauti wa mashindano."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "National Swimming Society"
+        ],
+        [
+          "1896",
+          "Mwanzo katika Olimpiki za kisasa"
+        ],
+        [
+          "1908",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "sw": {
+      "title": "Unyanyuaji uzito",
+      "date": "1896 (hatua katika Olimpiki za kisasa)",
+      "place": "Athens, Ugiriki; mapokeo ya awali ya nguvu duniani",
+      "overview": [
+        "Kunyanyua vitu vizito kama jaribio la nguvu kumekuwepo kwa karne nyingi katika tamaduni mbalimbali. Mashindano ya nguvu yana historia ndefu zaidi kuliko mchezo wa kisasa wa kunyanyua chuma.",
+        "Unyanyuaji uzito ulijumuishwa katika Olimpiki za kwanza za kisasa mjini Athens mwaka 1896, wakati miundo ya mashindano ilipotofautiana na ya leo.",
+        "Ukuaji wa utawala wa kimataifa kuanzia 1905 na usanifishaji wa mbinu za kunyanyua na madaraja ya uzito uliufanya mchezo udhibitiwe kwa kina."
+      ],
+      "rules": [
+        "Unyanyuaji uzito wa Olimpiki una snatch na clean and jerk. Wanariadha hushindana katika madaraja ya uzito, na jumla ya majaribio bora yaliyofanikiwa huamua matokeo."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiki za kwanza za kisasa"
+        ],
+        [
+          "1905",
+          "Mwanzo wa shirikisho la kimataifa"
+        ],
+        [
+          "1913",
+          "Madaraja ya awali ya uzito wa mwili"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "sw": {
+      "title": "Tenisi",
+      "date": "Miaka ya 1870 (tenisi ya kisasa ya nyasi)",
+      "place": "Uingereza; michezo tangulizi ya Ulaya ya Enzi za Kati",
+      "overview": [
+        "Tenisi ya kisasa ina mizizi katika michezo ya awali ya uwanjani ya Ulaya, ikiwemo ile ambapo wachezaji walipiga mpira kwa mkono au raketi.",
+        "Tenisi ya nyasi ilikua Uingereza katika karne ya 19; vifaa vinavyobebeka na kanuni zilizochapishwa zilisaidia kuieneza miaka ya 1870. Wimbledon ilianza mwaka 1877.",
+        "Mashindano ya kimataifa na kanuni sanifu zilisaidia tenisi kuwa mchezo wa dunia. Miundo yake inajumuisha mchezo wa mtu mmoja, wawili na wawili mchanganyiko."
+      ],
+      "rules": [
+        "Wachezaji hupiga mpira juu ya wavu kuelekea uwanja wa mpinzani. Mfumo wa alama una pointi, gemu na seti; aina ya uwanja na muundo huathiri mbinu."
+      ],
+      "timeline": [
+        [
+          "1870s",
+          "Kuenea kwa tenisi ya nyasi"
+        ],
+        [
+          "1877",
+          "Mashindano ya kwanza ya Wimbledon"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "sw": {
+      "title": "Mazoezi kwa uzito wa mwili",
+      "date": "Mwanzoni mwa karne ya 19 (harakati za elimu zilizorekodiwa)",
+      "place": "Uingereza na Ulaya; mapokeo ya zamani ya mazoezi duniani",
+      "overview": [
+        "Mazoezi kwa uzito wa mwili hayana mvumbuzi mmoja. Katika Uingereza ya karne ya 19, calisthenics ilijitokeza kama njia ya elimu ya viungo, ikiwemo mafunzo ya Marian Mason. Mapokeo ya awali ya mazoezi yasichanganywe na kuanzishwa kwa taaluma ya kisasa ya mashindano."
+      ],
+      "rules": [
+        "Leo neno hilo linajumuisha mazoezi yanayotumia uzito wa mwili, kama push-up, pull-up na kushikilia mikao kwa udhibiti. Street workout ya mashindano ni maendeleo yanayohusiana lakini tofauti."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Calisthenics yakua kama mfumo wa elimu ya viungo"
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "sw": {
+      "title": "Saraksi",
+      "date": "Enzi ya Shaba (ushahidi wa awali wa sanaa); 1999 (hatua ya mashindano ya FIG)",
+      "place": "Tamaduni za kale; Ghent, Ubelgiji (1999)",
+      "overview": [
+        "Mienendo ya saraksi ina mizizi ya kina katika maonyesho na utamaduni wa mwili. Picha za Enzi ya Shaba zinaonyesha matendo kama kuruka juu ya ng'ombe, lakini hazithibitishi mahali pamoja pa kuzaliwa kwa saraksi. Maonyesho ya sarakasi, kusawazisha kwa jozi na miruko baadaye vilikua kuwa mapokeo tofauti."
+      ],
+      "rules": [
+        "Gymnastiki ya saraksi ya mashindano hutumia jozi na vikundi vinavyofanya mazoezi ya mizani, nguvu za mwendo na mchanganyiko kwa muziki. Waamuzi hupima utekelezaji, ugumu na usanii. Ghent iliandaa mashindano ya kwanza ya dunia katika enzi ya FIG mwaka 1999."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Mashindano ya kwanza ya dunia ya saraksi chini ya FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "sw": {
+      "title": "Gymnastiki ya kisanaa",
+      "date": "1881 (hatua ya shirikisho); 1896 (Olimpiki)",
+      "place": "Ulaya; Athens, Ugiriki (1896)",
+      "overview": [
+        "Gymnastiki ya kisasa ilikua kutokana na mapokeo ya elimu ya viungo ya Ulaya, yenye vitangulizi vya zamani katika tamaduni nyingi. Shirikisho la kimataifa lilianzishwa mwaka 1881, na gymnastiki ya kisanaa ilijumuishwa katika Olimpiki za kwanza za kisasa mwaka 1896. Vifaa na mifumo ya uamuzi vilisanifishwa kadiri muda ulivyopita."
+      ],
+      "rules": [
+        "Wanariadha hufanya mfululizo wa mazoezi kwenye vifaa, wakichanganya nguvu, mizani, unyumbufu na usahihi. Programu za wanaume na wanawake hutofautiana kwa vifaa; ugumu na utekelezaji hupata alama."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Gymnastiki ya kisanaa katika Olimpiki za kwanza za kisasa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "sw": {
+      "title": "Karate",
+      "date": "Mwanzoni mwa karne ya 20 (kuenea kwa kisasa)",
+      "place": "Okinawa na Japani bara",
+      "overview": [
+        "Karate ilikua kutokana na mapokeo ya mapambano ya Okinawa, ikiwemo mazoezi yaliyoitwa Te. Mwanzo wake hauwezi kuhusishwa na mwaka mmoja. Gichin Funakoshi alisaidia kuitambulisha Japani bara, na mafunzo yaliyopangwa baadaye yakaenea kimataifa."
+      ],
+      "rules": [
+        "Karate ya michezo inajumuisha kata, ambapo mfululizo sanifu wa mienendo hutathminiwa, na kumite, mapambano ya mashindano yanayodhibitiwa. Kanuni na alama hutegemea shirika."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA yaanza kutuma wakufunzi nje ya nchi"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "sw": {
+      "title": "Sanaa mchanganyiko za mapambano (MMA)",
+      "date": "1993 (uzinduzi wa UFC, kuenea kwa kisasa)",
+      "place": "Marekani; mapokeo ya awali ya mapambano mchanganyiko duniani",
+      "overview": [
+        "Sanaa mchanganyiko za mapambano huchanganya mbinu kutoka taaluma nyingi za mapambano. Mashindano ya awali yalikuwepo katika nchi tofauti, hivyo 1993 si mwaka wa uvumbuzi wa mapambano mchanganyiko yenyewe. Uzinduzi wa UFC mwaka 1993 ulileta muundo wa kisasa kwenye uangalifu mpana wa kimataifa. Mabadiliko ya udhibiti katika muongo uliofuata yalisaidia kusanifisha mchezo."
+      ],
+      "rules": [
+        "MMA huchanganya mapigo na mieleka ndani ya kanuni maalumu za mashindano. Madaraja ya uzito, waamuzi na ulinzi wa kitabibu hutofautisha mashindano yanayodhibitiwa na mapambano yasiyodhibitiwa."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Uzinduzi wa UFC"
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "sw": {
+      "title": "Raga ya wachezaji 15",
+      "date": "1871 (mechi ya kwanza ya kimataifa)",
+      "place": "Uingereza",
+      "overview": [
+        "Raga ilikua kutokana na michezo ya mpira ya shule za Uingereza. Simulizi kwamba William Webb Ellis aliokota mpira mwaka 1823 ni hadithi ya asili, si uvumbuzi uliothibitishwa. Vilabu vilipitisha kanuni za pamoja hatua kwa hatua na kuwezesha mashindano yaliyopangwa.",
+        "Mwaka 1871 Scotland na Uingereza zilicheza mechi ya kwanza ya kimataifa ya rugby union. Rugby union ilikua tofauti na rugby league baada ya mgawanyiko wa 1895. Mashindano ya kimataifa yalisaidia kueneza mchezo nje ya Uingereza."
+      ],
+      "rules": [
+        "Timu za watu 15 husogeza mpira kwa kukimbia, kupiga kwa mguu na kupasiana kuelekea nyuma. Try, conversion, penalty na drop goal huchangia alama."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Hadithi ya jadi ya asili"
+        ],
+        [
+          "1871",
+          "Mechi ya kwanza ya kimataifa"
+        ],
+        [
+          "1895",
+          "Mgawanyiko kati ya union na league"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "sw": {
+      "title": "Besiboli",
+      "date": "1845 (kanuni za Knickerbocker)",
+      "place": "New York, Marekani",
+      "overview": [
+        "Besiboli iliibuka kutokana na michezo ya awali ya popo na mpira. Hakuna mvumbuzi mmoja anayeweza kuthibitishwa. Klabu ya New York Knickerbocker ilipitisha kanuni zilizoandikwa Septemba 1845, hatua muhimu katika maendeleo ya mchezo wa kisasa.",
+        "Rekodi za michezo ya 1845 zinaonyesha kwa nini pambano maarufu la 1846 halipaswi kuitwa mchezo wa kwanza kabisa wa besiboli. Vilabu, ligi za kitaaluma na kanuni sanifu baadaye ziliunda mchezo."
+      ],
+      "rules": [
+        "Timu mbili hubadilishana kupiga mpira na kujilinda uwanjani. Wapigaji hujaribu kufikia vituo na kupata run; timu ya ulinzi hutafuta out. Mchezo wa kawaida wa kitaaluma una inning tisa."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Kanuni za Knickerbocker zapitishwa"
+        ],
+        [
+          "1846",
+          "Mchezo uliorekodiwa Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "sw": {
+      "title": "Kriketi",
+      "date": "1744 (kanuni za awali zilizoandikwa)",
+      "place": "Uingereza",
+      "overview": [
+        "Kriketi ilianzia Uingereza kabla ya kanuni zake rasmi za kwanza kuandikwa. Kanuni za 1744 na marekebisho yaliyofuata ziliweka msingi wa mashindano yenye utaratibu sawa.",
+        "Mchezo ulienea kimataifa kupitia safari, biashara na upanuzi wa ukoloni. Mwaka 1844 Marekani na Kanada zilicheza mechi ya kimataifa, na mechi za Uingereza na Australia za 1877 zinatambuliwa kuwa Test za kwanza."
+      ],
+      "rules": [
+        "Timu za watu 11 hubadilishana kupiga mpira na kujilinda. Run hupatikana kwa kukimbia kati ya wicket au kupiga mpira mpaka wa uwanja. Test, mchezo wa siku moja na Twenty20 hutofautiana kwa muda na muundo."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Kanuni za awali zaandikwa"
+        ],
+        [
+          "1844",
+          "Mechi ya kimataifa ya Marekani na Kanada"
+        ],
+        [
+          "1877",
+          "Mechi za kwanza za Test zinazotambuliwa"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "sw": {
+      "title": "Hoki ya barafu",
+      "date": "1875 (mechi ya ndani iliyopangwa)",
+      "place": "Montreal, Kanada",
+      "overview": [
+        "Hoki ya barafu ilikua kutokana na michezo ya awali ya fimbo na mpira kwenye barafu. Maendeleo yake hayawezi kuhusishwa na uvumbuzi mmoja. Mechi ya ndani iliyopangwa ilifanyika Victoria Skating Rink ya Montreal tarehe 3 Machi 1875.",
+        "Kanuni na vilabu vilikua Kanada mwishoni mwa karne ya 19. Shirikisho la kimataifa lilianzishwa mwaka 1908, likitoa msingi wa kitaasisi wa mashindano ya kimataifa ya hoki."
+      ],
+      "rules": [
+        "Timu hutumia fimbo kuelekeza diski langoni mwa mpinzani. Mchezo wa kawaida una wachezaji watano wa kuteleza na mlinda lango kila upande, pamoja na mabadiliko ya wachezaji, adhabu na vipindi vitatu."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Mechi iliyopangwa Montreal"
+        ],
+        [
+          "1908",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "sw": {
+      "title": "Mpira wa mikono",
+      "date": "Mwanzoni mwa karne ya 20; mwanzo wa Olimpiki 1936",
+      "place": "Ulaya ya Kaskazini na Kati",
+      "overview": [
+        "Mpira wa mikono wa kisasa ulitokana na michezo ya mpira ya Ulaya na mapokeo ya elimu ya viungo. Miundo ya nje na ndani iliibuka; hakuna tarehe moja inayojumuisha maendeleo yote.",
+        "Mpira wa mikono wa uwanjani ulionekana Berlin mwaka 1936. Shirikisho la kimataifa lilianzishwa mwaka 1946. Mchezo wa ndani wa wanaume uliingia Olimpiki Munich mwaka 1972, ukifuatiwa na wa wanawake mwaka 1976."
+      ],
+      "rules": [
+        "Timu za ndani zina watu saba wakiwemo walinda lango. Wachezaji hupasiana, hupiga mpira chini na kuurusha langoni mwa mpinzani."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Mpira wa mikono wa uwanjani katika Olimpiki"
+        ],
+        [
+          "1946",
+          "IHF yaanzishwa"
+        ],
+        [
+          "1972",
+          "Mwanzo wa Olimpiki wa wanaume ukumbini"
+        ],
+        [
+          "1976",
+          "Mwanzo wa Olimpiki wa wanawake ukumbini"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  }
+}
