@@ -44873,6 +44873,52 @@
           "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
         ]
       ]
+    },
+    "it": {
+      "title": "Kayak",
+      "date": "Origini artiche tradizionali; 1866 (traguardo associativo)",
+      "place": "Regioni artiche; Londra, Regno Unito (1866)",
+      "overview": [
+        "Il kayak ha profonde radici tra i popoli indigeni dell'Artico, comprese le comunità inuit. La pratica ricreativa della pagaiata in Europa nel XIX secolo favorì la nascita dei club; il Royal Canoe Club fu fondato a Londra nel 1866. Il kayak moderno comprende escursionismo, kayak marino e discipline agonistiche."
+      ],
+      "rules": [
+        "Il kayak viene propulso con una pagaia a doppia pala. I formati ricreativi e agonistici variano notevolmente; sono importanti la preparazione, i dispositivi di galleggiamento e le condizioni adeguate."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Fondazione del Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Caiaque",
+      "date": "Origens tradicionais no Ártico; 1866 (marco associativo)",
+      "place": "Regiões árticas; Londres, Reino Unido (1866)",
+      "overview": [
+        "O caiaque tem raízes profundas entre os povos indígenas do Ártico, incluindo as comunidades inuítes. A prática recreativa da canoagem na Europa do século XIX favoreceu a criação de clubes; o Royal Canoe Club foi fundado em Londres em 1866. A prática moderna inclui passeios, caiaque de mar e disciplinas competitivas."
+      ],
+      "rules": [
+        "O caiaque é propulsionado com uma pagaia de duas pás. Os formatos recreativos e competitivos variam consideravelmente; a formação, os dispositivos de flutuação e as condições adequadas são importantes."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Fundação do Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
     }
   },
   "Sailing": {
@@ -45113,6 +45159,60 @@
           "https://www.sailing.org/inside-world-sailing/organisation/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Vela",
+      "date": "1900",
+      "place": "Parigi, Francia (debutto olimpico)",
+      "overview": [
+        "La vela si evolse dalla navigazione pratica e dalle regate ricreative. Le competizioni olimpiche iniziarono nel 1900 e nel 1907 fu istituito a Parigi un organismo internazionale di governo. I progetti delle imbarcazioni e le classi agonistiche si sono evoluti notevolmente."
+      ],
+      "rules": [
+        "Gli equipaggi sfruttano la forza del vento per percorrere un tracciato segnalato. Le regate di flotta e il match racing usano sistemi di punteggio diversi; meteo e scelte tattiche sono fondamentali."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debutto olimpico"
+        ],
+        [
+          "1907",
+          "Istituzione dell'organismo internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Vela",
+      "date": "1900",
+      "place": "Paris, França (estreia olímpica)",
+      "overview": [
+        "A vela evoluiu da navegação prática e das regatas recreativas. A competição olímpica começou em 1900 e um organismo regulador internacional foi estabelecido em Paris em 1907. Os projetos das embarcações e as classes competitivas evoluíram consideravelmente."
+      ],
+      "rules": [
+        "As tripulações utilizam a força do vento para percorrer um circuito assinalado. As regatas de frota e o match racing utilizam formatos de pontuação diferentes; a meteorologia e as decisões táticas são fundamentais."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Estreia olímpica"
+        ],
+        [
+          "1907",
+          "Criação do organismo regulador internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
     }
   },
   "Stand-up paddleboarding": {
@@ -45309,6 +45409,52 @@
         [
           "2012",
           "Primer campeonato mundial de la ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Stand up paddle (SUP)",
+      "date": "2012 (traguardo dei campionati mondiali)",
+      "place": "Hawaii e sviluppo internazionale",
+      "overview": [
+        "Remare in piedi su una tavola ha precedenti in diverse culture. Il SUP moderno è stato ampiamente associato alla cultura surfistica hawaiana e si è sviluppato in discipline di gara e di surf sulle onde. La ISA organizzò il suo primo campionato mondiale nel 2012."
+      ],
+      "rules": [
+        "Gli atleti stanno in piedi su una tavola e usano una pagaia. Le gare premiano la velocità di arrivo, mentre il SUP surf valuta la conduzione sulle onde. Sono importanti i dispositivi di galleggiamento e le condizioni adeguate."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Primo campionato mondiale ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Stand up paddle (SUP)",
+      "date": "2012 (marco dos campeonatos mundiais)",
+      "place": "Havai e desenvolvimento internacional",
+      "overview": [
+        "Remar de pé sobre uma prancha tem precedentes em várias culturas. O SUP moderno ficou amplamente associado à cultura do surf havaiano e desenvolveu-se em disciplinas de corrida e de surf nas ondas. A ISA organizou o seu primeiro campeonato mundial em 2012."
+      ],
+      "rules": [
+        "Os atletas permanecem de pé numa prancha e utilizam uma pagaia. As corridas premiam a rapidez de chegada, enquanto o SUP surf avalia o desempenho nas ondas. Os dispositivos de flutuação e as condições adequadas são importantes."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Primeiro campeonato mundial da ISA"
         ]
       ],
       "sources": [
@@ -45521,6 +45667,52 @@
           "https://www.usawaterski.org/about-us"
         ]
       ]
+    },
+    "it": {
+      "title": "Sci nautico",
+      "date": "1922",
+      "place": "Lago Pepin, Minnesota, Stati Uniti",
+      "overview": [
+        "Ralph Samuelson fu un pioniere dello sci nautico moderno in Minnesota nel 1922. Le esibizioni contribuirono a diffondere l'attività nei decenni successivi e le competizioni organizzate si svilupparono insieme alla nautica da diporto a motore."
+      ],
+      "rules": [
+        "Un'imbarcazione traina un atleta su sci specializzati. Le discipline tradizionali comprendono slalom, figure e salto, con diverse regole di punteggio. Sono essenziali acque designate e supervisione qualificata."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson dimostra lo sci nautico"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Esqui aquático",
+      "date": "1922",
+      "place": "Lago Pepin, Minnesota, Estados Unidos",
+      "overview": [
+        "Ralph Samuelson foi pioneiro do esqui aquático moderno no Minnesota em 1922. As demonstrações ajudaram a popularizar a atividade nas décadas seguintes e as competições organizadas desenvolveram-se juntamente com a navegação recreativa a motor."
+      ],
+      "rules": [
+        "Uma embarcação reboca um atleta sobre esquis especializados. As disciplinas tradicionais incluem slalom, figuras e saltos, com regras de pontuação distintas. São essenciais águas designadas e supervisão qualificada."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson demonstra o esqui aquático"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
     }
   },
   "Wakeboarding": {
@@ -45717,6 +45909,52 @@
         [
           "1985",
           "Desarrollo del Skurfer"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Wakeboard",
+      "date": "1985 (traguardo dello sviluppo)",
+      "place": "California, Stati Uniti",
+      "overview": [
+        "Il wakeboard nacque dall'incontro tra surf e sci nautico. Nel 1985 Tony Finn sviluppò lo Skurfer, un importante passo nell'evoluzione delle tavole moderne. Le successive modifiche dell'attrezzatura e le competizioni consolidarono la disciplina."
+      ],
+      "rules": [
+        "Gli atleti si muovono su una tavola trainata da un'imbarcazione o da un impianto a cavo. Le gare con giudici valutano le figure controllate e la loro esecuzione. Sono importanti attrezzature di sicurezza e strutture sorvegliate."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Sviluppo dello Skurfer"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Wakeboard",
+      "date": "1985 (marco do desenvolvimento)",
+      "place": "Califórnia, Estados Unidos",
+      "overview": [
+        "O wakeboard combinou influências do surf e do esqui aquático. Tony Finn desenvolveu o Skurfer em 1985, um passo importante na evolução das pranchas modernas. Alterações posteriores do equipamento e as competições consolidaram a modalidade."
+      ],
+      "rules": [
+        "Os atletas deslocam-se numa prancha rebocada por uma embarcação ou um sistema de cabos. As provas com juízes avaliam as manobras controladas e a sua execução. São importantes equipamentos de segurança e instalações supervisionadas."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Desenvolvimento do Skurfer"
         ]
       ],
       "sources": [
@@ -45965,6 +46203,60 @@
           "https://www.cmas.by/sport.php?id=4&lang=en"
         ]
       ]
+    },
+    "it": {
+      "title": "Nuoto pinnato",
+      "date": "1967 (traguardo dei campionati europei)",
+      "place": "Angera, Italia",
+      "overview": [
+        "Il nuoto pinnato si sviluppò insieme agli sport subacquei e al miglioramento delle pinne. Un campionato europeo di attività subacquee nel 1967 incluse il nuoto pinnato. Nel 1969 seguirono campionati europei dedicati alla disciplina."
+      ],
+      "rules": [
+        "Gli atleti gareggiano con pinne o monopinna in piscina e in acque libere. Le regole variano secondo la disciplina. Le prove subacquee richiedono supervisione qualificata per la sicurezza."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Campionato europeo di attività subacquee"
+        ],
+        [
+          "1969",
+          "Campionato europeo autonomo di nuoto pinnato"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Natação com barbatanas",
+      "date": "1967 (marco dos campeonatos europeus)",
+      "place": "Angera, Itália",
+      "overview": [
+        "A natação com barbatanas desenvolveu-se juntamente com os desportos subaquáticos e o aperfeiçoamento das barbatanas. Um campeonato europeu de atividades subaquáticas em 1967 incluiu esta modalidade. Em 1969 seguiram-se campeonatos europeus específicos."
+      ],
+      "rules": [
+        "Os atletas competem com barbatanas ou monobarbatana em piscina e em águas abertas. As regras variam conforme a disciplina. As provas subaquáticas exigem supervisão de segurança qualificada."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Campeonato europeu de atividades subaquáticas"
+        ],
+        [
+          "1969",
+          "Campeonato europeu específico de natação com barbatanas"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
     }
   },
   "Dragon boat racing": {
@@ -46161,6 +46453,52 @@
         [
           "1991",
           "Fundación de la IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Gare di dragon boat",
+      "date": "Antiche tradizioni cinesi; 1991 (IDBF)",
+      "place": "Cina; Hong Kong (federazione internazionale)",
+      "overview": [
+        "Le gare di dragon boat hanno una lunga tradizione nelle festività cinesi, legata alla commemorazione di Qu Yuan. Le competizioni internazionali moderne si svilupparono nel XX secolo. La IDBF fu fondata a Hong Kong nel 1991."
+      ],
+      "rules": [
+        "Gli equipaggi pagaiano su lunghe imbarcazioni con ritmo coordinato, accompagnati da un tamburino e un timoniere. Distanze di gara e dimensioni degli equipaggi dipendono dalla classe."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Fondazione della IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Corridas de barcos-dragão",
+      "date": "Antigas tradições chinesas; 1991 (IDBF)",
+      "place": "China; Hong Kong (federação internacional)",
+      "overview": [
+        "As corridas de barcos-dragão têm uma longa tradição nas festividades chinesas, associada à comemoração de Qu Yuan. As competições internacionais modernas desenvolveram-se no século XX. A IDBF foi fundada em Hong Kong em 1991."
+      ],
+      "rules": [
+        "As tripulações remam em embarcações compridas com ritmo coordenado, acompanhadas por um tocador de tambor e um timoneiro. As distâncias e a dimensão das tripulações dependem da classe."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Fundação da IDBF"
         ]
       ],
       "sources": [
@@ -46409,6 +46747,60 @@
           "https://internationalrafting.com/about/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Rafting",
+      "date": "Fine degli anni 1980 (traguardo agonistico internazionale)",
+      "place": "Sviluppo internazionale",
+      "overview": [
+        "Il viaggio su zattere precede lo sport ricreativo in acque mosse. Le moderne imbarcazioni gonfiabili ampliarono la pratica ricreativa sui fiumi e alla fine degli anni Ottanta nacquero eventi internazionali. Nel 1998 il congresso della IRF approvò standard formali per la formazione delle guide."
+      ],
+      "rules": [
+        "Gli equipaggi pagaiano su gommoni lungo i fiumi. I formati agonistici comprendono sprint, slalom e discesa fluviale. Guide qualificate, attrezzatura adeguata e pianificazione della sicurezza sono essenziali."
+      ],
+      "timeline": [
+        [
+          "Fine degli anni 1980",
+          "Primi eventi internazionali"
+        ],
+        [
+          "1998",
+          "Approvazione del sistema IRF di formazione delle guide"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Rafting",
+      "date": "Final da década de 1980 (marco competitivo internacional)",
+      "place": "Desenvolvimento internacional",
+      "overview": [
+        "As viagens em jangadas antecedem o desporto recreativo de águas bravas. As embarcações insufláveis modernas alargaram a prática recreativa nos rios e os eventos internacionais de rafting surgiram no final da década de 1980. Em 1998, o congresso da IRF aprovou normas formais de formação de guias."
+      ],
+      "rules": [
+        "As tripulações remam em botes insufláveis nos rios. Os formatos competitivos incluem sprint, slalom e descida de rio. Guias qualificados, equipamento adequado e planeamento da segurança são essenciais."
+      ],
+      "timeline": [
+        [
+          "Final da década de 1980",
+          "Primeiros eventos internacionais"
+        ],
+        [
+          "1998",
+          "Aprovação do sistema de formação de guias da IRF"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
     }
   },
   "Squash": {
@@ -46641,6 +47033,60 @@
         [
           "1967",
           "Creación de la federación internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Squash",
+      "date": "Intorno al 1830",
+      "place": "Harrow School, Inghilterra",
+      "overview": [
+        "Lo squash si sviluppò dal più antico gioco del rackets presso la Harrow School. Una palla più morbida produceva rimbalzi diversi e favorì uno stile di gioco distintivo. Nel 1967 fu costituita una federazione internazionale per governare lo sport."
+      ],
+      "rules": [
+        "I giocatori colpiscono a turno la palla contro la parete frontale entro i limiti del campo. La palla può toccare altre pareti e deve essere rinviata prima del secondo rimbalzo a terra. Le partite adottano il sistema di punteggio a ogni scambio secondo le regole moderne."
+      ],
+      "timeline": [
+        [
+          "Intorno al 1830",
+          "Primo sviluppo a Harrow"
+        ],
+        [
+          "1967",
+          "Istituzione della federazione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Squash",
+      "date": "Por volta de 1830",
+      "place": "Harrow School, Inglaterra",
+      "overview": [
+        "O squash desenvolveu-se a partir do antigo jogo de rackets na Harrow School. Uma bola mais macia produzia ressaltos diferentes e favoreceu um estilo de jogo distinto. Em 1967 foi constituída uma federação internacional para regular o desporto."
+      ],
+      "rules": [
+        "Os jogadores batem alternadamente a bola contra a parede frontal dentro dos limites do campo. A bola pode tocar noutras paredes e deve ser devolvida antes do segundo ressalto no chão. As regras modernas atribuem um ponto em cada troca de bola."
+      ],
+      "timeline": [
+        [
+          "Por volta de 1830",
+          "Desenvolvimento inicial em Harrow"
+        ],
+        [
+          "1967",
+          "Criação da federação internacional"
         ]
       ],
       "sources": [
@@ -46889,6 +47335,60 @@
           "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
         ]
       ]
+    },
+    "it": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Messico",
+      "overview": [
+        "Enrique Corcuera costruì un campo chiuso ad Acapulco nel 1969, segnando l'inizio del padel moderno. Il gioco si diffuse in Spagna e in altri paesi. Nel 2005 fu istituito un circuito mondiale professionistico."
+      ],
+      "rules": [
+        "Il padel si gioca generalmente in doppio con racchette a superficie piena su un campo delimitato da pareti. Le pareti fanno parte del gioco secondo regole specifiche e il punteggio si basa sul tennis."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera crea il campo moderno"
+        ],
+        [
+          "2005",
+          "Istituzione del Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, México",
+      "overview": [
+        "Enrique Corcuera construiu um campo fechado em Acapulco em 1969, marcando o início do padel moderno. O jogo difundiu-se por Espanha e outros países. Em 2005 foi criado um circuito mundial profissional."
+      ],
+      "rules": [
+        "O padel joga-se normalmente em pares, com raquetes de superfície sólida num campo delimitado por paredes. As paredes fazem parte do jogo segundo regras específicas e a pontuação baseia-se no ténis."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera cria o campo moderno"
+        ],
+        [
+          "2005",
+          "Criação do Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
     }
   },
   "Pickleball": {
@@ -47085,6 +47585,52 @@
         [
           "1965",
           "Creación del juego en la isla de Bainbridge"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, Stati Uniti",
+      "overview": [
+        "Joel Pritchard, Bill Bell e Barney McCallum svilupparono il pickleball nel 1965 come gioco ricreativo familiare. Combinando elementi di diversi sport di racchetta, acquisì in seguito regole standardizzate e tornei organizzati."
+      ],
+      "rules": [
+        "In singolo o in doppio si usano racchette a superficie piena e una palla perforata su un campo di piccole dimensioni. La regola dei due rimbalzi e la zona di non-volée vicino alla rete distinguono il gioco."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Creazione del gioco a Bainbridge Island"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, Estados Unidos",
+      "overview": [
+        "Joel Pritchard, Bill Bell e Barney McCallum desenvolveram o pickleball em 1965 como jogo recreativo familiar. Combinando elementos de vários desportos de raquete, adquiriu posteriormente regras padronizadas e torneios organizados."
+      ],
+      "rules": [
+        "Em singulares ou pares, os jogadores usam raquetes de superfície sólida e uma bola perfurada num campo pequeno. A regra dos dois ressaltos e a zona de não-vólei junto à rede distinguem o jogo."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Criação do jogo em Bainbridge Island"
         ]
       ],
       "sources": [
@@ -47333,6 +47879,60 @@
           "https://racquetball.eu/the-game/history-of-racquetball/"
         ]
       ]
+    },
+    "it": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, Stati Uniti",
+      "overview": [
+        "Joe Sobek sviluppò nel 1950 una racchetta corta incordata per creare un nuovo gioco su campo al coperto. L'organizzazione internazionale seguì nel 1979."
+      ],
+      "rules": [
+        "I giocatori colpiscono a turno la palla contro la parete frontale prima del suo secondo rimbalzo a terra."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Sviluppo della racchetta"
+        ],
+        [
+          "1979",
+          "Fondazione della federazione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, Estados Unidos",
+      "overview": [
+        "Joe Sobek desenvolveu uma raquete curta com cordas em 1950 para criar um novo jogo de recinto coberto. A organização internacional seguiu-se em 1979."
+      ],
+      "rules": [
+        "Os jogadores batem alternadamente a bola contra a parede frontal antes do segundo ressalto no chão."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Desenvolvimento da raquete"
+        ],
+        [
+          "1979",
+          "Fundação da federação internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
     }
   },
   "Lawn bowls": {
@@ -47529,6 +48129,52 @@
         [
           "Siglo XIX",
           "Organización de los clubes modernos"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Bocce su prato (lawn bowls)",
+      "date": "Medioevo; organizzazione moderna nel XIX secolo",
+      "place": "Isole britanniche",
+      "overview": [
+        "Le bocce su prato si svilupparono dai giochi tradizionali europei con le bocce. I club britannici contribuirono a preservare e standardizzare il moderno gioco su prato nel XIX secolo."
+      ],
+      "rules": [
+        "I giocatori fanno rotolare bocce a traiettoria curva verso una piccola palla bersaglio detta jack. I punti premiano la vicinanza al bersaglio."
+      ],
+      "timeline": [
+        [
+          "XIX secolo",
+          "Organizzazione moderna dei club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Bowls de relva",
+      "date": "Período medieval; organização moderna no século XIX",
+      "place": "Ilhas Britânicas",
+      "overview": [
+        "O bowls de relva desenvolveu-se a partir de jogos tradicionais europeus de bolas. Os clubes britânicos ajudaram a preservar e padronizar o jogo moderno na relva durante o século XIX."
+      ],
+      "rules": [
+        "Os jogadores fazem rolar bolas de trajetória curva em direção a uma pequena bola-alvo chamada jack. Os pontos premiam a proximidade ao alvo."
+      ],
+      "timeline": [
+        [
+          "Século XIX",
+          "Organização moderna dos clubes"
         ]
       ],
       "sources": [
@@ -47777,6 +48423,60 @@
           "https://www.fis-ski.com/ski-jumping"
         ]
       ]
+    },
+    "it": {
+      "title": "Salto con gli sci",
+      "date": "XIX secolo; 1924 (Olimpiadi)",
+      "place": "Norvegia; Chamonix, Francia (1924)",
+      "overview": [
+        "Il salto con gli sci si sviluppò in Norvegia a partire dallo sci tradizionale e dalle gare organizzate di salto. Entrò nei primi Giochi olimpici invernali nel 1924. Attrezzature, progettazione dei trampolini e criteri di giudizio si evolsero durante il XX secolo."
+      ],
+      "rules": [
+        "I risultati combinano distanza del salto e stile, con regole di compensazione nelle competizioni pertinenti. Gli atleti gareggiano su trampolini specializzati."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Debutto olimpico"
+        ],
+        [
+          "2014",
+          "Debutto olimpico femminile"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Saltos de esqui",
+      "date": "Século XIX; 1924 (Jogos Olímpicos)",
+      "place": "Noruega; Chamonix, França (1924)",
+      "overview": [
+        "Os saltos de esqui desenvolveram-se na Noruega a partir do esqui tradicional e de concursos organizados de saltos. Entraram nos primeiros Jogos Olímpicos de Inverno em 1924. O equipamento, a conceção dos trampolins e os critérios de avaliação evoluíram durante o século XX."
+      ],
+      "rules": [
+        "Os resultados combinam distância do salto e estilo, com regras de compensação nas competições pertinentes. Os atletas competem em trampolins especializados."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Estreia olímpica"
+        ],
+        [
+          "2014",
+          "Estreia olímpica feminina"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
     }
   },
   "Nordic combined": {
@@ -47973,6 +48673,52 @@
         [
           "1924",
           "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Combinata nordica",
+      "date": "1924 (debutto olimpico)",
+      "place": "Norvegia; Chamonix, Francia",
+      "overview": [
+        "La combinata nordica nacque dalle gare sciistiche scandinave che mettevano alla prova sia il salto sia la resistenza. Fu inclusa nei primi Giochi olimpici invernali nel 1924. I formati moderni combinano i risultati di due discipline distinte."
+      ],
+      "rules": [
+        "Gli atleti competono nel salto con gli sci e nello sci di fondo. Nei formati a inseguimento, i punteggi del salto determinano l'ordine di partenza e i distacchi temporali."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Combinado nórdico",
+      "date": "1924 (estreia olímpica)",
+      "place": "Noruega; Chamonix, França",
+      "overview": [
+        "O combinado nórdico surgiu de competições escandinavas de esqui que testavam os saltos e a resistência. Foi incluído nos primeiros Jogos Olímpicos de Inverno em 1924. Os formatos modernos combinam os resultados de duas disciplinas distintas."
+      ],
+      "rules": [
+        "Os atletas competem em saltos de esqui e esqui de fundo. Nos formatos de perseguição, as pontuações dos saltos influenciam a ordem de partida e os intervalos de tempo."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Estreia olímpica"
         ]
       ],
       "sources": [
@@ -48221,6 +48967,60 @@
           "https://www.fis-ski.com/freestyle-freeski"
         ]
       ]
+    },
+    "it": {
+      "title": "Sci freestyle",
+      "date": "Anni 1960–1970; 1992 (debutto olimpico con medaglie)",
+      "place": "Nord America; Albertville, Francia (1992)",
+      "overview": [
+        "Lo sci freestyle nacque dallo sci espressivo e dalle competizioni acrobatiche in Nord America e in Europa. Le gobbe divennero una disciplina olimpica da medaglia nel 1992, seguite dai salti acrobatici nel 1994. Nuovi formati ampliarono successivamente lo sport."
+      ],
+      "rules": [
+        "Gobbe, salti acrobatici, ski cross e prove di freeski utilizzano diverse combinazioni di cronometraggio, valutazione dei giudici e posizione in gara."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Debutto olimpico con medaglie delle gobbe"
+        ],
+        [
+          "1994",
+          "Debutto olimpico dei salti acrobatici"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Esqui freestyle",
+      "date": "Décadas de 1960–1970; 1992 (estreia olímpica com medalhas)",
+      "place": "América do Norte; Albertville, França (1992)",
+      "overview": [
+        "O esqui freestyle surgiu do esqui expressivo e das competições acrobáticas na América do Norte e na Europa. Os moguls tornaram-se uma disciplina olímpica com medalhas em 1992, seguidos pelos saltos acrobáticos em 1994. Novos formatos alargaram posteriormente o desporto."
+      ],
+      "rules": [
+        "Moguls, saltos acrobáticos, ski cross e provas de freeski utilizam diferentes combinações de cronometragem, avaliação por juízes e posição na corrida."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Estreia olímpica com medalhas dos moguls"
+        ],
+        [
+          "1994",
+          "Estreia olímpica dos saltos acrobáticos"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
     }
   },
   "Short track speed skating": {
@@ -48453,6 +49253,60 @@
         [
           "2022",
           "Debut olímpico del relevo mixto"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Pattinaggio di velocità su pista corta",
+      "date": "1992 (debutto olimpico con medaglie)",
+      "place": "Nord America; Albertville, Francia",
+      "overview": [
+        "Lo short track si sviluppò attraverso gare di pattinaggio al coperto con partenza in gruppo, soprattutto in Nord America. Le competizioni internazionali crebbero nel XX secolo. Divenne una disciplina olimpica da medaglia nel 1992."
+      ],
+      "rules": [
+        "I pattinatori gareggiano insieme su una pista ovale di ghiaccio di dimensioni ridotte. Le gare individuali e le staffette richiedono velocità, posizionamento e rispetto delle regole sul contatto."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Debutto olimpico con medaglie"
+        ],
+        [
+          "2022",
+          "Debutto olimpico della staffetta mista"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Patinagem de velocidade em pista curta",
+      "date": "1992 (estreia olímpica com medalhas)",
+      "place": "América do Norte; Albertville, França",
+      "overview": [
+        "O short track desenvolveu-se a partir de corridas de patinagem em recinto coberto com partida em grupo, sobretudo na América do Norte. A competição internacional cresceu durante o século XX. Tornou-se modalidade olímpica com medalhas em 1992."
+      ],
+      "rules": [
+        "Os patinadores competem juntos numa pista oval de gelo de pequenas dimensões. As provas individuais e as estafetas exigem velocidade, posicionamento e cumprimento das regras de contacto."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Estreia olímpica com medalhas"
+        ],
+        [
+          "2022",
+          "Estreia olímpica da estafeta mista"
         ]
       ],
       "sources": [
@@ -48701,6 +49555,60 @@
           "https://www.ibsf.org/"
         ]
       ]
+    },
+    "it": {
+      "title": "Skeleton",
+      "date": "1928 (debutto olimpico)",
+      "place": "St. Moritz, Svizzera",
+      "overview": [
+        "Lo skeleton si sviluppò dalle gare ricreative di slitte nelle Alpi svizzere. Comparve ai Giochi olimpici invernali del 1928 e del 1948 a St. Moritz e tornò nel programma nel 2002."
+      ],
+      "rules": [
+        "Gli atleti scendono lungo una pista refrigerata sdraiati a faccia in giù, con la testa in avanti, su una slitta specializzata. I tempi complessivi delle discese determinano i risultati."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Debutto olimpico"
+        ],
+        [
+          "2002",
+          "Ritorno olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Skeleton",
+      "date": "1928 (estreia olímpica)",
+      "place": "St. Moritz, Suíça",
+      "overview": [
+        "O skeleton desenvolveu-se a partir de corridas recreativas de trenós nos Alpes suíços. Esteve presente nos Jogos Olímpicos de Inverno de 1928 e 1948 em St. Moritz e regressou ao programa em 2002."
+      ],
+      "rules": [
+        "Os atletas descem uma pista refrigerada deitados de bruços, com a cabeça para a frente, num trenó especializado. A soma dos tempos das descidas determina os resultados."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Estreia olímpica"
+        ],
+        [
+          "2002",
+          "Regresso olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
     }
   },
   "Luge": {
@@ -48941,6 +49849,60 @@
           "https://www.fil-luge.org/en/about-fil/history"
         ]
       ]
+    },
+    "it": {
+      "title": "Slittino",
+      "date": "XIX secolo; 1964 (debutto olimpico)",
+      "place": "Europa alpina; Innsbruck, Austria",
+      "overview": [
+        "Lo slittino si sviluppò dalla pratica tradizionale della slitta e dalle gare organizzate nelle Alpi. La federazione internazionale FIL fu fondata nel 1957 e lo slittino entrò nei Giochi olimpici invernali nel 1964."
+      ],
+      "rules": [
+        "Gli atleti scendono su una pista appositamente progettata con i piedi in avanti su una slitta. I risultati dipendono dal tempo impiegato nelle discese previste."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Fondazione della FIL"
+        ],
+        [
+          "1964",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Luge",
+      "date": "Século XIX; 1964 (estreia olímpica)",
+      "place": "Europa alpina; Innsbruck, Áustria",
+      "overview": [
+        "O luge desenvolveu-se a partir do uso tradicional de trenós e de corridas organizadas nos Alpes. A federação internacional FIL foi fundada em 1957 e o luge entrou nos Jogos Olímpicos de Inverno em 1964."
+      ],
+      "rules": [
+        "Os atletas descem uma pista especialmente concebida num trenó, com os pés para a frente. Os resultados dependem do tempo decorrido nas descidas previstas."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Fundação da FIL"
+        ],
+        [
+          "1964",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
     }
   },
   "Ski mountaineering": {
@@ -49145,6 +50107,52 @@
           "https://www.ismf-ski.org/"
         ]
       ]
+    },
+    "it": {
+      "title": "Sci alpinismo",
+      "date": "XX secolo (gare organizzate)",
+      "place": "Alpi europee",
+      "overview": [
+        "Lo sci alpinismo si sviluppò dagli spostamenti pratici in montagna durante l'inverno e dalle escursioni alpine. Le gare di resistenza organizzate e la gestione internazionale contribuirono a stabilire i formati agonistici."
+      ],
+      "rules": [
+        "Gli atleti salgono e scendono lungo percorsi montani con sci specializzati, affrontando alcuni tratti a piedi. I formati di gara variano; la sicurezza in montagna e rispetto alle valanghe è essenziale."
+      ],
+      "timeline": [
+        [
+          "XX secolo",
+          "Sviluppo delle gare organizzate"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Esqui de montanha",
+      "date": "Século XX (corridas organizadas)",
+      "place": "Alpes europeus",
+      "overview": [
+        "O esqui de montanha desenvolveu-se a partir das deslocações práticas de inverno nas montanhas e das excursões alpinas. As corridas de resistência organizadas e a regulamentação internacional ajudaram a estabelecer formatos competitivos."
+      ],
+      "rules": [
+        "Os atletas sobem e descem percursos de montanha com esquis especializados, percorrendo algumas secções a pé. Os formatos de corrida variam; a segurança na montanha e face a avalanches é essencial."
+      ],
+      "timeline": [
+        [
+          "Século XX",
+          "Desenvolvimento das corridas organizadas"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
     }
   },
   "Ice climbing": {
@@ -49341,6 +50349,52 @@
         [
           "Siglo XX",
           "Desarrollo de la disciplina competitiva"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Arrampicata su ghiaccio",
+      "date": "XX secolo",
+      "place": "Regioni alpine; sviluppo internazionale",
+      "overview": [
+        "L'arrampicata su ghiaccio si sviluppò dall'alpinismo sui ghiacciai e sulle cascate ghiacciate. Attrezzature specializzate e strutture artificiali da competizione contribuirono a definire i formati sportivi. La UIAA organizza competizioni internazionali di arrampicata su ghiaccio."
+      ],
+      "rules": [
+        "Le prove di difficoltà valutano l'avanzamento lungo un percorso, mentre quelle di velocità confrontano i tempi di completamento. Sono essenziali formazione specialistica e sistemi di sicurezza controllati."
+      ],
+      "timeline": [
+        [
+          "XX secolo",
+          "Sviluppo della disciplina agonistica"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Escalada no gelo",
+      "date": "Século XX",
+      "place": "Regiões alpinas; desenvolvimento internacional",
+      "overview": [
+        "A escalada no gelo desenvolveu-se a partir do montanhismo em glaciares e cascatas congeladas. Equipamentos especializados e estruturas artificiais de competição ajudaram a estabelecer formatos desportivos. A UIAA organiza competições internacionais de escalada no gelo."
+      ],
+      "rules": [
+        "As provas de dificuldade avaliam o progresso ao longo de uma via, enquanto as de velocidade comparam os tempos de conclusão. A formação especializada e os sistemas de segurança controlados são essenciais."
+      ],
+      "timeline": [
+        [
+          "Século XX",
+          "Desenvolvimento da disciplina competitiva"
         ]
       ],
       "sources": [
@@ -49581,6 +50635,60 @@
         [
           "1955",
           "Fundación de la federación internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Bandy",
+      "date": "1891 (codificazione inglese)",
+      "place": "Inghilterra; Europa settentrionale",
+      "overview": [
+        "Il bandy si sviluppò da precedenti giochi con bastone e palla praticati sul ghiaccio. Le regole inglesi furono codificate nel 1891, mentre lo sport si affermò particolarmente nei paesi nordici. La federazione internazionale fu fondata nel 1955."
+      ],
+      "rules": [
+        "Squadre di undici giocatori pattinano su un ampio campo ghiacciato e usano bastoni per mandare la palla nella porta avversaria."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Codificazione delle regole inglesi"
+        ],
+        [
+          "1955",
+          "Fondazione della federazione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Bandy",
+      "date": "1891 (codificação inglesa)",
+      "place": "Inglaterra; Norte da Europa",
+      "overview": [
+        "O bandy desenvolveu-se a partir de antigos jogos de taco e bola praticados no gelo. As regras inglesas foram codificadas em 1891, enquanto o desporto se estabeleceu especialmente nos países nórdicos. A federação internacional foi fundada em 1955."
+      ],
+      "rules": [
+        "Equipas de onze jogadores patinam num grande campo de gelo e utilizam tacos para colocar a bola na baliza adversária."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Codificação das regras inglesas"
+        ],
+        [
+          "1955",
+          "Fundação da federação internacional"
         ]
       ],
       "sources": [
