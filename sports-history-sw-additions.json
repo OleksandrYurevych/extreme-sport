@@ -4002,5 +4002,781 @@
         ]
       ]
     }
+  },
+  "Ultimate": {
+    "sw": {
+      "title": "Ultimate (mchezo wa diski inayoruka)",
+      "date": "1968 (mchezo wa kwanza unaojulikana)",
+      "place": "Maplewood, New Jersey, Marekani",
+      "overview": [
+        "Wanafunzi wa Columbia High School walibuni mchezo wa timu kwa kutumia diski inayoruka mwishoni mwa miaka ya 1960. Mechi ya kwanza inayojulikana ilifanyika mwaka 1968. Timu za vyuo na baadaye ubingwa wa kimataifa zilipanua ushiriki, huku zikisisitiza wajibu wa wachezaji na mchezo wa haki."
+      ],
+      "rules": [
+        "Timu hupata alama kwa kudaka diski katika eneo la mwisho la mpinzani. Mchezaji mwenye diski hawezi kukimbia nayo. Spirit of the Game inasisitiza mchezo wa haki na wachezaji kujisimamia wenyewe."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Mchezo wa kwanza unaojulikana"
+        ],
+        [
+          "1986",
+          "Ubingwa wa dunia wa timu za kitaifa chini ya WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "sw": {
+      "title": "Mieleka ya Kigiriki-Kirumi",
+      "date": "Karne ya 19; 1896 (mwanzo katika Olimpiki)",
+      "place": "Ulaya bara; Athens, Ugiriki (1896)",
+      "overview": [
+        "Licha ya jina lake, mtindo wa kisasa wa Kigiriki-Kirumi uliibuka kutoka mapokeo ya mieleka ya Ulaya badala ya kuiga moja kwa moja mashindano ya kale. Ulionekana katika Olimpiki za kwanza za kisasa mwaka 1896 na ukarejea kabisa kwenye mpango mwaka 1908."
+      ],
+      "rules": [
+        "Wanamieleka hulenga kumlaza mpinzani mabega kwenye mkeka au kushinda kwa pointi. Kushika chini ya kiuno na kutumia miguu kikamilifu dhidi ya mpinzani ni marufuku katika mtindo huu."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo katika Olimpiki za kisasa"
+        ],
+        [
+          "1908",
+          "Kurejea kabisa katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "sw": {
+      "title": "Mieleka ya mtindo huru",
+      "date": "1904 (mwanzo katika Olimpiki)",
+      "place": "Uingereza na Amerika Kaskazini; St. Louis, Marekani (1904)",
+      "overview": [
+        "Mieleka ya kisasa ya mtindo huru ilikua kutokana na mapokeo kadhaa ya mieleka, hasa catch wrestling nchini Uingereza na Amerika Kaskazini. Ilionekana katika Olimpiki za St. Louis mwaka 1904. Kanuni za kimataifa baadaye zilitofautisha mtindo huru na mieleka ya Kigiriki-Kirumi; mtindo huru wa wanawake uliingia Olimpiki mwaka 2004."
+      ],
+      "rules": [
+        "Wanamieleka hupata alama kwa kumwangusha mpinzani kwa udhibiti, kumweka mgongo katika hali ya hatari na vitendo vingine vinavyoruhusiwa, au kushinda kwa kumlaza mabega. Tofauti na mtindo wa Kigiriki-Kirumi, mtindo huru huruhusu mashambulizi yanayohusisha miguu kwa mujibu wa kanuni."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Mwanzo wa wanaume katika Olimpiki"
+        ],
+        [
+          "2004",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "sw": {
+      "title": "Kendo",
+      "date": "1952 (shirikisho baada ya vita); 1970 (shirikisho la kimataifa)",
+      "place": "Japani",
+      "overview": [
+        "Kendo ilikua kutoka shule za sanaa ya upanga za Japani. Mazoezi kwa panga za mianzi na mavazi ya kujikinga yalibadilika kwa karne nyingi. All Japan Kendo Federation ilianzishwa mwaka 1952 na kusaidia ufufuaji baada ya vita; shirikisho la kimataifa na ubingwa wa kwanza wa dunia vilifuata mwaka 1970."
+      ],
+      "rules": [
+        "Washiriki hushindana kwa panga za mianzi na mavazi ya kujikinga, wakilenga mapigo halali chini ya kanuni kali za michezo. Adabu, nidhamu na mazoezi yaliyodhibitiwa ni msingi wa mapokeo haya."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "All Japan Kendo Federation yaanzishwa"
+        ],
+        [
+          "1970",
+          "FIK na ubingwa wa kwanza wa dunia"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "sw": {
+      "title": "Wushu",
+      "date": "Mizizi ya kale ya China; 1990 (shirikisho la kimataifa)",
+      "place": "China",
+      "overview": [
+        "Wushu inajumuisha sanaa mbalimbali za mapambano za China zenye historia ndefu ya mazoezi ya mwili, shughuli za kitamaduni na maonyesho. Katika karne ya 20 miundo sanifu ya mashindano ilikua. Mashindano ya kimataifa ya mwaliko yalifanyika Xi'an mwaka 1985 na IWUF ikaanzishwa mwaka 1990."
+      ],
+      "rules": [
+        "Wushu ya kisasa ya michezo inajumuisha taolu, mfululizo wa mienendo unaohukumiwa, na sanda, mashindano ya mapambano yanayodhibitiwa. Mahitaji ya kiufundi, alama na kanuni za usalama hutofautiana kati ya taaluma hizi."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Mashindano ya kimataifa ya mwaliko Xi'an"
+        ],
+        [
+          "1990",
+          "IWUF yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
+  },
+  "Savate": {
+    "sw": {
+      "title": "Savate (ndondi za Kifaransa)",
+      "date": "Karne ya 19",
+      "place": "Ufaransa",
+      "overview": [
+        "Ndondi za Kifaransa zilikua kutoka mapokeo maarufu ya mapambano ya Ufaransa na shule za ndondi za karne ya 19. Uratibu wa kimataifa ulifuata kwa kuanzishwa kwa shirikisho mwaka 1985."
+      ],
+      "rules": [
+        "Mapambano ya michezo hutumia ngumi na mateke yanayodhibitiwa, vifaa vya kujikinga na madaraja ya uzito. Assaut husisitiza mgusano uliodhibitiwa; combat huruhusu mgusano mkali zaidi chini ya kanuni."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "sw": {
+      "title": "Capoeira",
+      "date": "Enzi ya ukoloni; 2014 (utambuzi wa UNESCO)",
+      "place": "Brazil",
+      "overview": [
+        "Capoeira ilikua miongoni mwa jamii za Waafrika-Brazil, ikichanganya sanaa ya mapambano, muziki, mienendo na utambulisho wa kitamaduni. Tarehe yake halisi ya asili haijulikani. UNESCO iliingiza duara la capoeira katika orodha yake mwaka 2014."
+      ],
+      "rules": [
+        "Washiriki huingiliana katika duara linaloitwa roda, wakisindikizwa na muziki na nyimbo. Mitindo na miundo ya mashindano hutofautiana; shughuli hii ya kitamaduni haikomei kwenye michezo."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Duara la capoeira laorodheshwa na UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "sw": {
+      "title": "Pankration",
+      "date": "648 KK",
+      "place": "Olympia, Ugiriki ya kale",
+      "overview": [
+        "Pankration ya kale ilichanganya mieleka na ndondi na kuingia katika sherehe za Olimpiki mwaka 648 KK. Ufufuaji wa kisasa wa mchezo unatofautiana na mashindano ya kale na hutumia kanuni za sasa za usalama."
+      ],
+      "rules": [
+        "Miundo ya kisasa huchanganya mapigo na mieleka inayodhibitiwa. Kanuni hutofautiana kwa shirika linalosimamia; mazoea ya kale si viwango vya kisasa vya usalama."
+      ],
+      "timeline": [
+        [
+          "648 BCE",
+          "Mwanzo katika Olimpiki za kale"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
+  },
+  "Aikido": {
+    "sw": {
+      "title": "Aikido",
+      "date": "Karne ya 20",
+      "place": "Japani",
+      "overview": [
+        "Morihei Ueshiba alikuza aikido kutokana na mapokeo ya mapambano ya Japani na falsafa yake ya maelewano. Kobukan dojo ilifunguliwa mwaka 1931. Sanaa hiyo baadaye ilienea kimataifa kupitia shule na vyama."
+      ],
+      "rules": [
+        "Shule nyingi husisitiza mazoezi ya ushirikiano, mizani, mienendo inayodhibitiwa na adabu badala ya ushindani. Baadhi ya mitindo ina miundo ya mashindano."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Kobukan dojo yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "sw": {
+      "title": "Krav Maga",
+      "date": "Katikati ya karne ya 20",
+      "place": "Ulaya ya Kati na Israeli",
+      "overview": [
+        "Imi Lichtenfeld alichukua nafasi kuu katika kuendeleza Krav Maga kutokana na uzoefu wake wa mazoezi ya mwili na kujilinda. Mfumo huo ulikua Israeli na baadaye ukapanuliwa kuwa mafunzo kwa raia."
+      ],
+      "rules": [
+        "Krav Maga kimsingi ni mfumo wa kujilinda badala ya mchezo wa mashindano uliosanifishwa. Mitaala hutofautiana kati ya shule; mafunzo yanayosimamiwa husisitiza usalama na kuepuka migogoro isiyo ya lazima."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Kuenea kwa mafunzo kwa raia"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "sw": {
+      "title": "Cheerleading (maonyesho ya kuhamasisha timu)",
+      "date": "1898 (hatua ya awali ya uratibu)",
+      "place": "Minnesota, Marekani",
+      "overview": [
+        "Cheerleading iliyopangwa ilikua karibu na michezo ya vyuo vikuu vya Marekani. Chuo Kikuu cha Minnesota kinahusishwa na tukio muhimu la awali mwaka 1898. Mifululizo ya mienendo ya mashindano baadaye ilikua kuwa mchezo huru; ICU ilianzishwa mwaka 2004."
+      ],
+      "rules": [
+        "Timu hufanya mienendo iliyoratibiwa inayojumuisha miruko, dansi, saraksi na vipengele vya kikundi vinavyodhibitiwa. Uamuzi na mahitaji ya usalama hutofautiana kwa kitengo."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Hatua muhimu ya Minnesota"
+        ],
+        [
+          "2004",
+          "ICU yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "sw": {
+      "title": "Kuogelea katika maji ya wazi",
+      "date": "1991 (hatua ya ubingwa wa dunia)",
+      "place": "Maendeleo ya kimataifa",
+      "overview": [
+        "Mashindano ya kuogelea katika mito, maziwa na bahari yana historia ndefu. Kuogelea katika maji ya wazi kulijiunga na ubingwa wa dunia wa michezo ya majini mwaka 1991. Marathoni ya kuogelea ya kilomita 10 ilianza Olimpiki mjini Beijing mwaka 2008."
+      ],
+      "rules": [
+        "Waogeleaji hukamilisha njia zilizowekwa alama katika maji ya asili. Urambazaji, ustahimilivu na hali za maji huathiri utendaji; msaada wa uokoaji uliopangwa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Ubingwa wa dunia"
+        ],
+        [
+          "2008",
+          "Mwanzo wa marathoni ya kuogelea katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "sw": {
+      "title": "Mbio za mitumbwi za kasi",
+      "date": "1936 (mwanzo wa medali za Olimpiki)",
+      "place": "Ulaya; Berlin, Ujerumani (1936)",
+      "overview": [
+        "Mashindano ya kupiga kasia kwenye maji tulivu yalikua kutokana na mapokeo ya zamani ya canoe na kayak. Uratibu wa kimataifa ulianza mwaka 1924, mashindano ya medali za Olimpiki yakafuata mwaka 1936, na ubingwa wa kwanza wa dunia ukafanyika Uswidi mwaka 1938."
+      ],
+      "rules": [
+        "Wanariadha hushindana katika njia zilizotengwa kwenye maji tulivu. Kasia za kayak zina vile viwili, huku za canoe sprint zikiwa na kimoja; madaraja ya vyombo na umbali hutofautiana."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Shirikisho la kimataifa laanzishwa"
+        ],
+        [
+          "1936",
+          "Mwanzo wa medali za Olimpiki"
+        ],
+        [
+          "1938",
+          "Ubingwa wa kwanza wa dunia"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "sw": {
+      "title": "Slalom ya mitumbwi",
+      "date": "1933",
+      "place": "Uswisi",
+      "overview": [
+        "Canoe slalom iliibuka Uswisi kama toleo la majira ya joto la ski slalom na kukua kuwa taaluma ya maji yanayotiririka kwa kasi. Ubingwa wa dunia ulianza mwaka 1949. Mchezo ulionekana Olimpiki mwaka 1972 na kurejea kabisa mwaka 1992."
+      ],
+      "rules": [
+        "Waendesha mitumbwi hupitia mfululizo wa malango kwenye njia yenye maji yanayotiririka. Muda na adhabu huamua matokeo. Maeneo maalumu na wafanyakazi waliofunzwa kwa usalama ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Mashindano ya awali"
+        ],
+        [
+          "1949",
+          "Ubingwa wa dunia"
+        ],
+        [
+          "1972",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "1992",
+          "Kurejea kabisa katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
+  },
+  "Kayaking": {
+    "sw": {
+      "title": "Kuendesha kayak",
+      "date": "Asili ya jadi ya Aktiki; 1866 (hatua ya klabu)",
+      "place": "Maeneo ya Aktiki; London, Uingereza (1866)",
+      "overview": [
+        "Kayak zina mizizi mirefu miongoni mwa jamii za asili za Aktiki, ikiwemo jamii za Inuit. Upigaji kasia wa burudani barani Ulaya katika karne ya 19 ulisaidia kuanzisha vilabu; Royal Canoe Club ilianzishwa London mwaka 1866. Kayaking ya kisasa inajumuisha safari za matembezi, kayak za baharini na taaluma za mashindano."
+      ],
+      "rules": [
+        "Kayak husukumwa kwa kasia yenye vile viwili. Miundo ya burudani na mashindano hutofautiana sana; mafunzo, vifaa vya kuelea na hali zinazofaa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Royal Canoe Club yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "sw": {
+      "title": "Mbio za mashua za tanga",
+      "date": "1900",
+      "place": "Paris, Ufaransa (mwanzo katika Olimpiki)",
+      "overview": [
+        "Usafiri wa tanga ulikua kutokana na urambazaji wa vitendo na mbio za jahazi za burudani. Mashindano ya Olimpiki yalianza mwaka 1900 na shirika la kimataifa la usimamizi likaanzishwa Paris mwaka 1907. Miundo ya vyombo na madaraja ya mashindano yamebadilika sana."
+      ],
+      "rules": [
+        "Timu hutumia nguvu ya upepo kuabiri njia iliyowekwa alama. Fleet racing na match racing hutumia miundo tofauti ya alama; hali ya hewa na maamuzi ya kimkakati ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "1907",
+          "Shirika la kimataifa la usimamizi laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "sw": {
+      "title": "Kupiga kasia ukiwa umesimama kwenye ubao (SUP)",
+      "date": "2012 (hatua ya ubingwa wa dunia)",
+      "place": "Hawaii na maendeleo ya kimataifa",
+      "overview": [
+        "Kusimama kwenye ubao na kupiga kasia kuna vitangulizi katika tamaduni kadhaa. SUP ya kisasa ilihusishwa sana na utamaduni wa kuteleza kwenye mawimbi wa Hawaii na kukua kuwa taaluma za mbio na mawimbi. ISA iliandaa ubingwa wake wa kwanza wa dunia mwaka 2012."
+      ],
+      "rules": [
+        "Wanariadha husimama kwenye ubao na kutumia kasia. Mbio huthamini kasi ya kumaliza, huku SUP surfing ikitathmini kuteleza kwenye mawimbi. Vifaa vya kuelea na hali zinazofaa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Ubingwa wa kwanza wa dunia wa ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "sw": {
+      "title": "Kuteleza kwa ski majini",
+      "date": "1922",
+      "place": "Ziwa Pepin, Minnesota, Marekani",
+      "overview": [
+        "Ralph Samuelson alikuwa mwanzilishi wa mchezo wa kisasa wa kuteleza kwa ski majini nchini Minnesota mwaka 1922. Maonyesho yalisaidia kueneza shughuli katika miongo iliyofuata na mashindano yaliyopangwa yakakua pamoja na usafiri wa burudani kwa boti za injini."
+      ],
+      "rules": [
+        "Boti humvuta mwanariadha aliye kwenye ski maalumu. Taaluma za jadi za mashindano ni slalom, mienendo ya ustadi na miruko, zenye kanuni tofauti za alama. Maeneo yaliyotengwa ya maji na usimamizi uliofunzwa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson aonyesha mchezo wa kuteleza kwa ski majini"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "sw": {
+      "title": "Wakeboarding",
+      "date": "1985 (hatua ya maendeleo)",
+      "place": "California, Marekani",
+      "overview": [
+        "Wakeboarding ilichanganya athari za kuteleza kwenye mawimbi na ski za majini. Tony Finn alibuni Skurfer mwaka 1985, hatua muhimu katika maendeleo ya mbao za kisasa. Mabadiliko ya vifaa na mashindano yaliyofuata yaliimarisha taaluma."
+      ],
+      "rules": [
+        "Wanariadha husimama kwenye ubao wakivutwa na boti au mfumo wa kebo. Matukio yanayohukumiwa hutathmini mienendo ya ustadi iliyodhibitiwa na utekelezaji. Vifaa vya usalama na maeneo yanayosimamiwa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Skurfer yabuniwa"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "sw": {
+      "title": "Kuogelea kwa mapezi",
+      "date": "1967 (hatua ya ubingwa wa Ulaya)",
+      "place": "Angera, Italia",
+      "overview": [
+        "Kuogelea kwa mapezi kulikua pamoja na michezo ya chini ya maji na uboreshaji wa mapezi ya kuogelea. Ubingwa wa Ulaya wa shughuli za chini ya maji wa 1967 ulijumuisha finswimming. Ubingwa tofauti wa Ulaya wa finswimming ulifuata mwaka 1969."
+      ],
+      "rules": [
+        "Wanariadha hushindana kwa kutumia mapezi mawili au pezi moja (monofin) bwawani na katika maji ya wazi. Kanuni hutofautiana kwa taaluma. Matukio ya chini ya maji yanahitaji usimamizi wa usalama uliofunzwa."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Ubingwa wa Ulaya wa shughuli za chini ya maji"
+        ],
+        [
+          "1969",
+          "Ubingwa tofauti wa Ulaya wa finswimming"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "sw": {
+      "title": "Mbio za mashua za joka",
+      "date": "Mapokeo ya kale ya China; 1991 (IDBF)",
+      "place": "China; Hong Kong (shirikisho la kimataifa)",
+      "overview": [
+        "Mbio za mashua za joka zina mapokeo ya muda mrefu ya sherehe za China, yanayohusishwa na kumbukumbu ya Qu Yuan. Mashindano ya kisasa ya kimataifa yalikua katika karne ya 20. IDBF ilianzishwa Hong Kong mwaka 1991."
+      ],
+      "rules": [
+        "Timu hupiga makasia ya mashua ndefu kwa mdundo ulioratibiwa, pamoja na mpiga ngoma na mwongozaji. Umbali wa mbio na idadi ya washiriki hutegemea daraja."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "IDBF yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "sw": {
+      "title": "Rafting (kusafiri kwa raft mitoni)",
+      "date": "Mwishoni mwa miaka ya 1980 (hatua ya mashindano ya kimataifa)",
+      "place": "Maendeleo ya kimataifa",
+      "overview": [
+        "Usafiri kwa raft ulitangulia michezo ya burudani kwenye maji yanayotiririka kwa kasi. Vyombo vya kisasa vinavyojazwa hewa vilipanua safari za burudani mitoni na matukio ya kimataifa ya rafting yakaibuka mwishoni mwa miaka ya 1980. Viwango rasmi vya mafunzo ya waongozaji viliidhinishwa na kongamano la IRF mwaka 1998."
+      ],
+      "rules": [
+        "Timu hupiga makasia kwenye raft inayojazwa hewa mitoni. Miundo ya mashindano inajumuisha sprint, slalom na mbio za kuteremka mtoni. Waongozaji wenye sifa, vifaa vinavyofaa na mipango ya usalama ni muhimu."
+      ],
+      "timeline": [
+        [
+          "Late 1980s",
+          "Matukio ya awali ya kimataifa"
+        ],
+        [
+          "1998",
+          "Mfumo wa IRF wa mafunzo ya waongozaji waidhinishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "sw": {
+      "title": "Squash",
+      "date": "Karibu mwaka 1830",
+      "place": "Harrow School, Uingereza",
+      "overview": [
+        "Squash ilikua kutokana na mchezo wa zamani wa rackets katika Harrow School. Mpira laini zaidi ulitoa midundo tofauti na kuhimiza mtindo wa pekee wa mchezo. Mwaka 1967 shirikisho la kimataifa liliundwa kusimamia mchezo."
+      ],
+      "rules": [
+        "Wachezaji hubadilishana kupiga mpira dhidi ya ukuta wa mbele ndani ya mipaka ya uwanja. Mpira unaweza kugusa kuta nyingine na lazima urudishwe kabla ya mdundo wake wa pili sakafuni. Gemu hutumia alama kwa kila rally chini ya kanuni za kisasa."
+      ],
+      "timeline": [
+        [
+          "Around 1830",
+          "Maendeleo ya awali Harrow"
+        ],
+        [
+          "1967",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "sw": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexico",
+      "overview": [
+        "Enrique Corcuera alijenga uwanja uliozungushiwa kuta Acapulco mwaka 1969, akiashiria mwanzo wa padel ya kisasa. Mchezo ulienea Uhispania na nchi nyingine. Mfululizo wa kitaaluma wa dunia ulianzishwa mwaka 2005."
+      ],
+      "rules": [
+        "Padel kwa kawaida huchezwa kwa jozi kwa raketi ngumu katika uwanja uliozungushiwa kuta. Kuta ni sehemu ya mchezo kwa kanuni maalumu, na mfumo wa alama unatokana na tenisi."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera aunda uwanja wa kisasa"
+        ],
+        [
+          "2005",
+          "Padel Pro Tour yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "sw": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Kisiwa cha Bainbridge, Washington, Marekani",
+      "overview": [
+        "Joel Pritchard, Bill Bell na Barney McCallum walibuni pickleball mwaka 1965 kama mchezo wa burudani wa familia. Unachanganya vipengele vya michezo kadhaa ya raketi; baadaye ulipata kanuni sanifu na mashindano yaliyopangwa."
+      ],
+      "rules": [
+        "Wachezaji mmoja mmoja au wawili hutumia raketi ngumu na mpira wenye matundu kwenye uwanja mdogo. Kanuni ya midundo miwili na eneo karibu na wavu lisiloruhusu volley hutofautisha mchezo."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Mchezo wabuniwa Kisiwa cha Bainbridge"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "sw": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, Marekani",
+      "overview": [
+        "Joe Sobek alibuni raketi fupi yenye nyuzi mwaka 1950 ili kuunda mchezo mpya wa ukumbini. Uratibu wa kimataifa ulifuata mwaka 1979."
+      ],
+      "rules": [
+        "Wachezaji hubadilishana kupiga mpira dhidi ya ukuta wa mbele kabla ya mdundo wake wa pili sakafuni."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Raketi yabuniwa"
+        ],
+        [
+          "1979",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "sw": {
+      "title": "Lawn bowls (kuviringisha mipira kwenye nyasi)",
+      "date": "Enzi za Kati; uratibu wa kisasa katika karne ya 19",
+      "place": "Visiwa vya Uingereza",
+      "overview": [
+        "Lawn bowls ilikua kutokana na michezo ya jadi ya mpira ya Ulaya. Vilabu vya Uingereza vilisaidia kuhifadhi na kusanifisha mchezo wa kisasa wa nyasi katika karne ya 19."
+      ],
+      "rules": [
+        "Wachezaji huviringisha mipira yenye uzito usiolingana ili ielekee kwenye mpira mdogo wa shabaha unaoitwa jack. Pointi hutolewa kwa ukaribu na jack."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Uratibu wa kisasa wa vilabu"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "sw": {
+      "title": "Kuruka kwa ski",
+      "date": "Karne ya 19; 1924 (Olimpiki)",
+      "place": "Norway; Chamonix, Ufaransa (1924)",
+      "overview": [
+        "Ski jumping ilikua Norway kutokana na mapokeo ya ski na mashindano yaliyopangwa ya kuruka. Iliingia Michezo ya kwanza ya Olimpiki za Majira ya Baridi mwaka 1924. Vifaa, miundo ya vilima na uamuzi vilibadilika katika karne ya 20."
+      ],
+      "rules": [
+        "Matokeo huchanganya umbali wa kuruka na mtindo, pamoja na kanuni za fidia katika mashindano husika. Wanariadha hushindana kwenye vilima maalumu."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "2014",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
   }
 }
