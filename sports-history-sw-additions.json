@@ -3198,5 +3198,809 @@
         ]
       ]
     }
+  },
+  "Rhythmic gymnastics": {
+    "sw": {
+      "title": "Gymnastiki ya mdundo",
+      "date": "1963 (ubingwa wa kwanza wa dunia)",
+      "place": "Ulaya; Budapest, Hungaria (1963)",
+      "overview": [
+        "Gymnastiki ya mdundo ilikua kutokana na elimu ya mienendo, dansi na mapokeo ya gymnastiki ya kujieleza barani Ulaya. Ubingwa wa kwanza wa dunia ulifanyika Budapest mwaka 1963, taaluma ilipokuwa sehemu ya FIG. Mashindano ya mtu mmoja yaliingia Olimpiki mwaka 1984 na ya vikundi mwaka 1996."
+      ],
+      "rules": [
+        "Wanariadha huchanganya mienendo iliyopangwa na vifaa kama pete, mpira, virungu na utepe. Waamuzi hutathmini ugumu, usanii na utekelezaji kwa kanuni husika."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Ubingwa wa kwanza wa dunia"
+        ],
+        [
+          "1984",
+          "Mwanzo wa mtu mmoja katika Olimpiki"
+        ],
+        [
+          "1996",
+          "Mwanzo wa vikundi katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "sw": {
+      "title": "Gymnastiki ya trampolini",
+      "date": "Karne ya 20; 2000 (mwanzo katika Olimpiki)",
+      "place": "Marekani (maendeleo ya vifaa vya kisasa); Sydney, Australia (2000)",
+      "overview": [
+        "Gymnastiki ya kisasa ya trampolini ilikua kupitia uboreshaji wa vifaa vya kurukia na mafunzo yaliyopangwa ya saraksi katika karne ya 20. Mashindano ya kimataifa yaliifanya kuwa taaluma tofauti ya gymnastiki. Tukio la mtu mmoja lilianza Olimpiki Sydney mwaka 2000."
+      ],
+      "rules": [
+        "Wanariadha hufanya mfululizo wa mienendo ya angani iliyodhibitiwa kwenye trampolini. Alama huzingatia ugumu, utekelezaji na vipimo vingine vya tukio. Trampolini iliyosawazishwa ni muundo tofauti wa mashindano."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Maendeleo ya trampolini ya mashindano"
+        ],
+        [
+          "2000",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "sw": {
+      "title": "Gymnastiki ya aerobiki",
+      "date": "1995 (ubingwa wa kwanza wa dunia wa FIG)",
+      "place": "Maendeleo ya kimataifa; Paris, Ufaransa (1995)",
+      "overview": [
+        "Gymnastiki ya aerobiki ilikua kutoka mazoezi kwa muziki na aerobiki ya mashindano. FIG iliandaa ubingwa wake wa kwanza wa dunia mwaka 1995 na kuitambua taaluma rasmi mwaka 1996. Maendeleo hayo yaliweka mfumo uliopangwa wa kimataifa wa uamuzi na mashindano."
+      ],
+      "rules": [
+        "Wanariadha hufanya mienendo mfululizo yenye kasi kubwa kwa muziki, wakijumuisha vipengele vya ugumu, uratibu na uwasilishaji wa kisanaa. Miundo ya mtu mmoja na vikundi hutathminiwa kwa kanuni husika."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Ubingwa wa kwanza wa dunia wa FIG"
+        ],
+        [
+          "1996",
+          "Utambuzi rasmi wa taaluma na FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
+  },
+  "Archery": {
+    "sw": {
+      "title": "Upigaji mishale",
+      "date": "1900 (mwanzo katika Olimpiki); 1931 (shirikisho)",
+      "place": "Mizizi ya kale duniani; Paris, Ufaransa (1900)",
+      "overview": [
+        "Upigaji mishale una mizizi ya kale katika uwindaji na mapokeo ya kitamaduni ya maeneo mengi. Mashindano yaliyopangwa ya kulenga shabaha yalikua kuwa mchezo wa kisasa. Upigaji mishale ulionekana katika Olimpiki za Paris mwaka 1900; shirikisho la kimataifa lilianzishwa mwaka 1931 na mchezo ukarejea kabisa kwenye mpango wa Olimpiki mwaka 1972."
+      ],
+      "rules": [
+        "Upigaji mishale wa michezo hupima usahihi wa kulenga shabaha katika hali zinazodhibitiwa. Target, field na miundo mingine ina mifumo tofauti ya alama. Usimamizi wenye sifa na maeneo maalumu ya michezo ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "1931",
+          "Shirikisho la kimataifa laanzishwa"
+        ],
+        [
+          "1972",
+          "Kurejea kabisa katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "sw": {
+      "title": "Upigaji shabaha wa michezo",
+      "date": "1896 (hatua ya Olimpiki); 1907 (shirikisho)",
+      "place": "Ulaya; Zurich, Uswisi (1907)",
+      "overview": [
+        "Upigaji shabaha uliopangwa ulikua kupitia vilabu na mashindano ya kitaifa kabla ya Olimpiki za kisasa. Mchezo ulijumuishwa katika Michezo ya Athens mwaka 1896. Mwaka 1907 wajumbe waliokutana Zurich walianzisha shirikisho la kimataifa linalojulikana sasa kama ISSF, likiunga mkono kanuni za pamoja na ubingwa wa kimataifa."
+      ],
+      "rules": [
+        "Upigaji shabaha ni mashindano ya usahihi yanayofanyika katika maeneo yaliyoidhinishwa chini ya usimamizi na kanuni kali za usalama. Taaluma za Olimpiki zinajumuisha bunduki, bastola na shotgun zenye mifumo tofauti ya alama."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo katika Olimpiki za kisasa"
+        ],
+        [
+          "1907",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "sw": {
+      "title": "Darts",
+      "date": "1925 (National Darts Association)",
+      "place": "Uingereza",
+      "overview": [
+        "Darts ya kisasa ilikua kutokana na michezo ya burudani ya kulenga shabaha ya Uingereza. Ligi za baa na viwanda vya bia zilipanuka mwanzoni mwa karne ya 20, na kuleta hitaji la kanuni zinazofanana. National Darts Association ilianzishwa mwaka 1925; mashindano ya kitaifa ya baadaye yalisaidia mchezo kuwa mchezo uliopangwa wenye watazamaji."
+      ],
+      "rules": [
+        "Wachezaji hutupa mishale midogo kwenye ubao wenye namba. Katika muundo wa kawaida wa 501, wachezaji hupunguza alama ya mwanzo hadi sifuri kamili, kwa kawaida wakimaliza kwa double. Miundo tofauti ina kanuni zake."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "National Darts Association yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "sw": {
+      "title": "Biliasi",
+      "date": "1923 (hatua ya shirikisho la kimataifa)",
+      "place": "Ulaya; asili ya awali inabishaniwa",
+      "overview": [
+        "Biliasi ni familia ya michezo ya fimbo iliyokua kwa karne nyingi Ulaya. Carom billiards ya kisasa na michezo yenye mifuko ilikuza meza na mifumo tofauti ya alama. Shirikisho la kimataifa la biliasi ya ridhaa UIFAB lilianzishwa mwaka 1923; mrithi wake katika carom billiards, UMB, ulianzishwa mwaka 1959."
+      ],
+      "rules": [
+        "Katika taaluma za carom wachezaji hupata alama kupitia migusano maalumu kati ya mipira kwenye meza isiyo na mifuko. Biliasi ya kuta tatu ni muundo mmoja mkuu. Pool na snooker zina kanuni tofauti."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "UIFAB yaanzishwa"
+        ],
+        [
+          "1959",
+          "UMB yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "sw": {
+      "title": "Snooker",
+      "date": "1875 (tarehe ya jadi ya asili)",
+      "place": "Jabalpur, India",
+      "overview": [
+        "Snooker kwa kawaida huhusishwa na maafisa wa kijeshi wa Uingereza huko Jabalpur, India, karibu mwaka 1875, waliojaribu michezo iliyokuwepo ya fimbo na mipira ya rangi ya ziada. Mchezo ulienea Uingereza na kuwa mashindano ya kitaaluma. Joe Davis akawa mhusika mkuu wa ubingwa wa awali wa kitaaluma."
+      ],
+      "rules": [
+        "Wachezaji hutumia mpira wa kupigia kuingiza mipira myekundu na ya rangi mifukoni kwa mfuatano uliowekwa. Kila mpira una thamani ya pointi. Alama kubwa hushinda frame, na mechi zina idadi maalumu ya frame."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Asili nchini India kwa tarehe ya jadi"
+        ],
+        [
+          "1927",
+          "Joe Davis ashinda ubingwa wa awali wa kitaaluma"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "sw": {
+      "title": "Pool (biliasi yenye mifuko)",
+      "date": "Karne ya 19 (maendeleo ya kisasa Marekani)",
+      "place": "Marekani; mizizi ya michezo ya fimbo ya Ulaya",
+      "overview": [
+        "Biliasi ya Marekani yenye mifuko ilikua kupitia michezo kadhaa ya karne ya 19, ikiwemo pool ya mipira 15. Uboreshaji wa vifaa na viwango vya mashindano uliunga mkono kuenea kwake. Eight-ball na nine-ball za kisasa ziliibuka kama miundo tofauti mwanzoni mwa karne ya 20; nine-ball kwa kawaida huhusishwa na karibu mwaka 1920."
+      ],
+      "rules": [
+        "Wachezaji hutumia fimbo kuelekeza mpira wa kupigia kwenye mipira mingine na kuiingiza mifukoni. Eight-ball na nine-ball zina mfuatano tofauti wa shabaha na masharti ya ushindi."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Maendeleo ya biliasi ya Marekani yenye mifuko"
+        ],
+        [
+          "Around 1920",
+          "Kuibuka kwa nine-ball"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "sw": {
+      "title": "Bowling",
+      "date": "1895 (hatua ya uratibu wa tenpin)",
+      "place": "New York, Marekani; mapokeo ya zamani ya bowling Ulaya",
+      "overview": [
+        "Michezo ya kuviringisha mipira kuelekea pini au shabaha ilikuwepo kabla ya bowling ya kisasa. Bowling ya pini kumi ilikua Marekani kutokana na mapokeo ya awali. American Bowling Congress iliundwa New York mwaka 1895 na kukuza kanuni na vifaa sanifu."
+      ],
+      "rules": [
+        "Katika bowling ya pini kumi mchezaji huviringisha mpira kwenye njia kuangusha pini kumi. Mchezo una frame kumi; strike na spare hupata bonasi. Aina nyingine za bowling hutumia vifaa na alama tofauti."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "American Bowling Congress yaundwa"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "sw": {
+      "title": "Bocce",
+      "date": "1947 (hatua ya ligi ya Italia)",
+      "place": "Italia; mapokeo ya zamani ya michezo ya mpira",
+      "overview": [
+        "Bocce ni sehemu ya familia pana ya michezo ya jadi ya mpira iliyokua kuzunguka Mediterania na kwingineko. Mchezo wa kisasa wa Italia ulienea kimataifa kupitia jamii na uhamiaji. Mwaka 1947 timu za karibu na Rivoli, jirani na Turin, ziliunda ligi ya Italia, hatua muhimu ya uratibu rasmi."
+      ],
+      "rules": [
+        "Wachezaji huviringisha au kutupa mipira kuelekea mpira mdogo wa shabaha uitwao pallino. Pointi hutegemea ukaribu na shabaha mwishoni mwa raundi. Taaluma tofauti za bocce zina kanuni maalumu za uwanja na kutupa."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Ligi ya kwanza ya Italia yaundwa karibu na Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "sw": {
+      "title": "Pétanque",
+      "date": "1907–1910 (asili ya jadi na shindano la kwanza)",
+      "place": "La Ciotat, Provence, Ufaransa",
+      "overview": [
+        "Pétanque ilikua kutokana na michezo ya mpira ya Provence mwanzoni mwa karne ya 20. Simulizi ya jadi inataja mwaka 1907 kama mwanzo wake; orodha ya urithi wa kitamaduni wa Ufaransa inatambua shindano la kwanza La Ciotat mwaka 1910. Shirikisho la kitaifa lilianzishwa mwaka 1945."
+      ],
+      "rules": [
+        "Wachezaji hutupa mipira ya chuma kutoka duara lililowekwa alama kuelekea mpira mdogo wa mbao wa shabaha. Timu hupata alama kwa mipira iliyo karibu zaidi na shabaha kuliko mpira wa karibu zaidi wa mpinzani. Usahihi na uwekaji wa kimkakati ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Tarehe ya jadi ya asili"
+        ],
+        [
+          "1910",
+          "Shindano la kwanza lililorekodiwa katika orodha ya urithi"
+        ],
+        [
+          "1945",
+          "Shirikisho la kitaifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
+  },
+  "Croquet": {
+    "sw": {
+      "title": "Croquet",
+      "date": "1856 (kanuni zilizosajiliwa)",
+      "place": "Ireland na Uingereza",
+      "overview": [
+        "Asili halisi ya croquet ya kisasa bado inabishaniwa. Ilienea kutoka Ireland hadi Uingereza katika karne ya 19, na Isaac Spratt alisajili maelezo yaliyoandikwa ya mchezo London mwaka 1856. All England Croquet Club iliundwa Wimbledon mwaka 1868."
+      ],
+      "rules": [
+        "Wachezaji hupiga mipira kwa nyundo maalumu ili ipite kwenye pete za uwanja wa nyasi. Association croquet na golf croquet hutumia miundo tofauti ya zamu na kanuni za mbinu. Alama hutegemea kukamilisha malengo yaliyowekwa."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt asajili kanuni zilizoandikwa"
+        ],
+        [
+          "1868",
+          "All England Croquet Club yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
+  },
+  "Rugby league": {
+    "sw": {
+      "title": "Raga ya wachezaji 13",
+      "date": "1895",
+      "place": "Huddersfield, Uingereza",
+      "overview": [
+        "Vilabu vya raga vya kaskazini mwa Uingereza viliunda Northern Rugby Football Union tarehe 29 Agosti 1895 baada ya kutokubaliana kuhusu fidia kwa wachezaji waliokosa kazi. Aina hiyo mpya ya raga ilikuza kanuni tofauti hatua kwa hatua na kuenea kimataifa."
+      ],
+      "rules": [
+        "Timu za watu 13 hulenga kupata try na goal. Umiliki wa mpira unawekewa kikomo na idadi ya tackle."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Northern Union yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "sw": {
+      "title": "Mpira wa miguu wa Kanada",
+      "date": "Karne ya 19; 1958 (CFL)",
+      "place": "Kanada",
+      "overview": [
+        "Mpira wa miguu wa Kanada ulikua kutokana na michezo ya aina ya raga katika shule na vilabu vya Kanada. Mashindano ya kikanda yalikuza desturi tofauti. Mwaka 1958 ligi za msingi za mashariki na magharibi ziliungana kuwa Canadian Football League."
+      ],
+      "rules": [
+        "Mchezo wa kawaida wa Kanada una wachezaji 12 kila upande na majaribio matatu ya kusonga yadi kumi. Alama zinajumuisha touchdown na field goal."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "CFL yaundwa"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "sw": {
+      "title": "Softball",
+      "date": "1887 (asili ya jadi)",
+      "place": "Chicago, Marekani",
+      "overview": [
+        "Kwa mapokeo softball inahusishwa na mchezo wa ndani wa besiboli ulioandaliwa na George Hancock Chicago mwaka 1887. Matoleo ya nje na vifaa sanifu vilikua baadaye. Fastpitch softball ikawa mchezo wa Olimpiki mwaka 1996."
+      ],
+      "rules": [
+        "Timu hubadilishana kupiga mpira na kujilinda uwanjani. Kurusha mpira kwa mkono kutoka chini huitofautisha softball na besiboli; fastpitch na slowpitch zina kanuni tofauti."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Asili ya jadi Chicago"
+        ],
+        [
+          "1996",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
+  },
+  "Field hockey": {
+    "sw": {
+      "title": "Hoki ya uwanjani",
+      "date": "1876 (kanuni za kisasa)",
+      "place": "Uingereza",
+      "overview": [
+        "Michezo ya fimbo na mpira ina vitangulizi vya kale. Hoki ya kisasa ya uwanjani ilikua katika vilabu vya Uingereza, ikiwa na kanuni zilizoandikwa mwaka 1876. Uratibu wa kimataifa ulifuata kwa kuanzishwa kwa FIH mwaka 1924."
+      ],
+      "rules": [
+        "Timu hutumia fimbo kusogeza mpira na kufunga mabao. Hoki ya kawaida ya nje ina wachezaji 11 kila timu; hoki ya ndani ni tofauti."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Kanuni za kisasa zaandikwa"
+        ],
+        [
+          "1924",
+          "FIH yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
+  },
+  "Lacrosse": {
+    "sw": {
+      "title": "Lacrosse",
+      "date": "Karne nyingi kabla ya mawasiliano na Wazungu; miaka ya 1860 (usanifishaji wa kanuni)",
+      "place": "Jamii za asili za Amerika Kaskazini; Montreal, Kanada",
+      "overview": [
+        "Lacrosse ilianzia miongoni mwa jamii za asili za Amerika Kaskazini na ilikuwa na umuhimu wa kitamaduni na kisherehe. William George Beers baadaye alisaidia kuweka kanuni za toleo la kisasa la mashindano nchini Kanada. Ubingwa wa kwanza wa dunia wa wanaume ulifanyika Toronto mwaka 1967."
+      ],
+      "rules": [
+        "Wachezaji hubeba, hupasiana na kudaka mpira kwa fimbo zenye wavu na kujaribu kufunga langoni mwa mpinzani. Miundo ya field, box na sixes hutofautiana."
+      ],
+      "timeline": [
+        [
+          "1860s",
+          "Kanuni za kisasa zakuzwa"
+        ],
+        [
+          "1967",
+          "Ubingwa wa dunia wa wanaume"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "sw": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani alibuni muundo wa mpira wa miguu wa ndani nchini Uruguay mwaka 1930. Mchezo ulienea Amerika Kusini na baadaye duniani kote. FIFA iliandaa ubingwa wake wa kwanza wa dunia nchini Uholanzi mwaka 1989."
+      ],
+      "rules": [
+        "Wachezaji watano kila timu hushindana kwenye uwanja mgumu kwa mpira wenye mdundo mdogo. Muundo unasisitiza udhibiti wa karibu, pasi za haraka na mabadiliko ya wachezaji."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani abuni futsal"
+        ],
+        [
+          "1989",
+          "Ubingwa wa kwanza wa dunia wa FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "sw": {
+      "title": "Mpira wa miguu wa ufukweni",
+      "date": "1992 (usanifishaji wa kisasa)",
+      "place": "Mapokeo ya ufukweni ya Brazil; maendeleo ya kimataifa",
+      "overview": [
+        "Mpira wa miguu usio rasmi wa ufukweni ulikuwepo kwa miongo mingi, hasa wenye mapokeo makubwa Brazil. Mashindano sanifu ya kisasa yalikua mwanzoni mwa miaka ya 1990. Mashindano ya kimataifa Miami mwaka 1993 yaliongeza umaarufu; FIFA Beach Soccer World Cup ilianza mwaka 2005."
+      ],
+      "rules": [
+        "Timu za watu watano hushindana bila viatu kwenye mchanga. Mechi zina vipindi vitatu; uso wa mchanga huhimiza udhibiti tofauti wa mpira na mchezo wa angani."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Mashindano ya kimataifa Miami"
+        ],
+        [
+          "2005",
+          "Kombe la kwanza la Dunia la FIFA la soka la ufukweni"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
+  },
+  "Beach volleyball": {
+    "sw": {
+      "title": "Mpira wa wavu wa ufukweni",
+      "date": "Miaka ya 1910–1930; 1996 (Olimpiki)",
+      "place": "Hawaii na California, Marekani",
+      "overview": [
+        "Mpira wa wavu wa ufukweni uliibuka kutoka matoleo ya nje ya mpira wa wavu wa ndani. Michezo ya awali kwenye fukwe za Hawaii na mashindano ya watu wawili ya baadaye California yalisaidia kuunda taaluma. Ukawa mchezo wa medali katika Olimpiki za Atlanta mwaka 1996."
+      ],
+      "rules": [
+        "Wachezaji wawili kila timu hushindana kwenye mchanga wakitenganishwa na wavu. Kwa kawaida timu zina hadi miguso mitatu ya kurudisha mpira, ikiwemo mguso wa kuzuia mpira."
+      ],
+      "timeline": [
+        [
+          "1910s–1930s",
+          "Maendeleo ya awali ufukweni"
+        ],
+        [
+          "1996",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "sw": {
+      "title": "Netiboli",
+      "date": "Miaka ya 1890",
+      "place": "Uingereza; mizizi ya mpira wa kikapu wa Marekani",
+      "overview": [
+        "Netiboli ilikua kutokana na marekebisho ya awali ya mpira wa kikapu miaka ya 1890. Vyuo vya mazoezi ya viungo vya Uingereza vilisaidia kuanzisha mchezo tofauti ulioenea sana shuleni na katika nchi za Jumuiya ya Madola. Uratibu wa kimataifa uliwezesha mashindano ya ubingwa ya mara kwa mara."
+      ],
+      "rules": [
+        "Wachezaji saba kila timu huchukua nafasi zilizowekwa uwanjani. Wachezaji hupasiana badala ya kupiga mpira chini, na wafungaji walioteuliwa hujaribu kupitisha mpira kwenye pete iliyoinuliwa."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Mchezo tofauti wa awali waanza kuundwa"
+        ],
+        [
+          "1963",
+          "Ubingwa wa kwanza wa dunia"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "sw": {
+      "title": "Floorball (hoki ya ukumbini)",
+      "date": "Miaka ya 1970; 1986 (IFF)",
+      "place": "Uswidi",
+      "overview": [
+        "Floorball ya kisasa ilikua Uswidi katika miaka ya 1970 kwa kutumia fimbo nyepesi na mpira wa plastiki. Uswidi, Finland na Uswisi zilianzisha International Floorball Federation mwaka 1986. Ubingwa wa dunia ulifuata miaka ya 1990."
+      ],
+      "rules": [
+        "Timu hucheza ndani zikiwa na wachezaji watano wa uwanjani na mlinda lango kila upande. Wachezaji hutumia fimbo kufunga kwa mpira wa plastiki wenye matundu."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Mchezo wa kisasa wakua"
+        ],
+        [
+          "1986",
+          "IFF yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
+  },
+  "Sepak takraw": {
+    "sw": {
+      "title": "Sepak takraw",
+      "date": "1965 (hatua ya mashindano ya kikanda)",
+      "place": "Asia ya Kusini-Mashariki",
+      "overview": [
+        "Michezo ya jadi ya kupiga mipira iliyofumwa kwa miguu ilikua kote Asia ya Kusini-Mashariki. Matoleo ya kisasa yenye wavu yalipangwa Thailand na Malaya katika miaka ya 1930. Kanuni za kikanda na shirikisho la Asia zilisaidia sepak takraw kuwa tukio la medali katika SEAP Games za 1965."
+      ],
+      "rules": [
+        "Timu hurudisha mpira juu ya wavu kwa sehemu za mwili zinazoruhusiwa isipokuwa mikono. Muundo wa regu kwa kawaida una wachezaji watatu kila upande."
+      ],
+      "timeline": [
+        [
+          "1930s",
+          "Matoleo ya kisasa yaliyopangwa yaibuka"
+        ],
+        [
+          "1965",
+          "SEAP Games na shirikisho la Asia"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "sw": {
+      "title": "Kabaddi",
+      "date": "Karne ya 20 (uratibu wa kisasa); 1990 (Asian Games)",
+      "place": "Asia Kusini, hasa India",
+      "overview": [
+        "Kabaddi ilikua kutoka mashindano ya jadi ya timu ya Asia Kusini. Mashirika ya kitaifa na kanuni zilizoandikwa zilisaidia kuendeleza mashindano ya kisasa. Mchezo uliingia Asian Games mwaka 1990, na uratibu wa kimataifa ulipanuka kwa Kombe la Dunia la kwanza Mumbai mwaka 2004."
+      ],
+      "rules": [
+        "Katika muundo wa kawaida mshambuliaji huingia nusu ya mpinzani kugusa walinzi na kurejea salama kwa kufuata kanuni. Walinzi hujaribu kumzuia. Timu hubadilishana mashambulizi na kukusanya pointi."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Tukio la medali katika Asian Games"
+        ],
+        [
+          "2004",
+          "Kombe la Dunia na hatua ya shirikisho la kimataifa"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "sw": {
+      "title": "Mpira wa miguu wa kanuni za Australia",
+      "date": "1859 (kanuni zilizoandikwa)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Mechi za awali Melbourne mwaka 1858 zilitangulia kanuni rasmi za kwanza zilizoandikwa Mei 1859. Mchezo ulikua kuwa aina tofauti ya mpira wa miguu wa Australia kupitia vilabu na ligi za kikanda. Mashindano ya kitaifa ya baadaye yaliunganisha timu kutoka kote nchini."
+      ],
+      "rules": [
+        "Wachezaji husogeza mpira wa umbo la yai kwa kuupiga kwa mguu au handball. Kudaka mpira vizuri kutoka pigo linalokidhi masharti kunaweza kupata mark. Goal na behind zina thamani tofauti ya pointi."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Mechi za awali zilizorekodiwa"
+        ],
+        [
+          "1859",
+          "Kanuni rasmi za kwanza"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "sw": {
+      "title": "Mpira wa miguu wa Kigaeli",
+      "date": "1884–1885 (usanifishaji wa kisasa)",
+      "place": "Ireland",
+      "overview": [
+        "Michezo ya jadi ya mpira wa miguu ya Ireland ilitangulia aina ya kisasa. Kuanzishwa kwa Gaelic Athletic Association huko Thurles mwaka 1884 kuliunga mkono uhifadhi na uratibu wa michezo ya kitaifa. Kanuni zilizoandikwa zilikua wakati wa majira ya baridi yaliyofuata na kusaidia kuanzisha mashindano ya pamoja ya vilabu."
+      ],
+      "rules": [
+        "Timu husogeza mpira wa duara kwa mateke, kubeba na pasi za mkono zinazoruhusiwa. Alama zinaweza kupatikana juu ya fito ya mlalo au ndani ya lango kulingana na kanuni za mashindano."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA yaanzishwa"
+        ],
+        [
+          "1885",
+          "Usanifishaji wa awali"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "sw": {
+      "title": "Hurling",
+      "date": "Mizizi ya kale ya Ireland; 1884 (uratibu wa kisasa)",
+      "place": "Ireland",
+      "overview": [
+        "Hurling ina mizizi mirefu katika utamaduni wa Ireland, rekodi za kihistoria zikionyesha aina mbalimbali za mahali. Katika karne ya 19 juhudi za kuufufua mchezo zilisababisha uratibu wa vilabu. Kuanzishwa kwa GAA mwaka 1884 na kanuni rasmi za baadaye kulisaidia kubadili mapokeo ya kikanda kuwa mchezo wa kisasa wa kitaifa."
+      ],
+      "rules": [
+        "Wachezaji hutumia fimbo ya mbao ya hurley kupiga mpira mdogo unaoitwa sliotar. Alama hupatikana ndani ya lango au juu ya fito ya mlalo; helmeti za kujikinga zinahitajika katika mchezo uliopangwa."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA yaanzishwa"
+        ],
+        [
+          "1885",
+          "Kanuni rasmi za awali"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
   }
 }
