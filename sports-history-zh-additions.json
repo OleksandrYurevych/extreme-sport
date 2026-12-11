@@ -4670,5 +4670,873 @@
         ]
       ]
     }
+  },
+  "Pickleball": {
+    "zh": {
+      "title": "匹克球",
+      "date": "1965年",
+      "place": "美国华盛顿州班布里奇岛",
+      "overview": [
+        "乔尔·普里查德、比尔·贝尔和巴尼·麦卡勒姆于1965年创立匹克球作为家庭休闲游戏。它融合多种球拍运动元素，后来形成标准规则及有组织的赛事。"
+      ],
+      "rules": [
+        "单打或双打选手在小球场使用实心球拍和带孔球。两次落地规则及网前非截击区是该运动的特点。"
+      ],
+      "timeline": [
+        [
+          "1965年",
+          "在班布里奇岛创立游戏"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "zh": {
+      "title": "短柄墙球",
+      "date": "1950年",
+      "place": "美国格林尼治",
+      "overview": [
+        "乔·索贝克于1950年开发短柄穿线球拍，以创立新的室内球场游戏。1979年开始国际组织化。"
+      ],
+      "rules": [
+        "选手交替将球击向前墙，须在球第二次落地前回击。"
+      ],
+      "timeline": [
+        [
+          "1950年",
+          "球拍开发"
+        ],
+        [
+          "1979年",
+          "国际联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "zh": {
+      "title": "草地滚球",
+      "date": "中世纪；19世纪（现代组织）",
+      "place": "不列颠群岛",
+      "overview": [
+        "草地滚球由传统欧洲球类游戏发展而来。19世纪英国俱乐部帮助保存及规范现代草地游戏。"
+      ],
+      "rules": [
+        "选手将具有偏重特性的滚球滚向称为jack的小目标球。按接近目标球的程度得分。"
+      ],
+      "timeline": [
+        [
+          "19世纪",
+          "现代俱乐部组织化"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "zh": {
+      "title": "跳台滑雪",
+      "date": "19世纪；1924年（奥运会）",
+      "place": "挪威；法国霞慕尼（1924年）",
+      "overview": [
+        "跳台滑雪源于挪威传统滑雪及有组织的跳跃比赛。1924年进入首届冬奥会。20世纪期间器材、跳台设计及评分方式不断发展。"
+      ],
+      "rules": [
+        "成绩结合跳跃距离和姿态分，相关比赛还采用补偿规则。运动员在专用跳台比赛。"
+      ],
+      "timeline": [
+        [
+          "1924年",
+          "奥运会首次亮相"
+        ],
+        [
+          "2014年",
+          "女子奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "zh": {
+      "title": "北欧两项",
+      "date": "1924年（奥运会首次亮相）",
+      "place": "挪威；法国霞慕尼",
+      "overview": [
+        "北欧两项源于同时考验跳跃和耐力的斯堪的纳维亚滑雪比赛。1924年纳入首届冬奥会。现代赛制结合两个不同项目的成绩。"
+      ],
+      "rules": [
+        "运动员参加跳台滑雪和越野滑雪。追逐赛形式中跳台成绩影响出发顺序及时间差。"
+      ],
+      "timeline": [
+        [
+          "1924年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "zh": {
+      "title": "自由式滑雪",
+      "date": "20世纪60至70年代；1992年（奥运奖牌项目首次亮相）",
+      "place": "北美；法国阿尔贝维尔（1992年）",
+      "overview": [
+        "自由式滑雪源于北美及欧洲的表现性滑雪和技巧比赛。雪上技巧于1992年成为奥运奖牌项目，空中技巧于1994年加入。后来其他形式扩展了该运动。"
+      ],
+      "rules": [
+        "雪上技巧、空中技巧、障碍追逐及自由滑雪项目采用计时、评分表现及竞速名次的不同组合。"
+      ],
+      "timeline": [
+        [
+          "1992年",
+          "雪上技巧成为奥运奖牌项目"
+        ],
+        [
+          "1994年",
+          "空中技巧奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "zh": {
+      "title": "短道速滑",
+      "date": "1992年（奥运奖牌项目首次亮相）",
+      "place": "北美；法国阿尔贝维尔",
+      "overview": [
+        "短道速滑源于室内集体出发的滑冰竞赛，尤其在北美发展。20世纪国际比赛不断扩大，1992年成为奥运奖牌项目。"
+      ],
+      "rules": [
+        "选手在较小的椭圆冰道上共同竞速。个人赛和接力赛要求速度、站位及遵守身体接触规则。"
+      ],
+      "timeline": [
+        [
+          "1992年",
+          "奥运奖牌项目首次亮相"
+        ],
+        [
+          "2022年",
+          "混合接力奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "zh": {
+      "title": "钢架雪车",
+      "date": "1928年（奥运会首次亮相）",
+      "place": "瑞士圣莫里茨",
+      "overview": [
+        "钢架雪车源于瑞士阿尔卑斯山区的休闲雪橇竞赛。1928年和1948年在圣莫里茨冬奥会亮相，2002年回归奥运项目。"
+      ],
+      "rules": [
+        "运动员俯卧在专用雪橇上，头朝前沿人工制冷赛道下滑。各轮用时合计决定成绩。"
+      ],
+      "timeline": [
+        [
+          "1928年",
+          "奥运会首次亮相"
+        ],
+        [
+          "2002年",
+          "回归奥运会"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "zh": {
+      "title": "雪橇",
+      "date": "19世纪；1964年（奥运会首次亮相）",
+      "place": "欧洲阿尔卑斯地区；奥地利因斯布鲁克",
+      "overview": [
+        "雪橇运动由传统雪橇活动及有组织的阿尔卑斯竞赛发展而来。1957年国际雪橇联合会成立，1964年进入冬奥会。"
+      ],
+      "rules": [
+        "选手脚朝前乘雪橇沿专门设计的赛道下滑。按规定轮次用时决定成绩。"
+      ],
+      "timeline": [
+        [
+          "1957年",
+          "国际雪橇联合会成立"
+        ],
+        [
+          "1964年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "zh": {
+      "title": "滑雪登山",
+      "date": "20世纪（有组织竞赛）",
+      "place": "欧洲阿尔卑斯山区",
+      "overview": [
+        "滑雪登山由实用冬季山区旅行和阿尔卑斯滑雪旅行发展而来。有组织的耐力赛及国际管理推动竞技形式确立。"
+      ],
+      "rules": [
+        "运动员使用专用滑雪板在山地路线攀升和下降，部分路段徒步进行。赛制各异，雪崩防范及山区安全至关重要。"
+      ],
+      "timeline": [
+        [
+          "20世纪",
+          "有组织竞赛发展"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "zh": {
+      "title": "攀冰",
+      "date": "20世纪",
+      "place": "阿尔卑斯地区；国际发展",
+      "overview": [
+        "攀冰源于冰川和冰冻瀑布的登山活动。专用器材及人工竞赛设施推动竞技形式确立。国际登山联合会组织国际攀冰赛事。"
+      ],
+      "rules": [
+        "难度赛评估沿路线的攀爬进度，速度赛比较完成时间。专业训练和受控安全系统至关重要。"
+      ],
+      "timeline": [
+        [
+          "20世纪",
+          "竞技项目发展"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "zh": {
+      "title": "班迪球（冰上曲棍球）",
+      "date": "1891年（英格兰规则制定）",
+      "place": "英格兰；北欧",
+      "overview": [
+        "班迪球由早期冰上杆球游戏发展而来。1891年英格兰制定规则，该运动在北欧国家尤其盛行。1955年国际联合会成立。"
+      ],
+      "rules": [
+        "每队11人在大型冰场滑行，使用球杆将球打入对方球门。"
+      ],
+      "timeline": [
+        [
+          "1891年",
+          "英格兰规则制定"
+        ],
+        [
+          "1955年",
+          "国际联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "zh": {
+      "title": "单排轮滑",
+      "date": "20世纪80年代（现代普及）",
+      "place": "美国明尼苏达州；更早的欧洲设计",
+      "overview": [
+        "单排轮滑鞋早于20世纪已存在，但奥尔森兄弟于20世纪80年代的改良使现代设计流行起来。休闲轮滑与竞速和艺术项目共同发展。"
+      ],
+      "rules": [
+        "选手穿轮子排成一列的轮滑鞋。速度轮滑、艺术轮滑和极限轮滑有不同竞赛规则。"
+      ],
+      "timeline": [
+        [
+          "20世纪80年代",
+          "现代单排轮滑鞋发展"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "zh": {
+      "title": "轮滑德比",
+      "date": "1935年",
+      "place": "美国芝加哥",
+      "overview": [
+        "轮滑德比始于利奥·塞尔策于1935年推广的商业耐力轮滑表演，后来演变为身体接触式团队运动。21世纪初民间复兴推动平地赛道形式普及。"
+      ],
+      "rules": [
+        "两队沿椭圆赛道滑行。指定得分选手通过合法超越对手得分，阻挡队员在接触规则内协助队友。"
+      ],
+      "timeline": [
+        [
+          "1935年",
+          "芝加哥早期赛事"
+        ],
+        [
+          "2005年",
+          "女子平地轮滑德比协会采用现名"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "zh": {
+      "title": "峡谷探险",
+      "date": "20世纪70年代（有组织休闲活动发展）",
+      "place": "西班牙和法国",
+      "overview": [
+        "峡谷探索在地理考察及登山活动中有更早渊源。20世纪70年代，山地向导和洞穴探险教练开始在瓜拉山脉及法国南部阿尔卑斯山区组织休闲峡谷探险。"
+      ],
+      "rules": [
+        "参与者通过徒步、游泳和受控绳索技术穿越天然峡谷。没有统一竞赛形式。专业指导及对水文和天气风险的评估至关重要。"
+      ],
+      "timeline": [
+        [
+          "20世纪70年代",
+          "有组织的休闲峡谷探险发展"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "zh": {
+      "title": "盛装舞步",
+      "date": "1912年（奥运会首次亮相）",
+      "place": "欧洲马术传统；瑞典斯德哥尔摩",
+      "overview": [
+        "盛装舞步源于古典马术及骑兵训练。1912年进入奥运项目。1921年国际马术联合会成立，组织国际马术运动。"
+      ],
+      "rules": [
+        "骑手与马匹完成规定动作。裁判评估准确性、平衡及协调，马匹福利是基本原则。"
+      ],
+      "timeline": [
+        [
+          "1912年",
+          "奥运会首次亮相"
+        ],
+        [
+          "1921年",
+          "国际马术联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "zh": {
+      "title": "马术场地障碍赛",
+      "date": "1900年（早期奥运障碍赛）",
+      "place": "欧洲；法国巴黎",
+      "overview": [
+        "场地障碍赛源于马术跨越障碍的比赛。1900年巴黎奥运会设有跳跃项目，1912年起成为常设奥运项目。1953年国际马术联合会首届场地障碍世锦赛在巴黎举办。"
+      ],
+      "rules": [
+        "骑手与马匹通过设有障碍的路线，按适用赛制以罚分和时间决定成绩。"
+      ],
+      "timeline": [
+        [
+          "1900年",
+          "早期奥运障碍赛"
+        ],
+        [
+          "1953年",
+          "国际马联首届场地障碍世锦赛"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "zh": {
+      "title": "马术三项赛",
+      "date": "1912年",
+      "place": "瑞典斯德哥尔摩",
+      "overview": [
+        "马术三项赛源于军事上对马匹和骑手多种能力及耐力的考验。1912年首次亮相奥运会。现代竞赛发展为三个相互补充的阶段。"
+      ],
+      "rules": [
+        "盛装舞步、越野赛和场地障碍赛考验不同技能。各阶段罚分合计，兽医检查及福利规定保护马匹。"
+      ],
+      "timeline": [
+        [
+          "1912年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "zh": {
+      "title": "马球",
+      "date": "古代起源；确切日期不明",
+      "place": "亚洲；后来的国际发展",
+      "overview": [
+        "马球源于亚洲古代骑马球类游戏，确切起源不明。现代俱乐部马球于19世纪经印度和英国传播，随后发展至国际。"
+      ],
+      "rules": [
+        "室外马球每队四名骑手，使用球槌将球打入对方球门。比赛分为称为chukka的若干节。"
+      ],
+      "timeline": [
+        [
+          "19世纪",
+          "现代俱乐部马球扩展"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "zh": {
+      "title": "赛马",
+      "date": "古代起源；18世纪（英国发展）",
+      "place": "全球古老传统；英国",
+      "overview": [
+        "许多社会都有古代赛马传统。18世纪有组织的赛马成为英国体育文化的重要组成部分，规则和赛事逐渐正式化。"
+      ],
+      "rules": [
+        "马匹在规定距离竞赛，完赛顺序决定结果。平地赛和障碍赛采用不同规定。兽医监督及动物福利至关重要。"
+      ],
+      "timeline": [
+        [
+          "18世纪",
+          "英国有组织赛马扩展"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "zh": {
+      "title": "马背体操",
+      "date": "1920年（奥运会里程碑）；1983年（国际马联认可）",
+      "place": "欧洲；比利时安特卫普（1920年）",
+      "overview": [
+        "马背体操源于骑马体操练习和马术传统。相关的马背技巧比赛于1920年安特卫普奥运会亮相。1983年国际马术联合会认可现代马背体操。"
+      ],
+      "rules": [
+        "个人或团队在调马师控制下沿圆形路线运动的马匹上完成体操套路。评分考虑完成质量、艺术表现及马匹动作。"
+      ],
+      "timeline": [
+        [
+          "1920年",
+          "奥运马背技巧比赛"
+        ],
+        [
+          "1983年",
+          "国际马联认可该项目"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "zh": {
+      "title": "马术耐力赛",
+      "date": "1982年（国际马联认可）",
+      "place": "国际发展",
+      "overview": [
+        "长距离骑马源于交通运输和军事旅行。现代耐力赛发展为受规则约束的耐力考验。国际马术联合会于1982年认可该项目。"
+      ],
+      "rules": [
+        "骑手与马匹完成规定长距离路线。兽医检查评估马匹是否适合继续比赛。完赛时间须与遵守福利及竞赛规则一并考虑。"
+      ],
+      "timeline": [
+        [
+          "1982年",
+          "国际马联认可该项目"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "zh": {
+      "title": "国际象棋",
+      "date": "1924年（国际棋联成立）",
+      "place": "印度及亚洲（早期渊源）；法国巴黎（1924年）",
+      "overview": [
+        "国际象棋由早期亚洲棋盘游戏演变而来，至15世纪末在欧洲获得大部分现代形式。国际棋联于1924年在巴黎成立。"
+      ],
+      "rules": [
+        "两名棋手在64格棋盘上按不同棋子规则行棋。目标是将死对手，棋局也可和棋。"
+      ],
+      "timeline": [
+        [
+          "1924年",
+          "国际棋联成立"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "zh": {
+      "title": "围棋",
+      "date": "古代起源；1982年（国际围棋联盟）",
+      "place": "中国；后来传至日本、韩国和全球",
+      "overview": [
+        "围棋起源于古代中国，并在东亚各地发展出独特传统。确切发明日期未知。国际围棋联盟于1982年在东京成立。"
+      ],
+      "rules": [
+        "棋手交替在通常为19乘19的棋盘上放置黑白棋子。目标是按照适用计分规则控制地域及提取对方棋子。"
+      ],
+      "timeline": [
+        [
+          "1982年",
+          "国际围棋联盟在东京成立"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "zh": {
+      "title": "电子竞技",
+      "date": "1972年（早期有记录的赛事）",
+      "place": "美国加利福尼亚州斯坦福大学",
+      "overview": [
+        "1972年10月19日，斯坦福大学举办了一场早期有记录的电子游戏赛事，游戏为《太空战争！》。后来的街机竞赛、联网计算机及在线多人游戏推动职业联赛和国际比赛发展。"
+      ],
+      "rules": [
+        "个人或团队按照具体游戏的规则进行竞争。公平竞赛、反作弊措施、赛事形式和选手身心健康十分重要。"
+      ],
+      "timeline": [
+        [
+          "1972年",
+          "斯坦福大学《太空战争》赛事"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "zh": {
+      "title": "霹雳舞",
+      "date": "20世纪70年代",
+      "place": "美国纽约布朗克斯",
+      "overview": [
+        "霹雳舞在布朗克斯作为嘻哈文化的一部分发展，受音乐、舞蹈社区和创意对决影响。随后出现有组织的国际比赛，2024年巴黎奥运会首次亮相。"
+      ],
+      "rules": [
+        "舞者在对决中随音乐即兴表演，展现技术、原创性、音乐性及完成质量。不同赛事评分体系各异。"
+      ],
+      "timeline": [
+        [
+          "20世纪70年代",
+          "霹雳舞兴起"
+        ],
+        [
+          "2024年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "zh": {
+      "title": "体育舞蹈",
+      "date": "20世纪",
+      "place": "欧洲；国际发展",
+      "overview": [
+        "竞技交谊舞在20世纪通过舞蹈学校、俱乐部及国际赛事发展。国际组织统一规则和评分，最终发展为世界体育舞蹈联合会。"
+      ],
+      "rules": [
+        "双人或团体随音乐表演舞蹈。标准舞和拉丁舞有不同风格，裁判评估节奏、技术、协调与表现。"
+      ],
+      "timeline": [
+        [
+          "1960年",
+          "德国早期电视转播比赛"
+        ],
+        [
+          "2012年",
+          "采用世界体育舞蹈联合会名称"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "zh": {
+      "title": "特技飞行",
+      "date": "1960年（首届世界锦标赛）",
+      "place": "捷克斯洛伐克布拉迪斯拉发（1960年）",
+      "overview": [
+        "特技飞行由早期航空表演和有组织的精准飞行发展而来。1960年国际航空联合会在布拉迪斯拉发举办首届特技飞行世界锦标赛。动力飞机和滑翔机特技形成不同竞技组别。"
+      ],
+      "rules": [
+        "飞行员在受管制空域完成规定或自由编排的空中动作序列。裁判评估准确性及完成质量。专业训练和航空安全规定至关重要。"
+      ],
+      "timeline": [
+        [
+          "1960年",
+          "国际航空联合会首届世界锦标赛"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "zh": {
+      "title": "航空竞速",
+      "date": "1909年（早期国际里程碑）",
+      "place": "法国兰斯",
+      "overview": [
+        "动力航空出现后不久，航空竞速随之兴起。1909年兰斯附近的大型航空大会包括速度比赛。随后赛事促进飞机性能提升和专用竞速设计发展。"
+      ],
+      "rules": [
+        "飞机按赛事具体规则在指定航线竞速或进行计时赛。航空执照、受管制空域及安全监督是基本条件。"
+      ],
+      "timeline": [
+        [
+          "1909年",
+          "兰斯航空大会"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "zh": {
+      "title": "飞盘高尔夫",
+      "date": "1976年（PDGA成立）",
+      "place": "美国",
+      "overview": [
+        "飞盘高尔夫源于休闲飞盘投靶游戏。20世纪70年代出现有组织的赛事，同时发展专用目标及场地。1976年职业飞盘高尔夫协会成立。"
+      ],
+      "rules": [
+        "选手向指定目标篮投掷飞盘，力争以尽可能少的投掷次数完成每个球洞。通常总杆数最低者获胜。"
+      ],
+      "timeline": [
+        [
+          "1976年",
+          "职业飞盘高尔夫协会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "zh": {
+      "title": "拔河",
+      "date": "1900年（奥运会首次亮相）",
+      "place": "全球传统渊源；法国巴黎（1900年）",
+      "overview": [
+        "拔河在多种文化中有悠久传统。1900年至1920年列入奥运项目。1960年国际拔河联合会在伦敦成立。"
+      ],
+      "rules": [
+        "两队拉住绳索两端，力争将标记部分拉过规定线。比赛采用体重级别、规定队伍人数及安全规则。"
+      ],
+      "timeline": [
+        [
+          "1900年",
+          "奥运会首次亮相"
+        ],
+        [
+          "1920年",
+          "最后一次奥运会亮相"
+        ],
+        [
+          "1960年",
+          "国际拔河联合会成立"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "zh": {
+      "title": "蹦床运动",
+      "date": "1964年（首届世界锦标赛）",
+      "place": "英国伦敦（1964年）",
+      "overview": [
+        "蹦床运动是蹦床体操的另一名称，与目录中的蹦床项目并非两个独立运动。1964年首届世锦赛在伦敦举行。1998年国际管理并入国际体操联合会，2000年进入奥运比赛。"
+      ],
+      "rules": [
+        "运动员在蹦床上完成受控空中套路。更广泛的竞赛家族包括个人和双人同步蹦床、双小蹦床及技巧串翻。专业监督至关重要。"
+      ],
+      "timeline": [
+        [
+          "1964年",
+          "首届世界锦标赛"
+        ],
+        [
+          "1998年",
+          "并入国际体操联合会"
+        ],
+        [
+          "2000年",
+          "奥运会首次亮相"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
