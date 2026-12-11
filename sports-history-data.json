@@ -10711,6 +10711,37 @@
         ]
       ],
       "title": "American football"
+    },
+    "sv": {
+      "date": "1880-talet (moderna regler)",
+      "place": "USA",
+      "overview": [
+        "Amerikansk fotboll utvecklades ur fotbolls- och rugbytraditioner vid amerikanska högskolor. Matchen mellan Rutgers och Princeton 1869 liknade vanlig fotboll mer än dagens amerikanska fotboll.",
+        "Walter Camp bidrog under 1880-talet till att omforma det rugbyliknande spelet genom att införa ett särskilt system för bollinnehav och spelförsök. Professionella tävlingar utvecklades senare ur idrottsklubbar."
+      ],
+      "rules": [
+        "Lagen för bollen framåt genom löpning och passningar för att göra touchdowns eller field goals. En serie spelförsök begränsar möjligheterna att avancera."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Högskolematch mellan Rutgers och Princeton"
+        ],
+        [
+          "1880-talet",
+          "Camps regelreformer"
+        ],
+        [
+          "1892",
+          "Tidigt dokumenterad professionell ersättning"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame – Den professionella amerikanska fotbollens födelse",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
     }
   },
   "Table tennis": {
@@ -11220,6 +11251,37 @@
         ]
       ],
       "title": "Tafeltennis"
+    },
+    "sv": {
+      "date": "Sent 1800-tal; 1926 (förbundets milstolpe)",
+      "place": "England; Berlin och London (1926)",
+      "overview": [
+        "Bordtennis utvecklades som en inomhusvariant av racketsporter efter att grästennis blivit populärt i slutet av 1800-talet. Den tidiga utrustningen varierade avsevärt.",
+        "Internationell organisering 1926 skapade gemensamma tävlingsstrukturer och de första världsmästerskapen i London. Bordtennis infördes i OS 1988."
+      ],
+      "rules": [
+        "I singel och dubbel slår spelarna en lätt boll över ett nät på ett bord. Skruv, placering och reaktionshastighet formar taktiken."
+      ],
+      "timeline": [
+        [
+          "1880-talet",
+          "Grästennisens popularitet stimulerar inomhusvarianter"
+        ],
+        [
+          "1926",
+          "ITTF och första världsmästerskapen"
+        ],
+        [
+          "1988",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF – Bordtennisens historia",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
     }
   },
   "Badminton": {
@@ -11793,6 +11855,41 @@
         ]
       ],
       "title": "Badminton"
+    },
+    "sv": {
+      "date": "1800-talet; 1934 (förbundets milstolpe)",
+      "place": "Brittiska Indien och Storbritannien",
+      "overview": [
+        "Äldre spel med fjäderboll förekom i flera kulturer. Modern badminton utvecklades under 1800-talet i Brittiska Indien och Storbritannien, snarare än vid ett enda säkert fastställt uppfinningsdatum.",
+        "Det internationella förbundet grundades i London den 5 juli 1934. Badminton blev olympisk medaljsport 1992 och förbundet antog namnet BWF 2006."
+      ],
+      "rules": [
+        "Spelarna använder racketar för att slå en fjäderboll över ett nät. Singel och dubbel kräver smidighet, exakt placering och snabba riktningsförändringar."
+      ],
+      "timeline": [
+        [
+          "1800-talet",
+          "Det moderna spelet utvecklas"
+        ],
+        [
+          "1934",
+          "Internationellt förbund grundas"
+        ],
+        [
+          "1992",
+          "Olympisk medaljdebut"
+        ],
+        [
+          "2006",
+          "Namnet BWF antas"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF – Badmintonens korta historia",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
     }
   },
   "Golf": {
@@ -12238,6 +12335,33 @@
         ]
       ],
       "title": "Golf"
+    },
+    "sv": {
+      "date": "1457 (skriftliga belägg); 1744 (skrivna regler)",
+      "place": "Skottland",
+      "overview": [
+        "Golfens exakta ursprung är osäkert. Ett skotskt parlamentsbeslut från 1457 som förbjöd golf och fotboll visar att golf redan var känt vid den tiden.",
+        "Skriftliga tävlingsregler infördes i Edinburgh 1744. Klubbar och banor utvecklade senare gemensamma konventioner, däribland den välbekanta rundan med arton hål."
+      ],
+      "rules": [
+        "Spelarna försöker spela banan på så få slag som möjligt. Slagspel och matchspel är olika former av poängräkning."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Skotskt parlamentsdokument"
+        ],
+        [
+          "1744",
+          "Skriftliga tävlingsregler"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland – Tidiga händelser i skotsk golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
     }
   },
   "Fencing": {
@@ -12683,6 +12807,33 @@
         ]
       ],
       "title": "Schermen"
+    },
+    "sv": {
+      "date": "1896 (milstolpe vid moderna OS)",
+      "place": "Europa; Aten, Grekland (OS)",
+      "overview": [
+        "Modern sportfäktning växte fram ur historisk svärdskonst och europeiska undervisningstraditioner. Övergången från praktisk kamp till reglerad tävling innebar förändringar i utrustning och poängräkning.",
+        "Fäktning ingick i de första moderna olympiska spelen 1896. Grundandet av det internationella förbundet 1913 bidrog till att samordna regler och internationella tävlingar."
+      ],
+      "rules": [
+        "Tävlingsfäktning omfattar tre vapen: florett, värja och sabel. Tillåtna träffytor och poängregler skiljer sig åt; skyddsutrustning är nödvändig."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olympisk debut"
+        ],
+        [
+          "1913",
+          "FIE grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE – Historia",
+          "https://fie.org/about/history"
+        ]
+      ]
     }
   },
   "Taekwondo": {
@@ -13192,6 +13343,37 @@
         ]
       ],
       "title": "Taekwondo"
+    },
+    "sv": {
+      "date": "Mitten av 1900-talet",
+      "place": "Korea",
+      "overview": [
+        "Modern taekwondo utvecklades i koreanska kampsportsskolor efter andra världskriget. Olika skolor bidrog till den tekniska och organisatoriska utvecklingen; äldre koreanska kamptraditioner ingår i dess kulturella bakgrund.",
+        "Det internationella förbundet grundades 1973. Efter uppvisningar vid OS i Seoul och Barcelona blev taekwondo olympisk medaljsport i Sydney 2000."
+      ],
+      "rules": [
+        "Tävlingskamp betonar kontrollerade sparkar och slag enligt fastställda poängregler. Formövningar, kallade poomsae, utgör en annan gren."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Internationellt förbund grundas"
+        ],
+        [
+          "1988",
+          "Olympisk uppvisning"
+        ],
+        [
+          "2000",
+          "Olympisk medaljdebut"
+        ]
+      ],
+      "sources": [
+        [
+          "IOK – Taekwondons olympiska historia",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
     }
   },
   "Sambo": {
@@ -13701,6 +13883,37 @@
         ]
       ],
       "title": "Sambo"
+    },
+    "sv": {
+      "date": "16 november 1938 (officiellt erkännande)",
+      "place": "Sovjetunionen",
+      "overview": [
+        "Sambo växte fram ur utvecklingen av system för obeväpnat självförsvar och tävlingsbrottning i Sovjetunionen. Teknikerna hämtade inspiration från judo och olika regionala brottningstraditioner. Det internationella förbundet betraktar den 16 november 1938 som sin officiella grundläggningsmilstolpe.",
+        "Det första världsmästerskapet ägde rum i Teheran 1973. Ett självständigt internationellt förbund grundades 1984 och främjade disciplinens internationella utveckling."
+      ],
+      "rules": [
+        "Sportsambo använder kast, fasthållningar och tillåtna ledlås. Combat sambo har ett annat regelverk som även omfattar slag; skyddsutrustning och domare är nödvändiga."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Officiellt erkännande"
+        ],
+        [
+          "1973",
+          "Första världsmästerskapet"
+        ],
+        [
+          "1984",
+          "FIAS grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS – Sambons historia",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
     }
   },
   "Kickboxing": {
@@ -14146,6 +14359,33 @@
         ]
       ],
       "title": "Kickboksen"
+    },
+    "sv": {
+      "date": "1960- och 1970-talen",
+      "place": "Japan och USA",
+      "overview": [
+        "Modern kickboxning växte fram ur flera traditioner av reglerade tävlingar med slag och sparkar. Japansk utveckling byggde på karate och muay thai, medan amerikansk fullkontaktskarate utvecklade egna tävlingsformer. Det finns inget universellt grundläggningsdatum.",
+        "Internationella organisationer bidrog till att etablera kategorier, tävlingsstandarder och separata grenar i ring och på tatami. Olika professionella organisationer och amatörorganisationer har skilda regler."
+      ],
+      "rules": [
+        "Kickboxning kombinerar boxningsslag med sparkar. Tillåtna tekniker, kontaktintensitet och poängräkning varierar mellan grenarna."
+      ],
+      "timeline": [
+        [
+          "1960-talet",
+          "Japansk kickboxning utvecklas"
+        ],
+        [
+          "1970-talet",
+          "Amerikanska fullkontakttävlingar och internationell organisering växer"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO – Om förbundet",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
     }
   },
   "Muay Thai": {
@@ -14591,6 +14831,33 @@
         ]
       ],
       "title": "Muay thai"
+    },
+    "sv": {
+      "date": "Historiska thailändska traditioner; 1993 (IFMA)",
+      "place": "Thailand",
+      "overview": [
+        "Muay thai utvecklades ur thailändska kamptraditioner med historiska kopplingar till militär träning, festivaler och lokala tävlingar. Ett exakt uppfinningsår kan inte fastställas. Modern tävlingsidrott utvecklades genom införandet av ringar, tidsbegränsade ronder och utrustningsstandarder.",
+        "Stadiontävlingar blev en viktig del av Thailands idrottskultur under 1900-talet. IFMA grundades 1993 för att samordna internationella tävlingar och utveckling."
+      ],
+      "rules": [
+        "Muay thai tillåter slag, sparkar, knän, armbågar och reglerat clincharbete beroende på tävlingskategori. Ritualer som Wai Kru återspeglar sportens kulturarv."
+      ],
+      "timeline": [
+        [
+          "1900-talet",
+          "Reglerade stadiontävlingar utvecklas"
+        ],
+        [
+          "1993",
+          "IFMA grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA – Muay thais historia",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
     }
   },
   "Brazilian jiu-jitsu": {
@@ -15036,6 +15303,33 @@
         ]
       ],
       "title": "Braziliaans jiujitsu"
+    },
+    "sv": {
+      "date": "Tidigt 1900-tal",
+      "place": "Brasilien; rötter i japansk kampsport",
+      "overview": [
+        "Brasiliansk jiu-jitsu växte fram genom anpassning av japanska brottningstraditioner i Brasilien. Japanska instruktörer, bland andra Mitsuyo Maeda, bidrog till utvecklingen tillsammans med andra lärare och brasilianska utövare. Historisk forskning visar verksamhet före Maedas ankomst, så sporten bör inte tillskrivas en enda grundare.",
+        "Familjen Gracie spelade en betydande roll i disciplinens popularisering. Under 1900-talet utvecklade skolor och turneringar en särskild tävlingskultur som senare spreds internationellt."
+      ],
+      "rules": [
+        "Tävlingarna betonar positionskontroll och avslut genom underkastelsegrepp. Gi och no-gi skiljer sig åt i klädsel och tillåtna grepp. Reglerna beror på ålder, grad och organisation."
+      ],
+      "timeline": [
+        [
+          "Tidigt 1900-tal",
+          "Japansk kampsport lärs ut i Brasilien"
+        ],
+        [
+          "1910- och 1920-talen",
+          "Brasilianska skolor och traditioner utvecklas"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences – Tidig jiu-jitsu i Brasilien",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
     }
   },
   "Sumo": {
@@ -15545,6 +15839,37 @@
         ]
       ],
       "title": "Sumo"
+    },
+    "sv": {
+      "date": "Uråldrigt ursprung; 712 och 720 (skriftliga källor)",
+      "place": "Japan",
+      "overview": [
+        "Sumo har rötter i japansk religiös, ceremoniell och fysisk kultur. Tidiga krönikor, bland annat Kojiki och Nihon Shoki, innehåller legendariska styrketävlingar. Berättelserna visar den kulturella betydelsen snarare än ett exakt uppfinningsdatum.",
+        "Sumo var förknippat med jordbruksriter och hovceremonier. Under Edoperioden växte organiserade professionella grupper fram och lade grunden till den senare professionella sporten."
+      ],
+      "rules": [
+        "En brottare vinner genom att tvinga motståndaren ut ur ringen eller få någon annan kroppsdel än fotsulorna att vidröra marken, enligt reglerna. Professionell sumo behåller omfattande ceremonier och ett rangsystem."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Kojiki sammanställs"
+        ],
+        [
+          "720",
+          "Nihon Shoki sammanställs"
+        ],
+        [
+          "1603–1868",
+          "Professionell utveckling under Edoperioden"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association – Historia",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
     }
   },
   "Bodybuilding": {
@@ -15910,6 +16235,28 @@
         ]
       ],
       "title": "Bodybuilding"
+    },
+    "sv": {
+      "date": "1901 (modern tävling)",
+      "place": "London, Storbritannien",
+      "overview": [
+        "1800-talets fysiska kultur bidrog till att etablera bodybuilding som en disciplin inriktad på muskelutveckling och presentation. Eugen Sandow organiserade en stor modern fysiktävling i Royal Albert Hall den 14 september 1901. Senare tävlingar och specialiserade organisationer bidrog till sportens internationella spridning."
+      ],
+      "rules": [
+        "Till skillnad från tyngdlyftning bedömer fysiktävlingar muskelutveckling, proportioner, symmetri och presentation snarare än lyft vikt. Bedömningskriterierna varierar mellan klasserna."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition i London"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records – Första bodybuildingtävlingen",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
     }
   },
   "Powerlifting": {
@@ -16275,6 +16622,28 @@
         ]
       ],
       "title": "Powerlifting"
+    },
+    "sv": {
+      "date": "1971–1973 (internationella milstolpar)",
+      "place": "USA",
+      "overview": [
+        "Styrkelyft växte fram ur styrketävlingar med andra lyft än olympisk tyngdlyftning. Ett internationellt mästerskap hölls i York, Pennsylvania, 1971. IPF grundades 1972 och dess första officiella världsmästerskap ägde rum 1973 i Harrisburg."
+      ],
+      "rules": [
+        "De tre tävlingslyften är knäböj, bänkpress och marklyft. Summan av det bästa godkända försöket i varje lyft avgör resultatet inom den aktuella kategorin."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Internationella styrkelyftsförbundet grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF – Historia",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
     }
   },
   "Strongman": {
@@ -16640,6 +17009,28 @@
         ]
       ],
       "title": "Strongman"
+    },
+    "sv": {
+      "date": "1977 (debut för World's Strongest Man)",
+      "place": "USA; äldre styrketraditioner världen över",
+      "overview": [
+        "Traditionella styrkeprov är långt äldre än organiserade strongmantävlingar. Tävlingen World's Strongest Man startade 1977 och Bruce Wilhelm vann den första upplagan. Formatet samlade varierade styrkeuppgifter i en tv-sänd tävling och bidrog till att popularisera den moderna sporten."
+      ],
+      "rules": [
+        "Grenarna kan omfatta att bära, dra, pressa eller lasta tunga redskap. Resultaten beror på tid, sträcka, repetitioner eller vikt; poängen från grenarna räknas samman."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Första World's Strongest Man-tävlingen"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man – Tidslinje",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
     }
   },
   "Arm wrestling": {
@@ -17005,6 +17396,28 @@
         ]
       ],
       "title": "Armworstelen"
+    },
+    "sv": {
+      "date": "1970-talet (dokumenterade internationella mästerskap)",
+      "place": "Flera länder; modern organiserad tävling i Nordamerika och på andra platser",
+      "overview": [
+        "Armbrytning är en utbredd traditionell styrketävling utan en fastställd enskild uppfinnare. Turneringsuppgifter från 1970-talet dokumenterar framväxten av organiserade internationella mästerskap. Specialiserade förbund utvecklade senare standardiserade bord, domarsystem och kategorier."
+      ],
+      "rules": [
+        "Motståndarna fattar varandras händer vid ett bord och försöker pressa ned den andres hand enligt reglerna. Tävlingar skiljer mellan höger och vänster arm och använder vikt- eller åldersklasser."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Dokumenterade WAWF-världsturneringar"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives – Historiska tävlingsuppgifter",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
     }
   },
   "Kettlebell sport": {
@@ -17370,6 +17783,28 @@
         ]
       ],
       "title": "Kettlebellsport"
+    },
+    "sv": {
+      "date": "1948 (milstolpe för organiserade tävlingar)",
+      "place": "Moskva, Sovjetunionen",
+      "overview": [
+        "Kettlebelllyftning utvecklades ur äldre traditioner inom styrka och fysisk kultur. En dokumenterad sovjetisk tävling i Moskva 1948 markerade ett viktigt steg i dess organiserade utveckling. Senare standardisering införde tidsbegränsade serier och viktklasser, och internationella tävlingar utvecklades."
+      ],
+      "rules": [
+        "Klassiska grenar omfattar stöt, ryck och lång cykel. Utövarna utför upprepade lyft inom en tidsgräns; reglerna varierar mellan förbund och grenar."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Organiserad kettlebelltävling i Moskva"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon – Historia",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
     }
   },
   "Street workout": {
@@ -17735,6 +18170,28 @@
         ]
       ],
       "title": "Street workout"
+    },
+    "sv": {
+      "date": "2011 (milstolpe för första världsmästerskapet)",
+      "place": "Riga, Lettland; rörelsen utvecklades internationellt",
+      "overview": [
+        "Street workout utvecklades genom grupper som tränade med kroppsvikten utomhus på offentliga stänger och andra redskap. Det finns inget allmänt accepterat grundläggningsdatum. År 2011 markerade ett internationellt mästerskap och en överenskommelse mellan deltagare från nio länder bildandet av en organiserad internationell rörelse."
+      ],
+      "rules": [
+        "Tävlingsformerna omfattar freestyleprogram och styrkebaserade grenar. Bedömningen kan ta hänsyn till teknisk svårighet, utförande, kombinationer och repetitioner enligt grenens regler."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Första WSWCF-världsmästerskapet och internationell överenskommelse"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF – Om förbundet",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
     }
   },
   "Functional fitness": {
@@ -18100,6 +18557,28 @@
         ]
       ],
       "title": "Functionele fitness"
+    },
+    "sv": {
+      "date": "2007 (milstolpe för CrossFit Games)",
+      "place": "Kalifornien, USA; bredare träningsrötter",
+      "overview": [
+        "Funktionell träning är ett brett förhållningssätt snarare än en sport med en uppfinnare. Funktionell fitness som tävlingsidrott blev mer synlig under 2000-talet, särskilt genom de första CrossFit Games 2007. Formatet kombinerade varierade tester av fysisk kapacitet i stället för specialisering på en enda rörelse."
+      ],
+      "rules": [
+        "Grenarna kan kombinera lyft, gymnastik och uthållighetsuppgifter. Utövarna rangordnas efter tid, repetitioner, belastning eller andra fastställda mått; reglerna varierar mellan arrangörer."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Första CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games – Den ursprungliga kombinationen",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
     }
   },
   "Parkour": {
@@ -18465,6 +18944,28 @@
         ]
       ],
       "title": "Parkour"
+    },
+    "sv": {
+      "date": "1990-talet",
+      "place": "Lisses och Évry, Frankrike",
+      "overview": [
+        "Modern parkour utvecklades i Paris förorter under 1990-talet genom grupper av utövare som utforskade effektiva sätt att röra sig över hinder. David Belle och medlemmar i Yamakasi-kollektivet bidrog till närbesläktade rörelsetraditioner. Film och medier förde senare ut övningsformen till en internationell publik."
+      ],
+      "rules": [
+        "Parkour omfattar löpning, hopp, valv över hinder och klättring. Tävlingsformer kan bedöma snabbhet eller freestyleprestationer, medan många utövare ägnar sig åt rörelseträning utan tävlingsinslag."
+      ],
+      "timeline": [
+        [
+          "1990-talet",
+          "Utveckling i Lisses och Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Parkourens historia",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
     }
   },
   "Figure skating": {
@@ -18894,6 +19395,32 @@
         ]
       ],
       "title": "Kunstrijden"
+    },
+    "sv": {
+      "date": "1882",
+      "place": "Wien, Österrike",
+      "overview": [
+        "Skridskoåkning utvecklades från transport och rekreation till konstnärligt framförande. Den internationella tävlingen i Wien 1882 och grundandet av ISU 1892 bidrog till att etablera gemensamma standarder. Konståkning ingick i sommar-OS 1908, före de första vinterspelen 1924."
+      ],
+      "rules": [
+        "Singelåkning, paråkning och isdans har skilda tekniska element och bedömningskriterier. Åkarna kombinerar kontroll över skären, steg och koreograferade rörelser."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "ISU grundas"
+        ],
+        [
+          "1908",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU – Historia",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
     }
   },
   "Speed skating": {
