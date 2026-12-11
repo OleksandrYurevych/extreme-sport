@@ -1536,5 +1536,1419 @@
         ]
       ]
     }
+  },
+  "Rowing": {
+    "fi": {
+      "title": "Soutu",
+      "date": "1829 (Oxfordin ja Cambridgen soutukilpailu)",
+      "place": "Englanti; vanhempia soutuperinteitä maailmanlaajuisesti",
+      "overview": [
+        "Soutua on käytetty liikkumiseen ja kaupankäyntiin vuosituhansia. Nykyaikainen kilpasoutu kehittyi Englannissa, jossa ensimmäinen Oxfordin ja Cambridgen välinen kilpailu järjestettiin vuonna 1829. Kansainvälinen hallinto alkoi Torinossa vuonna 1892 ja edisti yhdenmukaisia kilpailuja ja kansainvälisiä regattoja."
+      ],
+      "rules": [
+        "Soutajat liikuttavat venettä airoilla selkä kulkusuuntaan päin. Yksiairosoudussa kullakin soutajalla on yksi airo ja pariairosoudussa kaksi. Veneluokkiin kuuluu yksilö- ja miehistölajeja."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Ensimmäinen Oxfordin ja Cambridgen soutukilpailu"
+        ],
+        [
+          "1892",
+          "Kansainvälinen liitto perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — Historia",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "fi": {
+      "title": "Surffaus",
+      "date": "Ikivanhat perinteet; 1964 (MM-kilpailut)",
+      "place": "Polynesia, erityisesti Havaiji; Manly, Australia (1964)",
+      "overview": [
+        "Aalloilla ratsastamisella on syvät juuret polynesialaisessa kulttuurissa, erityisesti Havaijilla, eikä sille voida määrittää yhtä keksimisvuotta. Nykyaikaiset laudat, kansainvälinen matkailu ja järjestetyt kilpailut laajensivat surffausta 1900-luvulla. Manlyn vuoden 1964 mestaruuskilpailut olivat kansainvälisen kilpailun virstanpylväs."
+      ],
+      "rules": [
+        "Surffaajat ratsastavat murtuvilla aalloilla. Kilpailuissa arvioidaan liikkeiden laatua, vaikeutta ja suoritusta. Lautaluokat ja arvosteluperusteet vaihtelevat kilpailumuodon mukaan."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "MM-kilpailut Manlyssa"
+        ],
+        [
+          "2021",
+          "Olympiadebyytti Tokion 2020 kisoissa"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "fi": {
+      "title": "Purjelautailu",
+      "date": "1960-luku (nykyaikaisen purjelaudan kehitys)",
+      "place": "Yhdysvallat ja muut varhaiset kehityskeskukset",
+      "overview": [
+        "Purjelautailu syntyi kokeiluista, joissa yhdistettiin purjehdus ja lautailu. Useat keksijät osallistuivat varhaisten mallien kehittämiseen, joten yhden keksijän nimeäminen on kiistanalaista. Jim Drake ja Hoyle Schweitzer jättivät Yhdysvalloissa patenttihakemuksen vuonna 1968; kaupallinen valmistus edisti lajin kansainvälistä leviämistä."
+      ],
+      "rules": [
+        "Urheilijat ohjaavat lautaa liikuteltavalla purjeella. Kilpailulajeja ovat ratapurjehdus, pujottelu, aaltopurjelautailu ja freestyle. Välineluokat ja säännöt vaihtelevat."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Draken ja Schweitzerin patenttihakemus"
+        ],
+        [
+          "1984",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "fi": {
+      "title": "Leijalautailu",
+      "date": "1984 (puhallettavan leijan patenttihakemus)",
+      "place": "Ranska; myöhempi kansainvälinen kehitys",
+      "overview": [
+        "Leijan avulla tapahtuvalla vesillä liikkumisella on useita edeltäjiä. Vuonna 1984 ranskalaiset veljekset Bruno ja Dominique Legaignoux hakivat patenttia puhallettavalle leijalle, joka auttoi ratkaisemaan leijan uudelleen nostamisen vedestä. Kaupallisia välineitä ilmestyi 1990-luvulla, ja kilpailumuodot levisivät kansainvälisesti."
+      ],
+      "rules": [
+        "Lautailijat liikkuvat vedessä vetoleijan avulla. Nopeuskilpailuilla, freestylellä ja aaltolautailulla on omat kilpailumuotonsa. Ammattitaitoinen opetus ja sopivat olosuhteet ovat turvallisuuden kannalta tärkeitä."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Puhallettavan leijan patenttihakemus"
+        ],
+        [
+          "1997",
+          "Kaupalliset Wipika-välineet"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — Historia of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "fi": {
+      "title": "Vapaasukellus",
+      "date": "Ikivanhat juuret; 1992 (AIDA perustetaan)",
+      "place": "Välimeri, Itä-Aasia, Tyynimeri ja muut alueet",
+      "overview": [
+        "Hengitystä pidättäen sukeltamista on käytetty pitkään keräilyyn, kalastukseen ja muihin käytännön tarkoituksiin monissa kulttuureissa. 1900-luvun ennätysyritykset ja järjestetyt kilpailut muuttivat osan perinteestä kilpailulliseksi vapaasukellukseksi. AIDA perustettiin vuonna 1992 kehittämään sääntöjä ja valvontaa."
+      ],
+      "rules": [
+        "Allaslajeissa mitataan kestoa tai matkaa ja syvyyslajeissa syvyyttä määriteltyjen sääntöjen mukaan. Vapaasukellukseen liittyy tajunnan menettämisen ja hukkumisen vaara, eikä sitä saa koskaan harjoittaa yksin; koulutettu turvallisuusvalvonta on välttämätöntä."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "AIDA perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "fi": {
+      "title": "Rullalautailu",
+      "date": "1950-luku",
+      "place": "Kalifornia, Yhdysvallat",
+      "overview": [
+        "Rullalautailu kasvoi pyörällisillä laudoilla tehdyistä kokeiluista ja Kalifornian surffauskulttuurista. Surffaajat halusivat toistaa aalloilla ratsastamisen tunteen maalla. Yhtä keksijää ei ole varmasti osoitettu. Kaupalliset laudat, kehittyneet pyörät ja erilliset skeittipuistot auttoivat tekemään toiminnasta maailmanlaajuisen urheilulajin."
+      ],
+      "rules": [
+        "Street- ja park-kilpailuissa arvostetaan hallittuja temppuja, vaikeutta ja suoritusta. Rullalautailu teki olympiadebyyttinsä Tokion 2020 kisoissa, jotka järjestettiin vuonna 2021."
+      ],
+      "timeline": [
+        [
+          "1950-luku",
+          "Varhainen kaupallinen kehitys"
+        ],
+        [
+          "2021",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "fi": {
+      "title": "Vuorikiipeily",
+      "date": "1786 (historiallinen nousu)",
+      "place": "Mont Blanc, Alpit",
+      "overview": [
+        "Ihmiset kiipesivät vuorille käytännön ja kulttuurisista syistä kauan ennen harrastusmuotoista vuorikiipeilyä. Jacques Balmat ja Michel-Gabriel Paccard saavuttivat Mont Blancin huipun vuonna 1786, mikä oli Alppien tutkimisen virstanpylväs. 1800-luvulla perustettiin seuroja, kuten Alpine Club vuonna 1857, mikä edisti harrastuksen suosiota."
+      ],
+      "rules": [
+        "Vuorikiipeily yhdistää liikkumisen vuoristomaastossa, suunnistamisen ja kiipeilyn. Sillä ei ole yhtä yleistä kilpailumuotoa. Sää, korkeus ja maasto aiheuttavat vakavia vaaroja, jotka edellyttävät koulutusta ja asiantuntevaa harkintaa."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Ensimmäinen dokumentoitu nousu Mont Blancille"
+        ],
+        [
+          "1857",
+          "Alpine Club perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "fi": {
+      "title": "Urheilukiipeily",
+      "date": "1985 (kilpailun virstanpylväs)",
+      "place": "Bardonecchia, Italia",
+      "overview": [
+        "Urheilukiipeily kehittyi kalliokiipeilystä, jossa alettiin painottaa yhä enemmän urheilullista suorituskykyä ja yhdenmukaisia reittejä. Vuoden 1985 SportRoccia-tapahtuma oli kansainvälisen kilpailun käännekohta. Tekoseinät mahdollistivat myöhemmin yhdenmukaisemmat kilpailut luonnonmaastosta riippumatta."
+      ],
+      "rules": [
+        "Lead-kiipeilyssä mitataan etenemistä reitillä, nopeuskiipeilyssä verrataan aikaa ja boulderoinnissa arvioidaan lyhyiden reittien suorittamista. Jokaisella lajilla on omat pisteytys- ja turvallisuussääntönsä."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "SportRoccia-kilpailu"
+        ],
+        [
+          "2021",
+          "Olympiadebyytti Tokion 2020 kisoissa"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Historia of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "fi": {
+      "title": "Boulderointi",
+      "date": "1998 (virallinen tunnustaminen kilpailulajiksi)",
+      "place": "Kansainvälinen kiipeily-yhteisö; vanhempia juuria Euroopassa ja Yhdysvalloissa",
+      "overview": [
+        "Boulderointi alkoi lyhyiden kallioreittien kiipeilynä sekä harjoittelumuotona että itsenäisenä harrastuksena. Sen tarkkaa alkuperää ei voida liittää yhteen henkilöön. Kansainvälisissä kilpailuissa boulderointi tunnustettiin erilliseksi lajiksi vuonna 1998, ja maailmancupkilpailut seurasivat vuonna 1999."
+      ],
+      "rules": [
+        "Urheilijat yrittävät kiivetä lyhyitä, haastavia reittejä eli ongelmia. Pisteytyksessä huomioidaan kilpailumuodon mukaan suoritetut reitit, väliotteet ja yritykset. Patjat ja asianmukainen valvonta vähentävät loukkaantumisriskiä, mutta eivät poista sitä."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Virallinen tunnustaminen kilpailulajiksi"
+        ],
+        [
+          "1999",
+          "Ensimmäiset boulderoinnin maailmancupkilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing Historia",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "fi": {
+      "title": "Laskuvarjohyppy",
+      "date": "1797 (dokumentoitu laskuvarjohistorian virstanpylväs)",
+      "place": "Pariisi, Ranska",
+      "overview": [
+        "André-Jacques Garnerin suoritti historiallisen laskuvarjolaskeutumisen ilmapallosta 22. lokakuuta 1797. Tämä oli laskuvarjohyppäämisen virstanpylväs, ei nykyaikaisen kilpahyppäämisen alku. Ilmailu- ja laskuvarjotekniikka mahdollistivat 1900-luvulla järjestetyt harrastus- ja urheilulajit."
+      ],
+      "rules": [
+        "Kilpailulajeja ovat tarkkuushypyt, muodostelmahypyt ja taiteelliset lajit. Toimintaan liittyy vakavia riskejä, ja se edellyttää pätevää koulutusta, asianmukaisia välineitä ja ilmailumääräysten noudattamista."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Garnerinin dokumentoitu laskeutuminen"
+        ],
+        [
+          "1900-luku",
+          "Järjestäytynyt laskuvarjourheilu kehittyy"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "fi": {
+      "title": "Varjoliito",
+      "date": "1970-luku (nykyaikainen kehitys)",
+      "place": "Eurooppa, erityisesti Ranska; kansainväliset teknologiset juuret",
+      "overview": [
+        "Varjoliito kehittyi laskuvarjotekniikasta ja henkilökohtaisen vapaalennon kokeiluista. 1970-luvulla ja myöhemmin kehittyneet ilmatäytteiset siivet mahdollistivat toiminnan kehittymisen erillään tavallisesta laskuvarjohyppäämisestä. Seurat ja kansainväliset järjestöt edistivät koulutusta ja kilpailuja."
+      ],
+      "rules": [
+        "Lentäjät käyttävät kevyitä, joustavia siipiä ilman moottoria. Kilpailumuotoihin kuuluvat matkalento ja tarkkuuskilpailut. Sään arviointi, pätevä koulutus ja ilmatilan sääntöjen mukainen käyttö ovat olennaisia."
+      ],
+      "timeline": [
+        [
+          "1970-luku",
+          "Nykyaikaisen vapaalennon nopea kehitys"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying Historia",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "fi": {
+      "title": "Riippuliito",
+      "date": "1960–1970-luvut",
+      "place": "Australia, Yhdysvallat ja muut kehityskeskukset",
+      "overview": [
+        "Riippuliidon juuret ovat varhaisissa ilmailukokeiluissa. 1900-luvun puolivälissä uudet joustavat siipirakenteet tekivät kevyistä henkilökohtaisista liitimistä käytännöllisempiä. John Dickenson oli yksi tärkeistä pioneereista. Toiminta levisi kansainvälisesti 1970-luvulla."
+      ],
+      "rules": [
+        "Riippuliitimet ovat moottorittomia ilma-aluksia, joita ohjataan tavallisesti lentäjän painopistettä siirtämällä. Kilpailuihin voi kuulua matka- ja maastolentotehtäviä. Lentäminen edellyttää erityiskoulutusta ja sopivia ympäristöolosuhteita."
+      ],
+      "timeline": [
+        [
+          "1960-luku",
+          "Nykyaikaiset riippuliitimet kehittyvät"
+        ],
+        [
+          "1970-luku",
+          "Kansainvälinen leviäminen"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "fi": {
+      "title": "BASE-hyppy",
+      "date": "1978 (nykyaikainen tunnettuus)",
+      "place": "Kalifornia, Yhdysvallat",
+      "overview": [
+        "BASE-hyppääminen kehittyi laskuvarjohypyistä kiinteiltä kohteilta lentokoneen sijaan. Varhaisempia esimerkkejä oli ennen nykyaikaista liikettä. Carl Boenishin vuonna 1978 Kaliforniassa kuvaamat hypyt tekivät toimintaa tunnetummaksi ja auttoivat muovaamaan sen identiteettiä."
+      ],
+      "rules": [
+        "Nimi viittaa rakennuksiin, antenneihin, siltoihin ja luonnonmuodostelmiin. Tavallisesta laskuvarjourheilusta poiketen toimintaan liittyy erityisen vakavia riskejä ja oikeudellisia rajoituksia. Tämä historiallinen katsaus ei ole käytännön ohje."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish dokumentoi kehittyvää lajia"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "fi": {
+      "title": "Hiekkalautailu",
+      "date": "1900-luvun puolivälistä loppupuolelle (nykyaikainen kehitys)",
+      "place": "Yhdysvallat, Etelä-Amerikka ja muut alueet",
+      "overview": [
+        "Hiekkarinteillä liukumisen historiallinen alkuperä on epävarma. Väitteitä muinaisesta hiekkalautailusta ei ole vahvistettu. Nykyaikainen dyynilautailu kehittyi 1900-luvulla eri alueilla, kuten Yhdysvaltain lounaisosissa, ja saavutti myöhemmin suosiota Etelä-Amerikassa ja muualla."
+      ],
+      "rules": [
+        "Lautailijat laskevat hiekkarinteitä tarkoitukseen suunnitelluilla laudoilla. Järjestetyissä kilpailuissa voidaan arvioida nopeutta tai liikkeitä paikallisten sääntöjen mukaan. Kuumuus, maasto ja kaatumiset ovat merkittäviä vaaratekijöitä."
+      ],
+      "timeline": [
+        [
+          "1960–1970-luvut",
+          "Nykyaikainen harrastustoiminta laajenee"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — Historia and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
+  },
+  "Slacklining": {
+    "fi": {
+      "title": "Slackline (tasapainoliinailu)",
+      "date": "1980-luvun alku",
+      "place": "Yosemite, Kalifornia, Yhdysvallat",
+      "overview": [
+        "Slackline syntyi Yosemiten kiipeily-yhteisöissä itsenäisenä harjoittelumuotona joustavalla liinalla. Perinteisestä nuorallakävelystä poiketen joustava liina liikkuu urheilijan alla. Harrastaminen levisi puistoihin, opetukseen ja erikoistuneisiin kilpailumuotoihin."
+      ],
+      "rules": [
+        "Lajeihin kuuluvat tasapainoilu ja trickline; kilpailumuodosta riippuen arvioidaan matkaa tai suoritusta. Highline on erillinen, suuren riskin muoto, joka edellyttää erityisosaamista ja turvallisuusjärjestelmiä."
+      ],
+      "timeline": [
+        [
+          "1980-luvun alku",
+          "Slackline syntyy itsenäisenä harjoittelumuotona"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "fi": {
+      "title": "Formula-autoilu",
+      "date": "1950",
+      "place": "Silverstone, Iso-Britannia (ensimmäinen F1-mestaruusosakilpailu)",
+      "overview": [
+        "Formula-autoilu kehittyi varhaisista Grand Prix -kilpailuista ja käyttää teknisiä määräyksiä, jotka määrittelevät kilpailukelpoiset autot. FIA käynnisti Formula 1:n maailmanmestaruussarjan vuonna 1950. Muut formulaluokat tarjosivat myöhemmin eri kilpailutasoja ja kehityspolkuja kuljettajille."
+      ],
+      "rules": [
+        "Kuljettajat kilpailevat tarkoitukseen rakennetuilla yksipaikkaisilla autoilla säännellyillä radoilla. Tulokset määräytyvät maaliintulosijoituksen perusteella; kutakin sarjaa ohjaavat tekniset ja urheilulliset määräykset."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Ensimmäinen Formula 1 -maailmanmestaruussarja"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "fi": {
+      "title": "Ralli",
+      "date": "1911 (Monte Carlon virstanpylväs)",
+      "place": "Monaco ja Eurooppa",
+      "overview": [
+        "Varhaiset rallit yhdistivät suunnistamisen ja liikkumisen tarkastuspisteiden välillä. Ensimmäisestä Monte Carlon rallista vuonna 1911 tuli lajin merkkipaalu. Myöhemmin käyttöön otetut ajanotolliset erikoiskokeet painottivat nopeutta suljetuilla teillä, ja kansainväliset mestaruussarjat kehittyivät."
+      ],
+      "rules": [
+        "Kuljettaja ja kartanlukija toimivat yhdessä ajanotollisilla erikoiskokeilla. Pienin kokonaisaika rangaistuksineen ratkaisee yleensä voittajan. Kilpa-ajaminen kuuluu hyväksytyille reiteille."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Ensimmäinen Monte Carlon ralli"
+        ],
+        [
+          "1953",
+          "FIA:n varhainen kansainvälinen rallimestaruussarja"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Historia of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "fi": {
+      "title": "Karting",
+      "date": "1950-luku",
+      "place": "Yhdysvallat",
+      "overview": [
+        "Nykyaikainen karting kehittyi pienistä moottoriajoneuvoista, joita harrastajat rakensivat Yhdysvalloissa 1950-luvulla. Erityisradat ja järjestetyt luokat tekivät kartingista helposti lähestyttävän moottoriurheilulajin. Siitä tuli tärkeä harjoitteluympäristö monille rata-autoilijoille."
+      ],
+      "rules": [
+        "Kuljettajat kilpailevat kevyillä avoimilla ajoneuvoilla erityisradoilla. Luokat eroavat iän, moottorin ja teknisten ominaisuuksien mukaan; kilpailuissa noudatetaan urheilu- ja turvallisuusmääräyksiä."
+      ],
+      "timeline": [
+        [
+          "1950-luku",
+          "Nykyaikaiset kartingautot kehittyvät"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "fi": {
+      "title": "Drifting",
+      "date": "1970-luku (japanilaiset juuret); 2017 (FIA:n virstanpylväs)",
+      "place": "Japani",
+      "overview": [
+        "Drifting kasvoi japanilaisesta autokulttuurista ja kehittyi tuomaroiduksi kilpailulajiksi. Ammattilaistapahtumat siirsivät toiminnan valvotuille alueille, ja kansainväliset sarjat laajensivat yleisöä. Vuonna 2017 FIA otti käyttöön yhtenäiset määräykset ja järjesti ensimmäisen Intercontinental Drifting Cupinsa Tokiossa."
+      ],
+      "rules": [
+        "Tuomarit arvioivat hallittua sivuluisua esimerkiksi ajolinjan, kulman ja suorituksen perusteella. Yksin- ja parikilpailuissa on määritellyt säännöt; toimintaa ei saa harjoittaa yleisillä teillä."
+      ],
+      "timeline": [
+        [
+          "1970-luku",
+          "Japanilaiset juuret"
+        ],
+        [
+          "2017",
+          "Ensimmäinen FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "fi": {
+      "title": "Motocross",
+      "date": "1957 (maailmanmestaruuskilpailut)",
+      "place": "Eurooppa",
+      "overview": [
+        "Motocross kehittyi varhaisista maastomoottoripyöräkilpailuista. Kansainväliset joukkuekilpailut edistivät lajin leviämistä toisen maailmansodan jälkeen. Euroopan 500 cm³:n mestaruussarja sai MM-aseman vuonna 1957, ja 250 cm³:n luokka seurasi vuonna 1962."
+      ],
+      "rules": [
+        "Kuljettajat kilpailevat suljetuilla maastoradoilla, joilla on epätasaista alustaa ja esteitä. Tulokset riippuvat maaliintulosijoituksista ja mestaruuspisteistä. Suojavarusteet ja säännellyt kilpailupaikat ovat välttämättömiä."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "500 cm³:n maailmanmestaruuskilpailut"
+        ],
+        [
+          "1962",
+          "250 cm³:n maailmanmestaruuskilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Historia 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "fi": {
+      "title": "Moottoripyörien ratakilpailut (road racing)",
+      "date": "1949 (Grand Prix -maailmanmestaruussarja)",
+      "place": "Eurooppa",
+      "overview": [
+        "Moottoripyörien ratakilpailut syntyivät varhaisen moottoripyörätekniikan rinnalla. Järjestetyt tapahtumat kehittyivät kansainvälisiksi Grand Prix -kilpailuiksi, ja FIM käynnisti maailmanmestaruussarjansa vuonna 1949. Tekniset luokat ja erityisradat muovasivat myöhemmin nykyaikaista moottoripyöräkilpailua."
+      ],
+      "rules": [
+        "Kuljettajat kilpailevat määritellyn kierrosmäärän tai kilpailumatkan. Kilpailua ohjaavat tekniset luokat, aika-ajot ja turvallisuussäännöt. Nykyaikaiset Grand Prix -kilpailut ja tuotantomoottoripyöriin perustuvat mestaruussarjat ovat erillisiä muotoja."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Moottoripyörien Grand Prix -ratakilpailujen MM-sarja käynnistyy"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Historia and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "fi": {
+      "title": "Speedway",
+      "date": "1936 (ensimmäinen MM-finaali)",
+      "place": "Wembley, Lontoo, Iso-Britannia; vanhempia kansainvälisiä juuria",
+      "overview": [
+        "Moottoripyöräspeedway kasvoi eri maissa 1900-luvun alussa järjestetyistä maaratakilpailuista. Stadionkilpailut levisivät laajasti, ja Wembleyssä järjestettiin ensimmäinen virallinen MM-finaali vuonna 1936. Kansainväliset mestaruuskilpailut kehittyivät erikoismoottoripyörien ja lyhyiden ovaaliratojen ympärille."
+      ],
+      "rules": [
+        "Kuljettajat kilpailevat lyhyissä erissä ovaaliradoilla, joiden pinta on irtonaista ainesta. Pisteet jaetaan maaliintulojärjestyksessä, ja mestaruuskilpailut koostuvat useista eristä."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Ensimmäinen virallinen MM-finaali Wembleyssä"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "fi": {
+      "title": "Kiihdytysajo",
+      "date": "1951 (NHRA perustetaan)",
+      "place": "Yhdysvallat",
+      "overview": [
+        "Kiihdytysajo kehittyi amerikkalaisista kiihdytyskilpailuista ja hot rod -kulttuurista. Wally Parks perusti NHRA:n vuonna 1951 järjestämään säänneltyjä kilpailuja ja edistämään turvallisuusstandardeja. Erityiset kiihdytysradat ja tekniset luokat auttoivat muuttamaan epäviralliset kilpailut tunnustetuksi urheilulajiksi."
+      ],
+      "rules": [
+        "Ajoneuvot kilpailevat suoraviivaisessa kiihdytyksessä määritellyllä matkalla. Ajanottojärjestelmät tallentavat suoritukset ja ratkaisevat tulokset luokkakohtaisten sääntöjen mukaisesti. Kilpailut on järjestettävä hyväksytyillä kiihdytysradoilla."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "NHRA perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — Historia",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "fi": {
+      "title": "Kestävyysajo",
+      "date": "1923 (Le Mansin virstanpylväs)",
+      "place": "Le Mans, Ranska",
+      "overview": [
+        "Kestävyysajo testaa pitkäkestoista suorituskykyä ja mekaanista luotettavuutta pelkän nopeuden sijaan. Ensimmäinen Le Mansin 24 tunnin kilpailu järjestettiin 26.–27. toukokuuta 1923. Ajan myötä kilpailu ja siihen liittyvät mestaruussarjat edistivät ajoneuvojen kestävyyden, tehokkuuden ja joukkuestrategian kehitystä."
+      ],
+      "rules": [
+        "Joukkueet pyrkivät kulkemaan mahdollisimman pitkän matkan määräajassa luokkasääntöjen mukaisesti. Kuljettajanvaihdot, varikkopysähdykset, luotettavuus ja kilpailun hallinta vaikuttavat tuloksiin."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Ensimmäinen Le Mansin 24 tunnin kilpailu"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race Historia",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "fi": {
+      "title": "Trial-moottoripyöräily",
+      "date": "1964 (kansainvälinen kilpailu); 1975 (maailmanmestaruuskilpailut)",
+      "place": "Eurooppa, erityisesti Britannia",
+      "overview": [
+        "Moottoripyörätrial kehittyi varhaisista kokeista, joissa mitattiin ajoneuvon luotettavuutta ja kuljettajan hallintaa vaikeassa maastossa. Kansainvälinen kilpailu perustettiin vuonna 1964 ja kehittyi myöhemmin Euroopan mestaruuskilpailuksi. MM-asema seurasi vuonna 1975."
+      ],
+      "rules": [
+        "Kuljettajat selvittävät merkittyjä estejaksoja painottaen tasapainoa ja hallintaa nopeuden sijaan. Virheistä, kuten jalan koskettamisesta maahan, annetaan virhepisteitä sääntöjen mukaan."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Kansainvälinen kilpailu perustetaan"
+        ],
+        [
+          "1975",
+          "FIM:n maailmanmestaruuskilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief Historia of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
+  },
+  "Road cycling": {
+    "fi": {
+      "title": "Maantiepyöräily",
+      "date": "1896 (olympialaisten virstanpylväs)",
+      "place": "Eurooppa; Ateena, Kreikka (olympialaiset)",
+      "overview": [
+        "Maantiepyöräily syntyi 1800-luvun pyöräkilpailuista. Polkupyörien rakenteen ja teiden parantuessa pitkän matkan kilpailut yleistyivät. Maantiepyöräily kuului ensimmäisiin nykyaikaisiin olympialaisiin vuonna 1896, ja kansainväliset mestaruuskilpailut kehittyivät UCI:n perustamisen jälkeen vuonna 1900."
+      ],
+      "rules": [
+        "Maantiekilpailuissa korostuvat kestävyys, taktiikka ja sijoittuminen ryhmässä. Aika-ajoissa verrataan yksilöiden tai joukkueiden aikoja määrätyllä reitillä. Etappikilpailuissa yhdistetään usean päivän tulokset."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympiadebyytti"
+        ],
+        [
+          "1900",
+          "UCI perustetaan"
+        ],
+        [
+          "1921",
+          "Ensimmäiset UCI:n amatöörien maantiepyöräilyn MM-kilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Historia",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "fi": {
+      "title": "Ratapyöräily",
+      "date": "1893 (MM-kilpailujen virstanpylväs)",
+      "place": "Chicago, Yhdysvallat; vanhempia eurooppalaisia ja amerikkalaisia juuria",
+      "overview": [
+        "Ratapyöräily kasvoi tarkoitukseen rakennetuilla ovaaliradoilla järjestetyistä pyöräkilpailuista. Chicagon vuoden 1893 MM-kilpailut olivat merkittävä kansainvälinen virstanpylväs. Ratapyöräily tuli nykyaikaiseen olympiaohjelmaan vuonna 1896, ja siihen kehittyi sekä sprintti- että kestävyyslajeja."
+      ],
+      "rules": [
+        "Pyöräilijät kilpailevat kallistetulla velodromilla erityispyörillä. Sprintti, takaa-ajo, pisteajo ja muut lajit testaavat erilaisia nopeuden, kestävyyden ja taktiikan yhdistelmiä."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Ratapyöräilyn MM-kilpailut Chicagossa"
+        ],
+        [
+          "1896",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Historia",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "fi": {
+      "title": "Maastopyöräily",
+      "date": "1970-luku (nykyaikainen kehitys); 1990 (UCI:n MM-kilpailut)",
+      "place": "Kalifornia, Yhdysvallat; laajemmat maastopyöräilyperinteet",
+      "overview": [
+        "Maastossa pyöräily on nykyaikaista maastopyörää vanhempaa. Kalifornian pyöräily-yhteisöt auttoivat 1970-luvulla kehittämään erityispyöriä epätasaiseen maastoon. Kansainväliset kilpailut laajenivat: ensimmäiset UCI:n maastopyöräilyn MM-kilpailut järjestettiin Durangossa vuonna 1990 ja olympiadebyytti vuonna 1996."
+      ],
+      "rules": [
+        "Cross-country yhdistää nousuja ja laskuja vaihtelevassa maastossa. Alamäkiajossa korostuvat ajanotolliset laskut, kun taas esimerkiksi endurossa yhdistetään useita osuuksia erillisten sääntöjen mukaisesti."
+      ],
+      "timeline": [
+        [
+          "1970-luku",
+          "Nykyaikaisten maastopyörien kehitys"
+        ],
+        [
+          "1990",
+          "UCI:n MM-kilpailut Durangossa"
+        ],
+        [
+          "1996",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "fi": {
+      "title": "BMX-kilpa-ajo",
+      "date": "1970-luku; 2008 (olympiadebyytti)",
+      "place": "Kalifornia, Yhdysvallat",
+      "overview": [
+        "Bicycle motocross syntyi, kun nuoret pyöräilijät jäljittelivät moottoripyöräkilpailuja maaradoilla. Järjestetyt seurat ja erityiset pienikokoiset pyörät auttoivat vakiinnuttamaan BMX:n itsenäiseksi kilpailulajiksi. Se tuli olympiaohjelmaan Pekingissä vuonna 2008."
+      ],
+      "rules": [
+        "Pyöräilijät kilpailevat yhdessä lyhyillä radoilla, joissa on kallistettuja kaarteita ja hyppyjä. Kiihdytys, tasapaino ja pyörän hallinta vaikuttavat maaliintulosijoitukseen. Kilpailusäännöt edellyttävät suojavarusteita."
+      ],
+      "timeline": [
+        [
+          "1970-luku",
+          "Järjestetty BMX-kilpa-ajo kehittyy"
+        ],
+        [
+          "2008",
+          "Olympiadebyytti Pekingissä"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "fi": {
+      "title": "BMX freestyle",
+      "date": "1970-luvun loppu–1980-luku; 2017 (UCI:n MM-kilpailut)",
+      "place": "Yhdysvallat",
+      "overview": [
+        "BMX freestyle kehittyi, kun pyöräilijät alkoivat tutkia temppuja BMX-kilpa-ajon ulkopuolella. Katuajo, rampit ja tarkoitukseen rakennetut puistot edistivät uusia tyylejä. UCI käynnisti kansainväliset mestaruuskilpailut vuonna 2017; park-muoto teki olympiadebyyttinsä Tokion 2020 kisoissa, jotka järjestettiin vuonna 2021."
+      ],
+      "rules": [
+        "Freestyle-kilpailuissa arvioidaan ohjelmia esimerkiksi vaikeuden, suorituksen ja omaperäisyyden perusteella. Park-ajossa käytetään ramppeja ja esteitä; muihin muotoihin kuuluu flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "UCI:n MM-kilpailujen virstanpylväs"
+        ],
+        [
+          "2021",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Historia",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "fi": {
+      "title": "Cyclocross",
+      "date": "1900-luvun alku; 1950 (UCI:n MM-kilpailut)",
+      "place": "Ranska ja Länsi-Eurooppa",
+      "overview": [
+        "Cyclocross kehittyi Euroopassa kilpailukauden ulkopuolisista pyöräkilpailuista pelloilla ja vaihtelevassa maastossa. Laji vaati pyöräilijöitä mukautumaan mutaan, ruohoon ja esteisiin päällystettyjen teiden sijaan. Kansainvälinen järjestäytyminen johti ensimmäisiin UCI:n MM-kilpailuihin Pariisissa vuonna 1950."
+      ],
+      "rules": [
+        "Pyöräilijät kiertävät useita kierroksia vaihtelevalla alustalla ja voivat nousta pyörän selästä esteiden ylittämiseksi. Tulokset riippuvat sijoituksesta; pyörän hallinta ja toistuvat ponnistukset ovat tärkeitä."
+      ],
+      "timeline": [
+        [
+          "1900-luvun alku",
+          "Cyclocrossin kehitys"
+        ],
+        [
+          "1950",
+          "Ensimmäiset UCI:n MM-kilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Historia",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "fi": {
+      "title": "Gravelpyöräily",
+      "date": "2000-luku (nykyaikaiset kilpailut); 2022 (UCI:n MM-kilpailut)",
+      "place": "Yhdysvallat ja kansainvälinen kehitys; Veneto, Italia (2022)",
+      "overview": [
+        "Päällystämättömillä teillä ajaminen on yhtä vanhaa kuin maantiepyöräily. Nykyaikainen gravelkilpailu syntyi omaksi muodokseen vaihtelevien teiden kestävyyskilpailuista ja erityispyörien kehityksestä. Ensimmäiset UCI:n gravelpyöräilyn MM-kilpailut järjestettiin Italiassa vuonna 2022."
+      ],
+      "rules": [
+        "Gravelkilpailuissa yhdistyvät päällystämättömät tiet, tasaisemmat alustat ja vaihtelevat matkat. Välinevalinnoissa tasapainotetaan tehokkuus, mukavuus ja hallittavuus; huolto- ja kilpailusäännöt voivat vaihdella tapahtumittain."
+      ],
+      "timeline": [
+        [
+          "2000-luku",
+          "Nykyaikaiset gravelkilpailut laajenevat"
+        ],
+        [
+          "2022",
+          "Ensimmäiset UCI:n gravelpyöräilyn MM-kilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel Historia",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "fi": {
+      "title": "Polkupyöräspeedway",
+      "date": "1940–1950-luvut (nykyaikainen järjestäytynyt kehitys)",
+      "place": "Iso-Britannia",
+      "overview": [
+        "Polkupyöräspeedway kehittyi moottoripyöräspeedwayn innoittamista pyöräkilpailuista. Se liittyi erityisesti brittiläisiin paikallisseuroihin toisen maailmansodan aikana ja sen jälkeen. Erityisradat ja järjestetyt liigat auttoivat muuttamaan epäviralliset kilpailut säännellyksi urheiluksi."
+      ],
+      "rules": [
+        "Pyöräilijät kilpailevat lyhyissä erissä pienillä irtopintaisilla ovaaliradoilla. Erityispyörissä on yleensä yksi vaihde eikä jarruja. Maaliintulosijoituksista annetaan pisteitä kilpailusääntöjen mukaan."
+      ],
+      "timeline": [
+        [
+          "1940–1950-luvut",
+          "Brittiläiset seurat ja järjestetyt kilpailut kehittyvät"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "fi": {
+      "title": "Pikajuoksu",
+      "date": "1896 (nykyaikaisten olympialaisten virstanpylväs)",
+      "place": "Ateena, Kreikka; ikivanhat juuret maailmanlaajuisesti",
+      "overview": [
+        "Lyhyitä juoksukilpailuja on ollut antiikista lähtien. Ensimmäisissä nykyaikaisissa olympialaisissa vuonna 1896 kilpailtiin 100 ja 400 metrillä. Yhdenmukaiset radat, lähtömenettelyt ja sähköinen ajanotto paransivat myöhemmin tulosten vertailukelpoisuutta."
+      ],
+      "rules": [
+        "Urheilijat kilpailevat lyhyillä matkoilla, tavallisesti ulkoradoilla 100, 200 tai 400 metrillä. Maaliintuloaika ratkaisee tuloksen."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 ja 400 metriä nykyaikaisissa olympialaisissa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "fi": {
+      "title": "Keskimatkojen juoksu",
+      "date": "1896 (olympialaisten virstanpylväs)",
+      "place": "Ateena, Kreikka; nykyaikaisia juoksuperinteitä Britanniassa ja muualla",
+      "overview": [
+        "Keskimatkojen juoksu kehittyi järjestetyistä juoksukilpailuista, kuten brittiläisiä mittayksiköitä käyttäneistä kilpailuista. 800 ja 1500 metriä kuuluivat vuoden 1896 olympiaohjelmaan. Naisten 800 metriä tuli olympiaohjelmaan vuonna 1928 ja palasi vuonna 1960."
+      ],
+      "rules": [
+        "Esimerkiksi 800 ja 1500 metrin juoksuissa yhdistyvät nopeus, kestävyys ja taktinen sijoittuminen. Voittaja on ensimmäinen sääntöjen mukaisesti maaliin saapuva urheilija."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Miesten 800 ja 1500 metriä olympialaisissa"
+        ],
+        [
+          "1928",
+          "Naisten 800 metrin olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "fi": {
+      "title": "Pitkien matkojen juoksu",
+      "date": "1912 (5000 ja 10000 metrin olympiavirstanpylväs)",
+      "place": "Tukholma, Ruotsi; vanhempia juuria maailmanlaajuisesti",
+      "overview": [
+        "Pitkien matkojen juoksu syntyi monista kestävyyskilpailujen perinteistä. 5000 ja 10000 metriä tulivat olympialaisten ratalajeiksi Tukholmassa vuonna 1912. Kansainväliset mestaruuskilpailut ja yhdenmukaiset radat tukivat nykyaikaisen kestävyysjuoksun kehitystä."
+      ],
+      "rules": [
+        "Urheilijat ylläpitävät vauhtia pitkällä matkalla yhdistäen kestävyyden taktisiin vauhdinmuutoksiin. Rata- ja maantiejuoksu ovat erilaisia kilpailuympäristöjä."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "5000 ja 10000 metrin olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "fi": {
+      "title": "Maraton",
+      "date": "1896 (nykyaikainen maraton)",
+      "place": "Ateena, Kreikka",
+      "overview": [
+        "Nykyaikainen maraton sai innoituksensa antiikin Marathoniin liittyvästä legendasta eikä antiikin olympialaisten juoksukilpailusta. Ensimmäinen nykyaikainen olympiamaraton järjestettiin vuonna 1896. Lontoossa vuonna 1908 käytetty matka loi perustan vuonna 1921 vahvistetulle 42,195 kilometrin vakiomatkalle."
+      ],
+      "rules": [
+        "Maraton on 42,195 kilometrin kestävyysjuoksu mitatulla reitillä. Vauhdinjako, valmistautuminen ja asianmukainen nesteytys ovat tärkeitä. Naisten olympiamaraton teki debyyttinsä vuonna 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ensimmäinen olympiamaraton"
+        ],
+        [
+          "1921",
+          "Matka standardoidaan"
+        ],
+        [
+          "1984",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "fi": {
+      "title": "Kilpakävely",
+      "date": "1800-luku (järjestetyt kävelykilpailut)",
+      "place": "Iso-Britannia; myöhempi kansainvälinen kehitys",
+      "overview": [
+        "Kilpakävely kehittyi 1800-luvulla Britanniassa ja muualla suositusta kilpailukävelyperinteestä. Kilpakävely tuli nykyaikaiseen olympiaohjelmaan erillisinä lajeina vuonna 1908. Kansainväliset säännöt erottivat sen myöhemmin juoksemisesta."
+      ],
+      "rules": [
+        "Tuomarit arvioivat, säilyttävätkö kilpailijat ihmissilmällä havaittavan maakosketuksen ja suoristavatko he eteenpäin tulevan jalan sääntöjen mukaisesti. Rikkomuksista seuraa rangaistuksia."
+      ],
+      "timeline": [
+        [
+          "1800-luku",
+          "Kilpailukävelyperinne yleistyy"
+        ],
+        [
+          "1908",
+          "Erilliset olympialaisten kävelylajit"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "fi": {
+      "title": "Aitajuoksu",
+      "date": "1896 (110 metrin olympiavirstanpylväs)",
+      "place": "Britannia (nykyaikaiset juuret); Ateena, Kreikka (olympialaiset)",
+      "overview": [
+        "Aitajuoksu kehittyi 1800-luvun brittiläisessä yleisurheilussa. Miesten 110 metrin aitajuoksu kuului ensimmäisiin nykyaikaisiin olympialaisiin vuonna 1896. Yhdenmukaiset aitojen korkeudet, välit ja ratasäännöt tukivat myöhemmin kansainvälistä kilpailua."
+      ],
+      "rules": [
+        "Juoksijat ylittävät sarjan aitoja kilpaillessaan vastustajia vastaan. Matkoja ovat 100, 110 ja 400 metriä, joiden tekniset määräykset vaihtelevat."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Miesten 110 metrin aitajuoksun olympiadebyytti"
+        ],
+        [
+          "1900",
+          "Miesten 400 metrin aitajuoksun olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "fi": {
+      "title": "Estejuoksu",
+      "date": "1920 (3000 metrin olympiavirstanpylväs)",
+      "place": "Iso-Britannia (juuret); Antwerpen, Belgia (olympialaiset)",
+      "overview": [
+        "Steeplechase-nimi juontuu maastokilpailuista kirkontornien välillä. Nykyaikainen ratalaji kehittyi estekilpailuista, ja miesten 3000 metrin muoto tuli olympialaisiin vuonna 1920. Naisten olympialaji teki debyyttinsä vuonna 2008."
+      ],
+      "rules": [
+        "3000 metrin estejuoksussa yhdistyvät kestävyysjuoksu, kiinteät esteet ja vesiesteet. Se eroaa tavallisesta aitajuoksusta esteiden jäykkyyden vuoksi."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympialaisten 3000 metrin kilpailumuoto"
+        ],
+        [
+          "2008",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "fi": {
+      "title": "Maastojuoksu",
+      "date": "1800-luku (järjestetyt nykyaikaiset kilpailut)",
+      "place": "Iso-Britannia",
+      "overview": [
+        "Maastojuoksu kehittyi Britanniassa ulkona järjestetyistä takaa-ajoleikeistä ja seurakilpailuista. Kansainväliset kilpailut laajenivat 1900-luvulla; ensimmäiset IAAF:n maastojuoksun MM-kilpailut järjestettiin vuonna 1973. Luonnonmaasto on edelleen reittien keskeinen ominaisuus."
+      ],
+      "rules": [
+        "Juoksijat kilpailevat vaihtelevilla luonnonalustoilla, usein yksilö- ja joukkueluokituksissa. Matkat ja reittien olosuhteet vaihtelevat kilpailuittain."
+      ],
+      "timeline": [
+        [
+          "1800-luku",
+          "Seurakilpailut yleistyvät"
+        ],
+        [
+          "1973",
+          "Ensimmäiset IAAF:n maastojuoksun MM-kilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "fi": {
+      "title": "Pituushyppy",
+      "date": "1896 (nykyaikaisten olympialaisten virstanpylväs)",
+      "place": "Antiikin Kreikka; Ateena, Kreikka (1896)",
+      "overview": [
+        "Pituushyppy kuului antiikin Kreikan viisiotteluun, jossa urheilijat käyttivät käsipainoja. Nykyaikaisessa pituushypyssä kehittyi erilaisia tekniikoita, ja se tuli miesten olympiaohjelmaan vuonna 1896. Naisten olympiakilpailut alkoivat vuonna 1948."
+      ],
+      "rules": [
+        "Urheilijat ponnistavat ennen yliastumisrajaa ja laskeutuvat hiekkakasaan. Tulos määräytyy ponnistusrajasta lähimpään alastulojälkeen mitatun etäisyyden perusteella."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Miesten olympiadebyytti"
+        ],
+        [
+          "1948",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "fi": {
+      "title": "Korkeushyppy",
+      "date": "1800-luvun alku; 1896 (olympialaiset)",
+      "place": "Skotlanti; Ateena, Kreikka (1896)",
+      "overview": [
+        "Korkeushyppykilpailut olivat suosittuja Skotlannissa 1800-luvun alussa. Miesten laji tuli nykyaikaisiin olympialaisiin vuonna 1896 ja naisten vuonna 1928. Fosburyn floppaustyyli sai maailmanlaajuista huomiota vuoden 1968 olympialaisissa ja mullisti tekniikan."
+      ],
+      "rules": [
+        "Urheilijat ponnistavat yhdellä jalalla ylittääkseen vaakasuoran riman. Kolme peräkkäistä epäonnistumista pudottaa kilpailijan; korkein hyväksytty ylitys on ensisijainen tulos."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Miesten olympiadebyytti"
+        ],
+        [
+          "1928",
+          "Naisten olympiadebyytti"
+        ],
+        [
+          "1968",
+          "Fosburyn tyyli saa kansainvälistä huomiota"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "fi": {
+      "title": "Kolmiloikka",
+      "date": "1896 (olympiadebyytti)",
+      "place": "Ateena, Kreikka; vanhempia eurooppalaisia hyppyperinteitä",
+      "overview": [
+        "Kolmiloikan juuret ovat perinteisissä hyppykilpailuissa. Vuoden 1896 olympialaisissa hyppysarja erosi nykyisestä lajista. Kinkkauksen, loikan ja hypyn sarja standardoitiin vuonna 1908. Naisten kolmiloikasta tuli olympialaji vuonna 1996."
+      ],
+      "rules": [
+        "Urheilijat suorittavat peräkkäin kinkkauksen, loikan ja hypyn ennen laskeutumista hiekalle. Paras hyväksytty pituus ratkaisee tuloksen."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympiadebyytti"
+        ],
+        [
+          "1908",
+          "Nykyaikainen hyppysarja standardoidaan"
+        ],
+        [
+          "1996",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "fi": {
+      "title": "Seiväshyppy",
+      "date": "1896 (nykyaikaisten olympialaisten virstanpylväs)",
+      "place": "Eurooppa ja Pohjois-Amerikka; Ateena, Kreikka (1896)",
+      "overview": [
+        "Seipäitä käytettiin historiallisesti luonnonesteiden ylittämiseen. Kilpailullinen korkeushyppääminen seipäällä kehittyi nykyaikaiseksi yleisurheilulajiksi ja kuului vuoden 1896 olympialaisiin. Siirtyminen jäykistä seipäistä joustaviin komposiittiseipäisiin muutti lajia. Naisten olympiaseiväshyppy alkoi vuonna 2000."
+      ],
+      "rules": [
+        "Urheilijat ylittävät vaakasuoran riman erityisseipäällä ja laskeutuvat suojapatjalle. Korkein hyväksytty ylitys on ensisijainen tulos. Asiantunteva valmennus ja asianmukaiset harjoittelupaikat ovat välttämättömiä."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Miesten olympiadebyytti"
+        ],
+        [
+          "2000",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "fi": {
+      "title": "Kuulantyöntö",
+      "date": "1800-luku (nykyaikainen kehitys); 1896 (olympialaiset)",
+      "place": "Skotlanti; Ateena, Kreikka (1896)",
+      "overview": [
+        "Kiventyöntökilpailuilla on ikivanhoja edeltäjiä. Nykyaikainen kuulantyöntö kehittyi osittain Skotlannin Highland Games -kilpailuista, joissa kilpailijat työnsivät raskaita esineitä viivan takaa. Miesten kuulantyöntö kuului vuoden 1896 olympialaisiin ja naisten vuoden 1948 olympialaisiin."
+      ],
+      "rules": [
+        "Urheilijat työntävät raskaan pallomaisen välineen olkapään kohdalta merkityssä ympyrässä. Pisin hyväksytty työntö voittaa. Välineet ja ympyrän säännöt standardoidaan sarjoittain."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Miesten olympiadebyytti"
+        ],
+        [
+          "1948",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
+  },
+  "Discus throw": {
+    "fi": {
+      "title": "Kiekonheitto",
+      "date": "Antiikin Kreikka; 1896 (nykyaikaisten olympialaisten virstanpylväs)",
+      "place": "Antiikin Kreikka; Ateena, Kreikka (1896)",
+      "overview": [
+        "Kiekonheitto kuului antiikin Kreikan viisiotteluun. Laji elvytettiin ensimmäisissä nykyaikaisissa olympialaisissa vuonna 1896, vaikka nykyiset välineet ja tekniikat eroavat antiikin käytännöistä. Naisten kiekonheitto oli ensimmäisten naisten olympiayleisurheilulajien joukossa vuonna 1928."
+      ],
+      "rules": [
+        "Urheilijat heittävät pyöreän välineen merkitystä ympyrästä määritellylle sektorille. Pisin sääntöjen mukainen heitto ratkaisee tuloksen. Kilpailu järjestetään suojatulla heittoalueella."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Miesten nykyaikainen olympiadebyytti"
+        ],
+        [
+          "1928",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "fi": {
+      "title": "Keihäänheitto",
+      "date": "1908 (nykyaikainen olympiadebyytti)",
+      "place": "Antiikin Kreikka (historialliset juuret); Lontoo, Iso-Britannia (1908)",
+      "overview": [
+        "Keihäänheiton juuret ovat metsästyksessä ja antiikin urheilukilpailuissa, kuten kreikkalaisessa viisiottelussa. Miesten nykyaikainen olympialaji otettiin käyttöön vuonna 1908; naisten kilpailu seurasi vuonna 1932. Myöhemmät välinemuutokset vaikuttivat lento-ominaisuuksiin ja kilpailuennätyksiin."
+      ],
+      "rules": [
+        "Urheilijat heittävät standardoidun urheilukeihään vauhdinottoradalta merkitylle sektorille. Pisin hyväksytty heitto voittaa. Kilpailualueella noudatetaan tiukkoja turvallisuusmenettelyjä."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Miesten olympiadebyytti"
+        ],
+        [
+          "1932",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "fi": {
+      "title": "Moukarinheitto",
+      "date": "1900 (olympiadebyytti)",
+      "place": "Britteinsaaret (perinteiset juuret); Pariisi, Ranska (1900)",
+      "overview": [
+        "Moukarinheitto kehittyi Britteinsaarten perinteisistä voimakilpailuista. Legendaarisia kertomuksia paljon vanhemmista heittokilpailuista ei pidä pitää vahvistettuina perustamisajankohtina. Miesten nykyaikainen laji tuli olympialaisiin vuonna 1900 ja naisten vuonna 2000."
+      ],
+      "rules": [
+        "Urheiluväline koostuu metallikuulasta, vaijerista ja kahvasta. Urheilijat kilpailevat heittopituudesta säännellyssä heittoympyrässä turvahäkin sisällä."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Miesten olympiadebyytti"
+        ],
+        [
+          "2000",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "fi": {
+      "title": "Kymmenottelu",
+      "date": "1911 (nykyaikainen kilpailumuoto); 1912 (olympiadebyytti)",
+      "place": "Eurooppa; Tukholma, Ruotsi (1912)",
+      "overview": [
+        "Moniotteluilla on antiikin edeltäjiä, erityisesti kreikkalainen viisiottelu. Nykyaikaisessa kymmenen lajin muodossa kilpailtiin vuonna 1911, ja se tuli Tukholman olympialaisiin vuonna 1912, jolloin Jim Thorpe voitti. Pisteytystaulukot kehittyivät eri lajien suoritusten vertailemiseksi."
+      ],
+      "rules": [
+        "Ulkokenttien kymmenottelu sisältää kymmenen juoksu-, hyppy- ja heittolajia kahden päivän aikana. Suoritukset muunnetaan pisteiksi, ja suurin yhteispistemäärä voittaa."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Nykyaikaisessa muodossa kilpaillaan"
+        ],
+        [
+          "1912",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
   }
 }
