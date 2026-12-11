@@ -809,5 +809,732 @@
         ]
       ]
     }
+  },
+  "Taekwondo": {
+    "hu": {
+      "title": "Taekwondo",
+      "date": "A 20. század közepe",
+      "place": "Korea",
+      "overview": [
+        "A modern taekwondo a második világháború után a koreai harcművészeti iskolákban fejlődött ki. Technikai és intézményi fejlődéséhez különböző iskolák járultak hozzá; kulturális hátterét a régebbi koreai harci hagyományok adják.",
+        "A nemzetközi szövetség 1973-ban alakult. A szöuli és barcelonai bemutatók után a taekwondo 2000-ben Sydneyben vált olimpiai érmes sportággá."
+      ],
+      "rules": [
+        "A versenyküzdelem a meghatározott pontozás szerinti kontrollált rúgásokat és ütéseket hangsúlyozza. További szakág a poomsae formagyakorlat."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "A nemzetközi szövetség létrejötte"
+        ],
+        [
+          "1988",
+          "Olimpiai bemutató sportág"
+        ],
+        [
+          "2000",
+          "Olimpiai bemutatkozás érmes sportágként"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "hu": {
+      "title": "Szambó",
+      "date": "1938. november 16. (hivatalos elismerés)",
+      "place": "Szovjetunió",
+      "overview": [
+        "A szambó a fegyvertelen önvédelem és a versenybirkózás rendszereinek fejlesztése során jött létre a Szovjetunióban. Technikái a dzsúdóból és különböző regionális birkózóhagyományokból erednek. A nemzetközi szövetség 1938. november 16-át tekinti a létrejött hivatalos mérföldkövének.",
+        "Az első világbajnokságot 1973-ban Teheránban rendezték. 1984-ben önálló nemzetközi szövetséget alapítottak, amely elősegítette a szakág nemzetközi fejlődését."
+      ],
+      "rules": [
+        "A sportszambó dobásokat, leszorításokat és engedélyezett feszítéseket alkalmaz. A harci szambó szabályai eltérnek, és ütéseket is engedélyeznek; a védőfelszerelés és a bíráskodás nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Hivatalos elismerés"
+        ],
+        [
+          "1973",
+          "Az első világbajnokság"
+        ],
+        [
+          "1984",
+          "A FIAS megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "hu": {
+      "title": "Kick-box",
+      "date": "1960-as és 1970-es évek",
+      "place": "Japán és USA",
+      "overview": [
+        "A modern kick-box a szabályozott ütő- és rúgóversenyek több hagyományából alakult ki. A japán irányzat a karatéból és a muay thaiból merített, míg az amerikai full contact karate saját versenyformákat hozott létre. Nincs egyetlen keletkezési dátuma.",
+        "A nemzetközi szervezetek segítették a kategóriák, versenyszabványok, valamint az önálló ring- és tatamiszakágak bevezetését. A profi és amatőr szervezetek eltérő szabályokat alkalmaznak."
+      ],
+      "rules": [
+        "A kick-box az ökölvívás ütéseit rúgásokkal kombinálja. Az engedélyezett technikák, a kontaktus intenzitása és a pontozás szakáganként eltér."
+      ],
+      "timeline": [
+        [
+          "1960-as évek",
+          "A japán kick-box fejlődése"
+        ],
+        [
+          "1970-es évek",
+          "Az amerikai full contact versenyek és a nemzetközi szerveződés fellendülése"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "hu": {
+      "title": "Muay thai (thaibox)",
+      "date": "Történelmi thai hagyományok; 1993 (IFMA)",
+      "place": "Thaiföld",
+      "overview": [
+        "A muay thai katonai kiképzéshez, ünnepségekhez és helyi versenyekhez kapcsolódó thai harci hagyományokból fejlődött ki. Pontos keletkezési éve nem határozható meg. A modern sportversenyeket a ringek, az időben meghatározott menetek és a felszerelési előírások bevezetése alakította.",
+        "A stadionokban rendezett mérkőzések a 20. században a thai sportkultúra fontos részévé váltak. 1993-ban megalakult az IFMA, amely a nemzetközi versenyeket és a fejlődést koordinálja."
+      ],
+      "rules": [
+        "A versenykategóriától függően ökölütések, rúgások, térd- és könyöktechnikák, valamint szabályozott közelharc engedélyezett. Az olyan rituálék, mint a Wai Kru, a kulturális örökséget tükrözik."
+      ],
+      "timeline": [
+        [
+          "20. század",
+          "A szabályozott stadionversenyek fejlődése"
+        ],
+        [
+          "1993",
+          "Az IFMA megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "hu": {
+      "title": "Brazil jiu-jitsu",
+      "date": "A 20. század eleje",
+      "place": "Brazília; japán harcművészeti gyökerek",
+      "overview": [
+        "A brazil jiu-jitsu a japán birkózóhagyományok brazíliai alkalmazásából alakult ki. Fejlődéséhez japán oktatók, köztük Maeda Micujó, más tanárok és brazil gyakorlók járultak hozzá. A történeti kutatások már Maeda érkezése előtti tevékenységet is dokumentálnak, ezért a sport nem tulajdonítható egyetlen alapítónak.",
+        "A Gracie család jelentős szerepet játszott a szakág népszerűsítésében. A 20. század során az iskolák és tornák saját versenykultúrát alakítottak ki, amely később világszerte elterjedt."
+      ],
+      "rules": [
+        "A versenyek a pozíciókontrollt és az ellenfél feladását eredményező technikákat hangsúlyozzák. A gi és no-gi formátumok a ruházatban és az engedélyezett fogásokban különböznek. A szabályok az életkortól, a szinttől és a szervezettől függnek."
+      ],
+      "timeline": [
+        [
+          "A 20. század eleje",
+          "Japán harcművészetek oktatása Brazíliában"
+        ],
+        [
+          "1910-es és 1920-as évek",
+          "A brazil iskolák és hagyományok fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "hu": {
+      "title": "Szumó",
+      "date": "Ókori gyökerek; 712 és 720 (írásos feljegyzések)",
+      "place": "Japán",
+      "overview": [
+        "A szumó a japán vallási, szertartási és testkultúrából ered. A korai Kodzsiki és Nihon soki krónikák legendás erőküzdelmeket tartalmaznak. Ezek a kulturális jelentőséget bizonyítják, nem a keletkezés pontos dátumát.",
+        "A szumó mezőgazdasági szertartásokhoz és udvari ünnepségekhez kapcsolódott. Az Edo-korszakban szervezett hivatásos csoportok alakultak, amelyek megalapozták a későbbi profi sportot."
+      ],
+      "rules": [
+        "A birkózó akkor győz, ha szabályosan kiszorítja ellenfelét a körből, vagy eléri, hogy annak a talpán kívül más testrésze érintse a talajt. A hivatásos szumó összetett szertartásokat és rangrendszert őriz."
+      ],
+      "timeline": [
+        [
+          "712",
+          "A Kodzsiki krónika összeállítása"
+        ],
+        [
+          "720",
+          "A Nihon soki krónika összeállítása"
+        ],
+        [
+          "1603–1868",
+          "Hivatásossá válás az Edo-korszakban"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "hu": {
+      "title": "Testépítés",
+      "date": "1901 (modern verseny)",
+      "place": "London, Egyesült Királyság",
+      "overview": [
+        "A 19. századi testkultúra segített kialakítani az izomzat fejlesztésére és bemutatására összpontosító testépítést. Eugen Sandow 1901. szeptember 14-én jelentős modern versenyt rendezett a Royal Albert Hallban. Későbbi versenyek és szakosodott szervezetek világszerte elterjesztették a sportot."
+      ],
+      "rules": [
+        "A súlyemeléssel ellentétben az izomzat fejlettségét, az arányokat, a szimmetriát és a bemutatást értékelik, nem a megemelt súlyt. A szempontok kategóriánként eltérnek."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition Londonban"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  },
+  "Powerlifting": {
+    "hu": {
+      "title": "Erőemelés",
+      "date": "1971–1973 (nemzetközi mérföldkövek)",
+      "place": "USA",
+      "overview": [
+        "Az erőemelés az olimpiai súlyemeléstől eltérő gyakorlatokat magában foglaló erőversenyekből nőtt ki. 1971-ben nemzetközi bajnokságot rendeztek a pennsylvaniai Yorkban. Az IPF 1972-ben alakult; az első hivatalos világbajnokságot 1973-ban Harrisburgban tartották."
+      ],
+      "rules": [
+        "A három versenygyakorlat a guggolás, a fekvenyomás és a felhúzás. Az egyes gyakorlatok legjobb érvényes kísérleteinek összege határozza meg a kategória eredményét."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "A Nemzetközi Erőemelő Szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "hu": {
+      "title": "Strongman (erősember-versenyek)",
+      "date": "1977 (a World's Strongest Man bemutatkozása)",
+      "place": "USA; régebbi erősport-hagyományok világszerte",
+      "overview": [
+        "A hagyományos erőmutatványok megelőzték a szervezett erősember-versenyeket. A World's Strongest Man 1977-ben indult, első kiírását Bruce Wilhelm nyerte. A formátum különféle erőpróbákat egyesített egy televíziós versenyben, és segített népszerűsíteni a modern sportot."
+      ],
+      "rules": [
+        "A versenyszámok nehéz tárgyak cipelését, húzását, emelését vagy rakodását foglalhatják magukban. Az eredmények az időtől, a távolságtól, az ismétlésszámtól vagy a súlytól függnek; a pontokat összesítik."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Az első World's Strongest Man verseny"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "hu": {
+      "title": "Szkander (karbirkózás)",
+      "date": "1970-es évek (dokumentált nemzetközi bajnokságok)",
+      "place": "Több ország; modern szervezett versenyek Észak-Amerikában és másutt",
+      "overview": [
+        "A szkander széles körben elterjedt hagyományos erőverseny, amelynek nincs egyetlen dokumentált feltalálója. Az 1970-es évek versenyfeljegyzései a szervezett nemzetközi bajnokságok növekedését bizonyítják. A szakosodott szövetségek később egységes asztalokat, bíráskodást és kategóriákat alakítottak ki."
+      ],
+      "rules": [
+        "Az ellenfelek az asztal fölött megfogják egymás kezét, és a szabályok szerint próbálják lenyomni a másik kezét. A versenyeken külön jobb és bal karos, valamint súly- vagy korcsoportos kategóriák vannak."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Dokumentált WAWF-világversenyek"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "hu": {
+      "title": "Kettlebell sport (girja)",
+      "date": "1948 (a szervezett versenyek mérföldköve)",
+      "place": "Moszkva, Szovjetunió",
+      "overview": [
+        "A girja emelése régebbi erősport-hagyományokból és a testkultúrából fejlődött ki. Az 1948-as dokumentált moszkvai szovjet verseny a szervezett fejlődés fontos állomása volt. A későbbi egységesítés időkorlátos sorozatokat és súlycsoportokat vezetett be; nemzetközi versenyek alakultak ki."
+      ],
+      "rules": [
+        "A klasszikus versenyszámok a lökés, a szakítás és a hosszú ciklus. A sportolók meghatározott időn belül ismételt emeléseket végeznek; a szabályok szövetségenként és versenyszámonként eltérnek."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Szervezett girjaemelő verseny Moszkvában"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "hu": {
+      "title": "Street workout (utcai testedzés)",
+      "date": "2011 (az első világbajnokság mérföldköve)",
+      "place": "Riga, Lettország; a mozgalom nemzetközileg fejlődött",
+      "overview": [
+        "A street workout a szabadtéri saját testsúlyos edzés közösségeiben fejlődött ki, nyilvános húzódzkodórudakon és egyéb eszközökön. Nincs általánosan elfogadott keletkezési dátuma. 2011-ben a nemzetközi bajnokság és kilenc ország résztvevőinek megállapodása a szervezett nemzetközi mozgalom létrejöttét jelentette."
+      ],
+      "rules": [
+        "A versenyformák közé tartoznak a szabad gyakorlatok és az erőszámok. A szabályok szerint értékelhető a technikai nehézség, a kivitelezés, a kombinációk és az ismétlésszám."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Az első WSWCF-világbajnokság és a nemzetközi megállapodás"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "hu": {
+      "title": "Funkcionális fitnesz",
+      "date": "2007 (a CrossFit Games mérföldköve)",
+      "place": "Kalifornia, USA; tágabb edzésmódszertani gyökerek",
+      "overview": [
+        "A funkcionális edzés átfogó megközelítés, nem egyetlen feltalálóhoz köthető sport. A versenyszerű funkcionális fitnesz a 21. század első évtizedében került a figyelem középpontjába, különösen az első, 2007-es CrossFit Games révén. Ez a formátum egyetlen mozgásra való szakosodás helyett különböző erőnléti próbákat kombinált."
+      ],
+      "rules": [
+        "A versenyszámok súlyemelést, tornát és állóképességi feladatokat kombinálhatnak. Az időt, ismétléseket, terhelést vagy más meghatározott mutatókat értékelnek; a szabályok rendezőnként eltérnek."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Az első CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "hu": {
+      "title": "Parkour",
+      "date": "1990-es évek",
+      "place": "Lisses és Évry, Franciaország",
+      "overview": [
+        "A modern parkour az 1990-es években Párizs külvárosaiban fejlődött ki az akadályokon való hatékony áthaladást kutató gyakorlók csoportjaiban. David Belle és a Yamakasi csoport tagjai hozzájárultak a rokon mozgáshagyományokhoz. A filmek és a média később a nemzetközi közönséghez is eljuttatták a szakágat."
+      ],
+      "rules": [
+        "A parkour futást, ugrásokat, átugrásokat és akadályokon való mászást foglal magában. A versenyformák a gyorsaságot vagy a szabad gyakorlatokat értékelhetik; sokan nem versenyszerű mozgásedzésként gyakorolják."
+      ],
+      "timeline": [
+        [
+          "1990-es évek",
+          "Fejlődés Lisses-ben és Évryben"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "hu": {
+      "title": "Műkorcsolya",
+      "date": "1882",
+      "place": "Bécs, Ausztria",
+      "overview": [
+        "A korcsolyázás a közlekedésből és a kikapcsolódásból művészi teljesítménnyé fejlődött. Az 1882-es bécsi nemzetközi verseny és az ISU 1892-es megalapítása segített az egységes szabályok bevezetésében. A műkorcsolya 1908-ban a nyári olimpián jelent meg, az 1924-es első téli játékok előtt."
+      ],
+      "rules": [
+        "Az egyéni versenyzők, sportpárosok és jégtáncpárosok eltérő technikai elemeket és értékelési szempontokat alkalmaznak. A korcsolyázók a korcsolyaélek használatát, lépéseket és koreográfiát ötvözik."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Az ISU megalapítása"
+        ],
+        [
+          "1908",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "hu": {
+      "title": "Gyorskorcsolya",
+      "date": "1893 (hivatalos világbajnokság)",
+      "place": "Amszterdam, Hollandia; régebbi észak-európai hagyományok",
+      "overview": [
+        "A befagyott vízi utakon való korcsolyázás évszázadokon át gyakorlati célokat szolgált. A holland hosszú távú korcsolyázási hagyományok jól szemléltetik a szervezett versenyek felé vezető átmenetet. Az 1892-es nemzetközi szerveződés után Amszterdam 1893-ban az ISU hivatalos világbajnokságának adott otthont."
+      ],
+      "rules": [
+        "A hosszúpályás versenyzők az idő ellen versenyeznek egy általában 400 méteres oválpályán. A távversenyek a tempót, a technikát és az állóképességet teszik próbára; a tömegrajtos verseny formátuma eltér."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Az ISU hivatalos világbajnoksága"
+        ],
+        [
+          "1924",
+          "Bemutatkozás a téli olimpián"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "hu": {
+      "title": "Biatlon (sífutás és lövészet)",
+      "date": "1960 (modern olimpiai bemutatkozás)",
+      "place": "Skandinávia (gyökerek); Squaw Valley, USA (olimpiai bemutatkozás)",
+      "overview": [
+        "A biatlon az észak-európai vadászathoz és katonai közlekedéshez kapcsolódó síelési hagyományokból nőtt ki. Az 1924-es téli olimpia katonai járőrversenye a modern verseny elődje volt. A modern egyéni olimpiai verseny 1960-ban mutatkozott be; a női olimpiai versenyek 1992-ben követték."
+      ],
+      "rules": [
+        "A sportolók a sífutást céllövészettel kombinálják. A céltévesztésért szakágtól függően időbüntetés vagy büntetőtáv jár. A formátumok közé tartozik az egyéni hosszú távú verseny, sprint, üldözéses verseny, tömegrajt és váltó."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Katonai járőrverseny Chamonix-ban"
+        ],
+        [
+          "1960",
+          "Modern olimpiai bemutatkozás"
+        ],
+        [
+          "1992",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "hu": {
+      "title": "Sífutás",
+      "date": "A 19. század eleje (szervezett versenyek)",
+      "place": "Skandinávia",
+      "overview": [
+        "A síléceket évezredek óta használják közlekedésre. A skandináv versenyhagyományok a 19. század elejére szervezett versenyekké fejlődtek. A FIS 1924-es chamonix-i megalapítása elősegítette a nemzetközi egységesítést; a sífutás az első téli olimpia része volt."
+      ],
+      "rules": [
+        "A sportolók változatos havas terepen haladnak klasszikus vagy szabad technikával. A versenyek között sprintek, távversenyek és váltók szerepelnek eltérő rajtformákkal."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Az első téli olimpia és a FIS megalapítása"
+        ],
+        [
+          "1952",
+          "Női olimpiai versenyszámok"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "hu": {
+      "title": "Alpesi síelés",
+      "date": "1911 (korai dokumentált lesiklóverseny)",
+      "place": "Montana, Svájc",
+      "overview": [
+        "Az alpesi versenysíelés a hegyvidéki szabadidős síelésből alakult ki. Dokumentált lesiklóversenyt rendeztek Montanában 1911-ben, majd 1922-ben műlesiklást Mürrenben. Az alpesi síelés 1936-ban kombináció formájában került az olimpia programjába."
+      ],
+      "rules": [
+        "A síelők kijelölt pályákon időre siklanak le. A lesiklás és a szuperóriás-műlesiklás a sebességet, a műlesiklás és az óriás-műlesiklás a kapuk közötti kontrollált kanyarokat hangsúlyozza."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Lesiklóverseny Montanában"
+        ],
+        [
+          "1922",
+          "Műlesiklás Mürrenben"
+        ],
+        [
+          "1936",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "hu": {
+      "title": "Snowboard",
+      "date": "1965 (Snurfer prototípus)",
+      "place": "Michigan, USA",
+      "overview": [
+        "A snowboard a havon oldalirányú testhelyzetben való siklással kísérletező próbálkozásokból fejlődött ki. Sherman Poppen 1965-ös Snurfer prototípusa fontos mérföldkő volt, nem a modern snowboard egyetlen elődje. A későbbi felszerelések és szervezett versenyek elterjesztették a szakágat, amely 1998-ban Naganóban került a téli olimpia programjába."
+      ],
+      "rules": [
+        "A versenyzők egyetlen deszkán siklanak le havas terepen. A versenyformák közé tartoznak az időre zajló versenyek, a snowboardcross és a pontozott freestyle szakágak, például a félcső és a slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Snurfer prototípus"
+        ],
+        [
+          "1998",
+          "Olimpiai bemutatkozás Naganóban"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "hu": {
+      "title": "Bob",
+      "date": "1897 (az első klub)",
+      "place": "St. Moritz, Svájc",
+      "overview": [
+        "A bobozás a svájci Alpok szabadidős szánkózásából fejlődött ki. A téli látogatók elősegítették a szervezett versenyek és a speciális kormányozható szánok kialakulását. A St. Moritz Bobsleigh Club 1897-ben alakult, a sport pedig 1924-ben az első téli olimpia része volt."
+      ],
+      "rules": [
+        "A csapatok speciálisan épített jégpályán haladnak kormányozható bobokban. Az időeredményt a rajt, a kormányzás és az egyenletes nyomvonal befolyásolja. A formátumok közé tartozik a kettes bob, a négyes bob és a monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "A St. Moritz-i klub megalapítása"
+        ],
+        [
+          "1924",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "hu": {
+      "title": "Curling (jégteke)",
+      "date": "1838 (a szabályok hivatalos elfogadása)",
+      "place": "Edinburgh, Skócia; régebbi skót hagyományok",
+      "overview": [
+        "A curling befagyott skóciai vizeken alakult ki a mesterséges jég megjelenése előtt. A skót klubok megszervezték a játékot, a kivándorlók pedig más országokba vitték. Az 1838-ban Edinburgh-ban alapított Grand Caledonian Curling Club hivatalosan elfogadta az egységes versenyzést lehetővé tevő szabályokat."
+      ],
+      "rules": [
+        "A csapatok köveket csúsztatnak a jégen egy kör alakú cél felé. A seprés befolyásolhatja a kövek mozgását. Minden játékrész végén a kövek helyzete alapján osztanak pontot, az ellenfél célközépponthoz legközelebbi kövéhez viszonyítva."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "A Grand Caledonian Curling Club megalapítása"
+        ],
+        [
+          "1924",
+          "Olimpiai verseny"
+        ],
+        [
+          "1998",
+          "Visszatérés érmes sportágként"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "hu": {
+      "title": "Műugrás",
+      "date": "1904 (olimpiai bemutatkozás)",
+      "place": "Európa; St. Louis, USA (olimpiai bemutatkozás)",
+      "overview": [
+        "A modern versenyszerű műugrás az úszásból és az európai tornahagyományokból fejlődött ki. Az 1904-es első olimpiai szereplés a nemzetközileg elismert versenysport felé vezető átmenetet jelentette. Később szabványosították az eszközöket, a nehézségi fokokat és az értékelést."
+      ],
+      "rules": [
+        "A műugrók ugródeszkáról vagy toronyból mutatnak be akrobatikus mozdulatokat. A bírók a kivitelezést és a nehézséget, a szinkronugrásoknál az összhangot is értékelik."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "2000",
+          "Szinkronugrások az olimpiai programban"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "hu": {
+      "title": "Műúszás (szinkronúszás)",
+      "date": "1923 (vízibalettklub)",
+      "place": "Chicago, USA; tágabb nemzetközi gyökerek",
+      "overview": [
+        "A műúszás a vízibalettből és a vízi előadásokból fejlődött ki. Katherine Curtis 1923-ban klubot alapított a Chicagói Egyetemen, csoportja pedig 1934-ben fellépett a chicagói világkiállításon. A nemzetközi bajnokságok és az olimpiai elismerés pontozott sporttá alakították az előadói hagyományt."
+      ],
+      "rules": [
+        "A sportolók zenére koreografált gyakorlatokat mutatnak be a vízben. A szabályok szerint a nehézséget, a kivitelezést és a művészi előadást értékelik."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Chicagói vízibalettklub"
+        ],
+        [
+          "1973",
+          "Világbajnokság"
+        ],
+        [
+          "1984",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "hu": {
+      "title": "Vízilabda",
+      "date": "1900 (olimpiai mérföldkő)",
+      "place": "Nagy-Britannia (modern gyökerek); Párizs, Franciaország (olimpia)",
+      "overview": [
+        "A vízilabda a 19. századi brit vízi labdajátékokból fejlődött ki. A korai változatok eltértek a mai szabályozott medencés sporttól. A nemzetközi versenyek elősegítették a szabályok egységesítését, és a férfi szakág 1900-ban megjelent a párizsi olimpián. A női olimpiai verseny egy évszázaddal később következett."
+      ],
+      "rules": [
+        "Két csapat az ellenfél kapujába dobva próbál gólt szerezni. Az úszás, a passzolás és a védekező helyezkedés kulcsfontosságú; a szabályok meghatározzák a szabálytalanságokat és a labdabirtoklás időtartamát."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "A férfiak olimpiai bemutatkozása"
+        ],
+        [
+          "2000",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
   }
 }
