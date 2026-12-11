@@ -3770,5 +3770,905 @@
         ]
       ]
     }
+  },
+  "Beach volleyball": {
+    "ms": {
+      "title": "Bola tampar pantai",
+      "date": "1910-an–1930-an; 1996 (Olimpik)",
+      "place": "Hawaii dan California, Amerika Syarikat",
+      "overview": [
+        "Bola tampar pantai muncul daripada adaptasi luar bangunan bola tampar dalam dewan. Permainan awal di pantai Hawaii dan pertandingan dua pemain di California kemudian membantu membentuk disiplin ini. Ia menjadi sukan pingat di Olimpik Atlanta pada 1996."
+      ],
+      "rules": [
+        "Dua pemain setiap pasukan bertanding di atas pasir merentasi jaring. Pasukan biasanya dibenarkan sehingga tiga sentuhan untuk mengembalikan bola, termasuk sentuhan blok dalam bola tampar pantai."
+      ],
+      "timeline": [
+        [
+          "1910-an–1930-an",
+          "Perkembangan awal di pantai"
+        ],
+        [
+          "1996",
+          "Penampilan sulung Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "ms": {
+      "title": "Bola jaring",
+      "date": "1890-an",
+      "place": "United Kingdom; akar bola keranjang Amerika",
+      "overview": [
+        "Bola jaring berkembang daripada adaptasi awal bola keranjang pada 1890-an. Kolej latihan jasmani British membantu membentuk permainan tersendiri yang tersebar luas melalui sekolah dan negara Komanwel. Organisasi antarabangsa membolehkan pertandingan kejohanan berkala."
+      ],
+      "rules": [
+        "Tujuh pemain setiap pasukan menduduki posisi gelanggang yang ditetapkan. Pemain menghantar bola dan bukannya menggelecek, sementara penjaring yang ditetapkan cuba memasukkan bola melalui gelung tinggi."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Permainan awal tersendiri mula terbentuk"
+        ],
+        [
+          "1963",
+          "Kejohanan dunia pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "ms": {
+      "title": "Floorball",
+      "date": "1970-an; 1986 (IFF)",
+      "place": "Sweden",
+      "overview": [
+        "Floorball moden berkembang di Sweden pada 1970-an menggunakan kayu ringan dan bola plastik. Sweden, Finland dan Switzerland menubuhkan International Floorball Federation pada 1986. Kejohanan dunia menyusul pada 1990-an."
+      ],
+      "rules": [
+        "Pasukan bermain dalam dewan dengan lima pemain gelanggang dan seorang penjaga gol setiap pihak. Pemain menggunakan kayu untuk menjaringkan gol dengan bola plastik berlubang."
+      ],
+      "timeline": [
+        [
+          "1970-an",
+          "Permainan moden berkembang"
+        ],
+        [
+          "1986",
+          "IFF ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
+  },
+  "Sepak takraw": {
+    "ms": {
+      "title": "Sepak takraw",
+      "date": "1965 (pencapaian pertandingan serantau)",
+      "place": "Asia Tenggara",
+      "overview": [
+        "Permainan tradisional yang melibatkan tendangan bola anyaman berkembang di seluruh Asia Tenggara. Versi moden berjaring mula diatur di Thailand dan Tanah Melayu pada 1930-an. Peraturan serantau dan persekutuan Asia membantu menjadikan sepak takraw acara pingat pada Sukan SEAP 1965."
+      ],
+      "rules": [
+        "Pasukan mengembalikan bola melepasi jaring menggunakan bahagian badan yang dibenarkan selain tangan dan lengan. Format regu lazimnya menggunakan tiga pemain setiap pihak."
+      ],
+      "timeline": [
+        [
+          "1930-an",
+          "Varian moden teratur muncul"
+        ],
+        [
+          "1965",
+          "Sukan SEAP dan persekutuan Asia"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "ms": {
+      "title": "Kabaddi",
+      "date": "Abad ke-20 (organisasi moden); 1990 (Sukan Asia)",
+      "place": "Asia Selatan, terutama India",
+      "overview": [
+        "Kabaddi berkembang daripada pertandingan berpasukan tradisional Asia Selatan. Organisasi kebangsaan dan peraturan bertulis membantu membangunkan pertandingan moden. Sukan ini menyertai Sukan Asia pada 1990, dan organisasi antarabangsa berkembang dengan Piala Dunia pertama di Mumbai pada 2004."
+      ],
+      "rules": [
+        "Dalam format standard, penyerang memasuki kawasan lawan untuk menyentuh pemain bertahan dan kembali dengan selamat mengikut peraturan. Pemain bertahan cuba menghalangnya. Pasukan bergilir menyerang dan mengumpulkan mata."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Acara pingat Sukan Asia"
+        ],
+        [
+          "2004",
+          "Pencapaian Piala Dunia dan persekutuan antarabangsa"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "ms": {
+      "title": "Bola sepak Australia",
+      "date": "1859 (peraturan bertulis)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Perlawanan awal di Melbourne pada 1858 mendahului peraturan rasmi pertama yang ditulis pada Mei 1859. Permainan berkembang menjadi kod bola sepak Australia tersendiri melalui kelab dan liga serantau. Pertandingan kebangsaan kemudian menghimpunkan pasukan dari seluruh negara."
+      ],
+      "rules": [
+        "Pemain menggerakkan bola bujur melalui tendangan atau hantaran tangan yang sah. Tangkapan bersih daripada tendangan yang memenuhi syarat boleh memperoleh mark. Gol dan behind mempunyai nilai mata berlainan."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Perlawanan awal yang tercatat"
+        ],
+        [
+          "1859",
+          "Peraturan rasmi pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "ms": {
+      "title": "Bola sepak Gaelik",
+      "date": "1884–1885 (kodifikasi moden)",
+      "place": "Ireland",
+      "overview": [
+        "Permainan bola sepak tradisional Ireland mendahului kod moden. Penubuhan Gaelic Athletic Association di Thurles pada 1884 menyokong pemeliharaan dan pengaturan permainan kebangsaan. Peraturan bertulis berkembang pada musim sejuk berikutnya dan membantu mewujudkan pertandingan kelab bersama."
+      ],
+      "rules": [
+        "Pasukan menggerakkan bola bulat dengan tendangan, bawaan dan hantaran tangan yang dibenarkan. Mata boleh dijaringkan di atas palang atau ke dalam gawang, mengikut peraturan pertandingan."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA ditubuhkan"
+        ],
+        [
+          "1885",
+          "Kodifikasi awal"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "ms": {
+      "title": "Hurling",
+      "date": "Akar Ireland purba; 1884 (organisasi moden)",
+      "place": "Ireland",
+      "overview": [
+        "Hurling berakar mendalam dalam budaya Ireland, dengan catatan sejarah yang mendokumentasikan bentuk tempatan berlainan. Pada abad ke-19, usaha menghidupkan semula permainan membawa kepada organisasi kelab. Penubuhan GAA pada 1884 dan peraturan formal seterusnya membantu mengubah tradisi serantau menjadi sukan kebangsaan moden."
+      ],
+      "rules": [
+        "Pemain menggunakan kayu hurley untuk memukul bola kecil yang dipanggil sliotar. Mata dijaringkan ke dalam gawang atau di atas palang; topi keledar pelindung diwajibkan dalam permainan teratur."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA ditubuhkan"
+        ],
+        [
+          "1885",
+          "Peraturan formal awal"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Ultimate": {
+    "ms": {
+      "title": "Ultimate frisbee",
+      "date": "1968 (permainan pertama yang diketahui)",
+      "place": "Maplewood, New Jersey, Amerika Syarikat",
+      "overview": [
+        "Pelajar Columbia High School membangunkan permainan berpasukan menggunakan cakera terbang pada akhir 1960-an. Perlawanan pertama yang diketahui berlangsung pada 1968. Pasukan kolej dan kejohanan antarabangsa kemudian meluaskan penyertaan dengan penekanan pada tanggungjawab pemain dan permainan adil."
+      ],
+      "rules": [
+        "Pasukan menjaringkan mata dengan menangkap cakera di zon hujung lawan. Pemain yang memegang cakera tidak boleh berlari dengannya. Spirit of the Game menekankan permainan adil dan pengadilan oleh pemain sendiri."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Permainan pertama yang diketahui"
+        ],
+        [
+          "1986",
+          "Kejohanan dunia pasukan kebangsaan tajaan WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "ms": {
+      "title": "Gusti Yunani-Rom",
+      "date": "Abad ke-19; 1896 (penampilan sulung Olimpik)",
+      "place": "Benua Eropah; Athens, Greece (1896)",
+      "overview": [
+        "Walaupun namanya demikian, gaya Yunani-Rom moden muncul daripada tradisi gusti Eropah dan bukan salinan langsung pertandingan purba. Ia tampil pada Olimpik moden pertama pada 1896 dan kembali secara tetap ke program pada 1908."
+      ],
+      "rules": [
+        "Penggusti cuba menang melalui jatuhan atau mata. Pegangan di bawah pinggang dan penggunaan aktif kaki terhadap lawan dilarang dalam gaya ini."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Penampilan sulung Olimpik moden"
+        ],
+        [
+          "1908",
+          "Kembali secara tetap ke Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "ms": {
+      "title": "Gusti gaya bebas",
+      "date": "1904 (penampilan sulung Olimpik)",
+      "place": "Britain dan Amerika Utara; St. Louis, Amerika Syarikat (1904)",
+      "overview": [
+        "Gusti gaya bebas moden berkembang daripada beberapa tradisi pergulatan, khususnya catch wrestling di Britain dan Amerika Utara. Ia tampil di Olimpik St. Louis pada 1904. Peraturan antarabangsa kemudian membezakan gaya bebas daripada gusti Yunani-Rom; gaya bebas wanita menyertai Olimpik pada 2004."
+      ],
+      "rules": [
+        "Penggusti memperoleh mata melalui jatuhan terkawal, pendedahan belakang dan tindakan lain yang dibenarkan, atau menang melalui jatuhan penuh. Berbeza daripada gusti Yunani-Rom, gaya bebas membenarkan serangan yang melibatkan kaki mengikut peraturannya."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Penampilan sulung Olimpik lelaki"
+        ],
+        [
+          "2004",
+          "Penampilan sulung Olimpik wanita"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "ms": {
+      "title": "Kendo",
+      "date": "1952 (persekutuan pascaperang); 1970 (persekutuan antarabangsa)",
+      "place": "Jepun",
+      "overview": [
+        "Kendo berkembang daripada sekolah ilmu pedang Jepun. Latihan menggunakan pedang buluh dan perisai pelindung berkembang selama berabad-abad. All Japan Kendo Federation ditubuhkan pada 1952, menyokong pemulihan pascaperang, dan persekutuan antarabangsa serta kejohanan dunia pertama menyusul pada 1970."
+      ],
+      "rules": [
+        "Pengamal bertanding menggunakan pedang buluh dan perisai pelindung, cuba melakukan pukulan sah mengikut peraturan sukan yang ketat. Etika, disiplin dan latihan terkawal merupakan teras tradisi ini."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "All Japan Kendo Federation ditubuhkan"
+        ],
+        [
+          "1970",
+          "FIK dan kejohanan dunia pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "ms": {
+      "title": "Wushu",
+      "date": "Akar China purba; 1990 (persekutuan antarabangsa)",
+      "place": "China",
+      "overview": [
+        "Wushu merangkumi pelbagai seni bela diri China dengan sejarah panjang latihan fizikal, amalan budaya dan persembahan. Pada abad ke-20, bentuk pertandingan piawai berkembang. Kejohanan jemputan antarabangsa berlangsung di Xi'an pada 1985 dan IWUF ditubuhkan pada 1990."
+      ],
+      "rules": [
+        "Wushu sukan moden merangkumi taolu, iaitu rutin yang dinilai, dan sanda, iaitu pertandingan pertarungan terkawal. Keperluan teknikal, pemarkahan dan peraturan keselamatan berbeza antara disiplin."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Kejohanan jemputan antarabangsa di Xi'an"
+        ],
+        [
+          "1990",
+          "IWUF ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
+  },
+  "Savate": {
+    "ms": {
+      "title": "Savate",
+      "date": "Abad ke-19",
+      "place": "Perancis",
+      "overview": [
+        "Tinju Perancis berkembang daripada tradisi pertarungan rakyat Perancis dan sekolah tinju abad ke-19. Organisasi antarabangsa menyusul dengan penubuhan persekutuan pada 1985."
+      ],
+      "rules": [
+        "Pertarungan sukan menggunakan tumbukan dan tendangan terkawal, peralatan pelindung dan kategori berat. Assaut menekankan sentuhan terkawal; combat membenarkan sentuhan lebih kuat mengikut peraturan."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Persekutuan antarabangsa ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "ms": {
+      "title": "Capoeira",
+      "date": "Zaman kolonial; 2014 (pengiktirafan UNESCO)",
+      "place": "Brazil",
+      "overview": [
+        "Capoeira berkembang dalam komuniti Afro-Brazil, menggabungkan ekspresi bela diri, muzik, pergerakan dan identiti budaya. Tarikh asal tepatnya tidak pasti. UNESCO menyenaraikan bulatan capoeira pada 2014."
+      ],
+      "rules": [
+        "Peserta berinteraksi dalam bulatan yang dipanggil roda, diiringi muzik dan nyanyian. Gaya dan format pertandingan berbeza; amalan budaya tidak terhad kepada sukan."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Bulatan capoeira disenaraikan oleh UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "ms": {
+      "title": "Pankration",
+      "date": "648 SM",
+      "place": "Olympia, Yunani purba",
+      "overview": [
+        "Pankration purba menggabungkan gusti dan tinju serta menyertai pesta Olimpik pada 648 SM. Kebangkitan sukan moden berbeza daripada pertandingan purba dan menggunakan peraturan keselamatan semasa."
+      ],
+      "rules": [
+        "Format moden menggabungkan serangan dan pergulatan terkawal. Peraturan berbeza mengikut badan pentadbir; amalan purba bukan piawaian keselamatan moden."
+      ],
+      "timeline": [
+        [
+          "648 SM",
+          "Penampilan sulung Olimpik purba"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
+  },
+  "Aikido": {
+    "ms": {
+      "title": "Aikido",
+      "date": "Abad ke-20",
+      "place": "Jepun",
+      "overview": [
+        "Morihei Ueshiba membangunkan aikido daripada tradisi seni bela diri Jepun dan falsafah keharmoniannya. Dojo Kobukan dibuka pada 1931. Seni ini kemudian tersebar di peringkat antarabangsa melalui sekolah dan persatuan."
+      ],
+      "rules": [
+        "Banyak sekolah menekankan latihan kerjasama, imbangan, pergerakan terkawal dan etika berbanding pertandingan. Sesetengah gaya mempunyai format kompetitif."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Dojo Kobukan ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "ms": {
+      "title": "Krav Maga",
+      "date": "Pertengahan abad ke-20",
+      "place": "Eropah Tengah dan Israel",
+      "overview": [
+        "Imi Lichtenfeld memainkan peranan utama dalam pembangunan Krav Maga, berdasarkan latar belakangnya dalam latihan fizikal dan pertahanan diri. Sistem ini berkembang di Israel dan kemudian meluas kepada pengajaran orang awam."
+      ],
+      "rules": [
+        "Krav Maga terutamanya sistem pertahanan diri, bukan sukan kompetitif berpiawai. Kurikulum sekolah berbeza; latihan diawasi menekankan keselamatan dan pengelakan konflik yang tidak perlu."
+      ],
+      "timeline": [
+        [
+          "1960-an",
+          "Peluasan pengajaran kepada orang awam"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "ms": {
+      "title": "Sorak sukan (cheerleading)",
+      "date": "1898 (pencapaian organisasi awal)",
+      "place": "Minnesota, Amerika Syarikat",
+      "overview": [
+        "Cheerleading teratur berkembang di sekitar sukan universiti Amerika. University of Minnesota dikaitkan dengan acara awal penting pada 1898. Rutin pertandingan kemudian berkembang menjadi sukan bebas; ICU ditubuhkan pada 2004."
+      ],
+      "rules": [
+        "Pasukan mempersembahkan rutin terselaras termasuk lompatan, tarian, tumbling dan elemen kumpulan terkawal. Pengadilan dan keperluan keselamatan berbeza mengikut divisyen."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Pencapaian Minnesota"
+        ],
+        [
+          "2004",
+          "ICU ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "ms": {
+      "title": "Renang air terbuka",
+      "date": "1991 (pencapaian kejohanan dunia)",
+      "place": "Perkembangan antarabangsa",
+      "overview": [
+        "Perlumbaan renang di sungai, tasik dan laut mempunyai sejarah panjang. Renang air terbuka menyertai kejohanan akuatik dunia pada 1991. Renang maraton Olimpik 10 km membuat penampilan sulung di Beijing pada 2008."
+      ],
+      "rules": [
+        "Perenang menamatkan laluan bertanda di perairan semula jadi. Navigasi, daya tahan dan keadaan mempengaruhi prestasi; sokongan penyelamatan teratur amat penting."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Kejohanan dunia"
+        ],
+        [
+          "2008",
+          "Penampilan sulung renang maraton Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "ms": {
+      "title": "Pecut kanu",
+      "date": "1936 (penampilan sulung acara pingat Olimpik)",
+      "place": "Eropah; Berlin, Jerman (1936)",
+      "overview": [
+        "Dayungan kompetitif air tenang berkembang daripada tradisi kanu dan kayak terdahulu. Organisasi antarabangsa bermula pada 1924, pertandingan pingat Olimpik menyusul pada 1936 dan kejohanan dunia pertama berlangsung di Sweden pada 1938."
+      ],
+      "rules": [
+        "Atlet berlumba di lorong yang ditetapkan di air tenang. Dayung kayak mempunyai dua bilah, manakala dayung kanu pecut mempunyai satu bilah; kelas bot dan jarak berbeza."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Persekutuan antarabangsa ditubuhkan"
+        ],
+        [
+          "1936",
+          "Penampilan sulung acara pingat Olimpik"
+        ],
+        [
+          "1938",
+          "Kejohanan dunia pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "ms": {
+      "title": "Slalom kanu",
+      "date": "1933",
+      "place": "Switzerland",
+      "overview": [
+        "Slalom kanu muncul di Switzerland sebagai padanan musim panas kepada slalom ski dan berkembang menjadi disiplin air deras. Kejohanan dunia bermula pada 1949. Ia tampil di Olimpik 1972 dan kembali secara tetap pada 1992."
+      ],
+      "rules": [
+        "Pendayung menavigasi siri pintu di laluan air mengalir. Masa dan penalti menentukan keputusan. Kemudahan khusus dan petugas keselamatan terlatih penting."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Pertandingan awal"
+        ],
+        [
+          "1949",
+          "Kejohanan dunia"
+        ],
+        [
+          "1972",
+          "Penampilan sulung Olimpik"
+        ],
+        [
+          "1992",
+          "Kembali secara tetap ke Olimpik"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
+  },
+  "Kayaking": {
+    "ms": {
+      "title": "Berkayak",
+      "date": "Asal tradisional Artik; 1866 (pencapaian kelab)",
+      "place": "Wilayah Artik; London, United Kingdom (1866)",
+      "overview": [
+        "Kayak berakar mendalam dalam masyarakat peribumi Artik, termasuk komuniti Inuit. Dayungan rekreasi Eropah abad ke-19 membantu penubuhan kelab; Royal Canoe Club ditubuhkan di London pada 1866. Berkayak moden merangkumi pengembaraan, kayak laut dan disiplin pertandingan."
+      ],
+      "rules": [
+        "Kayak digerakkan menggunakan dayung dua bilah. Format rekreasi dan pertandingan sangat pelbagai; latihan, peralatan apungan dan keadaan sesuai penting."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Royal Canoe Club ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "ms": {
+      "title": "Pelayaran",
+      "date": "1900",
+      "place": "Paris, Perancis (penampilan sulung Olimpik)",
+      "overview": [
+        "Pelayaran berkembang daripada navigasi praktikal dan perlumbaan kapal layar rekreasi. Pertandingan Olimpik bermula pada 1900, dan badan pentadbir antarabangsa ditubuhkan di Paris pada 1907. Reka bentuk bot dan kelas pertandingan telah banyak berubah."
+      ],
+      "rules": [
+        "Krew menggunakan kuasa angin untuk menavigasi laluan bertanda. Fleet racing dan match racing menggunakan format pemarkahan berlainan; cuaca dan keputusan taktikal amat penting."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Penampilan sulung Olimpik"
+        ],
+        [
+          "1907",
+          "Badan pentadbir antarabangsa ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "ms": {
+      "title": "Papan dayung berdiri (SUP)",
+      "date": "2012 (pencapaian kejohanan dunia)",
+      "place": "Hawaii dan perkembangan antarabangsa",
+      "overview": [
+        "Berdiri di atas papan sambil mendayung mempunyai pendahulu dalam beberapa budaya. SUP moden dikaitkan secara meluas dengan budaya luncur Hawaii dan berkembang menjadi disiplin perlumbaan serta menunggang ombak. ISA menganjurkan kejohanan dunia pertamanya pada 2012."
+      ],
+      "rules": [
+        "Atlet berdiri di atas papan dan menggunakan dayung. Perlumbaan menghargai kelajuan menamatkan laluan, manakala luncur SUP menilai tunggangan ombak. Peralatan apungan dan keadaan sesuai penting."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Kejohanan dunia ISA pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "ms": {
+      "title": "Ski air",
+      "date": "1922",
+      "place": "Tasik Pepin, Minnesota, Amerika Syarikat",
+      "overview": [
+        "Ralph Samuelson merintis ski air moden di Minnesota pada 1922. Pertunjukan membantu memasyhurkan aktiviti ini sepanjang dekad berikutnya, dan pertandingan teratur berkembang bersama rekreasi bot bermotor."
+      ],
+      "rules": [
+        "Bot menarik atlet di atas ski khusus. Disiplin kejohanan tradisional termasuk slalom, trik dan lompatan, dengan peraturan pemarkahan berlainan. Perairan yang ditetapkan dan pengawasan terlatih amat penting."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson memperagakan ski air"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "ms": {
+      "title": "Wakeboarding",
+      "date": "1985 (pencapaian pembangunan)",
+      "place": "California, Amerika Syarikat",
+      "overview": [
+        "Wakeboarding menggabungkan pengaruh luncur ombak dan ski air. Tony Finn membangunkan Skurfer pada 1985, langkah penting dalam evolusi papan moden. Perubahan peralatan dan pertandingan seterusnya membentuk disiplin ini."
+      ],
+      "rules": [
+        "Atlet menunggang papan sambil ditarik bot atau sistem kabel. Acara yang dinilai mengukur trik terkawal dan pelaksanaan. Peralatan keselamatan dan lokasi yang diawasi penting."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Skurfer dibangunkan"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "ms": {
+      "title": "Renang bersirip",
+      "date": "1967 (pencapaian kejohanan Eropah)",
+      "place": "Angera, Itali",
+      "overview": [
+        "Renang bersirip berkembang bersama sukan bawah air dan penambahbaikan sirip renang. Kejohanan aktiviti bawah air Eropah pada 1967 merangkumi renang bersirip. Kejohanan Eropah renang bersirip berasingan menyusul pada 1969."
+      ],
+      "rules": [
+        "Atlet berlumba menggunakan sirip atau monofin dalam format kolam dan air terbuka. Peraturan berbeza mengikut disiplin. Acara bawah air memerlukan pengawasan keselamatan terlatih."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Kejohanan aktiviti bawah air Eropah"
+        ],
+        [
+          "1969",
+          "Kejohanan renang bersirip Eropah berasingan"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "ms": {
+      "title": "Lumba bot naga",
+      "date": "Tradisi China purba; 1991 (IDBF)",
+      "place": "China; Hong Kong (persekutuan antarabangsa)",
+      "overview": [
+        "Lumba bot naga mempunyai tradisi perayaan China yang lama, dikaitkan dengan memperingati Qu Yuan. Pertandingan antarabangsa moden berkembang pada abad ke-20. IDBF ditubuhkan di Hong Kong pada 1991."
+      ],
+      "rules": [
+        "Krew mendayung bot panjang dalam rentak terselaras, bersama pemain gendang dan pengemudi. Jarak perlumbaan dan saiz krew bergantung pada kelas."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "IDBF ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "ms": {
+      "title": "Berakit arus deras",
+      "date": "Akhir 1980-an (pencapaian pertandingan antarabangsa)",
+      "place": "Perkembangan antarabangsa",
+      "overview": [
+        "Perjalanan menggunakan rakit mendahului sukan rekreasi air deras. Bot kembung moden meluaskan perjalanan sungai rekreasi, dan acara berakit antarabangsa muncul pada akhir 1980-an. Piawaian latihan pemandu formal diluluskan oleh kongres IRF pada 1998."
+      ],
+      "rules": [
+        "Krew mendayung rakit kembung di sungai. Format pertandingan merangkumi pecut, slalom dan perlumbaan hilir. Pemandu berkelayakan, peralatan sesuai dan perancangan keselamatan amat penting."
+      ],
+      "timeline": [
+        [
+          "Akhir 1980-an",
+          "Acara antarabangsa awal"
+        ],
+        [
+          "1998",
+          "Sistem latihan pemandu IRF diluluskan"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "ms": {
+      "title": "Skuasy",
+      "date": "Sekitar 1830",
+      "place": "Harrow School, England",
+      "overview": [
+        "Skuasy berkembang daripada permainan rackets yang lebih lama di Harrow School. Bola lebih lembut menghasilkan lantunan berbeza dan menggalakkan gaya permainan tersendiri. Pada 1967, persekutuan antarabangsa dibentuk untuk mentadbir sukan ini."
+      ],
+      "rules": [
+        "Pemain bergilir memukul bola ke dinding hadapan dalam sempadan gelanggang. Bola boleh menyentuh dinding lain dan mesti dikembalikan sebelum lantunan kedua di lantai. Permainan menggunakan pemarkahan rali mengikut peraturan moden."
+      ],
+      "timeline": [
+        [
+          "Sekitar 1830",
+          "Perkembangan awal di Harrow"
+        ],
+        [
+          "1967",
+          "Persekutuan antarabangsa ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "ms": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexico",
+      "overview": [
+        "Enrique Corcuera membina gelanggang tertutup di Acapulco pada 1969, menandakan permulaan padel moden. Permainan tersebar ke Sepanyol dan negara lain. Jelajah dunia profesional ditubuhkan pada 2005."
+      ],
+      "rules": [
+        "Padel lazimnya dimainkan secara beregu menggunakan raket padat di gelanggang tertutup. Dinding menjadi sebahagian permainan mengikut peraturan tertentu, dan pemarkahan berasaskan tenis."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera mencipta gelanggang moden"
+        ],
+        [
+          "2005",
+          "Padel Pro Tour ditubuhkan"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
   }
 }
