@@ -779,5 +779,932 @@
         ]
       ]
     }
+  },
+  "Fencing": {
+    "az": {
+      "title": "Qılıncoynatma",
+      "date": "1896 (müasir Olimpiya mərhələsi)",
+      "place": "Avropa; Afina, Yunanıstan (Olimpiada)",
+      "overview": [
+        "Müasir qılıncoynatma Avropanın tarixi qılınc sənətindən və təlim ənənələrindən yarandı. Praktiki döyüşdən qaydalarla tənzimlənən yarışa keçid avadanlıq və xal sistemində dəyişikliklərlə müşayiət olundu.",
+        "İdman 1896-cı ildə ilk müasir Olimpiya oyunlarına daxil edildi. 1913-cü ildə beynəlxalq federasiyanın yaradılması beynəlxalq qaydaların və yarışların əlaqələndirilməsinə kömək etdi."
+      ],
+      "rules": [
+        "Yarışlarda üç silah növü istifadə olunur: rapira, şpaqa və sablya. Etibarlı toxunma sahələri və xal qaydaları fərqlənir; qoruyucu avadanlıq vacibdir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Müasir Olimpiya oyunlarında debüt"
+        ],
+        [
+          "1913",
+          "FIE yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  },
+  "Taekwondo": {
+    "az": {
+      "title": "Taekvondo",
+      "date": "XX əsrin ortaları",
+      "place": "Koreya",
+      "overview": [
+        "Müasir taekvondo İkinci Dünya müharibəsindən sonra Koreyanın döyüş sənəti məktəblərində inkişaf etdi. Müxtəlif məktəblər texniki və institusional inkişafa töhfə verdi; qədim Koreya döyüş ənənələri onun mədəni tarixinin bir hissəsidir.",
+        "Beynəlxalq federasiya 1973-cü ildə yaradıldı. Seul və Barselonadakı nümayişlərdən sonra taekvondo 2000-ci ildə Sidney Olimpiadasında medal idman növünə çevrildi."
+      ],
+      "rules": [
+        "Yarış döyüşü xal qaydaları çərçivəsində nəzarətli ayaq və yumruq zərbələrini ön plana çəkir. Pumse adlanan hərəkət kompleksləri başqa bir yarış növüdür."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Beynəlxalq federasiya yaradılır"
+        ],
+        [
+          "1988",
+          "Olimpiya oyunlarında nümayiş"
+        ],
+        [
+          "2000",
+          "Olimpiya medal yarışlarında debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "az": {
+      "title": "Sambo",
+      "date": "16 noyabr 1938 (rəsmi tanınma)",
+      "place": "Sovet İttifaqı",
+      "overview": [
+        "Sambo Sovet İttifaqında silahsız özünümüdafiə sistemlərinin və yarış güləşinin inkişafından yarandı. Onun texnikaları cüdo və müxtəlif güləş ənənələrindən qaynaqlanırdı. Beynəlxalq federasiya 16 noyabr 1938-ci ili rəsmi yaranma mərhələsi kimi tanıyır.",
+        "İlk dünya çempionatı 1973-cü ildə Tehranda keçirildi. Müstəqil beynəlxalq federasiya 1984-cü ildə yaradılaraq idmanın dünyada inkişafına kömək etdi."
+      ],
+      "rules": [
+        "İdman sambosunda atmalar, saxlama və icazəli oynaq fəndləri tətbiq olunur. Döyüş sambosunda zərbələri də əhatə edən fərqli qaydalar var; qoruyucu avadanlıq və hakimlik vacibdir."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Rəsmi tanınma"
+        ],
+        [
+          "1973",
+          "İlk dünya çempionatı"
+        ],
+        [
+          "1984",
+          "FIAS yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "az": {
+      "title": "Kikboksinq",
+      "date": "1960–1970-ci illər",
+      "place": "Yaponiya və ABŞ",
+      "overview": [
+        "Müasir kikboksinq qaydalarla tənzimlənən bir neçə zərbə yarışının ənənələrindən yarandı. Yaponiyada karate və muay-tay əsasında inkişaf etdiyi halda, ABŞ-da tam təmaslı karate öz yarış formatlarını yaratdı. Hamının qəbul etdiyi vahid yaranma tarixi yoxdur.",
+        "Beynəlxalq təşkilatlar dərəcələri, yarış standartlarını və müxtəlif rinq və tatami növlərini müəyyənləşdirməyə kömək etdilər. Peşəkar və həvəskar təşkilatların qaydaları fərqlənir."
+      ],
+      "rules": [
+        "Kikboksinq boks yumruqları ilə ayaq zərbələrini birləşdirir. İcazəli texnikalar, təmas səviyyəsi və xal sistemi yarış növündən asılıdır."
+      ],
+      "timeline": [
+        [
+          "1960-cı illər",
+          "Yapon kikboksinqinin inkişafı"
+        ],
+        [
+          "1970-ci illər",
+          "ABŞ-da tam təmaslı yarışların yayılması və beynəlxalq təşkilatlanma"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "az": {
+      "title": "Muay-tay",
+      "date": "Tailandın tarixi ənənələri; 1993 (IFMA)",
+      "place": "Tailand",
+      "overview": [
+        "Muay-tay hərbi təlim, mərasimlər və yerli yarışlarla tarixi əlaqələri olan Tailand döyüş ənənələrindən inkişaf etdi. Dəqiq yaranma ili məlum deyil. Müasir yarışlar rinq, vaxtı məhdud raundlar və avadanlıq standartları vasitəsilə formalaşdı.",
+        "Stadion yarışları XX əsrdə Tailand idman mədəniyyətinin mühüm hissəsinə çevrildi. IFMA 1993-cü ildə beynəlxalq yarışları və inkişafı əlaqələndirmək üçün yaradıldı."
+      ],
+      "rules": [
+        "Muay-tay yarış dərəcəsinə uyğun olaraq yumruq, ayaq, diz və dirsək zərbələrinə, həmçinin nəzarətli klinçə icazə verir. Vay Kru kimi mərasimlər onun mədəni irsini əks etdirir."
+      ],
+      "timeline": [
+        [
+          "XX əsr",
+          "Stadionlarda tənzimlənən yarışların inkişafı"
+        ],
+        [
+          "1993",
+          "IFMA yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "az": {
+      "title": "Braziliya ciu-citsusu",
+      "date": "XX əsrin əvvəlləri",
+      "place": "Braziliya; Yaponiya döyüş sənətlərinin kökləri",
+      "overview": [
+        "Braziliya ciu-citsusu Yaponiyanın güləş ənənələrinin Braziliyada uyğunlaşdırılması nəticəsində yarandı. Mitsuyo Maeda daxil olmaqla yapon təlimatçılar, digər müəllimlər və braziliyalı iştirakçılar onun inkişafına töhfə verdilər. Tarixi araşdırmalar Maedanın gəlişindən əvvəl də fəaliyyət olduğunu göstərir; buna görə idmanı tək bir qurucuya aid etmək olmaz.",
+        "Qreysi ailəsi idmanın tanınmasında böyük rol oynadı. XX əsrdə məktəblər və turnirlər dünyaya yayılan ayrıca yarış mədəniyyətini formalaşdırdılar."
+      ],
+      "rules": [
+        "Yarışlarda mövqe nəzarəti və rəqibi təslim olmağa məcbur etmək əsasdır. Gi və no-gi formatları geyim və icazəli tutmalara görə fərqlənir. Qaydalar yaş, dərəcə və təşkilatdan asılıdır."
+      ],
+      "timeline": [
+        [
+          "XX əsrin əvvəlləri",
+          "Yapon döyüş sənətləri Braziliyada tədris olunur"
+        ],
+        [
+          "1910–1920-ci illər",
+          "Braziliya məktəblərinin və ənənələrinin inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "az": {
+      "title": "Sumo",
+      "date": "Qədim köklər; 712 və 720 (yazılı qeydlər)",
+      "place": "Yaponiya",
+      "overview": [
+        "Sumonun kökləri Yaponiyanın dini, mərasim və bədən tərbiyəsi mədəniyyətinə gedib çıxır. Kojiki və Nihon Şoki kimi erkən yazılı mənbələrdə güc yarışları haqqında hekayələr var. Bu rəvayətlər dəqiq ixtira tarixini deyil, mədəni əhəmiyyəti göstərir.",
+        "Sumo əkinçilik ayinləri və saray mərasimləri ilə əlaqələndirilirdi. Edo dövründə mütəşəkkil peşəkar qruplar inkişaf edərək sonrakı peşəkar idmanın əsasını qoydu."
+      ],
+      "rules": [
+        "Qaydalara uyğun olaraq rəqibini dairədən çıxaran və ya ayaqaltından başqa bədən hissəsinin yerə toxunmasına səbəb olan yarışçı qalib gəlir. Peşəkar sumonun mərasimləri və rütbə sistemi var."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Kojiki tərtib olunur"
+        ],
+        [
+          "720",
+          "Nihon Şoki tərtib olunur"
+        ],
+        [
+          "1603–1868",
+          "Edo dövründə peşəkar inkişaf"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "az": {
+      "title": "Bodibildinq",
+      "date": "1901 (müasir yarış)",
+      "place": "London, İngiltərə",
+      "overview": [
+        "XIX əsrin bədən tərbiyəsi mədəniyyəti əzələlərin inkişafı və nümayişinə yönələn bodibildinqin yaranmasına kömək etdi. Eugen Sandov 14 sentyabr 1901-ci ildə Royal Albert Hall-da müasir bədən quruluşu üzrə böyük yarış təşkil etdi. Sonralar yarışlar və ixtisaslaşmış təşkilatlar idmanı beynəlxalq miqyasda genişləndirdi."
+      ],
+      "rules": [
+        "Ağır atletikadan fərqli olaraq bodibildinq yarışlarında qaldırılan çəki deyil, əzələlərin inkişafı, proporsiyalar, simmetriya və təqdimat qiymətləndirilir. Hakimlik meyarları kateqoriyaya görə dəyişir."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "Londonda The Great Competition yarışı"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  },
+  "Powerlifting": {
+    "az": {
+      "title": "Pauerliftinq",
+      "date": "1971–1973 (beynəlxalq mərhələlər)",
+      "place": "ABŞ",
+      "overview": [
+        "Pauerliftinq Olimpiya ağırlıqqaldırmasından fərqli hərəkətləri əhatə edən güc yarışlarından inkişaf etdi. 1971-ci ildə Pensilvaniyanın York şəhərində beynəlxalq çempionat keçirildi. IPF 1972-ci ildə yaradıldı; onun ilk rəsmi dünya çempionatı 1973-cü ildə Harrisberqdə keçirildi."
+      ],
+      "rules": [
+        "Üç yarış hərəkəti ştanqla çömbəlmə, uzanaraq ştanqı qaldırma və yerdən dartmadır. Hər hərəkətdə ən yaxşı uğurlu cəhdlərin cəmi müvafiq dərəcədə nəticəni müəyyənləşdirir."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Beynəlxalq Pauerliftinq Federasiyası yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "az": {
+      "title": "Güc atletikası (Strongman)",
+      "date": "1977 (World's Strongest Man yarışının başlanması)",
+      "place": "ABŞ; dünyanın qədim güc ənənələri",
+      "overview": [
+        "Ənənəvi güc nümayişləri mütəşəkkil strongman yarışlarından xeyli əvvəl mövcud idi. World's Strongest Man 1977-ci ildə başladı və ilk yarışın qalibi Brüs Vilhelm oldu. Format müxtəlif güc tapşırıqlarını televiziya yarışında birləşdirərək müasir idmanın tanınmasına kömək etdi."
+      ],
+      "rules": [
+        "Yarışlarda ağır avadanlığın daşınması, dartılması, baş üzərinə qaldırılması və ya yüklənməsi ola bilər. Nəticələr vaxt, məsafə, təkrar və ya çəkidən asılıdır; bütün növlərin xalları toplanır."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "İlk World's Strongest Man yarışı"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "az": {
+      "title": "Qol güləşi (armrestlinq)",
+      "date": "1970-ci illər (sənədləşdirilmiş beynəlxalq çempionatlar)",
+      "place": "Müxtəlif ölkələr; Şimali Amerika və digər bölgələrdə müasir yarışlar",
+      "overview": [
+        "Qol güləşi vahid ixtiraçısı təsdiqlənməmiş, geniş yayılmış ənənəvi güc yarışıdır. 1970-ci illərin yarış qeydləri mütəşəkkil beynəlxalq çempionatların inkişafını göstərir. Sonralar ixtisaslaşmış federasiyalar standart masalar, hakimlik və dərəcələr müəyyənləşdirdilər."
+      ],
+      "rules": [
+        "Rəqiblər masa üzərində bir-birinin əlindən tutaraq qaydalara uyğun şəkildə qarşı tərəfin əlini aşağı endirməyə çalışırlar. Yarışlar sağ və sol qollar üzrə ayrılır, çəki və ya yaş dərəcələrindən istifadə olunur."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "WAWF-in sənədləşdirilmiş dünya çempionatları"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "az": {
+      "title": "Girə idmanı",
+      "date": "1948 (mütəşəkkil yarış mərhələsi)",
+      "place": "Moskva, Sovet İttifaqı",
+      "overview": [
+        "Girə qaldırma qədim güc və bədən tərbiyəsi ənənələrindən inkişaf etdi. 1948-ci ildə Moskvada sənədləşdirilmiş sovet yarışı mütəşəkkil inkişafın mühüm mərhələsi idi. Sonrakı standartlaşdırma vaxtla məhdud seriyalar və çəki dərəcələri yaratdı, beynəlxalq yarışlar genişləndi."
+      ],
+      "rules": [
+        "Əsas yarış növləri təkan, birdən qaldırma və uzun dövrdür. İdmançılar müəyyən müddətdə təkrar qaldırmalar edirlər; qaydalar federasiyaya və yarış növünə görə fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Moskvada mütəşəkkil girə yarışı"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "az": {
+      "title": "Strit vorkaut",
+      "date": "2011 (ilk dünya çempionatı mərhələsi)",
+      "place": "Riqa, Latviya; beynəlxalq hərəkat",
+      "overview": [
+        "Strit vorkaut açıq havada ictimai turniklərdən və digər avadanlıqdan istifadə edərək bədən çəkisi ilə məşq edən icmalar vasitəsilə inkişaf etdi. Hamının qəbul etdiyi vahid yaranma tarixi yoxdur. 2011-ci ildə beynəlxalq çempionat və doqquz ölkənin iştirakçıları arasında razılaşma mütəşəkkil beynəlxalq hərəkatın formalaşmasını göstərdi."
+      ],
+      "rules": [
+        "Yarış formatlarına sərbəst üslub nümayişləri və güc növləri daxildir. Hakimlər qaydalara uyğun texniki çətinliyi, icranı, kombinasiyaları və təkrarları qiymətləndirə bilərlər."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "WSWCF-in ilk dünya çempionatı və beynəlxalq razılaşma"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "az": {
+      "title": "Funksional fitnes",
+      "date": "2007 (CrossFit Games mərhələsi)",
+      "place": "Kaliforniya, ABŞ; daha geniş məşq ənənələri",
+      "overview": [
+        "Funksional məşq vahid ixtiraçısı olan idman deyil, geniş yanaşmadır. Funksional fiziki hazırlıq yarışları 2000-ci illərdə, xüsusilə 2007-ci ilin ilk CrossFit Games yarışı vasitəsilə populyarlaşdı. Bu format bir hərəkət üzrə ixtisaslaşmaq əvəzinə fiziki qabiliyyətlərin müxtəlif sınaqlarını birləşdirdi."
+      ],
+      "rules": [
+        "Yarışlar ağırlıqqaldırma, gimnastika və dözümlülük məşqlərini birləşdirə bilər. İdmançılar vaxt, təkrar, yük və ya digər müəyyən edilmiş göstəricilərə görə sıralanırlar; qaydalar təşkilatçılara görə dəyişir."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "İlk CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "az": {
+      "title": "Parkur",
+      "date": "1990-cı illər",
+      "place": "Lis və Evri, Fransa",
+      "overview": [
+        "Müasir parkur 1990-cı illərdə Parisin ətrafında maneələri səmərəli keçmə üsullarını araşdıran qruplar vasitəsilə inkişaf etdi. David Bell və Yamakasi üzvləri əlaqəli hərəkət ənənələrinə töhfə verdilər. Kino və media sonralar bu məşqi beynəlxalq auditoriyaya tanıtdı."
+      ],
+      "rules": [
+        "Parkur qaçış, tullanma və maneələrin üzərinə çıxmağı əhatə edir. Yarış formatları sürəti və ya sərbəst üslub nümayişlərini qiymətləndirə bilər; çoxları isə yarış məqsədi olmadan məşq edir."
+      ],
+      "timeline": [
+        [
+          "1990-cı illər",
+          "Lis və Evridə inkişaf"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "az": {
+      "title": "Fiqurlu konkisürmə",
+      "date": "1882",
+      "place": "Vyana, Avstriya",
+      "overview": [
+        "Konkisürmə nəqliyyat və əyləncədən bədii nümayişlərə qədər inkişaf etdi. 1882-ci ildə Vyanadakı beynəlxalq yarışlar və 1892-ci ildə ISU-nun yaradılması ümumi standartların müəyyən edilməsinə kömək etdi. İdman 1924-cü ildə ilk Qış Olimpiadasından əvvəl, 1908-ci ildə Yay Olimpiya oyunlarına daxil edildi."
+      ],
+      "rules": [
+        "Tək, cüt konkisürmə və buz üzərində rəqs fərqli texniki elementlərə və hakimlik meyarlarına malikdir. İdmançılar konki tiyəsinin kənarlarına nəzarəti, addımları və planlaşdırılmış hərəkətləri birləşdirirlər."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "ISU yaradılır"
+        ],
+        [
+          "1908",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "az": {
+      "title": "Sürətli konkisürmə",
+      "date": "1893 (rəsmi dünya çempionatı)",
+      "place": "Amsterdam, Niderland; Şimali Avropanın qədim ənənələri",
+      "overview": [
+        "Donmuş su yollarında konkisürmə əsrlər boyu praktiki ehtiyaclara xidmət edib. Niderlandın uzun məsafəli konkisürmə ənənələri mütəşəkkil yarışlara keçidi göstərir. 1892-ci ildə beynəlxalq idarəetmə başladıqdan sonra Amsterdam 1893-cü ildə ISU-nun rəsmi dünya çempionatına ev sahibliyi etdi."
+      ],
+      "rules": [
+        "Uzun trasda idmançılar adətən 400 metrlik oval yolda vaxta qarşı yarışırlar. Məsafə yarışları temp bölgüsünü, texnikanı və dözümlülüyü sınaqdan keçirir; kütləvi start fərqli formata malikdir."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "ISU-nun rəsmi dünya çempionatı"
+        ],
+        [
+          "1924",
+          "Qış Olimpiya oyunlarında debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "az": {
+      "title": "Biatlon",
+      "date": "1960 (müasir Olimpiya debütü)",
+      "place": "Skandinaviya (köklər); Skvo-Velli, ABŞ (Olimpiada)",
+      "overview": [
+        "Biatlon Şimali Avropada ovçuluq və hərbi səfərlərlə əlaqəli xizək ənənələrindən yaranıb. 1924-cü il Qış Olimpiadasındakı hərbi patrul müasir yarışın sələfi idi. Müasir fərdi növ 1960-cı ildə Olimpiadada başladı; qadın yarışları 1992-ci ildə əlavə olundu."
+      ],
+      "rules": [
+        "İdmançılar xizək yürüşünü hədəfə atəş açmaqla birləşdirirlər. Hədəfi vurmamaq yarış növündən asılı olaraq vaxt və ya məsafə cəzasına səbəb olur. Formatlara fərdi yarış, sprint, təqib, kütləvi start və estafet daxildir."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Şamonidə hərbi patrul"
+        ],
+        [
+          "1960",
+          "Müasir Olimpiya debütü"
+        ],
+        [
+          "1992",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "az": {
+      "title": "Xizək yürüşü",
+      "date": "XIX əsrin əvvəlləri (mütəşəkkil yarışlar)",
+      "place": "Skandinaviya",
+      "overview": [
+        "Xizəklər minilliklər boyu nəqliyyat üçün istifadə olunub. Skandinaviya yarış ənənələri XIX əsrin əvvəllərində mütəşəkkil yarışlara çevrildi. 1924-cü ildə Şamonidə FIS-in yaradılması beynəlxalq standartlaşdırmaya kömək etdi və xizək yürüşü həmin ilk Qış Olimpiadasına daxil edildi."
+      ],
+      "rules": [
+        "İdmançılar klassik və ya sərbəst texnika ilə müxtəlif qarlı ərazilərdə hərəkət edirlər. Yarışlara fərqli start formatları olan sprint, məsafə yarışları və estafet daxildir."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "İlk Qış Olimpiadası və FIS-in yaradılması"
+        ],
+        [
+          "1952",
+          "Olimpiadada qadın yarışları"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "az": {
+      "title": "Dağ xizəyi",
+      "date": "1911 (sənədləşdirilmiş erkən eniş yarışı)",
+      "place": "Montana, İsveçrə",
+      "overview": [
+        "Dağ xizəyi yarışları dağlıq ərazilərdə istirahət məqsədli xizəksürmədən yarandı. Sənədləşdirilmiş eniş yarışı 1911-ci ildə Montanada, slalom yarışları isə 1922-ci ildə Mürrendə keçirildi. Dağ xizəyi 1936-cı ildə kombinə edilmiş növ kimi Olimpiadaya daxil edildi."
+      ],
+      "rules": [
+        "İdmançılar işarələnmiş traslardan vaxta qarşı enirlər. Sürətli eniş və super-G sürəti, slalom və nəhəng slalom isə qapılardan nəzarətli dönüşləri ön plana çəkir."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Montanada eniş yarışı"
+        ],
+        [
+          "1922",
+          "Mürrendə slalom"
+        ],
+        [
+          "1936",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "az": {
+      "title": "Snoubord",
+      "date": "1965 (Snurfer prototipi)",
+      "place": "Miçiqan, ABŞ",
+      "overview": [
+        "Snoubord qar üzərində yan vəziyyətdə sürüşmə təcrübələrindən inkişaf etdi. Şerman Poppenin 1965-ci il Snurfer prototipi mühüm mərhələ idi, lakin müasir snoubordun yeganə sələfi deyildi. Sonrakı avadanlıq və mütəşəkkil yarışlar idmanı genişləndirdi; o, 1998-ci ildə Naqano Qış Olimpiadasına daxil edildi."
+      ],
+      "rules": [
+        "İştirakçılar qarlı ərazidə enmək üçün bir lövhədən istifadə edirlər. Yarış formatlarına vaxt üzrə yarışlar, snoubord-kross və halfpayp, sloupstayl kimi hakimlərin qiymətləndirdiyi sərbəst üslub nümayişləri daxildir."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Snurfer prototipi"
+        ],
+        [
+          "1998",
+          "Naqano Olimpiadasında debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "az": {
+      "title": "Bobsley",
+      "date": "1897 (ilk klub)",
+      "place": "Sankt-Morits, İsveçrə",
+      "overview": [
+        "Bobsley İsveçrə Alplarında əyləncə məqsədli xizəklə sürüşmədən inkişaf etdi. Qış turistləri mütəşəkkil yarışların və idarə olunan xüsusi kirşələrin yaranmasına kömək etdilər. Sankt-Morits Bobsley Klubu 1897-ci ildə yaradıldı və idman 1924-cü ildə ilk Qış Olimpiadasına daxil edildi."
+      ],
+      "rules": [
+        "Komandalar idarə olunan kirşə ilə xüsusi buz trasından enirlər. Start sürəti, idarəetmə və hamar trayektoriya vaxta təsir edir. Yarış formatlarına iki və dörd nəfərlik kirşələr və monobob daxildir."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Sankt-Morits klubu yaradılır"
+        ],
+        [
+          "1924",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "az": {
+      "title": "Körlinq",
+      "date": "1838 (qaydaların rəsmi qəbulu)",
+      "place": "Edinburq, Şotlandiya; qədim Şotlandiya ənənələri",
+      "overview": [
+        "Körlinq süni buz meydançaları yaranmazdan əvvəl Şotlandiyanın donmuş su hövzələrində inkişaf etdi. Şotlandiya klubları oyunu təşkil etdilər, mühacirlər isə onu digər ölkələrə apardılar. 1838-ci ildə Edinburqda yaradılan Grand Caledonian Curling Club yarışların vahid qaydada keçirilməsinə kömək edən qaydaları rəsmi qəbul etdi."
+      ],
+      "rules": [
+        "Komandalar daşları buz üzərində ev adlanan dairəvi hədəfə doğru sürüşdürürlər. Buzun süpürülməsi daşın hərəkətinə təsir edə bilər. Hər hissənin sonunda komandalar daşlarının mövqeyinə, rəqibin ən yaxın daşı ilə müqayisədə, xal qazanırlar."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Grand Caledonian Curling Club yaradılır"
+        ],
+        [
+          "1924",
+          "Olimpiya yarışı"
+        ],
+        [
+          "1998",
+          "Medal idman növü kimi qayıdış"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "az": {
+      "title": "Suya tullanma",
+      "date": "1904 (Olimpiya debütü)",
+      "place": "Avropa; Sent-Luis, ABŞ (Olimpiada)",
+      "overview": [
+        "Müasir yarış xarakterli suya tullanma Avropanın üzgüçülük və gimnastika ənənələrindən inkişaf etdi. 1904-cü ildə Olimpiadada ilk dəfə görünməsi beynəlxalq səviyyədə tanınan yarışlara keçidi göstərdi. Sonralar standart avadanlıq, çətinlik dərəcələri və hakimlik sistemi inkişaf etdi."
+      ],
+      "rules": [
+        "İdmançılar tramplindən və ya platformadan akrobatik hərəkətlər yerinə yetirirlər. Hakimlər icranı və çətinliyi qiymətləndirirlər; sinxron yarışlarda uyğunluq da yoxlanılır."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olimpiya debütü"
+        ],
+        [
+          "2000",
+          "Sinxron suya tullanma Olimpiya proqramına daxil edilir"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "az": {
+      "title": "Bədii üzgüçülük",
+      "date": "1923 (su baleti klubu)",
+      "place": "Çikaqo, ABŞ; geniş beynəlxalq köklər",
+      "overview": [
+        "Bədii üzgüçülük su baleti və su nümayişlərindən inkişaf etdi. Ketrin Körtis 1923-cü ildə Çikaqo Universitetində klub yaratdı və qrupu 1934-cü il Çikaqo dünya sərgisində çıxış etdi. Beynəlxalq çempionat və Olimpiya tanınması nümayiş ənənəsini hakimlərin qiymətləndirdiyi idmana çevirdi."
+      ],
+      "rules": [
+        "İdmançılar musiqi ilə planlaşdırılmış su hərəkətləri yerinə yetirirlər. Çətinlik, icra və bədii təqdimat qaydalara uyğun qiymətləndirilir."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Çikaqoda su baleti klubu"
+        ],
+        [
+          "1973",
+          "Dünya çempionatı"
+        ],
+        [
+          "1984",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "az": {
+      "title": "Su polosu",
+      "date": "1900 (Olimpiya mərhələsi)",
+      "place": "İngiltərə (müasir köklər); Paris, Fransa (Olimpiada)",
+      "overview": [
+        "Su polosu XIX əsrdə İngiltərədə suda oynanılan top oyunlarından inkişaf etdi. İlk variantlar bugünkü qaydalarla tənzimlənən hovuz oyunundan fərqlənirdi. Beynəlxalq yarışlar ortaq qaydaları təşviq etdi və kişilərin yarışı 1900-cü ildə Paris Olimpiadasında keçirildi. Qadın yarışları bir əsr sonra əlavə olundu."
+      ],
+      "rules": [
+        "İki komanda topu rəqibin qapısına ataraq qol vurmağa çalışır. Üzgüçülük, ötürmələr və müdafiə mövqeləri vacibdir; qayda pozuntuları və topa sahiblik müddəti tənzimlənir."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Kişilərin Olimpiya debütü"
+        ],
+        [
+          "2000",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Rowing": {
+    "az": {
+      "title": "Akademik avarçəkmə",
+      "date": "1829 (Oksford–Kembric yarışı)",
+      "place": "İngiltərə; dünyanın qədim avarçəkmə ənənələri",
+      "overview": [
+        "Avarçəkmə minilliklər boyu nəqliyyat və ticarətdə istifadə edilib. Müasir yarışlar İngiltərədə inkişaf etdi; ilk Oksford–Kembric yarışı 1829-cu ildə keçirildi. Beynəlxalq idarəetmə 1892-ci ildə Turində başladı və beynəlxalq yarışların və reqataların standartlaşdırılmasına kömək etdi."
+      ],
+      "rules": [
+        "Komandalar hərəkət istiqamətinin əksinə baxaraq qayığı avarlarla irəlilədirlər. Təkavarlı növdə hər idmançı bir, qoşaavarlı növdə iki avardan istifadə edir. Qayıq siniflərinə fərdi və komanda yarışları daxildir."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "İlk Oksford–Kembric yarışı"
+        ],
+        [
+          "1892",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "az": {
+      "title": "Sörfinq",
+      "date": "Qədim ənənələr; 1964 (dünya çempionatı)",
+      "place": "Polineziya, xüsusilə Havay; Menli, Avstraliya (1964)",
+      "overview": [
+        "Dalğalar üzərində sürüşmənin Polineziya, xüsusən Havay mədəniyyətində dərin kökləri var və vahid ixtira ili yoxdur. Müasir lövhələr, beynəlxalq səyahətlər və mütəşəkkil yarışlar XX əsrdə idmanı genişləndirdi. 1964-cü il Menli çempionatı beynəlxalq yarışların mühüm mərhələsi idi."
+      ],
+      "rules": [
+        "İştirakçılar qırılan dalğalar üzərində sürüşürlər; yarışlarda hərəkətlərin keyfiyyəti, çətinliyi və icrası qiymətləndirilir. Lövhə kateqoriyaları və hakimlik meyarları yarış növünə görə fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Menlidə dünya çempionatı"
+        ],
+        [
+          "2021",
+          "Tokio 2020 Olimpiadasında debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "az": {
+      "title": "Vindserfinq",
+      "date": "1960-cı illər (müasir yelkənli lövhənin inkişafı)",
+      "place": "ABŞ və digər erkən inkişaf mərkəzləri",
+      "overview": [
+        "Vindserfinq yelkənli hərəkəti lövhə üzərində sürüşmə ilə birləşdirmək təcrübələrindən yarandı. Bir neçə ixtiraçı erkən konstruksiyalara töhfə verdi, buna görə tək bir şəxsin müəllifliyi mübahisəlidir. Cim Dreyk və Hoyl Şveytser 1968-ci ildə ABŞ-da patent ərizəsi verdilər; kommersiya istehsalı idmanın dünyaya yayılmasına kömək etdi."
+      ],
+      "rules": [
+        "İdmançılar hərəkətli yelkənlə lövhəni idarə edirlər. Yarış növlərinə marşrut üzrə yarışlar, slalom, dalğa və sərbəst üslub daxildir. Avadanlıq sinifləri və qaydalar fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Dreyk və Şveytserin patent ərizəsi"
+        ],
+        [
+          "1984",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "az": {
+      "title": "Kaytserfinq",
+      "date": "1984 (şişirilən uçurtma üçün patent ərizəsi)",
+      "place": "Fransa; sonrakı beynəlxalq inkişaf",
+      "overview": [
+        "Uçurtmanın qüvvəsi ilə su üzərində hərəkətin müxtəlif sələfləri var. 1984-cü ildə fransız qardaşlar Brüno və Dominik Leqanyu sudan yenidən havaya qaldırılma problemini həll etməyə kömək edən şişirilən uçurtma üçün patent ərizəsi verdilər. Kommersiya avadanlığı 1990-cı illərdə meydana çıxdı və yarış formatları dünyada genişləndi."
+      ],
+      "rules": [
+        "İştirakçılar lövhə ilə su üzərində hərəkət etmək üçün dartıcı uçurtmadan istifadə edirlər. Yarış, sərbəst üslub və dalğalarda sürüşmə fərqli formatlardır. Peşəkar təlim və uyğun şərait təhlükəsizlik üçün vacibdir."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Şişirilən uçurtma üçün patent ərizəsi"
+        ],
+        [
+          "1997",
+          "Wipika kommersiya avadanlığı"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "az": {
+      "title": "Fridayvinq (nəfəsi saxlayaraq dalma)",
+      "date": "Qədim köklər; 1992 (AIDA-nın yaradılması)",
+      "place": "Aralıq dənizi, Şərqi Asiya, Sakit okean və digər bölgələr",
+      "overview": [
+        "Nəfəsi saxlayaraq dalma bir çox mədəniyyətdə uzun müddət su məhsullarının toplanması, balıqçılıq və digər praktiki fəaliyyətlər üçün istifadə olunub. XX əsrdə rekord cəhdləri və mütəşəkkil yarışlar bu ənənələrin bir hissəsini yarış idmanına çevirdi. AIDA 1992-ci ildə qaydaları və nəzarəti inkişaf etdirmək üçün yaradıldı."
+      ],
+      "rules": [
+        "Hovuz növlərində vaxt və ya məsafə, dərinlik növlərində isə müəyyən qaydalarla dərinlik ölçülür. Nəfəsi saxlayaraq dalma huşun itirilməsi və boğulma riski daşıyır və heç vaxt tək edilməməlidir; təlim keçmiş təhlükəsizlik nəzarəti vacibdir."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "AIDA yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "az": {
+      "title": "Skeytbordinq",
+      "date": "1950-ci illər",
+      "place": "Kaliforniya, ABŞ",
+      "overview": [
+        "Skeytbordinq təkərli lövhələr üzrə təcrübələrdən və Kaliforniyanın sörfinq mədəniyyətindən inkişaf etdi. Sörfçülər quruda dalğalar üzərində sürüşmə hissini təqlid etmək istəyirdilər. Vahid ixtiraçısı təsdiqlənməyib. Kommersiya lövhələri, təkmilləşdirilmiş təkərlər və xüsusi meydançalar idmanın beynəlxalq miqyasda yayılmasına kömək etdi."
+      ],
+      "rules": [
+        "Strit və park yarışlarında nəzarətli hərəkətlər, çətinlik və icra qiymətləndirilir. Skeytbordinq 2021-ci ildə keçirilən Tokio 2020 Olimpiadasına daxil edildi."
+      ],
+      "timeline": [
+        [
+          "1950-ci illər",
+          "Erkən kommersiya inkişafı"
+        ],
+        [
+          "2021",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
   }
 }
