@@ -59214,6 +59214,32 @@
           "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
         ]
       ]
+    },
+    "nl": {
+      "date": "Oude Ierse wortels; 1884 (moderne organisatie)",
+      "place": "Ierland",
+      "overview": [
+        "Hurling heeft diepe wortels in de Ierse cultuur, met historische vermeldingen van verschillende lokale vormen. In de negentiende eeuw leidden pogingen om het spel nieuw leven in te blazen tot clubvorming. De oprichting van de GAA in 1884 en de daaropvolgende formele regels hielpen regionale tradities omvormen tot de moderne nationale sport."
+      ],
+      "rules": [
+        "Spelers slaan een kleine bal, de sliotar, met een houten hurley. Er wordt in het doel of boven de lat gescoord; beschermende helmen zijn verplicht bij georganiseerde wedstrijden."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Oprichting GAA"
+        ],
+        [
+          "1885",
+          "Vroege formele regels"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
     }
   },
   "Ultimate": {
@@ -59608,6 +59634,32 @@
         [
           "1986",
           "Παγκόσμια πρωταθλήματα εθνικών ομάδων υπό τη WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1968 (eerste bekende wedstrijd)",
+      "place": "Maplewood, New Jersey, VS",
+      "overview": [
+        "Leerlingen van Columbia High School ontwikkelden eind jaren zestig een teamspel met een vliegende schijf. De eerste bekende wedstrijd vond plaats in 1968. Studententeams en latere internationale kampioenschappen vergrootten de deelname, met nadruk op verantwoordelijkheid van spelers en fair play."
+      ],
+      "rules": [
+        "Teams scoren door de schijf in de eindzone van de tegenstander te vangen. Een speler die de schijf vasthoudt mag er niet mee lopen. De Spirit of the Game benadrukt fair play en zelfarbitrage."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Eerste bekende wedstrijd"
+        ],
+        [
+          "1986",
+          "Door WFDF gesteunde wereldkampioenschappen voor nationale teams"
         ]
       ],
       "sources": [
@@ -60018,6 +60070,32 @@
           "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
         ]
       ]
+    },
+    "nl": {
+      "date": "19e eeuw; 1896 (olympisch debuut)",
+      "place": "Continentaal Europa; Athene, Griekenland (1896)",
+      "overview": [
+        "Ondanks de naam ontstond de moderne Grieks-Romeinse stijl uit Europese worsteltradities en is zij geen rechtstreekse reconstructie van de antieke wedstrijden. De stijl stond op de eerste moderne Olympische Spelen in 1896 en keerde in 1908 blijvend terug op het programma."
+      ],
+      "rules": [
+        "Worstelaars streven naar een schouderzege of overwinning op punten. Grepen onder de gordel en actief gebruik van de benen tegen de tegenstander zijn in deze stijl verboden."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olympisch debuut"
+        ],
+        [
+          "1908",
+          "Blijvende olympische terugkeer"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
     }
   },
   "Freestyle wrestling": {
@@ -60412,6 +60490,32 @@
         [
           "2004",
           "Ολυμπιακό ντεμπούτο γυναικών"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1904 (olympisch debuut)",
+      "place": "Groot-Brittannië en Noord-Amerika; St. Louis, VS (1904)",
+      "overview": [
+        "Het moderne vrijestijlworstelen ontwikkelde zich uit verschillende worsteltradities, met name catch wrestling in Groot-Brittannië en Noord-Amerika. Het verscheen op de Spelen in St. Louis in 1904. Internationale regels onderscheidden de vrije stijl vervolgens van de Grieks-Romeinse stijl; in 2004 werd de vrije stijl voor vrouwen olympisch."
+      ],
+      "rules": [
+        "Worstelaars scoren met gecontroleerde neerhalingen, het blootstellen van de rug en andere toegestane acties, of winnen door een schouderzege. Anders dan in de Grieks-Romeinse stijl zijn aanvallen waarbij de benen betrokken zijn volgens de regels toegestaan."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olympisch debuut mannen"
+        ],
+        [
+          "2004",
+          "Olympisch debuut vrouwen"
         ]
       ],
       "sources": [
@@ -60822,6 +60926,32 @@
           "https://www.kendo-fik.org/kendo/kendo-history"
         ]
       ]
+    },
+    "nl": {
+      "date": "1952 (naoorlogse federatie); 1970 (internationale federatie)",
+      "place": "Japan",
+      "overview": [
+        "Kendo ontwikkelde zich uit Japanse zwaardvechtscholen. Training met bamboezwaarden en beschermende uitrusting ontstond in de loop van eeuwen. De All Japan Kendo Federation werd in 1952 opgericht en steunde de naoorlogse heropleving; de internationale federatie en eerste wereldkampioenschappen volgden in 1970."
+      ],
+      "rules": [
+        "Beoefenaars strijden met bamboezwaarden en beschermende uitrusting en streven naar geldige treffers onder strikte sportregels. Etiquette, discipline en gecontroleerde oefening staan centraal."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "All Japan Kendo Federation opgericht"
+        ],
+        [
+          "1970",
+          "FIK en eerste wereldkampioenschappen"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
     }
   },
   "Wushu": {
@@ -61224,6 +61354,32 @@
           "https://iwuf.org/en/sport-wushu/"
         ]
       ]
+    },
+    "nl": {
+      "date": "Oude Chinese wortels; 1990 (internationale federatie)",
+      "place": "China",
+      "overview": [
+        "Wushu omvat uiteenlopende Chinese krijgskunsten met een lange geschiedenis van fysieke training, culturele praktijk en presentatie. In de twintigste eeuw ontstonden gestandaardiseerde wedstrijdvormen. In 1985 vond in Xi'an een internationaal invitatietoernooi plaats; de IWUF werd in 1990 opgericht."
+      ],
+      "rules": [
+        "Modern sportwushu omvat taolu, beoordeelde routines, en sanda, gereglementeerde gevechtswedstrijden. Technische eisen, puntentelling en veiligheidsregels verschillen per discipline."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Internationaal invitatietoernooi in Xi'an"
+        ],
+        [
+          "1990",
+          "Oprichting IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
     }
   },
   "Savate": {
@@ -61558,6 +61714,28 @@
         [
           "1985",
           "Ίδρυση διεθνούς ομοσπονδίας"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "19e eeuw",
+      "place": "Frankrijk",
+      "overview": [
+        "Frans boksen ontstond uit populaire Franse vechttradities en negentiende-eeuwse boksscholen. Internationale organisatie volgde met de oprichting van een federatie in 1985."
+      ],
+      "rules": [
+        "Sportwedstrijden gebruiken gereglementeerde stoten en trappen, beschermende uitrusting en gewichtsklassen. Assaut benadrukt gecontroleerd contact; combat staat sterker contact toe volgens de regels."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Internationale federatie opgericht"
         ]
       ],
       "sources": [
@@ -61908,6 +62086,28 @@
           "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
         ]
       ]
+    },
+    "nl": {
+      "date": "Koloniale tijd; 2014 (UNESCO-erkenning)",
+      "place": "Brazilië",
+      "overview": [
+        "Capoeira ontwikkelde zich onder Afro-Braziliaanse gemeenschappen en combineert krijgskunst, muziek, beweging en culturele identiteit. De precieze ontstaansdatum is onzeker. UNESCO nam de capoeiracirkel in 2014 op in haar erfgoedlijst."
+      ],
+      "rules": [
+        "Deelnemers bewegen samen in een cirkel, de roda, begeleid door muziek en zang. Stijlen en wedstrijdvormen verschillen; de culturele praktijk beperkt zich niet tot sport."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Capoeiracirkel opgenomen op UNESCO-lijst"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
     }
   },
   "Pankration": {
@@ -62242,6 +62442,28 @@
         [
           "648 BCE",
           "Ντεμπούτο στους αρχαίους Ολυμπιακούς Αγώνες"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "648 v.Chr.",
+      "place": "Olympia, het oude Griekenland",
+      "overview": [
+        "Het antieke pankration combineerde worstelen en boksen en werd in 648 v.Chr. opgenomen in het olympische festival. Moderne sportieve heroplevingen verschillen van de antieke wedstrijd en hanteren hedendaagse veiligheidsregels."
+      ],
+      "rules": [
+        "Moderne vormen combineren gereglementeerde stoot- en worsteltechnieken. Regels verschillen per organisatie; antieke gebruiken vormen geen moderne veiligheidsnormen."
+      ],
+      "timeline": [
+        [
+          "648 BCE",
+          "Antiek olympisch debuut"
         ]
       ],
       "sources": [
@@ -62592,6 +62814,28 @@
           "https://aikikai.or.jp/eng/aikido/history/"
         ]
       ]
+    },
+    "nl": {
+      "date": "20e eeuw",
+      "place": "Japan",
+      "overview": [
+        "Morihei Ueshiba ontwikkelde aikido uit Japanse krijgstradities en zijn filosofie van harmonie. De Kobukan-dojo opende in 1931. De krijgskunst verspreidde zich later internationaal via scholen en verenigingen."
+      ],
+      "rules": [
+        "Veel scholen benadrukken samenwerking tijdens het oefenen, evenwicht, gecontroleerde beweging en etiquette in plaats van competitie. Sommige stijlen kennen wedstrijdvormen."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Kobukan-dojo opgericht"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
     }
   },
   "Krav maga": {
@@ -62926,6 +63170,28 @@
         [
           "1960s",
           "Επέκταση στην εκπαίδευση πολιτών"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Midden 20e eeuw",
+      "place": "Centraal-Europa en Israël",
+      "overview": [
+        "Imi Lichtenfeld speelde een centrale rol in de ontwikkeling van krav maga en putte uit zijn ervaring met fysieke training en zelfverdediging. Het systeem ontwikkelde zich in Israël en breidde zich later uit naar burgeronderwijs."
+      ],
+      "rules": [
+        "Krav maga is voornamelijk een zelfverdedigingssysteem en geen gestandaardiseerde wedstrijdsport. Scholen verschillen in lesprogramma; begeleide training benadrukt veiligheid en het vermijden van onnodige conflicten."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Uitbreiding naar burgeronderwijs"
         ]
       ],
       "sources": [
@@ -63336,6 +63602,32 @@
           "https://www.swisscheer.ch/history"
         ]
       ]
+    },
+    "nl": {
+      "date": "1898 (vroege organisatorische mijlpaal)",
+      "place": "Minnesota, VS",
+      "overview": [
+        "Georganiseerde cheerleading ontwikkelde zich rond Amerikaanse universiteitssport. De universiteit van Minnesota wordt in verband gebracht met een belangrijke vroege gebeurtenis in 1898. Wedstrijdroutines ontwikkelden zich later tot een zelfstandige sport; de ICU werd in 2004 opgericht."
+      ],
+      "rules": [
+        "Teams voeren gecoördineerde routines uit met sprongen, dans, acrobatiek en gereglementeerde groepselementen. Jurycriteria en veiligheidseisen verschillen per divisie."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Mijlpaal in Minnesota"
+        ],
+        [
+          "2004",
+          "Oprichting ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
     }
   },
   "Open water swimming": {
@@ -63730,6 +64022,32 @@
         [
           "2008",
           "Ολυμπιακό ντεμπούτο μαραθώνιας κολύμβησης"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1991 (mijlpaal wereldkampioenschappen)",
+      "place": "Internationale ontwikkeling",
+      "overview": [
+        "Zwemwedstrijden in rivieren, meren en zeeën hebben een lange geschiedenis. Openwaterzwemmen werd in 1991 onderdeel van de wereldkampioenschappen zwemsport. De olympische zwemmarathon van 10 km debuteerde in 2008 in Peking."
+      ],
+      "rules": [
+        "Zwemmers leggen gemarkeerde parcours in natuurlijk water af. Navigatie, uithoudingsvermogen en omstandigheden beïnvloeden de prestaties; georganiseerde reddingsondersteuning is essentieel."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Wereldkampioenschappen"
+        ],
+        [
+          "2008",
+          "Olympisch debuut marathonzwemmen"
         ]
       ],
       "sources": [
@@ -64192,6 +64510,36 @@
         [
           "1938",
           "Πρώτα παγκόσμια πρωταθλήματα"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1936 (olympisch medailledebuut)",
+      "place": "Europa; Berlijn, Duitsland (1936)",
+      "overview": [
+        "Wedstrijdpeddelen op vlak water ontwikkelde zich uit oudere kano- en kajaktradities. Internationale organisatie begon in 1924, olympische medaillewedstrijden volgden in 1936 en de eerste wereldkampioenschappen vonden in 1938 in Zweden plaats."
+      ],
+      "rules": [
+        "Atleten racen in aangewezen banen op vlak water. Kajakpeddels hebben twee bladen, kanopeddels één; bootklassen en afstanden verschillen."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Internationale federatie opgericht"
+        ],
+        [
+          "1936",
+          "Olympisch medailledebuut"
+        ],
+        [
+          "1938",
+          "Eerste wereldkampioenschappen"
         ]
       ],
       "sources": [
@@ -64722,6 +65070,40 @@
           "https://www.canoeicf.com/olympic-canoe-slalom-history"
         ]
       ]
+    },
+    "nl": {
+      "date": "1933",
+      "place": "Zwitserland",
+      "overview": [
+        "Kanoslalom ontstond in Zwitserland als zomerse tegenhanger van skislalom en ontwikkelde zich tot een wildwaterdiscipline. Wereldkampioenschappen begonnen in 1949. De sport verscheen op de Olympische Spelen van 1972 en keerde in 1992 blijvend terug."
+      ],
+      "rules": [
+        "Peddelaars navigeren door een reeks poortjes op stromend water. Tijd en strafpunten bepalen de uitslag. Speciaal ingerichte locaties en getraind veiligheidspersoneel zijn belangrijk."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Vroege wedstrijd"
+        ],
+        [
+          "1949",
+          "Wereldkampioenschappen"
+        ],
+        [
+          "1972",
+          "Olympisch debuut"
+        ],
+        [
+          "1992",
+          "Blijvende olympische terugkeer"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
     }
   },
   "Kayaking": {
@@ -65056,6 +65438,28 @@
         [
           "1866",
           "Ίδρυση του Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Traditionele Arctische oorsprong; 1866 (clubmijlpaal)",
+      "place": "Arctische gebieden; Londen, VK (1866)",
+      "overview": [
+        "Kajaks hebben diepe wortels bij inheemse Arctische volken, waaronder Inuitgemeenschappen. Recreatief peddelen in het negentiende-eeuwse Europa hielp clubs ontstaan; de Royal Canoe Club werd in 1866 in Londen opgericht. Modern kajakken omvat toervaren, zeekajakken en wedstrijddisciplines."
+      ],
+      "rules": [
+        "Een kajak wordt voortbewogen met een dubbelbladige peddel. Recreatieve en wedstrijdvormen verschillen aanzienlijk; training, drijfmiddelen en geschikte omstandigheden zijn belangrijk."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Royal Canoe Club opgericht"
         ]
       ],
       "sources": [
@@ -65466,6 +65870,32 @@
           "https://www.sailing.org/inside-world-sailing/organisation/history/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1900",
+      "place": "Parijs, Frankrijk (olympisch debuut)",
+      "overview": [
+        "Zeilen ontwikkelde zich uit praktische navigatie en recreatieve jachtwedstrijden. Olympische competitie begon in 1900; in 1907 werd in Parijs een internationaal bestuursorgaan opgericht. Bootontwerpen en wedstrijdklassen zijn aanzienlijk geëvolueerd."
+      ],
+      "rules": [
+        "Bemanningen gebruiken windkracht om een gemarkeerd parcours te varen. Fleet racing en match racing gebruiken verschillende scoresystemen; weer en tactische keuzes staan centraal."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisch debuut"
+        ],
+        [
+          "1907",
+          "Internationaal bestuursorgaan opgericht"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
     }
   },
   "Stand-up paddleboarding": {
@@ -65800,6 +66230,28 @@
         [
           "2012",
           "Πρώτο παγκόσμιο πρωτάθλημα της ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "2012 (mijlpaal wereldkampioenschap)",
+      "place": "Hawaï en internationale ontwikkeling",
+      "overview": [
+        "Staand op een plank peddelen kent voorlopers in verschillende culturen. Modern SUP werd sterk verbonden met de Hawaïaanse surfcultuur en ontwikkelde zich tot race- en golfrijdisciplines. De ISA organiseerde in 2012 haar eerste wereldkampioenschap."
+      ],
+      "rules": [
+        "Atleten staan op een plank en gebruiken een peddel. Bij races telt snelheid, bij SUP-surfen wordt het golfrijden beoordeeld. Drijfmiddelen en passende omstandigheden zijn belangrijk."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Eerste ISA-wereldkampioenschap"
         ]
       ],
       "sources": [
@@ -66150,6 +66602,28 @@
           "https://www.usawaterski.org/about-us"
         ]
       ]
+    },
+    "nl": {
+      "date": "1922",
+      "place": "Lake Pepin, Minnesota, VS",
+      "overview": [
+        "Ralph Samuelson pionierde in 1922 met modern waterskiën in Minnesota. Demonstraties hielpen de activiteit in de daaropvolgende decennia populair maken; georganiseerde wedstrijden ontstonden naast recreatief motorbootvaren."
+      ],
+      "rules": [
+        "Een boot sleept een atleet op speciale ski's. Traditionele wedstrijddisciplines omvatten slalom, figuren en springen, met verschillende scoreregels. Aangewezen wateren en getraind toezicht zijn essentieel."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson demonstreert waterskiën"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
     }
   },
   "Wakeboarding": {
@@ -66484,6 +66958,28 @@
         [
           "1985",
           "Ανάπτυξη του Skurfer"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1985 (ontwikkelingsmijlpaal)",
+      "place": "Californië, VS",
+      "overview": [
+        "Wakeboarden combineerde invloeden van surfen en waterskiën. Tony Finn ontwikkelde in 1985 de Skurfer, een belangrijke stap in de evolutie van moderne boards. Latere wijzigingen in uitrusting en wedstrijden vestigden de discipline."
+      ],
+      "rules": [
+        "Atleten staan op een board en worden voortgetrokken door een boot of kabelinstallatie. Jurywedstrijden beoordelen gecontroleerde tricks en uitvoering. Veiligheidsuitrusting en begeleide locaties zijn belangrijk."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Skurfer ontwikkeld"
         ]
       ],
       "sources": [
@@ -66894,6 +67390,32 @@
           "https://www.cmas.by/sport.php?id=4&lang=en"
         ]
       ]
+    },
+    "nl": {
+      "date": "1967 (mijlpaal Europees kampioenschap)",
+      "place": "Angera, Italië",
+      "overview": [
+        "Vinzwemmen ontwikkelde zich naast onderwatersporten en verbeteringen aan zwemvinnen. Het Europees kampioenschap onderwateractiviteiten van 1967 omvatte vinzwemmen. Afzonderlijke Europese kampioenschappen vinzwemmen volgden in 1969."
+      ],
+      "rules": [
+        "Atleten racen met vinnen of een monovin in zwembad- en openwaterwedstrijden. Regels verschillen per discipline. Onderwateronderdelen vereisen getraind veiligheidstoezicht."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Europees kampioenschap onderwateractiviteiten"
+        ],
+        [
+          "1969",
+          "Afzonderlijk Europees kampioenschap vinzwemmen"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
     }
   },
   "Dragon boat racing": {
@@ -67228,6 +67750,28 @@
         [
           "1991",
           "Ίδρυση της IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Oude Chinese tradities; 1991 (IDBF)",
+      "place": "China; Hongkong (internationale federatie)",
+      "overview": [
+        "Drakenbootraces kennen eeuwenoude Chinese feesttradities die verbonden zijn met de herdenking van Qu Yuan. Moderne internationale wedstrijden ontwikkelden zich in de twintigste eeuw. De IDBF werd in 1991 in Hongkong opgericht."
+      ],
+      "rules": [
+        "Bemanningen peddelen in lange boten in een gecoördineerd ritme, met een trommelaar en stuurpersoon. Wedstrijdafstanden en bemanningsgrootte hangen af van de klasse."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Oprichting IDBF"
         ]
       ],
       "sources": [
@@ -67638,6 +68182,32 @@
           "https://internationalrafting.com/about/history/"
         ]
       ]
+    },
+    "nl": {
+      "date": "Eind jaren 1980 (mijlpaal internationale wedstrijden)",
+      "place": "Internationale ontwikkeling",
+      "overview": [
+        "Reizen per vlot is ouder dan recreatieve wildwatersport. Moderne opblaasboten verruimden de recreatieve riviervaart; eind jaren tachtig ontstonden internationale raftingwedstrijden. Formele opleidingsnormen voor gidsen werden in 1998 goedgekeurd door het IRF-congres."
+      ],
+      "rules": [
+        "Bemanningen peddelen met opblaasbare vlotten op rivieren. Wedstrijdvormen omvatten sprint, slalom en afvaart. Gekwalificeerde gidsen, passende uitrusting en veiligheidsplanning zijn essentieel."
+      ],
+      "timeline": [
+        [
+          "Late 1980s",
+          "Vroege internationale wedstrijden"
+        ],
+        [
+          "1998",
+          "IRF-opleidingssysteem voor gidsen goedgekeurd"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
     }
   },
   "Squash": {
@@ -68032,6 +68602,32 @@
         [
           "1967",
           "Ίδρυση διεθνούς ομοσπονδίας"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Rond 1830",
+      "place": "Harrow School, Engeland",
+      "overview": [
+        "Squash ontwikkelde zich op Harrow School uit het oudere spel rackets. Een zachtere bal gaf andere stuitereigenschappen en bevorderde een kenmerkende speelstijl. In 1967 werd een internationale federatie opgericht om de sport te besturen."
+      ],
+      "rules": [
+        "Spelers slaan afwisselend een bal tegen de voorwand binnen de baanbegrenzingen. De bal mag andere muren raken en moet vóór de tweede stuit op de vloer worden teruggeslagen. Volgens moderne regels levert elke rally een punt op."
+      ],
+      "timeline": [
+        [
+          "Around 1830",
+          "Vroege ontwikkeling op Harrow"
+        ],
+        [
+          "1967",
+          "Internationale federatie opgericht"
         ]
       ],
       "sources": [
@@ -68442,6 +69038,32 @@
           "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
         ]
       ]
+    },
+    "nl": {
+      "date": "1969",
+      "place": "Acapulco, Mexico",
+      "overview": [
+        "Enrique Corcuera bouwde in 1969 een omsloten baan in Acapulco, het begin van modern padel. Het spel verspreidde zich naar Spanje en andere landen. In 2005 werd een professionele wereldtour opgericht."
+      ],
+      "rules": [
+        "Padel wordt meestal in dubbelspel gespeeld met massieve rackets op een omsloten baan. Wanden maken volgens specifieke regels deel uit van het spel; puntentelling is gebaseerd op tennis."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera bouwt moderne baan"
+        ],
+        [
+          "2005",
+          "Padel Pro Tour opgericht"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
     }
   },
   "Pickleball": {
@@ -68776,6 +69398,28 @@
         [
           "1965",
           "Δημιουργία του παιχνιδιού στη νήσο Μπέινμπριτζ"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, VS",
+      "overview": [
+        "Joel Pritchard, Bill Bell en Barney McCallum ontwikkelden pickleball in 1965 als recreatief familiespel. Het combineert elementen van verschillende racketsporten en kreeg later uniforme regels en georganiseerde toernooien."
+      ],
+      "rules": [
+        "Enkel- of dubbelspelers gebruiken massieve paddles en een geperforeerde bal op een kleine baan. De tweestuitregel en een zone bij het net waar volleren verboden is onderscheiden het spel."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Spel ontstaan op Bainbridge Island"
         ]
       ],
       "sources": [
@@ -69186,6 +69830,32 @@
           "https://racquetball.eu/the-game/history-of-racquetball/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1950",
+      "place": "Greenwich, VS",
+      "overview": [
+        "Joe Sobek ontwikkelde in 1950 een kort bespannen racket om een nieuw indoorbaanspel te creëren. Internationale organisatie volgde in 1979."
+      ],
+      "rules": [
+        "Spelers slaan afwisselend een bal tegen de voorwand voordat deze een tweede keer op de vloer stuit."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Racket ontwikkeld"
+        ],
+        [
+          "1979",
+          "Internationale federatie opgericht"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
     }
   },
   "Lawn bowls": {
@@ -69520,6 +70190,28 @@
         [
           "19th century",
           "Σύγχρονη οργάνωση συλλόγων"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Middeleeuwen; moderne organisatie in de 19e eeuw",
+      "place": "Britse Eilanden",
+      "overview": [
+        "Lawn bowls ontstond uit traditionele Europese balspelen. Britse clubs hielpen het moderne gazonspel in de negentiende eeuw behouden en standaardiseren."
+      ],
+      "rules": [
+        "Spelers rollen ballen met een asymmetrische rolcurve naar een kleine doelbal, de jack. Punten worden toegekend voor nabijheid tot de jack."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Moderne cluborganisatie"
         ]
       ],
       "sources": [
@@ -69930,6 +70622,32 @@
           "https://www.fis-ski.com/ski-jumping"
         ]
       ]
+    },
+    "nl": {
+      "date": "19e eeuw; 1924 (Olympische Spelen)",
+      "place": "Noorwegen; Chamonix, Frankrijk (1924)",
+      "overview": [
+        "Schansspringen ontwikkelde zich in Noorwegen uit traditioneel skiën en georganiseerde springwedstrijden. Het stond op de eerste Olympische Winterspelen in 1924. Uitrusting, schansontwerp en jurering ontwikkelden zich gedurende de twintigste eeuw."
+      ],
+      "rules": [
+        "De resultaten combineren sprongafstand en stijl, met compensatieregels in toepasselijke wedstrijden. Atleten springen op gespecialiseerde schansen."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympisch debuut"
+        ],
+        [
+          "2014",
+          "Olympisch debuut vrouwen"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
     }
   },
   "Nordic combined": {
@@ -70264,6 +70982,28 @@
         [
           "1924",
           "Ολυμπιακό ντεμπούτο"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1924 (olympisch debuut)",
+      "place": "Noorwegen; Chamonix, Frankrijk",
+      "overview": [
+        "De noordse combinatie ontstond uit Scandinavische skiwedstrijden die zowel springen als uithoudingsvermogen testten. Zij maakte deel uit van de eerste Olympische Winterspelen in 1924. Moderne vormen combineren resultaten van twee afzonderlijke disciplines."
+      ],
+      "rules": [
+        "Atleten doen mee aan schansspringen en langlaufen. Bij achtervolgingsvormen beïnvloeden de springpunten de startvolgorde en tijdsverschillen."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympisch debuut"
         ]
       ],
       "sources": [
