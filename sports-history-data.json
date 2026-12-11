@@ -43678,6 +43678,32 @@
           "https://worldathletics.org/disciplines/combined/decathlon"
         ]
       ]
+    },
+    "nl": {
+      "date": "1911 (modern format); 1912 (olympisch debuut)",
+      "place": "Europa; Stockholm, Zweden (1912)",
+      "overview": [
+        "De atletiekmeerkamp heeft antieke voorlopers, met name de Griekse vijfkamp. Het moderne tienkampformat werd in 1911 beoefend en maakte in 1912 in Stockholm zijn olympisch debuut, waar Jim Thorpe won. Puntentabellen ontwikkelden zich om prestaties in verschillende onderdelen te vergelijken."
+      ],
+      "rules": [
+        "De tienkamp in de openlucht omvat tien loop-, spring- en werponderdelen in twee dagen. Prestaties worden omgezet in punten; het hoogste totaal wint."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Wedstrijd in modern format"
+        ],
+        [
+          "1912",
+          "Olympisch debuut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
     }
   },
   "Heptathlon": {
@@ -44072,6 +44098,32 @@
         [
           "1984",
           "Ολυμπιακό ντεμπούτο γυναικών"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1981 (eerste erkende wereldrecord vrouwen); 1984 (Olympische Spelen)",
+      "place": "Internationale atletiek; Los Angeles, VS (1984)",
+      "overview": [
+        "De zevenkamp voor vrouwen in de openlucht ontstond uit de eerdere vijfkamp. Het eerste door de IAAF erkende wereldrecord werd in 1981 gevestigd. In Los Angeles in 1984 verving de zevenkamp de olympische vijfkamp voor vrouwen. De indoorzevenkamp voor mannen is een aparte vorm."
+      ],
+      "rules": [
+        "De zevenkamp voor vrouwen omvat hordenlopen, hoogspringen, kogelstoten, 200 m, verspringen, speerwerpen en 800 m in twee dagen. De resultaten worden omgezet in punten en opgeteld."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Eerste erkende wereldrecord vrouwen"
+        ],
+        [
+          "1984",
+          "Olympisch debuut vrouwen"
         ]
       ],
       "sources": [
@@ -44542,6 +44594,36 @@
           "https://triathlon.org/about"
         ]
       ]
+    },
+    "nl": {
+      "date": "1974 (mijlpaal moderne wedstrijd)",
+      "place": "San Diego, Californië, VS",
+      "overview": [
+        "Eerdere gecombineerde duursportwedstrijden bestonden in verschillende landen. De wedstrijd in San Diego in 1974 was een belangrijke mijlpaal voor de moderne triatlon. Internationale organisatie volgde in 1989; in Sydney in 2000 werd de triatlon olympisch."
+      ],
+      "rules": [
+        "Atleten zwemmen, fietsen en lopen achtereenvolgens. Wissels tellen mee in de wedstrijdtijd. Sprint-, standaard- en langere afstanden hebben verschillende regels."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Wedstrijd in San Diego"
+        ],
+        [
+          "1989",
+          "Internationale federatie opgericht"
+        ],
+        [
+          "2000",
+          "Olympisch debuut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
     }
   },
   "Duathlon": {
@@ -44936,6 +45018,32 @@
         [
           "1994",
           "Καθιέρωση κανονικής απόστασης πρωταθλήματος"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1990 (eerste wereldkampioenschap)",
+      "place": "Cathedral City, Californië, VS",
+      "overview": [
+        "De duatlon ontstond als multisportvorm met hardlopen en fietsen zonder zwemonderdeel. Het eerste wereldkampioenschap in 1990 was een belangrijke organisatorische mijlpaal; de standaard kampioenschapsafstand werd in 1994 vastgesteld."
+      ],
+      "rules": [
+        "Atleten lopen, fietsen en lopen opnieuw. De standaardafstand is 10 km lopen, 40 km fietsen en 5 km lopen; er bestaan ook kortere en offroadvarianten."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Eerste wereldkampioenschap"
+        ],
+        [
+          "1994",
+          "Standaard kampioenschapsafstand vastgesteld"
         ]
       ],
       "sources": [
@@ -45466,6 +45574,40 @@
           "https://www.uipmworld.org/node/197440"
         ]
       ]
+    },
+    "nl": {
+      "date": "1912",
+      "place": "Stockholm, Zweden",
+      "overview": [
+        "Pierre de Coubertin bevorderde een moderne versie van het antieke idee om atleten in meerdere disciplines te testen. De olympische wedstrijd van 1912 omvatte schermen, schieten, zwemmen, paardrijden en hardlopen. Na Parijs 2024 verving een hindernisbaan het paardrijden; in 2025 werd de aangepaste vorm ingevoerd bij UIPM-wedstrijden voor senioren."
+      ],
+      "rules": [
+        "De huidige vorm combineert schermen, hindernisbaan, zwemmen, hardlopen en laserschieten; de laatste twee vormen samen de Laser Run. De resultaten over alle onderdelen bepalen de einduitslag."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisch debuut"
+        ],
+        [
+          "2024",
+          "Laatste olympische editie met paardrijden"
+        ],
+        [
+          "2025",
+          "Hindernisbaan ingevoerd bij seniorenwedstrijden"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
     }
   },
   "Trail running": {
@@ -45928,6 +46070,36 @@
           "https://worldathletics.org/disciplines/trail-running/trail-running"
         ]
       ]
+    },
+    "nl": {
+      "date": "2007 (eerste wereldkampioenschappen); oudere tradities",
+      "place": "Internationale ontwikkeling",
+      "overview": [
+        "Hardlopen op natuurlijke paden is veel ouder dan de moderne sport. De discipline ontwikkelde zich via berg- en duurwedstrijden; de IAU organiseerde in 2007 haar eerste wereldkampioenschappen trailrunning. ITRA werd in 2013 opgericht en in 2015 erkende de IAAF trailrunning formeel."
+      ],
+      "rules": [
+        "Atleten lopen over overwegend natuurlijk terrein, vaak met grote hoogteverschillen. Afstanden, terrein, ondersteuning en verplichte uitrusting verschillen per wedstrijdreglement."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Eerste wereldkampioenschappen trailrunning"
+        ],
+        [
+          "2013",
+          "Oprichting ITRA"
+        ],
+        [
+          "2015",
+          "Erkenning door IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
     }
   },
   "Obstacle course racing": {
@@ -46262,6 +46434,28 @@
         [
           "1980s–1990s",
           "Ανάπτυξη σύγχρονων μορφών αγώνων εμποδίων"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Jaren 1980–1990 (moderne wedstrijdvormen)",
+      "place": "Internationale ontwikkeling; geen enkele geboorteplaats",
+      "overview": [
+        "Hinderniswedstrijden putten uit militaire fysieke training, buitenspelen en duurwedstrijden. Kortere avonturenraces in de jaren tachtig en negentig hielpen parcours met gebouwde hindernissen tot stand brengen. Commerciële wedstrijdseries vergrootten later de deelname; internationale organisaties ontwikkelden wedstrijdvormen."
+      ],
+      "rules": [
+        "Deelnemers lopen en overwinnen hindernissen die evenwicht, grip, coördinatie en uithoudingsvermogen testen. Afstanden, straffen en puntentelling verschillen per wedstrijd. Toezicht en passende voorbereiding zijn belangrijk voor de veiligheid."
+      ],
+      "timeline": [
+        [
+          "1980s–1990s",
+          "Ontwikkeling van moderne hinderniswedstrijdvormen"
         ]
       ],
       "sources": [
@@ -46792,6 +46986,40 @@
           "https://orienteering.sport/iof/history-and-archives/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1893–1897 (vroege gedocumenteerde openbare wedstrijden)",
+      "place": "Oostenrijk en Noorwegen",
+      "overview": [
+        "Navigatie met kaarten heeft oudere praktische en militaire wortels. Onderzoek gepubliceerd door de IOF vermeldt een gedocumenteerde openbare fietsnavigatiewedstrijd in Wenen in 1893, voorafgaand aan een bekende openbare voetoriëntatiewedstrijd in Oslo in 1897. De IOF werd in 1961 in Kopenhagen opgericht."
+      ],
+      "rules": [
+        "Atleten navigeren tussen controlepunten met een kaart en, indien toegestaan, een kompas. Snelheid en routekeuze tellen in de meeste wedstrijdvormen; andere leggen de nadruk op navigatienauwkeurigheid."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Gedocumenteerde fietsnavigatiewedstrijd in Wenen"
+        ],
+        [
+          "1897",
+          "Openbare voetoriëntatiewedstrijd in Oslo"
+        ],
+        [
+          "1961",
+          "Oprichting IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
     }
   },
   "Adventure racing": {
@@ -47126,6 +47354,28 @@
         [
           "1989",
           "Έναρξη του Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1989 (mijlpaal moderne expeditieraces)",
+      "place": "Nieuw-Zeeland; bredere internationale wortels",
+      "overview": [
+        "Adventure racing ontstond uit duurexpedities, navigatiewedstrijden en multisport. Eerdere wildernisraces bestonden al, maar de Raid Gauloises die in 1989 in Nieuw-Zeeland begon, hielp het moderne expeditiewedstrijdformat vestigen. Daarna ontstonden internationale wedstrijdseries."
+      ],
+      "rules": [
+        "Teams of individuen leggen parcours af met navigatie en verschillende activiteiten, vaak trekking, mountainbiken en peddelen. Samenwerking, uithoudingsvermogen en veilige besluitvorming zijn belangrijk; elke wedstrijd heeft eigen regels."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Start van Raid Gauloises"
         ]
       ],
       "sources": [
@@ -47596,6 +47846,36 @@
           "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
         ]
       ]
+    },
+    "nl": {
+      "date": "1963 (eerste wereldkampioenschappen)",
+      "place": "Europa; Boedapest, Hongarije (1963)",
+      "overview": [
+        "Ritmische gymnastiek ontwikkelde zich uit Europese bewegingspedagogiek, dans en expressieve gymnastiek. De eerste wereldkampioenschappen vonden in 1963 in Boedapest plaats, toen de discipline onderdeel werd van de FIG. Individuele ritmische gymnastiek werd in 1984 olympisch, gevolgd door groepswedstrijden in 1996."
+      ],
+      "rules": [
+        "Gymnasten combineren gechoreografeerde bewegingen met toestellen zoals hoepel, bal, knotsen en lint. Juryleden beoordelen moeilijkheid, artistieke kwaliteit en uitvoering volgens de geldende code."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Eerste wereldkampioenschappen"
+        ],
+        [
+          "1984",
+          "Individueel olympisch debuut"
+        ],
+        [
+          "1996",
+          "Olympisch debuut groepswedstrijd"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
     }
   },
   "Trampoline": {
@@ -47998,6 +48278,32 @@
           "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
         ]
       ]
+    },
+    "nl": {
+      "date": "20e eeuw; 2000 (olympisch debuut)",
+      "place": "Verenigde Staten (ontwikkeling moderne toestellen); Sydney, Australië (2000)",
+      "overview": [
+        "Modern trampolinespringen ontwikkelde zich in de twintigste eeuw door verbeteringen aan verende toestellen en georganiseerde acrobatische training. Internationale wedstrijden vestigden het trampolinespringen als aparte gymnastiekdiscipline. Het individuele onderdeel maakte in Sydney in 2000 zijn olympisch debuut."
+      ],
+      "rules": [
+        "Atleten voeren reeksen gecontroleerde luchtelementen uit op een trampoline. De beoordeling houdt rekening met moeilijkheid, uitvoering en andere onderdeelspecifieke metingen. Synchroonspringen is een aparte wedstrijdvorm."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Ontwikkeling van wedstrijdtrampolinespringen"
+        ],
+        [
+          "2000",
+          "Olympisch debuut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
     }
   },
   "Aerobic gymnastics": {
@@ -48392,6 +48698,32 @@
         [
           "1996",
           "Επίσημη αναγνώριση από τη FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1995 (eerste FIG-wereldkampioenschappen)",
+      "place": "Internationale ontwikkeling; Parijs, Frankrijk (1995)",
+      "overview": [
+        "Aerobische gymnastiek groeide uit oefeningen op muziek en wedstrijd-aerobics. De FIG organiseerde in 1995 haar eerste wereldkampioenschappen en erkende de discipline formeel in 1996. Zo ontstond een gestructureerd internationaal jury- en wedstrijdsysteem."
+      ],
+      "rules": [
+        "Atleten voeren doorlopende intensieve bewegingsreeksen op muziek uit, met moeilijkheidselementen, coördinatie en artistieke presentatie. Individuele en groepsvormen worden beoordeeld volgens de betreffende code."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Eerste FIG-wereldkampioenschappen"
+        ],
+        [
+          "1996",
+          "Officiële erkenning door FIG"
         ]
       ],
       "sources": [
@@ -48862,6 +49194,36 @@
           "https://www.worldarchery.sport/sport/history"
         ]
       ]
+    },
+    "nl": {
+      "date": "1900 (olympisch debuut); 1931 (federatie)",
+      "place": "Wereldwijde antieke wortels; Parijs, Frankrijk (1900)",
+      "overview": [
+        "Boogschieten heeft oude wortels in jacht en culturele tradities in vele regio's. Georganiseerde wedstrijden op doelen groeiden uit tot moderne sport. Boogschieten stond in 1900 in Parijs op het olympisch programma; de internationale federatie werd in 1931 opgericht en in 1972 keerde de sport blijvend terug op het olympisch programma."
+      ],
+      "rules": [
+        "Sportief boogschieten beoordeelt nauwkeurigheid op doelen onder gereglementeerde omstandigheden. Doelschieten, veldschieten en andere vormen kennen verschillende scoresystemen. Deskundig toezicht en aangewezen sportfaciliteiten zijn essentieel."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisch debuut"
+        ],
+        [
+          "1931",
+          "Internationale federatie opgericht"
+        ],
+        [
+          "1972",
+          "Blijvende olympische terugkeer"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
     }
   },
   "Sport shooting": {
@@ -49264,6 +49626,32 @@
           "https://www.issf-sports.org/issf/history"
         ]
       ]
+    },
+    "nl": {
+      "date": "1896 (olympische mijlpaal); 1907 (federatie)",
+      "place": "Europa; Zürich, Zwitserland (1907)",
+      "overview": [
+        "Georganiseerd doelschieten ontwikkelde zich vóór de moderne Olympische Spelen via nationale clubs en wedstrijden. Schietsport maakte deel uit van de Spelen in Athene in 1896. In 1907 richtten afgevaardigden in Zürich de internationale federatie op die nu ISSF heet, ter ondersteuning van gezamenlijke regels en internationale kampioenschappen."
+      ],
+      "rules": [
+        "Schietsport is een precisiewedstrijd op erkende locaties onder streng toezicht en veiligheidsregels. Olympische disciplines omvatten geweer-, pistool- en kleiduifonderdelen met verschillende scoresystemen."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olympisch debuut"
+        ],
+        [
+          "1907",
+          "Internationale federatie opgericht"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
     }
   },
   "Darts": {
@@ -49598,6 +49986,28 @@
         [
           "1925",
           "Ίδρυση της National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1925 (National Darts Association)",
+      "place": "Engeland",
+      "overview": [
+        "Modern darts groeide uit Britse recreatieve doelspelen. Pub- en brouwerijcompetities breidden zich begin twintigste eeuw uit, waardoor behoefte ontstond aan uniforme regels. De National Darts Association werd in 1925 opgericht; latere nationale toernooien hielpen darts tot georganiseerde kijksport maken."
+      ],
+      "rules": [
+        "Spelers werpen pijltjes naar een genummerd bord. In het gangbare 501-format brengen zij de beginscore precies op nul, doorgaans met een dubbel als laatste worp. Andere vormen hebben eigen regels."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Oprichting National Darts Association"
         ]
       ],
       "sources": [
@@ -50008,6 +50418,32 @@
           "https://www.umb-carom.org/org/history"
         ]
       ]
+    },
+    "nl": {
+      "date": "1923 (mijlpaal internationale federatie)",
+      "place": "Europa; vroegere oorsprong betwist",
+      "overview": [
+        "Biljart is een familie van keusporten die zich eeuwenlang in Europa ontwikkelde. Modern carambolebiljart en pocketspelen kregen verschillende tafels en scoresystemen. De internationale amateurbiljartfederatie UIFAB werd in 1923 opgericht; haar opvolger in het carambolebiljart, UMB, in 1959."
+      ],
+      "rules": [
+        "Bij caramboledisciplines scoren spelers via voorgeschreven contacten tussen ballen op een tafel zonder pockets. Driebanden is een belangrijke vorm. Poolbiljart en snooker hebben eigen regels."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Oprichting UIFAB"
+        ],
+        [
+          "1959",
+          "Oprichting UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
     }
   },
   "Snooker": {
@@ -50402,6 +50838,32 @@
         [
           "1927",
           "Ο Τζο Ντέιβις κερδίζει πρώιμο επαγγελματικό πρωτάθλημα"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1875 (traditionele ontstaansdatum)",
+      "place": "Jabalpur, India",
+      "overview": [
+        "Snooker wordt doorgaans teruggevoerd op Britse legerofficieren in Jabalpur, India, rond 1875, die experimenteerden met bestaande biljartspelen en extra gekleurde ballen. Het spel verspreidde zich naar Groot-Brittannië en ontwikkelde zich tot professionele competitie. Joe Davis werd een centrale figuur in de vroege professionele kampioenschappen."
+      ],
+      "rules": [
+        "Spelers gebruiken de speelbal om rode en gekleurde ballen in de voorgeschreven volgorde te potten. Elke bal heeft een puntenwaarde. De hoogste score wint een frame; wedstrijden bestaan uit een vastgesteld aantal frames."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Traditioneel gedateerde oorsprong in India"
+        ],
+        [
+          "1927",
+          "Joe Davis wint vroeg professioneel kampioenschap"
         ]
       ],
       "sources": [
@@ -50812,6 +51274,32 @@
           "https://bca-pool.com/page/37"
         ]
       ]
+    },
+    "nl": {
+      "date": "19e eeuw (moderne Amerikaanse ontwikkeling)",
+      "place": "Verenigde Staten; Europese biljartwortels",
+      "overview": [
+        "Amerikaans pocketbiljart ontwikkelde zich via verschillende negentiende-eeuwse spelen, waaronder fifteen-ball pool. Verbeterde uitrusting en wedstrijdnormen bevorderden de verspreiding. Modern eightball en nineball ontstonden als aparte vormen in het begin van de twintigste eeuw; nineball wordt vaak rond 1920 gedateerd."
+      ],
+      "rules": [
+        "Spelers sturen met een keu de speelbal tegen objectballen om die in pockets te potten. Eightball en nineball hebben verschillende doelvolgorden en winstvoorwaarden."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Ontwikkeling Amerikaans pocketbiljart"
+        ],
+        [
+          "Around 1920",
+          "Ontstaan van nineball"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
     }
   },
   "Bowling": {
@@ -51154,6 +51642,28 @@
           "https://bowl.com/about-us/history-of-bowling"
         ]
       ]
+    },
+    "nl": {
+      "date": "1895 (organisatorische mijlpaal tenpinbowling)",
+      "place": "New York, VS; oudere Europese kegeltradities",
+      "overview": [
+        "Spelen waarbij ballen naar kegels of doelen werden gerold bestonden lang vóór het moderne bowling. Tenpinbowling ontwikkelde zich in de Verenigde Staten uit oudere tradities. Het American Bowling Congress werd in 1895 in New York georganiseerd en bevorderde uniforme regels en uitrusting."
+      ],
+      "rules": [
+        "Bij tenpinbowling rolt een speler een bal over een baan om tien kegels omver te werpen. Een spel omvat tien frames; strikes en spares leveren bonuspunten op. Andere varianten gebruiken andere uitrusting en scoresystemen."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "American Bowling Congress opgericht"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
     }
   },
   "Bocce": {
@@ -51488,6 +51998,28 @@
         [
           "1947",
           "Σχηματισμός πρώτου ιταλικού πρωταθλήματος γύρω από το Ρίβολι"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1947 (mijlpaal Italiaanse competitie)",
+      "place": "Italië; oudere balspeltradities",
+      "overview": [
+        "Bocce behoort tot een brede familie traditionele balspelen rond de Middellandse Zee en elders. Het moderne Italiaanse spel verspreidde zich via gemeenschappen en migratie. In 1947 vormden teams rond Rivoli, nabij Turijn, een Italiaanse competitie, een belangrijke stap in de formele organisatie."
+      ],
+      "rules": [
+        "Spelers rollen of werpen ballen naar een kleinere doelbal, de pallino. Punten hangen af van de nabijheid tot het doel aan het einde van een ronde. Verschillende boccedisciplines hebben eigen baan- en werpregels."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Eerste Italiaanse competitie gevormd rond Rivoli"
         ]
       ],
       "sources": [
@@ -51958,6 +52490,36 @@
           "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
         ]
       ]
+    },
+    "nl": {
+      "date": "1907–1910 (traditionele oorsprong en eerste wedstrijd)",
+      "place": "La Ciotat, Provence, Frankrijk",
+      "overview": [
+        "Pétanque ontwikkelde zich begin twintigste eeuw uit Provençaalse balspelen. Volgens de overlevering ontstond het in 1907; de Franse inventaris van cultureel erfgoed vermeldt een eerste wedstrijd in La Ciotat in 1910. In 1945 werd een nationale federatie opgericht."
+      ],
+      "rules": [
+        "Spelers werpen metalen ballen vanuit een gemarkeerde cirkel naar een kleine houten doelbal. Teams scoren voor ballen die dichter bij het doel liggen dan de dichtstbijzijnde bal van de tegenstander. Nauwkeurigheid en tactische plaatsing staan centraal."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Traditionele ontstaansdatum"
+        ],
+        [
+          "1910",
+          "Eerste wedstrijd vermeld in erfgoedinventaris"
+        ],
+        [
+          "1945",
+          "Nationale federatie opgericht"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
     }
   },
   "Croquet": {
@@ -52360,6 +52922,32 @@
           "https://worldcroquet.org/croquet-information/association-croquet/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1856 (geregistreerde regels)",
+      "place": "Ierland en Engeland",
+      "overview": [
+        "De precieze oorsprong van modern croquet is betwist. Het verspreidde zich in de negentiende eeuw van Ierland naar Engeland; Isaac Spratt registreerde in 1856 in Londen een schriftelijke beschrijving van het spel. De All England Croquet Club werd in 1868 in Wimbledon opgericht."
+      ],
+      "rules": [
+        "Spelers slaan met hamers ballen door poortjes op een gazon. Association croquet en golf croquet kennen verschillende beurtstructuren en tactische regels. De score hangt af van het voltooien van voorgeschreven doelen."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt registreert schriftelijke regels"
+        ],
+        [
+          "1868",
+          "All England Croquet Club opgericht"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
     }
   },
   "Rugby league": {
@@ -52702,6 +53290,28 @@
           "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
         ]
       ]
+    },
+    "nl": {
+      "date": "1895",
+      "place": "Huddersfield, Engeland",
+      "overview": [
+        "Rugbyclubs uit Noord-Engeland richtten op 29 augustus 1895 de Northern Rugby Football Union op na onenigheid over compensatie voor spelers die werk moesten missen. De nieuwe spelvorm ontwikkelde geleidelijk eigen regels en verspreidde zich internationaal."
+      ],
+      "rules": [
+        "Teams van dertien spelers proberen try's en goals te scoren. Balbezit is beperkt door een vastgesteld aantal tackles."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Oprichting Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
     }
   },
   "Canadian football": {
@@ -53036,6 +53646,28 @@
         [
           "1958",
           "Ίδρυση της CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "19e eeuw; 1958 (CFL)",
+      "place": "Canada",
+      "overview": [
+        "Canadian football ontstond uit rugbyachtige spelen op Canadese scholen en clubs. Regionale competities ontwikkelden eigen afspraken. In 1958 verenigden de oostelijke en westelijke oprichtingscompetities zich in de Canadian Football League."
+      ],
+      "rules": [
+        "De gebruikelijke Canadese spelvorm gebruikt twaalf spelers per team en drie downs om tien yards terreinwinst te boeken. Scoren gebeurt onder meer via touchdowns en fieldgoals."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Oprichting CFL"
         ]
       ],
       "sources": [
@@ -53446,6 +54078,32 @@
           "https://www.wbsc.org/"
         ]
       ]
+    },
+    "nl": {
+      "date": "1887 (traditionele oorsprong)",
+      "place": "Chicago, VS",
+      "overview": [
+        "Softbal wordt traditioneel teruggevoerd op een indoorhonkbalwedstrijd die George Hancock in 1887 in Chicago organiseerde. Later ontstonden buitenvarianten en gestandaardiseerde uitrusting. Fastpitchsoftbal werd in 1996 olympisch."
+      ],
+      "rules": [
+        "Teams wisselen slagbeurten en veldspel af. Onderhands werpen onderscheidt softbal van honkbal; fastpitch en slowpitch kennen verschillende regels."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Traditionele oorsprong in Chicago"
+        ],
+        [
+          "1996",
+          "Olympisch debuut"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
     }
   },
   "Field hockey": {
@@ -53840,6 +54498,32 @@
         [
           "1924",
           "Ίδρυση της FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1876 (moderne regels)",
+      "place": "Verenigd Koninkrijk",
+      "overview": [
+        "Stick-en-balspelen hebben antieke voorlopers. Modern veldhockey ontwikkelde zich in Britse clubs, met schriftelijke regels in 1876. Internationale organisatie volgde met de oprichting van de FIH in 1924."
+      ],
+      "rules": [
+        "Teams gebruiken sticks om een bal te verplaatsen en doelpunten te maken. Standaard veldhockey telt elf spelers per team; zaalhockey is een aparte vorm."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Moderne regels opgesteld"
+        ],
+        [
+          "1924",
+          "Oprichting FIH"
         ]
       ],
       "sources": [
@@ -54250,6 +54934,32 @@
           "https://worldlacrosse.sport/origin-history/"
         ]
       ]
+    },
+    "nl": {
+      "date": "Eeuwen vóór Europees contact; jaren 1860 (codificatie)",
+      "place": "Inheemse gemeenschappen in Noord-Amerika; Montreal, Canada",
+      "overview": [
+        "Lacrosse ontstond bij inheemse volken van Noord-Amerika en had culturele en ceremoniële betekenis. William George Beers hielp later een moderne wedstrijdversie in Canada vastleggen. Het eerste wereldkampioenschap voor mannen vond in 1967 in Toronto plaats."
+      ],
+      "rules": [
+        "Spelers dragen, passen en vangen de bal met sticks met een net en proberen in het doel van de tegenstander te scoren. Field-, box- en sixesvarianten verschillen."
+      ],
+      "timeline": [
+        [
+          "1860s",
+          "Moderne regels ontwikkeld"
+        ],
+        [
+          "1967",
+          "Wereldkampioenschap mannen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
     }
   },
   "Futsal": {
@@ -54644,6 +55354,32 @@
         [
           "1989",
           "Πρώτο παγκόσμιο πρωτάθλημα της FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani ontwikkelde in 1930 een zaalvoetbalvorm in Uruguay. Het spel verspreidde zich door Zuid-Amerika en later wereldwijd. De FIFA organiseerde haar eerste wereldkampioenschap in 1989 in Nederland."
+      ],
+      "rules": [
+        "Vijf spelers per team spelen op een harde vloer met een weinig stuiterende bal. De vorm legt nadruk op nauwe balcontrole, snelle passes en wissels."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani ontwikkelt futsal"
+        ],
+        [
+          "1989",
+          "Eerste FIFA-wereldkampioenschap"
         ]
       ],
       "sources": [
@@ -55054,6 +55790,32 @@
           "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
         ]
       ]
+    },
+    "nl": {
+      "date": "1992 (moderne codificatie)",
+      "place": "Braziliaanse strandtradities; internationale ontwikkeling",
+      "overview": [
+        "Informeel strandvoetbal bestond tientallen jaren, met een bijzonder sterke traditie in Brazilië. Moderne gestandaardiseerde wedstrijden ontwikkelden zich begin jaren negentig. Een internationaal toernooi in Miami in 1993 vergrootte de bekendheid; in 2005 begon het FIFA-WK strandvoetbal."
+      ],
+      "rules": [
+        "Teams van vijf spelen blootsvoets op zand. Wedstrijden bestaan uit drie perioden; de ondergrond bevordert kenmerkende balcontrole en luchtspel."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Internationaal toernooi in Miami"
+        ],
+        [
+          "2005",
+          "Eerste FIFA-WK strandvoetbal"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
     }
   },
   "Beach volleyball": {
@@ -55448,6 +56210,32 @@
         [
           "1996",
           "Ολυμπιακό ντεμπούτο"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Jaren 1910–1930; 1996 (Olympische Spelen)",
+      "place": "Hawaï en Californië, VS",
+      "overview": [
+        "Beachvolleybal ontstond uit buitenvarianten van zaalvolleybal. Vroege wedstrijden op Hawaïaanse stranden en latere tweepersoonswedstrijden in Californië vormden de discipline. In Atlanta in 1996 werd het een olympische medaillesport."
+      ],
+      "rules": [
+        "Twee spelers per team spelen op zand over een net. Teams hebben doorgaans maximaal drie balcontacten om de bal terug te spelen, inclusief een blokcontact."
+      ],
+      "timeline": [
+        [
+          "1910s–1930s",
+          "Vroege ontwikkeling op het strand"
+        ],
+        [
+          "1996",
+          "Olympisch debuut"
         ]
       ],
       "sources": [
@@ -55858,6 +56646,32 @@
           "https://netball.sport/game/history-of-netball/"
         ]
       ]
+    },
+    "nl": {
+      "date": "Jaren 1890",
+      "place": "Verenigd Koninkrijk; Amerikaanse basketbalwortels",
+      "overview": [
+        "Netball ontstond uit vroege aanpassingen van basketbal in de jaren negentig van de negentiende eeuw. Britse instituten voor lichamelijke opvoeding hielpen een eigen spelvorm vestigen die zich via scholen en Gemenebestlanden verspreidde. Internationale organisatie maakte regelmatige kampioenschappen mogelijk."
+      ],
+      "rules": [
+        "Zeven spelers per team bezetten vastgelegde posities op het veld. Spelers passen in plaats van dribbelen; aangewezen schutters proberen door een verhoogde ring te scoren."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Kenmerkende vroege spelvorm ontstaat"
+        ],
+        [
+          "1963",
+          "Eerste wereldkampioenschap"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
     }
   },
   "Floorball": {
@@ -56252,6 +57066,32 @@
         [
           "1986",
           "Ίδρυση της IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "Jaren 1970; 1986 (IFF)",
+      "place": "Zweden",
+      "overview": [
+        "Modern floorball ontstond in Zweden in de jaren zeventig met lichte sticks en een plastic bal. Zweden, Finland en Zwitserland richtten in 1986 de International Floorball Federation op. Wereldkampioenschappen volgden in de jaren negentig."
+      ],
+      "rules": [
+        "Teams spelen binnen met vijf veldspelers en een doelverdediger per kant. Spelers gebruiken sticks om te scoren met een geperforeerde plastic bal."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Moderne spelvorm ontstaat"
+        ],
+        [
+          "1986",
+          "Oprichting IFF"
         ]
       ],
       "sources": [
@@ -56662,6 +57502,32 @@
           "https://www.sepaktakraw.ca/international-sepak-takraw-history"
         ]
       ]
+    },
+    "nl": {
+      "date": "1965 (regionale wedstrijdmijlpaal)",
+      "place": "Zuidoost-Azië",
+      "overview": [
+        "Traditionele spelen waarbij geweven ballen werden geschopt ontstonden in heel Zuidoost-Azië. Moderne netvarianten werden in de jaren dertig georganiseerd in Thailand en Malaya. Regionale regels en de Aziatische federatie hielpen sepak takraw een medailleonderdeel te worden op de SEAP Games van 1965."
+      ],
+      "rules": [
+        "Teams spelen de bal over het net terug met toegestane lichaamsdelen, behalve handen en armen. De regu-vorm heeft normaal drie spelers per kant."
+      ],
+      "timeline": [
+        [
+          "1930s",
+          "Georganiseerde moderne varianten ontstaan"
+        ],
+        [
+          "1965",
+          "SEAP Games en Aziatische federatie"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
     }
   },
   "Kabaddi": {
@@ -57056,6 +57922,32 @@
         [
           "2004",
           "Ορόσημο Παγκοσμίου Κυπέλλου και διεθνούς ομοσπονδίας"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "20e eeuw (moderne organisatie); 1990 (Asian Games)",
+      "place": "Zuid-Azië, vooral India",
+      "overview": [
+        "Kabaddi groeide uit traditionele Zuid-Aziatische teamwedstrijden. Nationale organisaties en schriftelijke regels hielpen moderne competitie ontwikkelen. De sport werd in 1990 onderdeel van de Asian Games; de internationale organisatie breidde zich uit met het eerste WK in Mumbai in 2004."
+      ],
+      "rules": [
+        "In de standaardvorm betreedt een aanvaller de helft van de tegenstander om verdedigers aan te tikken en volgens de regels veilig terug te keren. Verdedigers proberen hem tegen te houden. Teams wisselen aanvallen af en verzamelen punten."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Medailleonderdeel Asian Games"
+        ],
+        [
+          "2004",
+          "WK en mijlpaal internationale federatie"
         ]
       ],
       "sources": [
@@ -57466,6 +58358,32 @@
           "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
         ]
       ]
+    },
+    "nl": {
+      "date": "1859 (schriftelijke regels)",
+      "place": "Melbourne, Australië",
+      "overview": [
+        "Vroege wedstrijden in Melbourne in 1858 gingen vooraf aan de eerste officiële regels, geschreven in mei 1859. Het spel ontwikkelde zich via clubs en regionale competities tot een aparte Australische voetbalvorm. Latere nationale competitie bracht teams uit het hele land samen."
+      ],
+      "rules": [
+        "Spelers verplaatsen een ovale bal door te schoppen of met een handpass. Een zuivere vangbal na een geldige trap kan een mark opleveren. Goals en behinds hebben verschillende puntenwaarden."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Vroege gedocumenteerde wedstrijden"
+        ],
+        [
+          "1859",
+          "Eerste officiële regels"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
     }
   },
   "Gaelic football": {
@@ -57860,6 +58778,32 @@
         [
           "1885",
           "Πρώιμη κωδικοποίηση"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    },
+    "nl": {
+      "date": "1884–1885 (moderne codificatie)",
+      "place": "Ierland",
+      "overview": [
+        "Traditionele Ierse voetbalspelen gingen aan de moderne vorm vooraf. De oprichting van de Gaelic Athletic Association in Thurles in 1884 ondersteunde het behoud en de organisatie van nationale spelen. Schriftelijke regels ontstonden in de daaropvolgende winter en hielpen gezamenlijke clubcompetities vestigen."
+      ],
+      "rules": [
+        "Teams verplaatsen een ronde bal met toegestane trappen, draagbewegingen en handpasses. Er kan boven de lat of in het doel worden gescoord, volgens het wedstrijdreglement."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Oprichting GAA"
+        ],
+        [
+          "1885",
+          "Vroege codificatie"
         ]
       ],
       "sources": [
