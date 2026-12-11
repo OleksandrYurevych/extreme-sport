@@ -3654,5 +3654,909 @@
         ]
       ]
     }
+  },
+  "Field hockey": {
+    "az": {
+      "title": "Otüstü xokkey",
+      "date": "1876 (müasir qaydalar)",
+      "place": "İngiltərə",
+      "overview": [
+        "Çubuq və top oyunlarının qədim sələfləri var. Müasir otüstü xokkey 1876-cı ildə yazılı qaydaları qəbul edən Britaniya klublarında inkişaf etdi. 1924-cü ildə FIH-in yaradılması ilə beynəlxalq əlaqələndirmə başladı."
+      ],
+      "rules": [
+        "Komandalar topu hərəkət etdirmək və qol vurmaq üçün çubuqlardan istifadə edirlər. Standart açıq meydança xokkeyində hər komandada 11 oyunçu olur; zal xokkeyi fərqlidir."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Müasir qaydalar yazılır"
+        ],
+        [
+          "1924",
+          "FIH yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
+  },
+  "Lacrosse": {
+    "az": {
+      "title": "Lakross",
+      "date": "Avropalılarla təmasdan əsrlər əvvəl; 1860-cı illər (qaydaların standartlaşdırılması)",
+      "place": "Şimali Amerikanın yerli xalqları; Monreal, Kanada",
+      "overview": [
+        "Lakross Şimali Amerikanın yerli xalqları arasında yaranıb və mədəni, mərasim əhəmiyyəti daşıyıb. Sonralar Uilyam Corc Birs Kanadada müasir yarış variantının qaydalarını müəyyənləşdirməyə kömək etdi. Kişilərin ilk dünya çempionatı 1967-ci ildə Torontoda keçirildi."
+      ],
+      "rules": [
+        "Oyunçular torlu çubuqlarla topu daşıyır, ötürür və tutur, rəqibin qapısına qol vurmağa çalışırlar. Açıq meydança, qapalı meydança və altı nəfərlik formatlar fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1860-cı illər",
+          "Müasir qaydalar hazırlanır"
+        ],
+        [
+          "1967",
+          "Kişilərin dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "az": {
+      "title": "Futzal",
+      "date": "1930",
+      "place": "Montevideo, Uruqvay",
+      "overview": [
+        "Xuan Karlos Seriani 1930-cu ildə Uruqvayda qapalı məkan futbolu formatını yaratdı. Oyun Cənubi Amerikada və sonra bütün dünyada yayıldı. FIFA ilk dünya çempionatını 1989-cu ildə Niderlandda təşkil etdi."
+      ],
+      "rules": [
+        "Hər komandadan beş oyunçu sərt meydançada az sıçrayan topla yarışır. Format topa yaxın nəzarəti, sürətli ötürmələri və oyunçu əvəzetmələrini ön plana çəkir."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Seriani futzalı yaradır"
+        ],
+        [
+          "1989",
+          "FIFA-nın ilk dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "az": {
+      "title": "Çimərlik futbolu",
+      "date": "1992 (müasir standartlaşdırma)",
+      "place": "Braziliya çimərlik ənənələri; beynəlxalq inkişaf",
+      "overview": [
+        "Qeyri-rəsmi çimərlik futbolu onilliklər boyu mövcud olub, xüsusilə Braziliyada güclü ənənələrə malik idi. Müasir standart yarışlar 1990-cı illərin əvvəllərində inkişaf etdi. 1993-cü ildə Mayamidə keçirilən beynəlxalq turnir populyarlığı artırdı; FIFA Çimərlik Futbolu Dünya Kuboku 2005-ci ildə başladı."
+      ],
+      "rules": [
+        "Beş nəfərlik komandalar qumda ayaqyalın yarışırlar. Matçlar üç hissədən ibarətdir; qum örtüyü topa fərqli nəzarəti və havada oyunu təşviq edir."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Mayamidə beynəlxalq turnir"
+        ],
+        [
+          "2005",
+          "FIFA-nın ilk çimərlik futbolu Dünya Kuboku"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
+  },
+  "Beach volleyball": {
+    "az": {
+      "title": "Çimərlik voleybolu",
+      "date": "1910–1930-cu illər; 1996 (Olimpiada)",
+      "place": "Havay və Kaliforniya, ABŞ",
+      "overview": [
+        "Çimərlik voleybolu zal voleybolunun açıq hava variantlarından yarandı. Havay çimərliklərindəki erkən oyunlar və Kaliforniyadakı sonrakı iki nəfərlik yarışlar növün formalaşmasına kömək etdi. 1996-cı il Atlanta Olimpiadasında medal idman növünə çevrildi."
+      ],
+      "rules": [
+        "Hər komandada iki oyunçu torla ayrılmış qum meydançasında yarışır. Komandalara adətən blok toxunuşu daxil olmaqla topu geri qaytarmaq üçün üçədək toxunuşa icazə verilir."
+      ],
+      "timeline": [
+        [
+          "1910–1930-cu illər",
+          "Çimərliklərdə erkən inkişaf"
+        ],
+        [
+          "1996",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "az": {
+      "title": "Netbol",
+      "date": "1890-cı illər",
+      "place": "İngiltərə; ABŞ basketbolunun kökləri",
+      "overview": [
+        "Netbol 1890-cı illərdə basketbolun erkən uyğunlaşdırılmalarından inkişaf etdi. Britaniyanın bədən tərbiyəsi kollecləri məktəblərdə və Millətlər Birliyi ölkələrində geniş yayılan ayrıca oyunun yaranmasına kömək etdilər. Beynəlxalq təşkilatlanma müntəzəm çempionat yarışlarına imkan verdi."
+      ],
+      "rules": [
+        "Hər komandada yeddi oyunçu meydançada müəyyən mövqelər tutur. Oyunçular topu yerə vurmaq əvəzinə ötürürlər, təyin edilmiş hücumçular isə topu hündür halqadan keçirməyə çalışırlar."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Erkən ayrıca oyun formalaşmağa başlayır"
+        ],
+        [
+          "1963",
+          "İlk dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "az": {
+      "title": "Florbol",
+      "date": "1970-ci illər; 1986 (IFF)",
+      "place": "İsveç",
+      "overview": [
+        "Müasir florbol 1970-ci illərdə İsveçdə yüngül çubuqlar və plastik topdan istifadə etməklə inkişaf etdi. İsveç, Finlandiya və İsveçrə 1986-cı ildə Beynəlxalq Florbol Federasiyasını yaratdılar. Dünya çempionatları 1990-cı illərdə başladı."
+      ],
+      "rules": [
+        "Komandalar zalda hər tərəfdə beş meydan oyunçusu və qapıçı ilə oynayırlar. Oyunçular dəlikli plastik topla qol vurmaq üçün çubuqlardan istifadə edirlər."
+      ],
+      "timeline": [
+        [
+          "1970-ci illər",
+          "Müasir oyun inkişaf edir"
+        ],
+        [
+          "1986",
+          "IFF yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
+  },
+  "Sepak takraw": {
+    "az": {
+      "title": "Sepak takrau",
+      "date": "1965 (regional yarış mərhələsi)",
+      "place": "Cənub-Şərqi Asiya",
+      "overview": [
+        "Hörülmüş toplara ayaqla zərbə vurulan ənənəvi oyunlar bütün Cənub-Şərqi Asiyada inkişaf edib. Torlu müasir variantlar 1930-cu illərdə Tailand və Malayada təşkil olundu. Regional qaydalar və Asiya federasiyası sepak takraunun 1965-ci il SEAP Oyunlarında medal növünə çevrilməsinə kömək etdi."
+      ],
+      "rules": [
+        "Komandalar əllərdən başqa icazəli bədən hissələri ilə topu torun üzərindən qaytarırlar. Regu formatında adətən hər tərəfdə üç oyunçu olur."
+      ],
+      "timeline": [
+        [
+          "1930-cu illər",
+          "Mütəşəkkil müasir variantlar yaranır"
+        ],
+        [
+          "1965",
+          "SEAP Oyunları və Asiya federasiyası"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "az": {
+      "title": "Kabaddi",
+      "date": "XX əsr (müasir təşkilatlanma); 1990 (Asiya Oyunları)",
+      "place": "Cənubi Asiya, xüsusilə Hindistan",
+      "overview": [
+        "Kabaddi Cənubi Asiyanın ənənəvi komanda yarışlarından inkişaf etdi. Milli təşkilatlar və yazılı qaydalar müasir yarışların inkişafına kömək etdi. Oyun 1990-cı ildə Asiya Oyunlarına daxil edildi; beynəlxalq təşkilatlanma 2004-cü ildə Mumbayda ilk Dünya Kuboku ilə genişləndi."
+      ],
+      "rules": [
+        "Standart formatda hücumçu rəqibin yarımmeydanına daxil olaraq müdafiəçilərə toxunmağa və qaydalara uyğun təhlükəsiz qayıtmağa çalışır. Müdafiəçilər onu dayandırmağa çalışırlar. Komandalar növbə ilə hücum edir və xal toplayırlar."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Asiya Oyunlarında medal növü"
+        ],
+        [
+          "2004",
+          "Dünya Kuboku və beynəlxalq federasiya mərhələsi"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "az": {
+      "title": "Avstraliya futbolu",
+      "date": "1859 (yazılı qaydalar)",
+      "place": "Melburn, Avstraliya",
+      "overview": [
+        "1858-ci ildə Melburnda keçirilən erkən matçlar 1859-cu ilin mayında yazılmış ilk rəsmi qaydalardan əvvəl baş tutdu. Oyun klublar və regional liqalar vasitəsilə Avstraliya futbolunun fərqli növünə çevrildi. Sonrakı milli yarışlar ölkənin bütün bölgələrindən komandaları birləşdirdi."
+      ],
+      "rules": [
+        "Oyunçular oval topu ayaq zərbəsi və ya əllə zərbə vasitəsilə irəlilədirlər. Qaydalara uyğun zərbədən topu tutmaq mark hüququ verə bilər. Qol və behind fərqli xal dəyərinə malikdir."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Erkən sənədləşdirilmiş matçlar"
+        ],
+        [
+          "1859",
+          "İlk rəsmi qaydalar"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "az": {
+      "title": "Qel futbolu",
+      "date": "1884–1885 (müasir standartlaşdırma)",
+      "place": "İrlandiya",
+      "overview": [
+        "İrlandiyanın ənənəvi futbol oyunları müasir növdən əvvəl mövcud idi. 1884-cü ildə Terlsdə Gaelic Athletic Association-ın yaradılması milli idman növlərinin qorunmasını və təşkilini dəstəklədi. Növbəti qışda yazılı qaydalar hazırlanaraq ümumi klub yarışlarının yaranmasına kömək etdi."
+      ],
+      "rules": [
+        "Komandalar dairəvi topu ayaq zərbələri, daşıma və icazəli əl ötürmələri ilə irəlilədirlər. Yarış qaydalarına əsasən topu üfüqi dirəyin üzərindən və ya qapıya göndərməklə xal qazanmaq mümkündür."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA yaradılır"
+        ],
+        [
+          "1885",
+          "Erkən standartlaşdırma"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "az": {
+      "title": "Hörlinq",
+      "date": "İrlandiyanın qədim kökləri; 1884 (müasir təşkilatlanma)",
+      "place": "İrlandiya",
+      "overview": [
+        "Hörlinqin İrlandiya mədəniyyətində dərin kökləri var; tarixi qeydlər müxtəlif yerli növləri göstərir. XIX əsrdə oyunu dirçəltmək səyləri klubların təşkilinə gətirib çıxardı. 1884-cü ildə GAA-nın yaradılması və sonrakı rəsmi qaydalar regional ənənələri müasir milli idmana çevirməyə kömək etdi."
+      ],
+      "rules": [
+        "Oyunçular sliotar adlanan kiçik topa vurmaq üçün hurley adlı taxta çubuqdan istifadə edirlər. Topu qapıya və ya üfüqi dirəyin üzərindən göndərməklə xal qazanılır; mütəşəkkil oyunda qoruyucu dəbilqələr tələb olunur."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "GAA yaradılır"
+        ],
+        [
+          "1885",
+          "Erkən rəsmi qaydalar"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Ultimate": {
+    "az": {
+      "title": "Altimet (uçan disk)",
+      "date": "1968 (ilk məlum oyun)",
+      "place": "Meyplvud, Nyu-Cersi, ABŞ",
+      "overview": [
+        "Columbia High School şagirdləri 1960-cı illərin sonunda uçan disklə komanda oyunu yaratdılar. İlk məlum matç 1968-ci ildə keçirildi. Universitet komandaları və sonrakı beynəlxalq çempionatlar oyunçuların məsuliyyətini və ədalətli oyunu vurğulayaraq iştirakı genişləndirdilər."
+      ],
+      "rules": [
+        "Komandalar diski rəqibin son zonasına tutmaqla xal qazanırlar. Diskə sahib oyunçu onunla qaça bilməz. Spirit of the Game ədalətli oyunu və oyunçuların özünüidarəsini vurğulayır."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "İlk məlum oyun"
+        ],
+        [
+          "1986",
+          "WFDF çərçivəsində milli komandaların dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "az": {
+      "title": "Yunan-Roma güləşi",
+      "date": "XIX əsr; 1896 (Olimpiya debütü)",
+      "place": "Kontinental Avropa; Afina, Yunanıstan (1896)",
+      "overview": [
+        "Adına baxmayaraq müasir Yunan-Roma üslubu qədim yarışların birbaşa təqlidindən deyil, Avropa güləş ənənələrindən yaranıb. 1896-cı ildə ilk müasir Olimpiya oyunlarında yer aldı və 1908-ci ildə proqrama daimi qayıtdı."
+      ],
+      "rules": [
+        "Güləşçilər rəqibin kürəklərini döşəyə sıxmağa və ya xalla qalib gəlməyə çalışırlar. Beldən aşağı tutmaq və ayaqları rəqibə qarşı fəal istifadə etmək bu üslubda qadağandır."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Müasir Olimpiya debütü"
+        ],
+        [
+          "1908",
+          "Olimpiya proqramına daimi qayıdış"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "az": {
+      "title": "Sərbəst güləş",
+      "date": "1904 (Olimpiya debütü)",
+      "place": "İngiltərə və Şimali Amerika; Sent-Luis, ABŞ (1904)",
+      "overview": [
+        "Müasir sərbəst güləş bir neçə güləş ənənəsindən, xüsusilə İngiltərə və Şimali Amerikadakı catch wrestling üslubundan inkişaf etdi. 1904-cü ildə Sent-Luis Olimpiadasında yer aldı. Beynəlxalq qaydalar sonralar sərbəst üslubu Yunan-Roma güləşindən fərqləndirdi; qadın sərbəst güləşi 2004-cü ildə Olimpiadaya daxil edildi."
+      ],
+      "rules": [
+        "Güləşçilər rəqibi nəzarətli şəkildə yıxmaq, kürəyini təhlükəli vəziyyətə gətirmək və digər icazəli hərəkətlərlə xal qazanır və ya kürəklərini döşəyə sıxmaqla qalib gəlirlər. Yunan-Roma üslubundan fərqli olaraq sərbəst güləşdə qaydalar çərçivəsində ayaqlardan istifadə edilən hücumlara icazə verilir."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Kişilərin Olimpiya debütü"
+        ],
+        [
+          "2004",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "az": {
+      "title": "Kendo",
+      "date": "1952 (müharibədən sonrakı federasiya); 1970 (beynəlxalq federasiya)",
+      "place": "Yaponiya",
+      "overview": [
+        "Kendo Yaponiyanın qılınc sənəti məktəblərindən inkişaf etdi. Bambuk qılınclar və qoruyucu geyimlə məşqlər əsrlər boyu dəyişdi. 1952-ci ildə yaradılan All Japan Kendo Federation müharibədən sonrakı dirçəlişə kömək etdi; 1970-ci ildə beynəlxalq federasiya və ilk dünya çempionatı meydana gəldi."
+      ],
+      "rules": [
+        "İştirakçılar bambuk qılınclar və qoruyucu geyimlə yarışaraq ciddi idman qaydaları çərçivəsində etibarlı zərbələr vurmağa çalışırlar. Nəzakət, intizam və nəzarətli məşq ənənənin əsasını təşkil edir."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "All Japan Kendo Federation yaradılır"
+        ],
+        [
+          "1970",
+          "FIK və ilk dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "az": {
+      "title": "Uşu",
+      "date": "Çinin qədim kökləri; 1990 (beynəlxalq federasiya)",
+      "place": "Çin",
+      "overview": [
+        "Uşu uzun bədən tərbiyəsi, mədəni fəaliyyət və nümayiş tarixinə malik müxtəlif Çin döyüş sənətlərini əhatə edir. XX əsrdə standart yarış formatları inkişaf etdi. 1985-ci ildə Sian şəhərində beynəlxalq dəvətli yarış keçirildi, 1990-cı ildə isə IWUF yaradıldı."
+      ],
+      "rules": [
+        "Müasir idman uşusuna hakimlərin qiymətləndirdiyi hərəkətlər kompleksi taolu və nəzarətli döyüş yarışı sanda daxildir. Texniki tələblər, xal sistemi və təhlükəsizlik qaydaları bu növlər arasında fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Sianda beynəlxalq dəvətli yarış"
+        ],
+        [
+          "1990",
+          "IWUF yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
+  },
+  "Savate": {
+    "az": {
+      "title": "Savat (fransız boksu)",
+      "date": "XIX əsr",
+      "place": "Fransa",
+      "overview": [
+        "Fransız boksu Fransanın xalq döyüş ənənələrindən və XIX əsr boks məktəblərindən inkişaf etdi. 1985-ci ildə federasiyanın yaradılması ilə beynəlxalq təşkilatlanma başladı."
+      ],
+      "rules": [
+        "İdman döyüşündə nəzarətli yumruq və ayaq zərbələri, qoruyucu avadanlıq və çəki dərəcələri tətbiq olunur. Assaut nəzarətli təması vurğulayır; combat qaydalar çərçivəsində daha güclü təmasa icazə verir."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "az": {
+      "title": "Kapoeira",
+      "date": "Müstəmləkə dövrü; 2014 (UNESCO tərəfindən tanınma)",
+      "place": "Braziliya",
+      "overview": [
+        "Kapoeira döyüş sənətini, musiqini, hərəkəti və mədəni kimliyi birləşdirərək afro-braziliyalı icmalar arasında inkişaf etdi. Dəqiq yaranma tarixi məlum deyil. UNESCO 2014-cü ildə kapoeira dairəsini öz siyahısına daxil etdi."
+      ],
+      "rules": [
+        "İştirakçılar musiqi və mahnıların müşayiəti ilə roda adlanan dairədə qarşılıqlı hərəkət edirlər. Üslublar və yarış formatları fərqlənir; bu mədəni fəaliyyət yalnız idmanla məhdudlaşmır."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Kapoeira dairəsi UNESCO siyahısına daxil edilir"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "az": {
+      "title": "Pankration",
+      "date": "E.ə. 648",
+      "place": "Olimpiya, qədim Yunanıstan",
+      "overview": [
+        "Qədim pankration güləş və boksu birləşdirirdi və e.ə. 648-ci ildə Olimpiya bayramlarının proqramına daxil edildi. İdmanın müasir dirçəlişi qədim yarışlardan fərqlənir və bugünkü təhlükəsizlik qaydalarından istifadə edir."
+      ],
+      "rules": [
+        "Müasir formatlar nəzarətli zərbələri və güləşi birləşdirir. Qaydalar idarəedici təşkilatdan asılıdır; qədim təcrübələr müasir təhlükəsizlik standartları deyil."
+      ],
+      "timeline": [
+        [
+          "E.ə. 648",
+          "Qədim Olimpiya oyunlarında debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
+  },
+  "Aikido": {
+    "az": {
+      "title": "Aykido",
+      "date": "XX əsr",
+      "place": "Yaponiya",
+      "overview": [
+        "Morihey Uesiba aykidonu Yaponiya döyüş ənənələrindən və öz ahəng fəlsəfəsindən inkişaf etdirdi. Kobukan docosu 1931-ci ildə açıldı. Sənət sonralar məktəblər və birliklər vasitəsilə beynəlxalq miqyasda yayıldı."
+      ],
+      "rules": [
+        "Əksər məktəblər yarış əvəzinə birgə məşqi, tarazlığı, nəzarətli hərəkətləri və nəzakəti vurğulayırlar. Bəzi üslubların yarış formatları var."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Kobukan docosu yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "az": {
+      "title": "Krav maqa",
+      "date": "XX əsrin ortaları",
+      "place": "Mərkəzi Avropa və İsrail",
+      "overview": [
+        "İmi Lixtenfeld bədən tərbiyəsi və özünümüdafiə təcrübəsi əsasında Krav Maqanın inkişafında əsas rol oynadı. Sistem İsraildə inkişaf etdi və sonralar mülki şəxslərin təliminə uyğunlaşdırıldı."
+      ],
+      "rules": [
+        "Krav maqa əsasən standartlaşdırılmış yarış idmanı deyil, özünümüdafiə sistemidir. Tədris proqramları məktəblərə görə fərqlənir; nəzarətli təlim təhlükəsizliyi və lazımsız münaqişələrdən yayınmağı vurğulayır."
+      ],
+      "timeline": [
+        [
+          "1960-cı illər",
+          "Mülki şəxslər üçün təlimin yayılması"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "az": {
+      "title": "Çirlidinq",
+      "date": "1898 (erkən təşkilatlanma mərhələsi)",
+      "place": "Minnesota, ABŞ",
+      "overview": [
+        "Mütəşəkkil çirlidinq ABŞ universitetlərinin idman tədbirləri ətrafında inkişaf etdi. Minnesota Universiteti 1898-ci ildəki mühüm erkən hadisə ilə əlaqələndirilir. Yarış hərəkətləri kompleksləri sonralar müstəqil idmana çevrildi; ICU 2004-cü ildə yaradıldı."
+      ],
+      "rules": [
+        "Komandalar tullanmaları, rəqsi, akrobatikanı və nəzarətli qrup elementlərini əhatə edən sinxron hərəkətlər yerinə yetirirlər. Hakimlik və təhlükəsizlik tələbləri kateqoriyaya görə fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Minnesotada mühüm mərhələ"
+        ],
+        [
+          "2004",
+          "ICU yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "az": {
+      "title": "Açıq suda üzgüçülük",
+      "date": "1991 (dünya çempionatı mərhələsi)",
+      "place": "Beynəlxalq inkişaf",
+      "overview": [
+        "Çaylarda, göllərdə və dənizlərdə üzgüçülük yarışlarının uzun tarixi var. Açıq suda üzgüçülük 1991-ci ildə su idmanı növləri üzrə dünya çempionatına daxil edildi. 10 kilometrlik üzgüçülük marafonu 2008-ci ildə Pekin Olimpiadasında debüt etdi."
+      ],
+      "rules": [
+        "Üzgüçülər təbii sularda işarələnmiş marşrutları tamamlayırlar. İstiqamət seçimi, dözümlülük və su şəraiti nəticəyə təsir edir; mütəşəkkil xilasetmə dəstəyi vacibdir."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Dünya çempionatı"
+        ],
+        [
+          "2008",
+          "Üzgüçülük marafonunun Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "az": {
+      "title": "Kanoe və kayakda sprint",
+      "date": "1936 (Olimpiya medal yarışlarında debüt)",
+      "place": "Avropa; Berlin, Almaniya (1936)",
+      "overview": [
+        "Sakit suda avarçəkmə yarışları qədim kanoe və kayak ənənələrindən inkişaf etdi. Beynəlxalq təşkilatlanma 1924-cü ildə başladı, Olimpiya medal yarışları 1936-cı ildə, ilk dünya çempionatı isə 1938-ci ildə İsveçdə keçirildi."
+      ],
+      "rules": [
+        "İdmançılar sakit suda ayrılmış zolaqlarda yarışırlar. Kayak avarının iki, sprint kanoesi avarının isə bir pəri olur; qayıq sinifləri və məsafələr fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Beynəlxalq federasiya yaradılır"
+        ],
+        [
+          "1936",
+          "Olimpiya medal yarışlarında debüt"
+        ],
+        [
+          "1938",
+          "İlk dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "az": {
+      "title": "Avarçəkmə slalomu",
+      "date": "1933",
+      "place": "İsveçrə",
+      "overview": [
+        "Avarçəkmə slalomu İsveçrədə xizək slalomunun yay variantı kimi yarandı və sürətli axan su növünə çevrildi. Dünya çempionatı 1949-cu ildə başladı. İdman 1972-ci ildə Olimpiadada yer aldı və 1992-ci ildə proqrama daimi qayıtdı."
+      ],
+      "rules": [
+        "Qayıqçılar axan su marşrutunda ardıcıl qapılardan keçirlər. Vaxt və cəzalar nəticəni müəyyən edir. Xüsusi sahələr və təhlükəsizlik üzrə təlimli heyət vacibdir."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Erkən yarışlar"
+        ],
+        [
+          "1949",
+          "Dünya çempionatı"
+        ],
+        [
+          "1972",
+          "Olimpiya debütü"
+        ],
+        [
+          "1992",
+          "Olimpiya proqramına daimi qayıdış"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
+  },
+  "Kayaking": {
+    "az": {
+      "title": "Kayakla avarçəkmə",
+      "date": "Arktikanın ənənəvi mənşəyi; 1866 (klub mərhələsi)",
+      "place": "Arktika bölgələri; London, İngiltərə (1866)",
+      "overview": [
+        "Kayakların kökləri Arktikanın yerli xalqlarına, o cümlədən inuit icmalarına gedib çıxır. XIX əsrdə Avropada istirahət məqsədli avarçəkmə klubların yaranmasına kömək etdi; Royal Canoe Club 1866-cı ildə Londonda yaradıldı. Müasir kayak fəaliyyətinə gəzinti, dəniz kayakları və yarış növləri daxildir."
+      ],
+      "rules": [
+        "Kayak ikipərli avarla hərəkət etdirilir. İstirahət və yarış formatları xeyli fərqlənir; təlim, su üzərində qalmağa kömək edən vasitələr və uyğun şərait vacibdir."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Royal Canoe Club yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "az": {
+      "title": "Yelkənli idman",
+      "date": "1900",
+      "place": "Paris, Fransa (Olimpiya debütü)",
+      "overview": [
+        "Yelkənli nəqliyyat praktiki naviqasiyadan və istirahət məqsədli yaxta yarışlarından inkişaf etdi. Olimpiya yarışları 1900-cü ildə başladı və beynəlxalq idarəedici təşkilat 1907-ci ildə Parisdə yaradıldı. Qayıq konstruksiyaları və yarış sinifləri xeyli dəyişib."
+      ],
+      "rules": [
+        "Komandalar işarələnmiş marşrutda hərəkət etmək üçün küləyin gücündən istifadə edirlər. Donanma və cüt yarışlar fərqli xal sistemlərinə malikdir; hava və strateji qərarlar vacibdir."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olimpiya debütü"
+        ],
+        [
+          "1907",
+          "Beynəlxalq idarəedici təşkilat yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "az": {
+      "title": "SUP avarçəkməsi",
+      "date": "2012 (dünya çempionatı mərhələsi)",
+      "place": "Havay və beynəlxalq inkişaf",
+      "overview": [
+        "Lövhə üzərində ayaq üstə duraraq avar çəkməyin bir neçə mədəniyyətdə sələfləri var. Müasir SUP Havayın sörfinq mədəniyyəti ilə sıx əlaqələndirilərək yarış və dalğa növlərinə çevrildi. ISA ilk dünya çempionatını 2012-ci ildə təşkil etdi."
+      ],
+      "rules": [
+        "İdmançılar lövhə üzərində ayaq üstə dayanaraq avardan istifadə edirlər. Yarışlarda finiş sürəti, SUP sörfinqində isə dalğalarda sürüşmə qiymətləndirilir. Su üzərində qalmağa kömək edən vasitələr və uyğun şərait vacibdir."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "ISA-nın ilk dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "az": {
+      "title": "Su xizəyi",
+      "date": "1922",
+      "place": "Pepin gölü, Minnesota, ABŞ",
+      "overview": [
+        "Ralf Samuelson 1922-ci ildə Minnesotada müasir su xizəyi idmanının öncülü oldu. Nümayişlər sonrakı onilliklərdə fəaliyyətin yayılmasına kömək etdi; motorlu qayıqlarla istirahət səfərləri ilə birlikdə mütəşəkkil yarışlar inkişaf etdi."
+      ],
+      "rules": [
+        "Qayıq xüsusi xizəklərdə olan idmançını dartır. Ənənəvi yarış növləri slalom, fiqurlar və tullanmadan ibarətdir və fərqli xal qaydaları var. Ayrılmış su sahələri və təlimli nəzarət vacibdir."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson su xizəyi idmanını nümayiş etdirir"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "az": {
+      "title": "Veykbordinq",
+      "date": "1985 (inkişaf mərhələsi)",
+      "place": "Kaliforniya, ABŞ",
+      "overview": [
+        "Veykbordinq sörfinq və su xizəyinin təsirlərini birləşdirdi. Toni Finn 1985-ci ildə Skurfer-i yaratdı; bu, müasir lövhələrin inkişafında mühüm mərhələ idi. Avadanlıq dəyişiklikləri və sonrakı yarışlar növü möhkəmləndirdi."
+      ],
+      "rules": [
+        "İdmançılar qayıq və ya kanat sistemi ilə dartılaraq lövhə üzərində dayanırlar. Hakimlər nəzarətli fiqurları və icranı qiymətləndirirlər. Təhlükəsizlik avadanlığı və nəzarətli sahələr vacibdir."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Skurfer yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "az": {
+      "title": "Üzgəclə üzgüçülük",
+      "date": "1967 (Avropa çempionatı mərhələsi)",
+      "place": "Ancera, İtaliya",
+      "overview": [
+        "Üzgəclə üzgüçülük sualtı idmanla və üzgəclərin təkmilləşdirilməsi ilə birlikdə inkişaf etdi. 1967-ci il sualtı fəaliyyətlər üzrə Avropa çempionatına bu növ daxil idi. 1969-cu ildə ayrıca üzgəclə üzgüçülük Avropa çempionatı keçirildi."
+      ],
+      "rules": [
+        "İdmançılar hovuzda və açıq suda iki üzgəc və ya bir monofindən istifadə edərək yarışırlar. Qaydalar növlərə görə fərqlənir. Sualtı yarışlar təhlükəsizlik üzrə təlimli nəzarət tələb edir."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Sualtı fəaliyyətlər üzrə Avropa çempionatı"
+        ],
+        [
+          "1969",
+          "Ayrıca Avropa üzgəclə üzgüçülük çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
   }
 }
