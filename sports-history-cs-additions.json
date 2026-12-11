@@ -809,5 +809,732 @@
         ]
       ]
     }
+  },
+  "Taekwondo": {
+    "cs": {
+      "title": "Taekwondo",
+      "date": "Polovina 20. století",
+      "place": "Korea",
+      "overview": [
+        "Moderní taekwondo se rozvíjelo v korejských školách bojových umění po druhé světové válce. K jeho technickému i institucionálnímu vývoji přispěly různé školy; starší korejské bojové tradice tvoří jeho kulturní zázemí.",
+        "Mezinárodní federace vznikla roku 1973. Po ukázkových vystoupeních v Soulu a Barceloně se taekwondo stalo medailovým olympijským sportem v Sydney roku 2000."
+      ],
+      "rules": [
+        "Soutěžní zápas klade důraz na kontrolované kopy a údery podle stanoveného bodování. Další disciplínou jsou sestavy poomsae."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Vznik mezinárodní federace"
+        ],
+        [
+          "1988",
+          "Olympijská ukázková disciplína"
+        ],
+        [
+          "2000",
+          "Olympijská medailová premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "cs": {
+      "title": "Sambo",
+      "date": "16. listopadu 1938 (oficiální uznání)",
+      "place": "Sovětský svaz",
+      "overview": [
+        "Sambo vzniklo při rozvoji systémů sebeobrany beze zbraně a soutěžního zápasu v Sovětském svazu. Jeho techniky vycházejí z juda a různých regionálních zápasnických tradic. Mezinárodní federace považuje 16. listopad 1938 za oficiální mezník vzniku.",
+        "První mistrovství světa proběhlo v Teheránu roku 1973. Roku 1984 byla založena samostatná mezinárodní federace, která podpořila mezinárodní rozvoj disciplíny."
+      ],
+      "rules": [
+        "Sportovní sambo využívá hody, držení a povolené páky. Bojové sambo má odlišná pravidla včetně úderů; nezbytné jsou ochranné pomůcky a rozhodčí."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Oficiální uznání"
+        ],
+        [
+          "1973",
+          "První mistrovství světa"
+        ],
+        [
+          "1984",
+          "Založení FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "cs": {
+      "title": "Kickbox",
+      "date": "60.–70. léta 20. století",
+      "place": "Japonsko a USA",
+      "overview": [
+        "Moderní kickbox vznikl z několika tradic regulovaných úderových soutěží. Japonský vývoj čerpal z karate a muay thai, zatímco americké plnokontaktní karate vytvořilo vlastní soutěžní formáty. Jednotné datum vzniku neexistuje.",
+        "Mezinárodní organizace pomohly zavést kategorie, soutěžní normy a samostatné disciplíny v ringu a na tatami. Profesionální i amatérské organizace zachovávají odlišná pravidla."
+      ],
+      "rules": [
+        "Kickbox spojuje boxerské údery s kopy. Povolené techniky, intenzita kontaktu a bodování se liší podle disciplíny."
+      ],
+      "timeline": [
+        [
+          "60. léta",
+          "Rozvoj japonského kickboxu"
+        ],
+        [
+          "70. léta",
+          "Rozmach amerických plnokontaktních soutěží a mezinárodní organizace"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "cs": {
+      "title": "Muay thai",
+      "date": "Historické thajské tradice; 1993 (IFMA)",
+      "place": "Thajsko",
+      "overview": [
+        "Muay thai se vyvinulo z thajských bojových tradic spojených s vojenským výcvikem, slavnostmi a místními soutěžemi. Přesný rok vzniku nelze určit. Moderní sportovní soutěž se formovala zaváděním ringů, časově vymezených kol a norem vybavení.",
+        "Stadionové zápasy se ve 20. století staly důležitou součástí thajské sportovní kultury. Roku 1993 vznikla IFMA, která koordinuje mezinárodní soutěže a rozvoj."
+      ],
+      "rules": [
+        "Podle soutěžní kategorie jsou povoleny údery pěstmi, kopy, kolena, lokty a regulovaný klinč. Rituály jako Wai Kru odrážejí kulturní dědictví."
+      ],
+      "timeline": [
+        [
+          "20. století",
+          "Rozvoj regulovaných stadionových soutěží"
+        ],
+        [
+          "1993",
+          "Založení IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "cs": {
+      "title": "Brazilské jiu-jitsu",
+      "date": "Počátek 20. století",
+      "place": "Brazílie; kořeny v japonských bojových uměních",
+      "overview": [
+        "Brazilské jiu-jitsu vzniklo přizpůsobením japonských zápasnických tradic v Brazílii. K rozvoji přispěli japonští instruktoři včetně Micuja Maedy, další učitelé i brazilští cvičenci. Historický výzkum dokládá činnost již před Maedovým příjezdem, takže sport nelze připsat jedinému zakladateli.",
+        "Rodina Gracie sehrála významnou roli v popularizaci disciplíny. Během 20. století vytvořily školy a turnaje vlastní soutěžní kulturu, která se později rozšířila do světa."
+      ],
+      "rules": [
+        "Soutěže zdůrazňují poziční kontrolu a techniky vedoucí ke vzdání soupeře. Formáty gi a no-gi se liší oděvem a povolenými úchopy. Pravidla závisejí na věku, úrovni a organizaci."
+      ],
+      "timeline": [
+        [
+          "Počátek 20. století",
+          "Výuka japonských bojových umění v Brazílii"
+        ],
+        [
+          "10.–20. léta 20. století",
+          "Rozvoj brazilských škol a tradic"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "cs": {
+      "title": "Sumó",
+      "date": "Starověké kořeny; 712 a 720 (písemné záznamy)",
+      "place": "Japonsko",
+      "overview": [
+        "Sumó vychází z japonské náboženské, obřadní a tělesné kultury. Rané kroniky Kodžiki a Nihon šoki obsahují legendární silové souboje. Ty dokládají kulturní význam, nikoli přesné datum vzniku.",
+        "Sumó souviselo se zemědělskými obřady a dvorskými slavnostmi. V období Edo vznikaly organizované profesionální skupiny, které položily základy pozdějšího profesionálního sportu."
+      ],
+      "rules": [
+        "Zápasník vítězí, pokud podle pravidel vytlačí soupeře z kruhu nebo přiměje jinou část jeho těla než chodidla dotknout se země. Profesionální sumó zachovává složité obřady a systém hodností."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Sestavení kroniky Kodžiki"
+        ],
+        [
+          "720",
+          "Sestavení kroniky Nihon šoki"
+        ],
+        [
+          "1603–1868",
+          "Profesionalizace v období Edo"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "cs": {
+      "title": "Kulturistika",
+      "date": "1901 (moderní soutěž)",
+      "place": "Londýn, Spojené království",
+      "overview": [
+        "Tělesná kultura 19. století pomohla ustanovit kulturistiku jako disciplínu zaměřenou na rozvoj svalstva a jeho prezentaci. Eugen Sandow uspořádal 14. září 1901 významnou moderní soutěž v Royal Albert Hall. Pozdější soutěže a specializované organizace rozšířily sport do světa."
+      ],
+      "rules": [
+        "Na rozdíl od vzpírání se hodnotí rozvoj svalstva, proporce, symetrie a prezentace, nikoli zvednutá hmotnost. Kritéria se liší podle kategorie."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition v Londýně"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  },
+  "Powerlifting": {
+    "cs": {
+      "title": "Silový trojboj",
+      "date": "1971–1973 (mezinárodní mezníky)",
+      "place": "USA",
+      "overview": [
+        "Silový trojboj vyrostl ze silových soutěží zahrnujících cviky odlišné od olympijského vzpírání. Mezinárodní šampionát se konal roku 1971 v Yorku v Pensylvánii. IPF byla založena roku 1972; první oficiální mistrovství světa proběhlo roku 1973 v Harrisburgu."
+      ],
+      "rules": [
+        "Tři soutěžní disciplíny jsou dřep, bench-press a mrtvý tah. Součet nejlepších platných pokusů v každé disciplíně určuje výsledek v příslušné kategorii."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Založení Mezinárodní federace silového trojboje"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "cs": {
+      "title": "Strongman (silácké soutěže)",
+      "date": "1977 (premiéra World's Strongest Man)",
+      "place": "USA; starší silové tradice po celém světě",
+      "overview": [
+        "Tradiční výkony síly předcházejí organizovaným siláckým soutěžím. World's Strongest Man odstartoval roku 1977 a jeho první ročník vyhrál Bruce Wilhelm. Formát spojil rozmanité silové úkoly v jedné televizní soutěži a pomohl popularizovat moderní sport."
+      ],
+      "rules": [
+        "Disciplíny mohou zahrnovat přenášení, tahání, zvedání nebo nakládání těžkých předmětů. Výsledky závisejí na čase, vzdálenosti, počtu opakování či hmotnosti; body se sčítají."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "První soutěž World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "cs": {
+      "title": "Páka (armwrestling)",
+      "date": "70. léta 20. století (doložené mezinárodní šampionáty)",
+      "place": "Více zemí; moderní organizované soutěže v Severní Americe i jinde",
+      "overview": [
+        "Páka je rozšířená tradiční silová soutěž bez doloženého jediného vynálezce. Turnajové záznamy ze 70. let dokládají růst organizovaných mezinárodních šampionátů. Specializované federace následně vyvinuly standardizované stoly, rozhodování a kategorie."
+      ],
+      "rules": [
+        "Soupeři se uchopí za ruce přes stůl a snaží se podle pravidel přitlačit ruku soupeře. Soutěže rozlišují pravou a levou paži a hmotnostní či věkové kategorie."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Doložené světové turnaje WAWF"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "cs": {
+      "title": "Girje (kettlebell sport)",
+      "date": "1948 (mezník organizovaných soutěží)",
+      "place": "Moskva, Sovětský svaz",
+      "overview": [
+        "Zvedání girjí se vyvinulo ze starších silových tradic a tělesné kultury. Doložená sovětská soutěž v Moskvě roku 1948 byla významnou etapou organizovaného vývoje. Pozdější standardizace zavedla časově omezené série a hmotnostní kategorie; rozvinuly se mezinárodní soutěže."
+      ],
+      "rules": [
+        "Klasické disciplíny zahrnují nadhoz, trh a dlouhý cyklus. Sportovci provádějí opakované zdvihy v časovém limitu; pravidla se liší podle federace a disciplíny."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Organizovaná soutěž ve zvedání girjí v Moskvě"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "cs": {
+      "title": "Street workout",
+      "date": "2011 (mezník prvního mistrovství světa)",
+      "place": "Riga, Lotyšsko; hnutí se rozvíjelo mezinárodně",
+      "overview": [
+        "Street workout se rozvíjel v komunitách venkovního cvičení s vlastní vahou na veřejných hrazdách a dalším nářadí. Nemá všeobecně uznávané datum vzniku. Roku 2011 mezinárodní šampionát a dohoda účastníků z devíti zemí znamenaly vznik organizovaného mezinárodního hnutí."
+      ],
+      "rules": [
+        "Soutěžní formáty zahrnují volné sestavy a silové disciplíny. Podle pravidel lze hodnotit technickou obtížnost, provedení, kombinace a počet opakování."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "První mistrovství světa WSWCF a mezinárodní dohoda"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "cs": {
+      "title": "Funkční fitness",
+      "date": "2007 (mezník CrossFit Games)",
+      "place": "Kalifornie, USA; širší kořeny v tréninku",
+      "overview": [
+        "Funkční trénink je široký přístup, nikoli sport s jediným vynálezcem. Soutěžní funkční fitness získalo pozornost v prvním desetiletí 21. století, zejména díky prvním CrossFit Games roku 2007. Tento formát kombinoval různé testy fyzické zdatnosti místo specializace na jediný pohyb."
+      ],
+      "rules": [
+        "Disciplíny mohou kombinovat zvedání zátěže, gymnastiku a vytrvalostní úkoly. Hodnotí se čas, opakování, zátěž či jiné stanovené ukazatele; pravidla se liší podle pořadatelů."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "První CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "cs": {
+      "title": "Parkour",
+      "date": "90. léta 20. století",
+      "place": "Lisses a Évry, Francie",
+      "overview": [
+        "Moderní parkour se rozvíjel na pařížských předměstích v 90. letech mezi skupinami cvičenců zkoumajících účinný pohyb přes překážky. David Belle a členové skupiny Yamakasi přispěli k příbuzným pohybovým tradicím. Filmy a média později přiblížily disciplínu mezinárodnímu publiku."
+      ],
+      "rules": [
+        "Parkour zahrnuje běh, skoky, přeskoky a lezení přes překážky. Soutěžní formáty mohou hodnotit rychlost nebo volnou sestavu; mnozí se věnují nesoutěžnímu pohybovému tréninku."
+      ],
+      "timeline": [
+        [
+          "90. léta 20. století",
+          "Rozvoj v Lisses a Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "cs": {
+      "title": "Krasobruslení",
+      "date": "1882",
+      "place": "Vídeň, Rakousko",
+      "overview": [
+        "Bruslení se vyvinulo z dopravy a rekreace v umělecký výkon. Mezinárodní soutěž ve Vídni roku 1882 a založení ISU roku 1892 pomohly zavést společné normy. Krasobruslení se objevilo na letních olympijských hrách roku 1908, před prvními zimními hrami roku 1924."
+      ],
+      "rules": [
+        "Jednotlivci, sportovní dvojice a taneční páry mají odlišné technické prvky a hodnoticí kritéria. Bruslaři kombinují práci s hranami bruslí, kroky a choreografii."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Založení ISU"
+        ],
+        [
+          "1908",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "cs": {
+      "title": "Rychlobruslení",
+      "date": "1893 (oficiální mistrovství světa)",
+      "place": "Amsterdam, Nizozemsko; starší severoevropské tradice",
+      "overview": [
+        "Bruslení po zamrzlých vodních cestách sloužilo po staletí praktickým potřebám. Nizozemské tradice dálkového bruslení ilustrují přechod k organizovaným závodům. Po zavedení mezinárodní správy roku 1892 hostil Amsterdam v roce 1893 oficiální mistrovství světa ISU."
+      ],
+      "rules": [
+        "Závodníci na dlouhé dráze soutěží s časem na oválu, obvykle dlouhém 400 metrů. Distanční závody prověřují tempo, techniku a vytrvalost; závod s hromadným startem má jiný formát."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Oficiální mistrovství světa ISU"
+        ],
+        [
+          "1924",
+          "Premiéra na zimních olympijských hrách"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "cs": {
+      "title": "Biatlon",
+      "date": "1960 (moderní olympijská premiéra)",
+      "place": "Skandinávie (kořeny); Squaw Valley, USA (olympijská premiéra)",
+      "overview": [
+        "Biatlon vyrostl z lyžařských tradic spojených s lovem a vojenským přesunem v severní Evropě. Vojenská hlídka na zimních olympijských hrách roku 1924 byla předchůdcem moderní soutěže. Moderní individuální olympijský závod debutoval roku 1960; ženské olympijské závody následovaly roku 1992."
+      ],
+      "rules": [
+        "Sportovci kombinují běh na lyžích a střelbu na terče. Za minutí se podle disciplíny přičítá čas nebo trestná vzdálenost. Formáty zahrnují vytrvalostní závod, sprint, stíhací závod, hromadný start a štafetu."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Vojenská hlídka v Chamonix"
+        ],
+        [
+          "1960",
+          "Moderní olympijská premiéra"
+        ],
+        [
+          "1992",
+          "Olympijská premiéra žen"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "cs": {
+      "title": "Běh na lyžích",
+      "date": "Počátek 19. století (organizované závody)",
+      "place": "Skandinávie",
+      "overview": [
+        "Lyže se k dopravě používají po tisíciletí. Skandinávské závodní tradice se do počátku 19. století vyvinuly v organizované soutěže. Založení FIS v Chamonix roku 1924 podpořilo mezinárodní standardizaci; běh na lyžích byl součástí prvních zimních olympijských her."
+      ],
+      "rules": [
+        "Sportovci překonávají rozmanitý zasněžený terén klasickou nebo volnou technikou. Závody zahrnují sprinty, distanční závody a štafety s různými formáty startu."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "První zimní olympijské hry a založení FIS"
+        ],
+        [
+          "1952",
+          "Ženské olympijské disciplíny"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "cs": {
+      "title": "Alpské lyžování",
+      "date": "1911 (raný doložený závod ve sjezdu)",
+      "place": "Montana, Švýcarsko",
+      "overview": [
+        "Alpské závodní lyžování se vyvinulo z rekreačního lyžování v horských oblastech. Doložený závod ve sjezdu se konal v Montaně roku 1911 a slalom v Mürrenu následoval roku 1922. Alpské lyžování vstoupilo na olympijské hry roku 1936 v podobě kombinace."
+      ],
+      "rules": [
+        "Lyžaři sjíždějí vyznačené tratě na čas. Sjezd a super-G kladou důraz na rychlost, slalom a obří slalom na kontrolované oblouky mezi brankami."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Závod ve sjezdu v Montaně"
+        ],
+        [
+          "1922",
+          "Slalom v Mürrenu"
+        ],
+        [
+          "1936",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "cs": {
+      "title": "Snowboarding",
+      "date": "1965 (prototyp Snurfer)",
+      "place": "Michigan, USA",
+      "overview": [
+        "Snowboarding se vyvinul z pokusů o jízdu bokem na sněhu. Prototyp Snurfer Shermana Poppena z roku 1965 byl důležitým mezníkem, nikoli jediným předchůdcem moderního snowboardu. Pozdější vybavení a organizované soutěže rozšířily disciplínu, která roku 1998 vstoupila na zimní olympijské hry v Naganu."
+      ],
+      "rules": [
+        "Jezdci sjíždějí zasněžený terén na jednom prkně. Soutěžní formáty zahrnují závody na čas, snowboardcross a hodnocené freestyle disciplíny, například U-rampu a slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Prototyp Snurfer"
+        ],
+        [
+          "1998",
+          "Olympijská premiéra v Naganu"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "cs": {
+      "title": "Jízda na bobech",
+      "date": "1897 (první klub)",
+      "place": "Svatý Mořic, Švýcarsko",
+      "overview": [
+        "Jízda na bobech se vyvinula z rekreačního sáňkování ve švýcarských Alpách. Zimní návštěvníci pomohli zavést organizované závody a specializované řiditelné saně. Klub St. Moritz Bobsleigh Club byl založen roku 1897 a sport byl součástí prvních zimních olympijských her roku 1924."
+      ],
+      "rules": [
+        "Posádky sjíždějí speciálně vybudovanou ledovou dráhu v řiditelných bobech. Čas ovlivňují rozjezd, řízení a plynulá stopa. Formáty zahrnují dvojboby, čtyřboby a monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Založení klubu ve Svatém Mořici"
+        ],
+        [
+          "1924",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "cs": {
+      "title": "Curling",
+      "date": "1838 (formální přijetí pravidel)",
+      "place": "Edinburgh, Skotsko; starší skotské tradice",
+      "overview": [
+        "Curling se vyvinul na zamrzlých skotských vodních plochách před vznikem umělého ledu. Skotské kluby hru organizovaly a vystěhovalci ji přenesli do dalších zemí. Grand Caledonian Curling Club založený v Edinburghu roku 1838 formálně přijal pravidla umožňující jednotnou soutěž."
+      ],
+      "rules": [
+        "Týmy posílají kameny po ledě směrem ke kruhovému cíli. Zametání může ovlivnit jejich pohyb. Body se přidělují podle polohy kamenů vůči nejbližšímu soupeřovu kameni po skončení každého endu."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Založení Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Olympijská soutěž"
+        ],
+        [
+          "1998",
+          "Návrat jako medailový sport"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "cs": {
+      "title": "Skoky do vody",
+      "date": "1904 (olympijská premiéra)",
+      "place": "Evropa; St. Louis, USA (olympijská premiéra)",
+      "overview": [
+        "Moderní soutěžní skoky do vody se vyvinuly z plavání a evropských gymnastických tradic. První olympijské vystoupení roku 1904 znamenalo přechod k mezinárodně uznávané soutěži. Sport následně vytvořil standardizované nářadí, stupně obtížnosti a hodnocení."
+      ],
+      "rules": [
+        "Skokani provádějí akrobatické pohyby z odrazových prken nebo věží. Rozhodčí hodnotí provedení a obtížnost; u synchronizovaných skoků také souhru."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olympijská premiéra"
+        ],
+        [
+          "2000",
+          "Synchronizované skoky v olympijském programu"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "cs": {
+      "title": "Synchronizované plavání",
+      "date": "1923 (klub vodního baletu)",
+      "place": "Chicago, USA; širší mezinárodní kořeny",
+      "overview": [
+        "Synchronizované plavání se vyvinulo z vodního baletu a vystoupení ve vodě. Katherine Curtis založila roku 1923 klub na Chicagské univerzitě a její skupina vystoupila na světové výstavě v Chicagu roku 1934. Mezinárodní šampionáty a olympijské uznání proměnily tradici vystoupení v hodnocený sport."
+      ],
+      "rules": [
+        "Sportovci předvádějí choreografické sestavy ve vodě za hudebního doprovodu. Podle pravidel se hodnotí obtížnost, provedení a umělecký projev."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Chicagský klub vodního baletu"
+        ],
+        [
+          "1973",
+          "Mistrovství světa"
+        ],
+        [
+          "1984",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "cs": {
+      "title": "Vodní pólo",
+      "date": "1900 (olympijský mezník)",
+      "place": "Velká Británie (moderní kořeny); Paříž, Francie (olympijské hry)",
+      "overview": [
+        "Vodní pólo se vyvinulo z britských míčových her ve vodě v 19. století. Rané verze se lišily od dnešního regulovaného bazénového sportu. Mezinárodní soutěže podpořily sjednocení pravidel a mužská disciplína se objevila na olympijských hrách v Paříži roku 1900. Ženská olympijská soutěž následovala o století později."
+      ],
+      "rules": [
+        "Dva týmy se snaží skórovat vhozením míče do soupeřovy branky. Klíčové jsou plavání, přihrávky a obranné postavení; fauly a čas držení míče upravují pravidla."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympijská premiéra mužů"
+        ],
+        [
+          "2000",
+          "Olympijská premiéra žen"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
   }
 }
