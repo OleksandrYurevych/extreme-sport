@@ -1536,5 +1536,839 @@
         ]
       ]
     }
+  },
+  "Rowing": {
+    "sw": {
+      "title": "Makasia",
+      "date": "1829 (mbio za Oxford–Cambridge)",
+      "place": "Uingereza; mapokeo ya kale ya makasia duniani",
+      "overview": [
+        "Kupiga makasia kumetumiwa katika usafiri na biashara kwa maelfu ya miaka. Mashindano ya kisasa yalikua Uingereza, ambako mbio za kwanza za Oxford–Cambridge zilifanyika mwaka 1829. Utawala wa kimataifa ulianza Turin mwaka 1892 na kusaidia usanifishaji wa mbio na regatta za kimataifa."
+      ],
+      "rules": [
+        "Timu husukuma mashua kwa makasia huku zikitazama upande ulio kinyume na mwendo. Katika sweep kila mwanariadha hutumia kasia moja, na katika sculling hutumia mbili. Madaraja ya mashua yanajumuisha matukio ya mtu mmoja na timu."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Mbio za kwanza za Oxford–Cambridge"
+        ],
+        [
+          "1892",
+          "Shirikisho la kimataifa laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "sw": {
+      "title": "Kuteleza kwenye mawimbi",
+      "date": "Mapokeo ya kale; 1964 (ubingwa wa dunia)",
+      "place": "Polynesia, hasa Hawaii; Manly, Australia (1964)",
+      "overview": [
+        "Kuteleza kwenye mawimbi kuna mizizi mirefu katika utamaduni wa Polynesia, hasa Hawaii, na hakuna mwaka mmoja wa uvumbuzi. Mbao za kisasa, safari za kimataifa na mashindano yaliyopangwa vilipanua mchezo katika karne ya 20. Ubingwa wa Manly wa 1964 ulikuwa hatua muhimu ya mashindano ya kimataifa."
+      ],
+      "rules": [
+        "Washiriki huteleza kwenye mawimbi yanayovunjika; katika mashindano hupimwa ubora, ugumu na utekelezaji wa mienendo. Madaraja ya mbao na vigezo vya uamuzi hutofautiana kwa taaluma."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Ubingwa wa dunia mjini Manly"
+        ],
+        [
+          "2021",
+          "Mwanzo katika Olimpiki za Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "sw": {
+      "title": "Kuteleza kwa ubao wenye tanga",
+      "date": "Miaka ya 1960 (maendeleo ya ubao wa kisasa wenye tanga)",
+      "place": "Marekani na vituo vingine vya maendeleo ya awali",
+      "overview": [
+        "Windsurfing iliibuka kupitia majaribio ya kuchanganya kusafiri kwa tanga na kuteleza kwa ubao. Wavumbuzi kadhaa walichangia miundo ya awali, hivyo sifa ya mtu mmoja inabishaniwa. Jim Drake na Hoyle Schweitzer waliwasilisha ombi la hati miliki Marekani mwaka 1968; uzalishaji wa kibiashara ulisaidia mchezo kuenea duniani."
+      ],
+      "rules": [
+        "Wanariadha huongoza ubao kwa tanga linaloweza kusogezwa. Taaluma za mashindano zinajumuisha mbio za njia, slalom, mawimbi na mtindo huru. Madaraja ya vifaa na kanuni hutofautiana."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Ombi la hati miliki la Drake na Schweitzer"
+        ],
+        [
+          "1984",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "sw": {
+      "title": "Kuteleza majini kwa kite",
+      "date": "1984 (ombi la hati miliki ya kite inayojazwa hewa)",
+      "place": "Ufaransa; maendeleo ya kimataifa ya baadaye",
+      "overview": [
+        "Usafiri wa majini kwa nguvu ya kite una vitangulizi mbalimbali. Mwaka 1984 ndugu wa Ufaransa Bruno na Dominique Legaignoux waliwasilisha ombi la hati miliki ya kite inayojazwa hewa iliyosaidia kutatua tatizo la kuirusha tena kutoka majini. Vifaa vya kibiashara vilionekana miaka ya 1990 na miundo ya mashindano ikapanuka duniani."
+      ],
+      "rules": [
+        "Washiriki hutumia kite inayovuta ili kusonga juu ya maji kwa ubao. Mbio, mtindo huru na kuteleza kwenye mawimbi zina miundo tofauti. Mafunzo ya kitaaluma na hali zinazofaa ni muhimu kwa usalama."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Ombi la hati miliki ya kite inayojazwa hewa"
+        ],
+        [
+          "1997",
+          "Vifaa vya kibiashara vya Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "sw": {
+      "title": "Kupiga mbizi bila kifaa cha kupumulia",
+      "date": "Mizizi ya kale; 1992 (kuanzishwa kwa AIDA)",
+      "place": "Mediterania, Asia Mashariki, Pasifiki na maeneo mengine",
+      "overview": [
+        "Kupiga mbizi kwa kushikilia pumzi kumetumika kwa muda mrefu kuvuna, kuvua samaki na shughuli nyingine za vitendo katika tamaduni nyingi. Majaribio ya rekodi na mashindano yaliyopangwa katika karne ya 20 yaligeuza sehemu za mapokeo hayo kuwa mchezo wa ushindani. AIDA ilianzishwa mwaka 1992 kuendeleza kanuni na usimamizi."
+      ],
+      "rules": [
+        "Taaluma za bwawani hupima muda au umbali; za kina hupima kina kwa kanuni maalumu. Kupiga mbizi kwa kushikilia pumzi kuna hatari ya kupoteza fahamu na kuzama, na kamwe kusifanywe peke yako; usimamizi wa usalama uliofunzwa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "AIDA yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "sw": {
+      "title": "Kuteleza kwa ubao wenye magurudumu",
+      "date": "Miaka ya 1950",
+      "place": "California, Marekani",
+      "overview": [
+        "Skateboarding ilikua kutokana na majaribio ya mbao zenye magurudumu na utamaduni wa kuteleza kwenye mawimbi wa California. Watelezaji walitaka kuiga hisia za kuteleza kwenye mawimbi wakiwa nchi kavu. Hakuna mvumbuzi mmoja aliyethibitishwa. Mbao za kibiashara, magurudumu yaliyoboreshwa na viwanja maalumu vilisaidia kuufanya mchezo uwe wa kimataifa."
+      ],
+      "rules": [
+        "Mashindano ya street na park huthamini mienendo iliyodhibitiwa, ugumu na utekelezaji. Skateboarding iliingia Olimpiki za Tokyo 2020 zilizofanyika mwaka 2021."
+      ],
+      "timeline": [
+        [
+          "1950s",
+          "Maendeleo ya awali ya kibiashara"
+        ],
+        [
+          "2021",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "sw": {
+      "title": "Kupanda milima",
+      "date": "1786 (upandaji wa kihistoria)",
+      "place": "Mont Blanc, Alps",
+      "overview": [
+        "Watu walipanda milima kwa madhumuni ya vitendo na kitamaduni kabla ya upandaji wa burudani. Jacques Balmat na Michel-Gabriel Paccard walifikia kilele cha Mont Blanc mwaka 1786, hatua muhimu ya uchunguzi wa Alps. Karne ya 19 ilishuhudia kuanzishwa kwa vilabu, ikiwemo Alpine Club mwaka 1857, vilivyosaidia kueneza shughuli hiyo."
+      ],
+      "rules": [
+        "Upandaji milima unachanganya kusafiri katika ardhi ya milima, urambazaji na kupanda. Hauna muundo mmoja wa mashindano wa kimataifa. Hali ya hewa, mwinuko na ardhi huleta hatari kubwa zinazohitaji mafunzo na uamuzi wa kitaaluma."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Upandaji wa kwanza wa Mont Blanc uliorekodiwa"
+        ],
+        [
+          "1857",
+          "Alpine Club yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "sw": {
+      "title": "Kupanda miamba kwa mashindano",
+      "date": "1985 (hatua ya mashindano)",
+      "place": "Bardonecchia, Italia",
+      "overview": [
+        "Sport climbing ilikua kutoka upandaji miamba kwa kusisitiza zaidi uwezo wa kimichezo na njia sanifu. Tukio la SportRoccia la 1985 lilikuwa hatua ya mabadiliko katika mashindano ya kimataifa. Kuta bandia baadaye ziliwezesha mashindano yenye hali zinazofanana bila kutegemea ardhi asilia."
+      ],
+      "rules": [
+        "Lead hupima umbali uliofikiwa kwenye njia; speed hulinganisha muda; bouldering hupima kukamilisha njia fupi. Kila taaluma ina alama na viwango vyake vya usalama."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Shindano la SportRoccia"
+        ],
+        [
+          "2021",
+          "Mwanzo katika Olimpiki za Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "sw": {
+      "title": "Bouldering (kupanda miamba mifupi)",
+      "date": "1998 (utambuzi rasmi wa mashindano)",
+      "place": "Jumuiya ya kimataifa ya upandaji; mizizi ya awali Ulaya na Marekani",
+      "overview": [
+        "Bouldering ilianza kama upandaji wa njia fupi za miamba, kwa mafunzo na kama shughuli yenyewe. Asili yake haiwezi kuhusishwa na mtu mmoja. Mashindano ya kimataifa yaliitambua kama taaluma tofauti mwaka 1998, yakifuatiwa na matukio ya Kombe la Dunia mwaka 1999."
+      ],
+      "rules": [
+        "Wanariadha hujaribu njia fupi zenye changamoto zinazoitwa problems. Alama huzingatia njia zilizokamilishwa, sehemu za kati za kushika na majaribio kulingana na muundo. Mikeka na usimamizi unaofaa hupunguza hatari ya majeraha lakini hauiondoi."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Utambuzi rasmi wa mashindano"
+        ],
+        [
+          "1999",
+          "Matukio ya kwanza ya Kombe la Dunia la bouldering"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "sw": {
+      "title": "Kuruka kwa parachuti",
+      "date": "1797 (hatua ya parachuti iliyorekodiwa)",
+      "place": "Paris, Ufaransa",
+      "overview": [
+        "André-Jacques Garnerin alifanya mteremko wa kihistoria kwa parachuti kutoka puto tarehe 22 Oktoba 1797. Hii ilikuwa hatua ya historia ya parachuti, si mwanzo wa skydiving ya kisasa ya mashindano. Katika karne ya 20 teknolojia ya anga na parachuti iliwezesha taaluma za burudani na michezo zilizopangwa."
+      ],
+      "rules": [
+        "Taaluma za mashindano zinajumuisha kutua kwa usahihi, kuruka kwa mpangilio wa kikundi na matukio ya kisanaa. Shughuli ina hatari kubwa na inahitaji mafunzo yaliyothibitishwa, vifaa vinavyofaa na kufuata kanuni za anga."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Mteremko uliorekodiwa wa Garnerin"
+        ],
+        [
+          "20th century",
+          "Maendeleo ya mchezo wa parachuti uliopangwa"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "sw": {
+      "title": "Kuruka kwa bawa laini (paragliding)",
+      "date": "Miaka ya 1970 (maendeleo ya kisasa)",
+      "place": "Ulaya, hasa Ufaransa; mizizi ya teknolojia ya kimataifa",
+      "overview": [
+        "Paragliding ilitokana na teknolojia ya parachuti na majaribio ya kuruka huru kwa mtu binafsi. Miaka ya 1970 na miongo iliyofuata, mabawa yanayojazwa hewa yaliyoboreshwa yaliwezesha shughuli kukua bila kutegemea mchezo wa kawaida wa parachuti. Vilabu na mashirika ya kimataifa yalihimiza mafunzo na mashindano."
+      ],
+      "rules": [
+        "Marubani huruka kwa mabawa mepesi yanayopinda bila injini. Miundo ya mashindano inajumuisha safari za masafa na matukio ya usahihi. Tathmini ya hali ya hewa, mafunzo yenye sifa na matumizi ya anga yanayodhibitiwa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Maendeleo ya haraka ya kuruka huru kwa kisasa"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "sw": {
+      "title": "Kuruka kwa bawa la kuning'inia",
+      "date": "Miaka ya 1960–1970",
+      "place": "Australia, Marekani na vituo vingine vya maendeleo",
+      "overview": [
+        "Hang gliding ina mizizi katika majaribio ya awali ya anga. Katikati ya karne ya 20 miundo mipya ya mabawa yanayopinda ilifanya vyombo vyepesi vya kuruka vya mtu binafsi viwe vya vitendo zaidi. John Dickenson alikuwa miongoni mwa waanzilishi muhimu. Shughuli ilienea kimataifa miaka ya 1970."
+      ],
+      "rules": [
+        "Hang glider ni chombo cha anga kisicho na injini, kwa kawaida hudhibitiwa kwa kuhamisha uzito wa rubani. Mashindano yanaweza kuhusisha umbali na kazi za kuruka masafa. Kuruka kunahitaji mafunzo maalumu na hali zinazofaa."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Maendeleo ya hang glider za kisasa"
+        ],
+        [
+          "1970s",
+          "Kuenea kimataifa"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "sw": {
+      "title": "Kuruka kwa parachuti kutoka vitu vilivyowekwa (BASE)",
+      "date": "1978 (kuenea kwa kisasa)",
+      "place": "California, Marekani",
+      "overview": [
+        "BASE jumping ilikua kutokana na kushuka kwa parachuti kutoka vitu vilivyowekwa badala ya ndege. Mifano ya awali ilitangulia harakati za kisasa. Filamu za Carl Boenish zilizorekodi miruko California mwaka 1978 zilisaidia kuifanya shughuli ijulikane na kuunda utambulisho wake."
+      ],
+      "rules": [
+        "Jina linarejelea majengo, antena, madaraja na maumbo ya ardhi. Tofauti na mchezo wa kawaida wa parachuti, shughuli hii ina hatari kubwa sana na vikwazo vya kisheria. Maelezo haya ya kihistoria si mwongozo wa vitendo."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish arekodi taaluma inayoibuka"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "sw": {
+      "title": "Kuteleza kwa ubao kwenye mchanga",
+      "date": "Katikati hadi mwishoni mwa karne ya 20 (maendeleo ya kisasa)",
+      "place": "Marekani, Amerika Kusini na maeneo mengine",
+      "overview": [
+        "Kuteleza chini ya miteremko ya mchanga kuna asili isiyo na uhakika. Madai ya sandboarding ya kale hayajathibitishwa. Kuteleza kwa ubao kwenye matuta ya mchanga kulikua katika maeneo mbalimbali katika karne ya 20, ikiwemo kusini-magharibi mwa Marekani, na baadaye kukapata umaarufu Amerika Kusini na kwingineko."
+      ],
+      "rules": [
+        "Washiriki huteremka miteremko ya mchanga kwa mbao maalumu. Matukio yaliyopangwa yanaweza kupima kasi au mienendo kwa kanuni za mahali. Joto, ardhi na kuanguka ni hatari muhimu."
+      ],
+      "timeline": [
+        [
+          "1960s–1970s",
+          "Ukuaji wa shughuli ya kisasa ya burudani"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
+  },
+  "Slacklining": {
+    "sw": {
+      "title": "Kutembea kwenye utepe unaonyumbulika",
+      "date": "Mwanzoni mwa miaka ya 1980",
+      "place": "Yosemite, California, Marekani",
+      "overview": [
+        "Slacklining iliibuka katika jamii za wapanda miamba za Yosemite kama mazoezi tofauti kwenye utepe unaonyumbulika. Tofauti na kutembea kwenye kamba iliyokazwa, utepe husogea chini ya mwanariadha. Matumizi ya burudani yalienea bustanini, katika elimu na miundo maalumu ya mashindano."
+      ],
+      "rules": [
+        "Taaluma zinajumuisha mizani na tricklining, kwa umbali au maonyesho yanayohukumiwa kulingana na muundo. Highlining ni aina tofauti yenye hatari kubwa inayohitaji utaalamu na mifumo ya usalama."
+      ],
+      "timeline": [
+        [
+          "Early 1980s",
+          "Kuibuka kwa slacklining kama shughuli huru"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "sw": {
+      "title": "Mbio za magari ya Formula",
+      "date": "1950",
+      "place": "Silverstone, Uingereza (duru ya kwanza ya ubingwa wa F1)",
+      "overview": [
+        "Mbio za Formula zilitokana na mashindano ya awali ya Grand Prix na hutumia kanuni za kiufundi zinazofafanua magari yanayoruhusiwa. FIA ilizindua ubingwa wa dunia wa Formula One mwaka 1950. Formula nyingine baadaye zilitoa viwango tofauti vya mashindano na njia za kukuza madereva."
+      ],
+      "rules": [
+        "Madereva hushindana kwa magari maalumu ya kiti kimoja kwenye saketi zinazodhibitiwa. Matokeo hutegemea nafasi ya kumaliza; kanuni za kiufundi na michezo hutawala kila mfululizo."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Ubingwa wa kwanza wa dunia wa Formula One"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "sw": {
+      "title": "Mbio za rally",
+      "date": "1911 (hatua ya Monte Carlo)",
+      "place": "Monaco na Ulaya",
+      "overview": [
+        "Rally za awali zilichanganya urambazaji na safari kati ya vituo vya ukaguzi. Monte Carlo Rally ya kwanza ya 1911 ikawa hatua muhimu. Hatua maalumu zenye kipimo cha muda zilizoanzishwa miongo iliyofuata zilielekeza mashindano kwenye kasi katika barabara zilizodhibitiwa, na ubingwa wa kimataifa ukakua."
+      ],
+      "rules": [
+        "Dereva na msaidizi wake hushirikiana katika hatua zenye kipimo cha muda. Jumla ndogo zaidi ya muda, pamoja na adhabu, kwa kawaida huamua mshindi. Kuendesha kwa mashindano kunapaswa kufanywa katika njia zilizoidhinishwa."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Monte Carlo Rally ya kwanza"
+        ],
+        [
+          "1953",
+          "Ubingwa wa awali wa kimataifa wa rally wa FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "sw": {
+      "title": "Mbio za kart",
+      "date": "Miaka ya 1950",
+      "place": "Marekani",
+      "overview": [
+        "Karting ya kisasa ilikua kutokana na magari madogo ya injini yaliyojengwa na wapenda michezo Marekani miaka ya 1950. Saketi maalumu na madaraja yaliyopangwa baadaye yalifanya karting iwe aina inayofikika ya mashindano ya magari. Ikawa mazingira muhimu ya mafunzo kwa madereva wengi wa saketi."
+      ],
+      "rules": [
+        "Madereva hushindana kwa magari mepesi yaliyo wazi kwenye saketi maalumu. Madaraja hutofautiana kwa umri, injini na vipimo vya kiufundi; mbio hufuata kanuni za michezo na usalama."
+      ],
+      "timeline": [
+        [
+          "1950s",
+          "Maendeleo ya kart za kisasa"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "sw": {
+      "title": "Drifting (utelezi wa gari unaodhibitiwa)",
+      "date": "Miaka ya 1970 (mizizi ya Japani); 2017 (hatua ya FIA)",
+      "place": "Japani",
+      "overview": [
+        "Drifting ilikua kutokana na utamaduni wa magari wa Japani na kugeuka kuwa mashindano yanayohukumiwa. Matukio ya kitaaluma yaliihamisha kwenye maeneo yanayodhibitiwa na mifululizo ya kimataifa ikapanua hadhira yake. Mwaka 2017 FIA ilianzisha kanuni za pamoja na Intercontinental Drifting Cup yake ya kwanza Tokyo."
+      ],
+      "rules": [
+        "Waamuzi hutathmini uendeshaji wa kuteleza pembeni kwa udhibiti kwa vigezo kama njia, pembe na utekelezaji. Mashindano ya mmoja na jozi yana kanuni maalumu; shughuli haipaswi kufanywa barabara za umma."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Mizizi ya Japani"
+        ],
+        [
+          "2017",
+          "FIA Intercontinental Drifting Cup ya kwanza"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "sw": {
+      "title": "Motocross",
+      "date": "1957 (ubingwa wa dunia)",
+      "place": "Ulaya",
+      "overview": [
+        "Motocross ilikua kutoka mashindano ya awali ya pikipiki nje ya barabara. Matukio ya kimataifa ya timu yalisaidia kueneza taaluma baada ya Vita vya Pili vya Dunia. Ubingwa wa Ulaya wa 500cc ulipata hadhi ya ubingwa wa dunia mwaka 1957, ukifuatiwa na daraja la 250cc mwaka 1962."
+      ],
+      "rules": [
+        "Waendesha pikipiki hushindana kwenye saketi zilizofungwa nje ya barabara zenye ardhi isiyo sawa na vikwazo. Matokeo hutegemea nafasi za kumaliza na pointi za ubingwa. Vifaa vya kujikinga na maeneo yanayodhibitiwa ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Ubingwa wa dunia wa 500cc"
+        ],
+        [
+          "1962",
+          "Ubingwa wa dunia wa 250cc"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "sw": {
+      "title": "Mbio za pikipiki kwenye saketi",
+      "date": "1949 (ubingwa wa dunia wa Grand Prix)",
+      "place": "Ulaya",
+      "overview": [
+        "Mbio za barabarani ziliibuka pamoja na uhandisi wa awali wa pikipiki. Matukio yaliyopangwa yalikua kuwa mashindano ya kimataifa ya Grand Prix, na FIM ilizindua ubingwa wake wa dunia mwaka 1949. Madaraja ya kiufundi na saketi maalumu baadaye yaliunda mbio za kisasa za pikipiki."
+      ],
+      "rules": [
+        "Waendesha hushindana kwa idadi maalumu ya mizunguko au umbali. Madaraja ya kiufundi, mchujo na kanuni za usalama hutawala mashindano. Grand Prix za kisasa na ubingwa wa pikipiki za uzalishaji ni miundo tofauti."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Uzinduzi wa ubingwa wa dunia wa Grand Prix wa mbio za pikipiki"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "sw": {
+      "title": "Speedway ya pikipiki",
+      "date": "1936 (fainali ya kwanza ya dunia)",
+      "place": "Wembley, London, Uingereza; mizizi ya awali ya kimataifa",
+      "overview": [
+        "Speedway ya pikipiki ilikua kutokana na mbio kwenye njia za udongo katika nchi kadhaa mwanzoni mwa karne ya 20. Mashindano yaliyopangwa viwanjani yalienea, na Wembley ikaandaa fainali rasmi ya kwanza ya dunia mwaka 1936. Ubingwa wa kimataifa ulikua ukitumia pikipiki maalumu na mbio fupi za duara."
+      ],
+      "rules": [
+        "Waendesha hushindana katika mbio fupi kwenye njia za mviringo zenye uso usioshikamana. Pointi hutolewa kwa mpangilio wa kumaliza, na miundo ya ubingwa huunganisha mbio kadhaa."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Fainali rasmi ya kwanza ya dunia Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "sw": {
+      "title": "Mbio za kuongeza kasi (drag racing)",
+      "date": "1951 (kuanzishwa kwa NHRA)",
+      "place": "Marekani",
+      "overview": [
+        "Drag racing ilikua kutokana na mashindano ya kuongeza kasi na utamaduni wa hot rod wa Marekani. Wally Parks alianzisha NHRA mwaka 1951 kupanga mashindano yanayodhibitiwa na kuhimiza viwango vya usalama. Njia maalumu na madaraja ya kiufundi yalisaidia kugeuza mashindano yasiyo rasmi kuwa mchezo unaotambuliwa."
+      ],
+      "rules": [
+        "Magari hushindana kwa kuongeza kasi katika mstari ulionyooka kwa umbali maalumu. Mifumo ya muda hurekodi utendaji na kuamua matokeo kwa kanuni za kila daraja. Mbio lazima zifanyike kwenye njia zilizoidhinishwa."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "NHRA yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "sw": {
+      "title": "Mbio za magari za ustahimilivu",
+      "date": "1923 (hatua ya Le Mans)",
+      "place": "Le Mans, Ufaransa",
+      "overview": [
+        "Mbio za ustahimilivu hujaribu utendaji wa muda mrefu na utegemevu wa mashine badala ya kasi pekee. Mashindano ya kwanza ya Saa 24 za Le Mans yalifanyika tarehe 26–27 Mei 1923. Tukio hilo na ubingwa unaohusiana baadaye vilihimiza maendeleo ya uimara wa magari, ufanisi na mkakati wa timu."
+      ],
+      "rules": [
+        "Timu hulenga kumaliza umbali mkubwa zaidi katika muda maalumu kwa kanuni za daraja. Mabadiliko ya madereva, kusimama pit, utegemevu na usimamizi wa mbio huathiri matokeo."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Saa 24 za kwanza za Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "sw": {
+      "title": "Trials za pikipiki",
+      "date": "1964 (changamoto ya kimataifa); 1975 (ubingwa wa dunia)",
+      "place": "Ulaya, hasa Uingereza",
+      "overview": [
+        "Trials za pikipiki zilikua kutoka majaribio ya awali ya utegemevu wa mashine na udhibiti wa mwendesha katika ardhi ngumu. Changamoto ya kimataifa ilianzishwa mwaka 1964 na baadaye ikawa ubingwa wa Ulaya. Hadhi ya ubingwa wa dunia ilifuata mwaka 1975."
+      ],
+      "rules": [
+        "Waendesha huvuka sehemu zenye vikwazo zilizowekwa alama wakisisitiza mizani na udhibiti badala ya kasi. Pointi za adhabu hutolewa kwa makosa kama kugusa ardhi kwa mguu kulingana na kanuni."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Changamoto ya kimataifa yaanzishwa"
+        ],
+        [
+          "1975",
+          "Ubingwa wa dunia wa FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
+  },
+  "Road cycling": {
+    "sw": {
+      "title": "Mbio za baiskeli barabarani",
+      "date": "1896 (hatua ya Olimpiki)",
+      "place": "Ulaya; Athens, Ugiriki (Olimpiki)",
+      "overview": [
+        "Mbio za baiskeli barabarani ziliibuka kutoka mashindano ya baiskeli ya karne ya 19. Kadiri miundo ya baiskeli na barabara ilivyoboreshwa, mbio za masafa marefu zilipata umaarufu. Mchezo ulionekana katika Olimpiki za kwanza za kisasa mwaka 1896, na miundo ya ubingwa wa kimataifa ikakua baada ya kuanzishwa kwa UCI mwaka 1900."
+      ],
+      "rules": [
+        "Mbio za barabarani huthamini ustahimilivu, mbinu na nafasi ndani ya kundi. Time trial hulinganisha muda wa mtu mmoja au timu katika njia maalumu. Mbio za hatua huunganisha matokeo ya siku kadhaa."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "1900",
+          "UCI yaanzishwa"
+        ],
+        [
+          "1921",
+          "Ubingwa wa kwanza wa dunia wa UCI wa baiskeli barabarani kwa wasio wataalamu"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "sw": {
+      "title": "Mbio za baiskeli kwenye velodrome",
+      "date": "1893 (hatua ya ubingwa wa dunia)",
+      "place": "Chicago, Marekani; mizizi ya awali Ulaya na Marekani",
+      "overview": [
+        "Mbio za baiskeli kwenye track zilikua kutoka mashindano kwenye njia maalumu za mviringo. Ubingwa wa dunia wa 1893 Chicago ulikuwa hatua kuu ya kimataifa. Mchezo uliingia Olimpiki za kisasa mwaka 1896 na kukuza taaluma za kasi na ustahimilivu."
+      ],
+      "rules": [
+        "Waendesha hushindana kwenye velodrome yenye mwinuko kwa baiskeli maalumu. Sprint, pursuit, mbio za pointi na matukio mengine hujaribu mchanganyiko tofauti wa kasi, ustahimilivu na mbinu."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Ubingwa wa dunia wa track Chicago"
+        ],
+        [
+          "1896",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "sw": {
+      "title": "Baiskeli za milimani",
+      "date": "Miaka ya 1970 (maendeleo ya kisasa); 1990 (ubingwa wa UCI)",
+      "place": "California, Marekani; mapokeo mapana ya kuendesha nje ya barabara",
+      "overview": [
+        "Kuendesha baiskeli nje ya barabara kulitangulia baiskeli ya kisasa ya milimani. Miaka ya 1970 jamii za waendesha California zilisaidia kuunda baiskeli maalumu kwa ardhi ngumu. Mashindano ya kimataifa yalipanuka, ubingwa wa kwanza wa dunia wa UCI ukafanyika Durango mwaka 1990 na mwanzo wa Olimpiki ukafuata mwaka 1996."
+      ],
+      "rules": [
+        "Cross-country huchanganya kupanda na kushuka kwenye ardhi mbalimbali. Downhill husisitiza kushuka kwa kipimo cha muda, huku miundo kama enduro ikiunganisha sehemu kadhaa kwa kanuni tofauti."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Maendeleo ya baiskeli za kisasa za milimani"
+        ],
+        [
+          "1990",
+          "Ubingwa wa dunia wa UCI Durango"
+        ],
+        [
+          "1996",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "sw": {
+      "title": "Mbio za BMX",
+      "date": "Miaka ya 1970; 2008 (mwanzo katika Olimpiki)",
+      "place": "California, Marekani",
+      "overview": [
+        "Bicycle motocross iliibuka vijana walipoiga mbio za pikipiki kwa baiskeli kwenye njia za udongo. Vilabu vilivyopangwa na baiskeli ndogo maalumu vilisaidia kuanzisha BMX kama taaluma huru ya mashindano. Iliingia Olimpiki mjini Beijing mwaka 2008."
+      ],
+      "rules": [
+        "Waendesha hushindana pamoja kwenye njia fupi zenye miteremko ya zamu na miruko. Kuongeza kasi, mizani na udhibiti huathiri nafasi ya kumaliza. Vifaa vya kujikinga vinahitajika kwa mujibu wa kanuni."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Maendeleo ya mbio za BMX zilizopangwa"
+        ],
+        [
+          "2008",
+          "Mwanzo katika Olimpiki mjini Beijing"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "sw": {
+      "title": "BMX ya mtindo huru",
+      "date": "Mwishoni mwa miaka ya 1970–1980; 2017 (ubingwa wa UCI)",
+      "place": "Marekani",
+      "overview": [
+        "BMX freestyle ilikua kutoka kwa waendesha waliokuwa wakichunguza mienendo zaidi ya mbio za BMX. Kuendesha mitaani, rampu na viwanja maalumu kulihimiza mitindo mipya. UCI ilianzisha ubingwa wa kimataifa mwaka 2017; muundo wa park uliingia Olimpiki za Tokyo 2020 zilizofanyika mwaka 2021."
+      ],
+      "rules": [
+        "Mashindano ya mtindo huru hutathmini mfululizo wa mienendo kwa vigezo kama ugumu, utekelezaji na ubunifu. Park hutumia rampu na vikwazo, huku aina nyingine zikijumuisha flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Hatua ya ubingwa wa dunia wa UCI"
+        ],
+        [
+          "2021",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
   }
 }
