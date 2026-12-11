@@ -1926,5 +1926,913 @@
         ]
       ]
     }
+  },
+  "Slacklining": {
+    "fil": {
+      "title": "Slacklining",
+      "date": "Unang bahagi ng dekada 1980",
+      "place": "Yosemite, California, Estados Unidos",
+      "overview": [
+        "Lumitaw ang slacklining mula sa mga komunidad ng climber sa Yosemite bilang natatanging aktibidad sa flexible na strap. Hindi tulad ng tradisyonal na tightrope walking, gumagalaw ang elastikong linya sa ilalim ng atleta. Lumawak ang rekreasyonal na paggamit nito sa mga parke, institusyong pang-edukasyon at espesyal na paligsahan."
+      ],
+      "rules": [
+        "Kabilang sa mga disiplina ang pagbabalanse at tricklining, na sinusukat sa distansiya o hinuhusgahang pagtatanghal depende sa format. Ang highlining ay hiwalay na bersiyong may mataas na panganib na nangangailangan ng espesyal na kasanayan at sistema ng kaligtasan."
+      ],
+      "timeline": [
+        [
+          "Unang bahagi ng dekada 1980",
+          "Paglitaw ng slacklining bilang hiwalay na aktibidad"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "fil": {
+      "title": "Karera ng formula",
+      "date": "1950",
+      "place": "Silverstone, United Kingdom (unang round ng kampeonato ng F1)",
+      "overview": [
+        "Umunlad ang formula racing mula sa mga unang paligsahan ng Grand Prix at gumagamit ng teknikal na regulasyon na nagtatakda kung aling mga sasakyan ang kwalipikado. Inilunsad ng FIA ang pandaigdigang kampeonato ng Formula One noong 1950. Nagbigay ang ibang formula ng iba't ibang antas ng paligsahan at landas para sa pag-unlad ng mga driver."
+      ],
+      "rules": [
+        "Nakikipagkarera ang mga driver sa espesyal na sasakyang may isang upuan sa kontroladong circuit. Nakabatay ang resulta sa posisyon sa pagtatapos, ayon sa teknikal at pampalakasan na regulasyon ng bawat serye."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Unang pandaigdigang kampeonato ng Formula One"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "fil": {
+      "title": "Rally",
+      "date": "1911 (mahalagang yugto ng Monte Carlo)",
+      "place": "Monaco at Europa",
+      "overview": [
+        "Pinagsama ng mga unang rally ang navigasyon at paglalakbay sa pagitan ng mga checkpoint. Naging mahalagang yugto ang unang Monte Carlo Rally noong 1911. Ang mga special stage na may takdang oras na ipinakilala sa mga sumunod na dekada ay nagbigay-diin sa bilis sa kontroladong kalsada, at umunlad ang pandaigdigang kampeonato."
+      ],
+      "rules": [
+        "Nagtutulungan ang driver at co-driver sa mga stage na may sinusukat na oras. Karaniwang nananalo ang may pinakamababang kabuuang oras, kabilang ang mga penalty. Dapat isagawa ang kompetitibong pagmamaneho sa awtorisadong ruta."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Unang Monte Carlo Rally"
+        ],
+        [
+          "1953",
+          "Maagang pandaigdigang rally championship ng FIA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "fil": {
+      "title": "Karting",
+      "date": "Dekada 1950",
+      "place": "Estados Unidos",
+      "overview": [
+        "Umunlad ang makabagong karting mula sa maliliit na de-motor na sasakyang ginawa ng mga mahilig sa Estados Unidos noong dekada 1950. Ang espesyal na circuit at organisadong mga klase ay nagbigay-daan sa mas madaling paglahok sa motorsport. Naging mahalagang lugar ito ng pagsasanay para sa maraming circuit racer."
+      ],
+      "rules": [
+        "Nakikipagpaligsahan ang mga driver sa magagaan at bukas na sasakyan sa nakatalagang circuit. Nag-iiba ang mga klase ayon sa edad, makina at teknikal na espesipikasyon; sinusunod ang mga tuntunin ng isport at kaligtasan."
+      ],
+      "timeline": [
+        [
+          "dekada 1950",
+          "Pag-unlad ng makabagong kart"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "fil": {
+      "title": "Drifting",
+      "date": "Dekada 1970 (pinagmulan sa Japan); 2017 (mahalagang yugto ng FIA)",
+      "place": "Japan",
+      "overview": [
+        "Umunlad ang drifting mula sa kultura ng sasakyan sa Japan at naging paligsahang hinuhusgahan. Inilipat ng propesyonal na event ang aktibidad sa kontroladong lugar at pinalawak ng pandaigdigang serye ang madla nito. Noong 2017 ipinakilala ng FIA ang pinag-isang regulasyon at unang Intercontinental Drifting Cup sa Tokyo."
+      ],
+      "rules": [
+        "Sinusuri ng mga hurado ang kontroladong patagilid na pagmamaneho batay sa linya, anggulo at pagpapatupad. May tiyak na tuntunin ang solo at tandem competitions; hindi dapat isagawa ang aktibidad sa pampublikong kalsada."
+      ],
+      "timeline": [
+        [
+          "dekada 1970",
+          "Pinagmulan sa Japan"
+        ],
+        [
+          "2017",
+          "Unang FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "fil": {
+      "title": "Motocross",
+      "date": "1957 (kampeonato sa mundo)",
+      "place": "Europa",
+      "overview": [
+        "Umunlad ang motocross mula sa mga unang paligsahan ng motorsiklo sa hindi sementadong ruta. Nakatulong ang pandaigdigang mga event ng koponan sa paglaganap ng disiplina pagkatapos ng Ikalawang Digmaang Pandaigdig. Naging kampeonato sa mundo ang European 500cc championship noong 1957, sinundan ng kategoryang 250cc noong 1962."
+      ],
+      "rules": [
+        "Nakikipagkarera ang mga rider sa saradong off-road circuit na may hindi pantay na lupain at hadlang. Nakabatay ang resulta sa posisyon sa pagtatapos at puntos sa kampeonato. Mahalaga ang proteksiyon na kagamitan at kontroladong lugar."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Kampeonato sa mundo ng 500cc"
+        ],
+        [
+          "1962",
+          "Kampeonato sa mundo ng 250cc"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "fil": {
+      "title": "Karera ng motorsiklo sa kalsada",
+      "date": "1949 (pandaigdigang kampeonato ng Grand Prix)",
+      "place": "Europa",
+      "overview": [
+        "Lumitaw ang road racing kasabay ng maagang pag-unlad ng inhinyeriya ng motorsiklo. Naging pandaigdigang paligsahan ng Grand Prix ang organisadong mga event, at inilunsad ng FIM ang kampeonato sa mundo noong 1949. Humubog sa makabagong karera ang teknikal na mga klase at nakatalagang circuit."
+      ],
+      "rules": [
+        "Nakikipagpaligsahan ang mga rider sa takdang bilang ng lap o distansiya. Pinamamahalaan ng teknikal na kategorya, qualifying at tuntunin ng kaligtasan ang paligsahan. Magkaibang format ang makabagong Grand Prix at mga kampeonatong nakabatay sa production motorcycle."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Inilunsad ang Road Racing World Championship Grand Prix"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "fil": {
+      "title": "Motorcycle speedway",
+      "date": "1936 (unang pandaigdigang final)",
+      "place": "Wembley, London, United Kingdom; mas naunang pandaigdigang ugat",
+      "overview": [
+        "Umunlad ang motorcycle speedway mula sa karera sa dirt track sa ilang bansa noong unang bahagi ng ika-20 siglo. Lumaganap ang organisadong paligsahan sa stadium, at ginanap sa Wembley ang unang opisyal na pandaigdigang final noong 1936. Umunlad ang mga kampeonato sa espesyal na motorsiklo at maiikling oval na karera."
+      ],
+      "rules": [
+        "Nakikipagpaligsahan ang mga rider sa maiikling heat sa oval track na may maluwag na ibabaw. Ibinibigay ang puntos ayon sa pagkakasunod-sunod ng pagtatapos, at pinagsasama ang maraming heat sa kampeonato."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Unang opisyal na pandaigdigang final sa Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "fil": {
+      "title": "Drag racing",
+      "date": "1951 (pagtatatag ng NHRA)",
+      "place": "Estados Unidos",
+      "overview": [
+        "Umunlad ang drag racing mula sa mga paligsahan sa acceleration sa Amerika at kulturang hot rod. Itinatag ni Wally Parks ang NHRA noong 1951 upang mag-organisa ng kontroladong paligsahan at itaguyod ang pamantayan ng kaligtasan. Nakatulong ang mga nakatalagang drag strip at teknikal na klase upang maging kinikilalang isport ang impormal na paligsahan."
+      ],
+      "rules": [
+        "Nagpapaligsahan ang mga sasakyan sa tuwid na acceleration sa takdang distansiya. Itinatala ng sistema ng oras ang pagganap at itinatakda ang resulta ayon sa tuntunin ng kategorya. Dapat ganapin ang karera sa awtorisadong drag strip."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Itinatag ang NHRA"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "fil": {
+      "title": "Karera ng tibay",
+      "date": "1923 (mahalagang yugto ng Le Mans)",
+      "place": "Le Mans, France",
+      "overview": [
+        "Sinusubok ng endurance racing ang tuloy-tuloy na pagganap at pagiging maaasahan ng makina sa halip na bilis lamang. Ginanap ang unang 24 Hours of Le Mans noong 26–27 Mayo 1923. Sa paglipas ng panahon, hinikayat ng event at kaugnay na kampeonato ang pag-unlad sa tibay ng sasakyan, efficiency at estratehiya ng koponan."
+      ],
+      "rules": [
+        "Layunin ng koponan na makumpleto ang pinakamalayong distansiya sa takdang oras ayon sa tuntunin ng klase. Nakaaapekto sa resulta ang pagpapalit ng driver, pit stop, pagiging maaasahan at pamamahala ng karera."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Unang 24 Hours of Le Mans"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "fil": {
+      "title": "Motorcycle trials",
+      "date": "1964 (pandaigdigang challenge); 1975 (kampeonato sa mundo)",
+      "place": "Europa, lalo na ang Britain",
+      "overview": [
+        "Umunlad ang motorcycle trials mula sa mga unang pagsubok sa pagiging maaasahan ng makina at kontrol ng rider sa mahirap na lupain. Itinatag ang pandaigdigang challenge noong 1964 at kalaunan ay naging kampeonato sa Europa. Naging kampeonato sa mundo ito noong 1975."
+      ],
+      "rules": [
+        "Binabagtas ng mga rider ang minarkahang seksiyon ng mga hadlang, na nagbibigay-diin sa balanse at kontrol kaysa bilis. May penalty point para sa pagkakamali tulad ng pagdampi ng paa sa lupa ayon sa tuntunin."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Itinatag ang pandaigdigang challenge"
+        ],
+        [
+          "1975",
+          "Kampeonato sa mundo ng FIM"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
+  },
+  "Road cycling": {
+    "fil": {
+      "title": "Pagbibisikleta sa kalsada",
+      "date": "1896 (mahalagang yugto sa Olimpiyada)",
+      "place": "Europa; Athens, Greece (Olimpiyada)",
+      "overview": [
+        "Lumitaw ang road cycling mula sa karera ng bisikleta noong ika-19 na siglo. Habang gumaganda ang disenyo ng bisikleta at mga kalsada, lalong sumikat ang malalayuang paligsahan. Lumitaw ang road cycling sa unang makabagong Olimpiyada noong 1896 at umunlad ang pandaigdigang kampeonato matapos itatag ang UCI noong 1900."
+      ],
+      "rules": [
+        "Pinahahalagahan sa karera sa kalsada ang tibay, taktika at posisyon sa grupo. Inihahambing naman sa time trial ang oras ng indibidwal o koponan sa takdang ruta. Pinagsasama ng stage race ang resulta sa ilang araw."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang paglahok sa Olimpiyada"
+        ],
+        [
+          "1900",
+          "Itinatag ang UCI"
+        ],
+        [
+          "1921",
+          "Unang amateur road world championships ng UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "fil": {
+      "title": "Pagbibisikleta sa track",
+      "date": "1893 (mahalagang kampeonato sa mundo)",
+      "place": "Chicago, Estados Unidos; mas naunang ugat sa Europa at Amerika",
+      "overview": [
+        "Umunlad ang track cycling mula sa karera ng bisikleta sa espesyal na oval track. Ang kampeonato sa mundo sa Chicago noong 1893 ay mahalagang pandaigdigang yugto. Isinama ang track cycling sa makabagong Olimpiyada noong 1896 at bumuo ng sprint at endurance disciplines."
+      ],
+      "rules": [
+        "Nakikipagpaligsahan ang mga rider sa velodrome na may nakahilig na track gamit ang espesyal na bisikleta. Sinusubok ng sprint, pursuit, points race at ibang event ang iba't ibang kombinasyon ng bilis, tibay at taktika."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Track world championships sa Chicago"
+        ],
+        [
+          "1896",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "fil": {
+      "title": "Mountain biking",
+      "date": "Dekada 1970 (makabagong pag-unlad); 1990 (kampeonato sa mundo ng UCI)",
+      "place": "California, Estados Unidos; mas malawak na tradisyon ng off-road cycling",
+      "overview": [
+        "Nauna ang off-road cycling sa makabagong mountain bike. Noong dekada 1970 nakatulong ang mga komunidad ng rider sa California sa pagbuo ng espesyal na bisikleta para sa magaspang na lupain. Lumawak ang pandaigdigang paligsahan sa unang UCI mountain bike world championships sa Durango noong 1990 at unang Olimpiyada noong 1996."
+      ],
+      "rules": [
+        "Pinagsasama ng cross-country ang pag-akyat at pagbaba sa iba't ibang lupain. Binibigyang-diin ng downhill ang pagbaba na may sinusukat na oras, samantalang pinagsasama ng enduro ang ilang seksiyon sa ilalim ng sariling tuntunin."
+      ],
+      "timeline": [
+        [
+          "dekada 1970",
+          "Pag-unlad ng makabagong mountain bike"
+        ],
+        [
+          "1990",
+          "Kampeonato sa mundo ng UCI sa Durango"
+        ],
+        [
+          "1996",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "fil": {
+      "title": "Karera ng BMX",
+      "date": "Dekada 1970; 2008 (unang Olimpiyada)",
+      "place": "California, Estados Unidos",
+      "overview": [
+        "Lumitaw ang bicycle motocross nang tularan ng mga batang siklista ang karera ng motorsiklo sa dirt track. Nakatulong ang organisadong club at espesyal na maliit na bisikleta upang maitatag ang BMX bilang hiwalay na kompetitibong disiplina. Isinama ito sa Olimpiyada sa Beijing noong 2008."
+      ],
+      "rules": [
+        "Sabay-sabay na nakikipagkarera ang mga rider sa maikling ruta na may nakahilig na kurbada at lundagan. Nakaaapekto ang acceleration, balanse at kontrol sa posisyon sa pagtatapos. Kailangan ang proteksiyon na kagamitan ayon sa tuntunin."
+      ],
+      "timeline": [
+        [
+          "dekada 1970",
+          "Pag-unlad ng organisadong karera ng BMX"
+        ],
+        [
+          "2008",
+          "Unang Olimpiyada sa Beijing"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "fil": {
+      "title": "BMX freestyle",
+      "date": "Huling bahagi ng dekada 1970–1980; 2017 (kampeonato sa mundo ng UCI)",
+      "place": "Estados Unidos",
+      "overview": [
+        "Umunlad ang BMX freestyle mula sa mga rider na nagsisiyasat ng trick bukod sa karera ng BMX. Hinikayat ng street riding, ramp at espesyal na park ang mga bagong estilo. Ipinakilala ng UCI ang pandaigdigang kampeonato noong 2017; unang lumahok ang park format sa Olimpiyada sa Tokyo 2020, na ginanap noong 2021."
+      ],
+      "rules": [
+        "Sinusuri sa freestyle competition ang routine batay sa hirap, pagpapatupad at orihinalidad. Gumagamit ang park riding ng mga ramp at hadlang, samantalang kabilang sa ibang anyo ang flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Mahalagang kampeonato sa mundo ng UCI"
+        ],
+        [
+          "2021",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "fil": {
+      "title": "Cyclocross",
+      "date": "Unang bahagi ng ika-20 siglo; 1950 (kampeonato sa mundo ng UCI)",
+      "place": "France at Kanlurang Europa",
+      "overview": [
+        "Umunlad ang cyclocross sa Europa mula sa karera ng bisikleta sa labas ng regular na season sa mga bukid at magkahalong lupain. Kinailangan ng mga rider na umangkop sa putik, damo at hadlang sa halip na umasa sa sementadong kalsada. Nagbunga ang pandaigdigang organisasyon ng unang kampeonato sa mundo ng UCI sa Paris noong 1950."
+      ],
+      "rules": [
+        "Kinukumpleto ng mga rider ang paulit-ulit na lap sa circuit na may iba't ibang ibabaw at maaaring bumaba sa bisikleta upang makalampas sa hadlang. Nakabatay ang resulta sa posisyon sa karera; mahalaga ang kontrol at paulit-ulit na pagsisikap."
+      ],
+      "timeline": [
+        [
+          "Early ika-20 siglo",
+          "Pag-unlad ng cyclocross"
+        ],
+        [
+          "1950",
+          "Unang kampeonato sa mundo ng UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "fil": {
+      "title": "Gravel cycling",
+      "date": "Ika-21 siglo (makabagong paligsahan); 2022 (kampeonato sa mundo ng UCI)",
+      "place": "Estados Unidos at pandaigdigang pag-unlad; Veneto, Italy (2022)",
+      "overview": [
+        "Ang pagbibisikleta sa hindi sementadong kalsada ay kasingtanda ng road cycling. Lumitaw ang makabagong gravel competition bilang natatanging format sa pamamagitan ng endurance event sa magkahalong kalsada at pag-unlad ng espesyal na bisikleta. Ginanap ang unang gravel world championships ng UCI sa Italy noong 2022."
+      ],
+      "rules": [
+        "Pinagsasama ng gravel race ang hindi sementadong kalsada, mas makinis na ibabaw at iba't ibang distansiya. Binabalanse sa pagpili ng kagamitan ang efficiency, ginhawa at kontrol; maaaring magkaiba ang suporta at tuntunin ng mga event."
+      ],
+      "timeline": [
+        [
+          "ika-21 siglo",
+          "Paglawak ng makabagong gravel events"
+        ],
+        [
+          "2022",
+          "Unang gravel world championships ng UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "fil": {
+      "title": "Cycle speedway",
+      "date": "Dekada 1940–1950 (makabagong organisadong pag-unlad)",
+      "place": "Great Britain",
+      "overview": [
+        "Umunlad ang cycle speedway mula sa karera ng bisikleta na hango sa motorcycle speedway. Partikular itong naugnay sa mga community club sa Britain noong at pagkatapos ng Ikalawang Digmaang Pandaigdig. Nakatulong ang espesyal na track at organisadong liga upang maging kontroladong isport ang impormal na karera."
+      ],
+      "rules": [
+        "Nakikipagpaligsahan ang mga rider sa maiikling heat sa maliit na oval track na may maluwag na ibabaw. Karaniwang iisang gear at walang preno ang espesyal na bisikleta. Nagbibigay ng puntos ang posisyon sa pagtatapos ayon sa tuntunin."
+      ],
+      "timeline": [
+        [
+          "dekada 1940–dekada 1950",
+          "Pag-unlad ng mga club sa Britain at organisadong karera"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "fil": {
+      "title": "Mabilisang pagtakbo (sprint)",
+      "date": "1896 (mahalagang yugto sa makabagong Olimpiyada)",
+      "place": "Athens, Greece; sinaunang ugat sa buong mundo",
+      "overview": [
+        "Umiiral ang maiikling karera ng pagtakbo mula pa noong sinaunang panahon. Itinanghal ang 100 m at 400 m sa unang makabagong Olimpiyada noong 1896. Pinahusay ng pamantayang track, pamamaraan ng pagsisimula at elektronikong pagsukat ng oras ang paghahambing ng resulta."
+      ],
+      "rules": [
+        "Nakikipagkarera ang mga atleta sa maiikling distansiya, karaniwang 100, 200 o 400 metro sa labas. Ang oras ng pagtatapos ang nagtatakda ng resulta."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 m at 400 m sa makabagong Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "fil": {
+      "title": "Pagtakbo sa katamtamang distansiya",
+      "date": "1896 (mahalagang yugto sa Olimpiyada)",
+      "place": "Athens, Greece; makabagong tradisyon ng karera sa Britain at ibang lugar",
+      "overview": [
+        "Umunlad ang middle-distance running sa organisadong karera ng pagtakbo, kabilang ang mga karerang gumagamit ng imperial na sukat sa Britain. Isinama ang 800 m at 1500 m sa Olimpiyada noong 1896. Isinama ang pambabaeng 800 m noong 1928 at ibinalik noong 1960."
+      ],
+      "rules": [
+        "Pinagsasama ng karerang tulad ng 800 m at 1500 m ang bilis, tibay at taktikal na posisyon. Ang unang atletang legal na makarating sa finish ang nananalo."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "800 m at 1500 m ng kalalakihan sa Olimpiyada"
+        ],
+        [
+          "1928",
+          "Unang Olimpiyada ng pambabaeng 800 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "fil": {
+      "title": "Malayuang pagtakbo",
+      "date": "1912 (mahalagang yugto ng 5000 m at 10000 m sa Olimpiyada)",
+      "place": "Stockholm, Sweden; mas naunang ugat sa buong mundo",
+      "overview": [
+        "Lumitaw ang malayuang karera ng pagtakbo mula sa maraming tradisyon ng endurance competition. Naging Olympic track events ang 5000 m at 10000 m sa Stockholm noong 1912. Sinuportahan ng pandaigdigang kampeonato at pamantayang track ang pag-unlad ng makabagong distance racing."
+      ],
+      "rules": [
+        "Pinananatili ng atleta ang bilis sa mahabang distansiya habang binabalanse ang tibay at taktikal na pagbabago ng bilis. Magkaibang kapaligiran ng paligsahan ang track at road racing."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Unang Olimpiyada ng 5000 m at 10000 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "fil": {
+      "title": "Maraton",
+      "date": "1896 (makabagong maraton)",
+      "place": "Athens, Greece",
+      "overview": [
+        "Ang makabagong maraton ay hango sa alamat na kaugnay ng sinaunang Marathon, hindi sa sinaunang karera ng Olimpiyada. Ginanap ang unang makabagong Olympic marathon noong 1896. Ang distansiyang ginamit sa London noong 1908 ang naging batayan ng pamantayang 42.195 km noong 1921."
+      ],
+      "rules": [
+        "Ang maraton ay karera ng tibay sa 42.195 kilometro sa sinukat na ruta. Mahalaga ang pacing, paghahanda at angkop na hydration. Unang lumahok ang pambabaeng maraton sa Olimpiyada noong 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang Olympic marathon"
+        ],
+        [
+          "1921",
+          "Itinakda ang pamantayang distansiya"
+        ],
+        [
+          "1984",
+          "Unang Olimpiyada ng kababaihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "fil": {
+      "title": "Karera ng paglalakad",
+      "date": "Ika-19 na siglo (organisadong paligsahan ng paglalakad)",
+      "place": "Great Britain; kalaunang pandaigdigang pag-unlad",
+      "overview": [
+        "Umunlad ang kompetitibong paglalakad mula sa pedestrianism na tanyag sa Britain noong ika-19 na siglo at ibang lugar. Isinama ang race walking bilang hiwalay na event sa makabagong Olimpiyada noong 1908. Kalaunan ay pinag-iba ito ng pandaigdigang tuntunin mula sa pagtakbo."
+      ],
+      "rules": [
+        "Sinusuri ng mga hurado kung nananatili ang kontak ng kalahok sa lupa ayon sa nakikita ng mata ng tao at kung naitutuwid ang umuusad na binti ayon sa tuntunin. May penalty sa paglabag."
+      ],
+      "timeline": [
+        [
+          "ika-19 siglo",
+          "Paglawak ng pedestrianism"
+        ],
+        [
+          "1908",
+          "Hiwalay na walking events sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "fil": {
+      "title": "Pagtakbo na may hurdles",
+      "date": "1896 (mahalagang yugto ng 110 m sa Olimpiyada)",
+      "place": "Britain (makabagong ugat); Athens, Greece (Olimpiyada)",
+      "overview": [
+        "Umunlad ang hurdle racing sa atletika ng Britain noong ika-19 na siglo. Itinanghal ang 110 m hurdles ng kalalakihan sa unang makabagong Olimpiyada noong 1896. Sinuportahan ng pamantayang taas at pagitan ng hadlang at tuntunin sa lane ang pandaigdigang paligsahan."
+      ],
+      "rules": [
+        "Nilalampasan ng mga runner ang magkakasunod na hurdle habang nakikipagkarera sa kalaban. Kabilang sa distansiya ang 100 m, 110 m at 400 m, na may iba't ibang espesipikasyon bawat event."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang Olimpiyada ng 110 m hurdles ng kalalakihan"
+        ],
+        [
+          "1900",
+          "Unang Olimpiyada ng 400 m hurdles ng kalalakihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "fil": {
+      "title": "Steeplechase",
+      "date": "1920 (mahalagang yugto ng 3000 m sa Olimpiyada)",
+      "place": "Great Britain (pinagmulan); Antwerp, Belgium (Olimpiyada)",
+      "overview": [
+        "Nagmula ang pangalan ng steeplechase sa mga karera sa kanayunan sa pagitan ng mga tore ng simbahan. Umunlad ang makabagong track event mula sa obstacle race at lumitaw ang format na 3000 m ng kalalakihan sa Olimpiyada noong 1920. Unang lumahok ang event ng kababaihan noong 2008."
+      ],
+      "rules": [
+        "Pinagsasama ng 3000 m event ang endurance running, matitibay na hadlang at pagtalon sa tubig. Naiiba ito sa karaniwang hurdles dahil matigas at nakapirmi ang mga barrier."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "3000 m na format sa Olimpiyada"
+        ],
+        [
+          "2008",
+          "Unang Olimpiyada ng kababaihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "fil": {
+      "title": "Cross-country running",
+      "date": "Ika-19 na siglo (organisadong makabagong paligsahan)",
+      "place": "Great Britain",
+      "overview": [
+        "Umunlad ang cross-country running mula sa mga larong habulan sa labas at karera ng mga club sa Britain. Lumawak ang pandaigdigang paligsahan noong ika-20 siglo; ginanap ang unang IAAF world cross-country championships noong 1973. Pangunahing katangian ng ruta ang likas na lupain."
+      ],
+      "rules": [
+        "Nakikipagpaligsahan ang mga runner sa iba't ibang likas na ibabaw, madalas sa indibidwal at pangkoponang klasipikasyon. Nag-iiba ang distansiya at kondisyon ng ruta sa bawat paligsahan."
+      ],
+      "timeline": [
+        [
+          "ika-19 siglo",
+          "Paglawak ng karera ng mga club"
+        ],
+        [
+          "1973",
+          "Unang IAAF world cross-country championships"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "fil": {
+      "title": "Malayuang pagtalon",
+      "date": "1896 (mahalagang yugto sa makabagong Olimpiyada)",
+      "place": "Sinaunang Greece; Athens, Greece (1896)",
+      "overview": [
+        "Bahagi ng sinaunang Greek pentathlon ang pagtalon para sa distansiya, kung saan gumamit ang mga atleta ng hawak na pabigat. Bumuo ang makabagong long jump ng ibang teknik at isinama sa Olimpiyada ng kalalakihan noong 1896. Nagsimula ang pambabaeng paligsahan sa Olimpiyada noong 1948."
+      ],
+      "rules": [
+        "Tumatalon ang mga atleta bago ang foul line at lumalapag sa buhangin. Ang distansiya mula sa take-off line hanggang sa pinakamalapit na marka ng paglapag ang nagtatakda ng resulta."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang Olimpiyada ng kalalakihan"
+        ],
+        [
+          "1948",
+          "Unang Olimpiyada ng kababaihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "fil": {
+      "title": "Mataas na pagtalon",
+      "date": "Unang bahagi ng ika-19 na siglo; 1896 (Olimpiyada)",
+      "place": "Scotland; Athens, Greece (1896)",
+      "overview": [
+        "Tanyag ang high jump sa Scotland noong unang bahagi ng ika-19 na siglo. Isinama ang event ng kalalakihan sa makabagong Olimpiyada noong 1896 at ng kababaihan noong 1928. Nakakuha ng pandaigdigang pansin ang Fosbury flop sa Olimpiyada noong 1968 at binago ang teknik."
+      ],
+      "rules": [
+        "Tumatalon ang mga atleta mula sa isang paa upang malampasan ang pahalang na bar. Tatlong magkakasunod na kabiguan ang nag-aalis sa kalahok; ang pinakamataas na wastong talon ang pangunahing resulta."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang Olimpiyada ng kalalakihan"
+        ],
+        [
+          "1928",
+          "Unang Olimpiyada ng kababaihan"
+        ],
+        [
+          "1968",
+          "Nakakuha ng pandaigdigang pansin ang Fosbury flop"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "fil": {
+      "title": "Tatlong hakbang na pagtalon (triple jump)",
+      "date": "1896 (unang Olimpiyada)",
+      "place": "Athens, Greece; mas naunang tradisyon ng pagtalon sa Europa",
+      "overview": [
+        "Nakaugat ang triple jump sa tradisyonal na paligsahan ng pagtalon. Sa Olimpiyada noong 1896, naiiba ang pagkakasunod-sunod sa makabagong event. Itinakda bilang pamantayan ang hop, step at jump noong 1908. Naging Olympic event ang pambabaeng triple jump noong 1996."
+      ],
+      "rules": [
+        "Isinasagawa ng mga atleta ang hop, step at jump nang sunod-sunod bago lumapag sa buhangin. Ang pinakamahusay na wastong distansiya ang nagtatakda ng resulta."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang paglahok sa Olimpiyada"
+        ],
+        [
+          "1908",
+          "Itinakda ang makabagong pagkakasunod-sunod"
+        ],
+        [
+          "1996",
+          "Unang Olimpiyada ng kababaihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "fil": {
+      "title": "Pagtalon gamit ang poste (pole vault)",
+      "date": "1896 (mahalagang yugto sa makabagong Olimpiyada)",
+      "place": "Europa at Hilagang Amerika; Athens, Greece (1896)",
+      "overview": [
+        "Ginagamit sa kasaysayan ang mga poste upang makalampas sa likas na hadlang. Naging makabagong event ng atletika ang kompetitibong pagtalon para sa taas at lumitaw sa Olimpiyada noong 1896. Binago ng paglipat mula sa matigas na poste tungo sa flexible composite pole ang isport. Nagsimula ang pambabaeng Olympic pole vault noong 2000."
+      ],
+      "rules": [
+        "Gumagamit ang mga atleta ng espesyal na poste upang malampasan ang pahalang na bar at lumapag sa proteksiyon na mat. Ang pinakamataas na wastong taas ang pangunahing resulta. Mahalaga ang espesyal na coaching at pasilidad."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang Olimpiyada ng kalalakihan"
+        ],
+        [
+          "2000",
+          "Unang Olimpiyada ng kababaihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "fil": {
+      "title": "Shot put",
+      "date": "Ika-19 na siglo (makabagong pag-unlad); 1896 (Olimpiyada)",
+      "place": "Scotland; Athens, Greece (1896)",
+      "overview": [
+        "May mga sinaunang pinagmulan ang mga paligsahan ng pagtulak ng bato. Bahagyang umunlad ang makabagong shot put mula sa Scottish Highland Games, kung saan itinutulak ng mga kalahok ang mabibigat na bagay mula sa likod ng linya. Lumitaw ang panlalaking shot put sa Olimpiyada noong 1896 at ang pambabae noong 1948."
+      ],
+      "rules": [
+        "Itinutulak ng mga atleta ang mabigat na bolang kagamitan mula sa balikat sa loob ng minarkahang bilog. Nananalo ang pinakamalayong wastong distansiya. May pamantayan ang kagamitan at tuntunin ng bilog ayon sa kategorya."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang Olimpiyada ng kalalakihan"
+        ],
+        [
+          "1948",
+          "Unang Olimpiyada ng kababaihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
   }
 }
