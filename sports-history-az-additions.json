@@ -1706,5 +1706,1009 @@
         ]
       ]
     }
+  },
+  "Mountaineering": {
+    "az": {
+      "title": "Alpinizm",
+      "date": "1786 (tarixi yüksəliş)",
+      "place": "Monblan, Alp dağları",
+      "overview": [
+        "İnsanlar istirahət məqsədli alpinizmdən əvvəl praktiki və mədəni məqsədlərlə dağlara qalxırdılar. Jak Balma və Mişel-Qabriel Pakkar 1786-cı ildə Monblanın zirvəsinə çatdılar; bu, Alp dağlarının tədqiqində mühüm mərhələ idi. XIX əsrdə 1857-ci ildə yaradılmış Alpine Club da daxil olmaqla klublar fəaliyyətin yayılmasına kömək etdilər."
+      ],
+      "rules": [
+        "Alpinizm dağlıq ərazidə hərəkəti, istiqamət müəyyənləşdirməni və dırmanmanı birləşdirir. Vahid beynəlxalq yarış formatı yoxdur. Hava, yüksəklik və relyef təlim və peşəkar mühakimə tələb edən ciddi risklər yaradır."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Monblana ilk sənədləşdirilmiş yüksəliş"
+        ],
+        [
+          "1857",
+          "Alpine Club yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "az": {
+      "title": "İdman dırmanması",
+      "date": "1985 (yarış mərhələsi)",
+      "place": "Bardonekkiya, İtaliya",
+      "overview": [
+        "İdman dırmanması qayaya dırmanmadan atletik bacarığa və standart marşrutlara daha çox diqqət yetirilməsi ilə inkişaf etdi. 1985-ci il SportRoccia tədbiri beynəlxalq yarışlarda dönüş nöqtəsi idi. Sonralar süni divarlar təbii relyefdən asılı olmadan oxşar şəraitdə yarışlar keçirməyə imkan verdi."
+      ],
+      "rules": [
+        "Çətinlik üzrə dırmanmada (lead) marşrutda çatılan məsafə, sürət növündə vaxt, boulderingdə isə qısa marşrutların tamamlanması ölçülür. Hər növün öz xal sistemi və təhlükəsizlik standartları var."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "SportRoccia yarışı"
+        ],
+        [
+          "2021",
+          "Tokio 2020 Olimpiadasında debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "az": {
+      "title": "Boulderinq",
+      "date": "1998 (yarış növünün rəsmi tanınması)",
+      "place": "Beynəlxalq dırmanma icması; Avropa və ABŞ-da erkən köklər",
+      "overview": [
+        "Boulderinq qısa qaya marşrutlarına həm məşq, həm də müstəqil fəaliyyət kimi dırmanmaqdan başladı. Mənşəyini bir nəfərə aid etmək olmaz. Beynəlxalq yarışlar 1998-ci ildə onu ayrıca növ kimi tanıdı, 1999-cu ildə isə Dünya Kuboku yarışları keçirildi."
+      ],
+      "rules": [
+        "İdmançılar problem adlanan qısa və çətin marşrutları keçməyə çalışırlar. Formatdan asılı olaraq tamamlanmış marşrutlar, aralıq tutacaqlar və cəhdlər hesablanır. Döşəklər və uyğun nəzarət zədə riskini azaldır, lakin aradan qaldırmır."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Yarış növünün rəsmi tanınması"
+        ],
+        [
+          "1999",
+          "İlk boulderinq Dünya Kuboku yarışları"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "az": {
+      "title": "Paraşüt idmanı",
+      "date": "1797 (sənədləşdirilmiş paraşüt mərhələsi)",
+      "place": "Paris, Fransa",
+      "overview": [
+        "Andre-Jak Qarneren 22 oktyabr 1797-ci ildə hava şarından tarixi paraşüt enişi etdi. Bu, paraşüt tarixinin mərhələsi idi, müasir yarış paraşütçülüyünün başlanğıcı deyildi. XX əsrdə aviasiya və paraşüt texnologiyası mütəşəkkil istirahət və idman növlərinin yaranmasına imkan verdi."
+      ],
+      "rules": [
+        "Yarış növlərinə dəqiq eniş, qrup halında fiqurlar və bədii çıxışlar daxildir. Fəaliyyət ciddi risk daşıyır və sertifikatlaşdırılmış təlim, uyğun avadanlıq və aviasiya qaydalarına riayət tələb edir."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Qarnerenin sənədləşdirilmiş enişi"
+        ],
+        [
+          "XX əsr",
+          "Mütəşəkkil paraşüt idmanının inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "az": {
+      "title": "Paraplanla uçuş",
+      "date": "1970-ci illər (müasir inkişaf)",
+      "place": "Avropa, xüsusilə Fransa; beynəlxalq texnoloji köklər",
+      "overview": [
+        "Paraplanla uçuş paraşüt texnologiyasından və fərdi sərbəst uçuş təcrübələrindən yarandı. 1970-ci illərdə və sonrakı onilliklərdə təkmilləşdirilmiş hava ilə dolan qanadlar fəaliyyətin adi paraşüt idmanından asılı olmadan inkişaf etməsinə imkan verdi. Klublar və beynəlxalq təşkilatlar təlimi və yarışları təşviq etdilər."
+      ],
+      "rules": [
+        "Pilotlar mühərriksiz, yüngül və elastik qanadlarla uçurlar. Yarış formatlarına məsafə uçuşları və dəqiqlik növləri daxildir. Hava şəraitinin qiymətləndirilməsi, ixtisaslı təlim və hava məkanından qaydalara uyğun istifadə vacibdir."
+      ],
+      "timeline": [
+        [
+          "1970-ci illər",
+          "Müasir sərbəst uçuşun sürətli inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "az": {
+      "title": "Deltaplanla uçuş",
+      "date": "1960–1970-ci illər",
+      "place": "Avstraliya, ABŞ və digər inkişaf mərkəzləri",
+      "overview": [
+        "Deltaplanla uçuşun kökləri erkən aviasiya təcrübələrinə gedib çıxır. XX əsrin ortalarında elastik qanadların yeni konstruksiyaları yüngül fərdi uçuş aparatlarını daha praktik etdi. Con Dikenson mühüm öncüllərdən biri idi. Fəaliyyət 1970-ci illərdə beynəlxalq miqyasda yayıldı."
+      ],
+      "rules": [
+        "Deltaplan mühərriksiz uçuş aparatıdır və adətən pilotun çəkisini dəyişdirməsi ilə idarə olunur. Yarışlar məsafə və marşrut uçuşu tapşırıqlarını əhatə edə bilər. Uçuş xüsusi təlim və uyğun şərait tələb edir."
+      ],
+      "timeline": [
+        [
+          "1960-cı illər",
+          "Müasir deltaplanların inkişafı"
+        ],
+        [
+          "1970-ci illər",
+          "Beynəlxalq yayılma"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "az": {
+      "title": "BASE tullanışı",
+      "date": "1978 (müasir populyarlaşma)",
+      "place": "Kaliforniya, ABŞ",
+      "overview": [
+        "BASE tullanışı təyyarədən deyil, sabit obyektlərdən paraşütlə enişlərdən inkişaf etdi. Erkən nümunələr müasir hərəkatdan əvvəl mövcud idi. Karl Benişin 1978-ci ildə Kaliforniyada tullanmaları lentə aldığı filmlər fəaliyyətin tanınmasına və özünəməxsus kimliyinin formalaşmasına kömək etdi."
+      ],
+      "rules": [
+        "Ad binaları, antenaları, körpüləri və təbii relyef formalarını bildirir. Adi paraşüt idmanından fərqli olaraq fəaliyyət son dərəcə yüksək riskə və hüquqi məhdudiyyətlərə malikdir. Bu tarixi məlumat praktiki təlimat deyil."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Beniş yeni yaranan növü lentə alır"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "az": {
+      "title": "Sendbordinq",
+      "date": "XX əsrin ortalarından sonlarına qədər (müasir inkişaf)",
+      "place": "ABŞ, Cənubi Amerika və digər bölgələr",
+      "overview": [
+        "Qum yamaclarında sürüşmənin mənşəyi qeyri-müəyyəndir. Qədim sendbordinq barədə iddialar təsdiqlənməyib. Qum təpələrində lövhə ilə sürüşmə XX əsrdə müxtəlif bölgələrdə, o cümlədən ABŞ-ın cənub-qərbində inkişaf etdi, sonra Cənubi Amerikada və başqa yerlərdə populyarlaşdı."
+      ],
+      "rules": [
+        "İştirakçılar xüsusi lövhələrlə qum yamaclarından enirlər. Mütəşəkkil yarışlar yerli qaydalara əsasən sürəti və ya hərəkətləri qiymətləndirə bilər. İsti hava, relyef və yıxılmalar mühüm risklərdir."
+      ],
+      "timeline": [
+        [
+          "1960–1970-ci illər",
+          "Müasir istirahət fəaliyyətinin inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
+  },
+  "Slacklining": {
+    "az": {
+      "title": "Sleklayninq",
+      "date": "1980-ci illərin əvvəlləri",
+      "place": "Yosemiti, Kaliforniya, ABŞ",
+      "overview": [
+        "Sleklayninq Yosemitinin qayaya dırmanan icmalarında elastik lent üzərində ayrıca məşq kimi yarandı. Dartılmış kəndirdə yeriməkdən fərqli olaraq lent idmançının altında hərəkət edir. İstirahət məqsədli istifadə parklarda, təhsildə və xüsusi yarış formatlarında yayıldı."
+      ],
+      "rules": [
+        "Növlərə tarazlıq və triklayninq daxildir; formatdan asılı olaraq məsafə və ya hakimlərin qiymətləndirdiyi çıxışlar əsas götürülür. Haylayninq xüsusi bacarıq və təhlükəsizlik sistemləri tələb edən ayrıca yüksək riskli növdür."
+      ],
+      "timeline": [
+        [
+          "1980-ci illərin əvvəlləri",
+          "Sleklayninq müstəqil fəaliyyət kimi yaranır"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "az": {
+      "title": "Formula avtomobil yarışları",
+      "date": "1950",
+      "place": "Silverstoun, İngiltərə (ilk F1 çempionat mərhələsi)",
+      "overview": [
+        "Formula yarışları erkən Qran-pri yarışlarından yaranıb və icazə verilən avtomobilləri müəyyənləşdirən texniki qaydalardan istifadə edir. FIA 1950-ci ildə Formula 1 dünya çempionatını başlatdı. Sonralar digər formulalar müxtəlif yarış səviyyələri və sürücülərin inkişaf yollarını yaratdı."
+      ],
+      "rules": [
+        "Sürücülər nəzarət edilən traslarda xüsusi biryerli avtomobillərlə yarışırlar. Nəticə finiş mövqeyindən asılıdır; hər seriyanı texniki və idman qaydaları tənzimləyir."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "İlk Formula 1 dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "az": {
+      "title": "Ralli",
+      "date": "1911 (Monte-Karlo mərhələsi)",
+      "place": "Monako və Avropa",
+      "overview": [
+        "İlk rallilər istiqamət müəyyənləşdirməni və nəzarət məntəqələri arasında səfəri birləşdirirdi. 1911-ci ilin ilk Monte-Karlo rallisi mühüm mərhələ oldu. Sonrakı onilliklərdə vaxtı ölçülən xüsusi mərhələlər yarışları nəzarət olunan yollarda sürətə yönəltdi və beynəlxalq çempionat inkişaf etdi."
+      ],
+      "rules": [
+        "Sürücü və şturman vaxtı ölçülən mərhələlərdə əməkdaşlıq edirlər. Cəzalar daxil olmaqla ən az ümumi vaxt adətən qalibi müəyyənləşdirir. Yarış sürücülüyü yalnız icazəli marşrutlarda həyata keçirilməlidir."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "İlk Monte-Karlo rallisi"
+        ],
+        [
+          "1953",
+          "FIA-nın erkən beynəlxalq ralli çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "az": {
+      "title": "Kartinq",
+      "date": "1950-ci illər",
+      "place": "ABŞ",
+      "overview": [
+        "Müasir kartinq 1950-ci illərdə ABŞ-da həvəskarların hazırladığı kiçik mühərrikli avtomobillərdən inkişaf etdi. Xüsusi traslar və mütəşəkkil siniflər sonralar kartinqi əlçatan avtomobil yarışı növünə çevirdi. O, bir çox tras sürücüsü üçün mühüm təlim mühiti oldu."
+      ],
+      "rules": [
+        "Sürücülər xüsusi traslarda yüngül, açıq avtomobillərlə yarışırlar. Siniflər yaş, mühərrik və texniki xüsusiyyətlərə görə fərqlənir; yarışlar idman və təhlükəsizlik qaydalarına tabedir."
+      ],
+      "timeline": [
+        [
+          "1950-ci illər",
+          "Müasir kartların inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "az": {
+      "title": "Driftinq",
+      "date": "1970-ci illər (Yaponiya kökləri); 2017 (FIA mərhələsi)",
+      "place": "Yaponiya",
+      "overview": [
+        "Driftinq Yaponiyanın avtomobil mədəniyyətindən inkişaf edərək hakimlər tərəfindən qiymətləndirilən yarışa çevrildi. Peşəkar tədbirlər onu nəzarət olunan ərazilərə keçirdi, beynəlxalq seriyalar isə auditoriyasını genişləndirdi. 2017-ci ildə FIA ümumi qaydaları və Tokioda ilk Intercontinental Drifting Cup yarışını təqdim etdi."
+      ],
+      "rules": [
+        "Hakimlər avtomobilin nəzarətli yan sürüşünü trayektoriya, bucaq və icra kimi meyarlarla qiymətləndirirlər. Fərdi və cüt yarışların xüsusi qaydaları var; fəaliyyət ümumi istifadədə olan yollarda həyata keçirilməməlidir."
+      ],
+      "timeline": [
+        [
+          "1970-ci illər",
+          "Yaponiyada ilkin köklər"
+        ],
+        [
+          "2017",
+          "İlk FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "az": {
+      "title": "Motokros",
+      "date": "1957 (dünya çempionatı)",
+      "place": "Avropa",
+      "overview": [
+        "Motokros erkən yolsuzluq motosiklet yarışlarından inkişaf etdi. Beynəlxalq komanda tədbirləri İkinci Dünya müharibəsindən sonra növün yayılmasına kömək etdi. 500 kubsantimetrlik Avropa çempionatı 1957-ci ildə dünya çempionatı statusu aldı, 1962-ci ildə isə 250 kubsantimetrlik sinif əlavə olundu."
+      ],
+      "rules": [
+        "Motosikletçilər qeyri-bərabər relyef və maneələri olan qapalı yolsuzluq traslarında yarışırlar. Nəticələr finiş mövqelərindən və çempionat xallarından asılıdır. Qoruyucu avadanlıq və nəzarət olunan ərazilər vacibdir."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "500 kubsantimetrlik dünya çempionatı"
+        ],
+        [
+          "1962",
+          "250 kubsantimetrlik dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "az": {
+      "title": "Şosse-həlqə motosiklet yarışları",
+      "date": "1949 (Qran-pri dünya çempionatı)",
+      "place": "Avropa",
+      "overview": [
+        "Şosse yarışları erkən motosiklet mühəndisliyi ilə birlikdə yarandı. Mütəşəkkil tədbirlər beynəlxalq Qran-pri yarışlarına çevrildi və FIM 1949-cu ildə dünya çempionatını başlatdı. Texniki siniflər və xüsusi traslar sonralar müasir motosiklet yarışlarını formalaşdırdı."
+      ],
+      "rules": [
+        "Motosikletçilər müəyyən dövrə sayı və ya məsafə üzrə yarışırlar. Texniki siniflər, təsnifat mərhələləri və təhlükəsizlik qaydaları yarışları tənzimləyir. Müasir Qran-pri və seriya istehsalı motosikletlərinin çempionatları ayrı formatlardır."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Motosiklet Qran-pri dünya çempionatının başlanması"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "az": {
+      "title": "Motosiklet spidveyi",
+      "date": "1936 (ilk dünya finalı)",
+      "place": "Uembli, London, İngiltərə; erkən beynəlxalq köklər",
+      "overview": [
+        "Motosiklet spidveyi XX əsrin əvvəllərində bir neçə ölkədə torpaq traslarındakı yarışlardan inkişaf etdi. Stadionlarda mütəşəkkil yarışlar yayıldı və Uembli 1936-cı ildə ilk rəsmi dünya finalına ev sahibliyi etdi. Beynəlxalq çempionat xüsusi motosikletlərdən və qısa oval yarışlardan istifadə edərək inkişaf etdi."
+      ],
+      "rules": [
+        "Motosikletçilər boş örtüklü oval traslarda qısa yarışlara qatılırlar. Xallar finiş sırasına görə verilir və çempionat formatları bir neçə yarışı birləşdirir."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Uemblidə ilk rəsmi dünya finalı"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "az": {
+      "title": "Dreq-reysinq",
+      "date": "1951 (NHRA-nın yaradılması)",
+      "place": "ABŞ",
+      "overview": [
+        "Dreq-reysinq ABŞ-ın sürətlənmə yarışlarından və hot-rod mədəniyyətindən inkişaf etdi. Uolli Parks 1951-ci ildə nəzarətli yarışları təşkil etmək və təhlükəsizlik standartlarını təşviq etmək üçün NHRA-nı yaratdı. Xüsusi traslar və texniki siniflər qeyri-rəsmi yarışların tanınmış idmana çevrilməsinə kömək etdi."
+      ],
+      "rules": [
+        "Avtomobillər müəyyən məsafədə düz xətt üzrə sürətlənmə yarışına çıxırlar. Vaxtölçmə sistemləri göstəriciləri qeydə alır və hər sinfin qaydalarına əsasən nəticəni müəyyənləşdirir. Yarışlar icazəli traslarda keçirilməlidir."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "NHRA yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "az": {
+      "title": "Dözümlülük avtomobil yarışları",
+      "date": "1923 (Le-Man mərhələsi)",
+      "place": "Le-Man, Fransa",
+      "overview": [
+        "Dözümlülük yarışları yalnız sürəti deyil, uzunmüddətli performansı və maşınların etibarlılığını sınaqdan keçirir. İlk 24 saatlıq Le-Man yarışı 26–27 may 1923-cü ildə keçirildi. Tədbir və sonrakı əlaqəli çempionatlar avtomobillərin davamlılığını, səmərəliliyini və komanda strategiyasını inkişaf etdirdi."
+      ],
+      "rules": [
+        "Komandalar sinif qaydaları çərçivəsində müəyyən vaxtda ən böyük məsafəni qət etməyə çalışırlar. Sürücü dəyişiklikləri, pit-stoplar, etibarlılıq və yarışın idarə olunması nəticəyə təsir edir."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "İlk 24 saatlıq Le-Man yarışı"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "az": {
+      "title": "Mototrial",
+      "date": "1964 (beynəlxalq çağırış yarışı); 1975 (dünya çempionatı)",
+      "place": "Avropa, xüsusilə İngiltərə",
+      "overview": [
+        "Mototrial maşının etibarlılığı və sürücünün çətin relyefdə idarəetmə bacarığı üzrə erkən sınaqlardan inkişaf etdi. 1964-cü ildə beynəlxalq çağırış yarışı yaradıldı və sonralar Avropa çempionatına çevrildi. 1975-ci ildə dünya çempionatı statusu verildi."
+      ],
+      "rules": [
+        "Sürücülər sürətdən çox tarazlıq və idarəetməyə diqqət yetirərək işarələnmiş maneəli hissələri keçirlər. Qaydalara uyğun olaraq ayağın yerə toxunması kimi səhvlərə görə cərimə xalları verilir."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Beynəlxalq çağırış yarışı yaradılır"
+        ],
+        [
+          "1975",
+          "FIM dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
+  },
+  "Road cycling": {
+    "az": {
+      "title": "Şose velosiped idmanı",
+      "date": "1896 (Olimpiya mərhələsi)",
+      "place": "Avropa; Afina, Yunanıstan (Olimpiada)",
+      "overview": [
+        "Şose velosiped yarışları XIX əsrin velosiped yarışlarından yarandı. Velosiped konstruksiyaları və yollar təkmilləşdikcə uzun məsafə yarışları populyarlaşdı. İdman 1896-cı ildə ilk müasir Olimpiadada yer aldı; UCI-nin 1900-cü ildə yaradılmasından sonra beynəlxalq çempionat formatları inkişaf etdi."
+      ],
+      "rules": [
+        "Şose yarışlarında dözümlülük, taktika və qrupdakı mövqe vacibdir. Fərdi və ya komanda vaxt yarışında müəyyən marşrut üzrə vaxt müqayisə edilir. Mərhələli yarışlar bir neçə günün nəticələrini birləşdirir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiya debütü"
+        ],
+        [
+          "1900",
+          "UCI yaradılır"
+        ],
+        [
+          "1921",
+          "Həvəskarlar arasında ilk UCI şose dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "az": {
+      "title": "Trek velosiped idmanı",
+      "date": "1893 (dünya çempionatı mərhələsi)",
+      "place": "Çikaqo, ABŞ; Avropa və ABŞ-da erkən köklər",
+      "overview": [
+        "Trek velosiped yarışları xüsusi oval traslardakı yarışlardan inkişaf etdi. 1893-cü il Çikaqo dünya çempionatı mühüm beynəlxalq mərhələ idi. İdman 1896-cı ildə müasir Olimpiya oyunlarına daxil edildi və sürət və dözümlülük növlərini inkişaf etdirdi."
+      ],
+      "rules": [
+        "Velosipedçilər xüsusi velosipedlərlə maili velodromda yarışırlar. Sprint, təqib, xal yarışı və digər növlər sürət, dözümlülük və taktikanın müxtəlif birləşmələrini sınaqdan keçirir."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Çikaqoda trek dünya çempionatı"
+        ],
+        [
+          "1896",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "az": {
+      "title": "Dağ velosipedi idmanı",
+      "date": "1970-ci illər (müasir inkişaf); 1990 (UCI çempionatı)",
+      "place": "Kaliforniya, ABŞ; geniş yolsuzluq velosipedi ənənələri",
+      "overview": [
+        "Yolsuzluqda velosiped sürmək müasir dağ velosipedindən əvvəl mövcud idi. 1970-ci illərdə Kaliforniyadakı velosipedçi icmaları çətin relyef üçün xüsusi velosipedlərin formalaşmasına kömək etdilər. Beynəlxalq yarışlar genişləndi, ilk UCI dünya çempionatı 1990-cı ildə Duranqoda keçirildi və 1996-cı ildə Olimpiya debütü baş tutdu."
+      ],
+      "rules": [
+        "Kross-kantri müxtəlif relyeflərdə qalxma və enməni birləşdirir. Daunhill vaxtı ölçülən enişə yönəlir, enduro kimi formatlar isə müxtəlif qaydalarla bir neçə hissəni birləşdirir."
+      ],
+      "timeline": [
+        [
+          "1970-ci illər",
+          "Müasir dağ velosipedlərinin inkişafı"
+        ],
+        [
+          "1990",
+          "Duranqoda UCI dünya çempionatı"
+        ],
+        [
+          "1996",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "az": {
+      "title": "BMX yarışları",
+      "date": "1970-ci illər; 2008 (Olimpiya debütü)",
+      "place": "Kaliforniya, ABŞ",
+      "overview": [
+        "Velosiped motokrosu gənclərin torpaq traslarda velosipedlə motosiklet yarışlarını təqlid etməsi nəticəsində yarandı. Mütəşəkkil klublar və xüsusi kiçik velosipedlər BMX-i müstəqil yarış növü kimi formalaşdırmağa kömək etdilər. 2008-ci ildə Pekin Olimpiadasına daxil edildi."
+      ],
+      "rules": [
+        "Velosipedçilər maili döngələri və tullanmaları olan qısa traslarda birlikdə yarışırlar. Sürətlənmə, tarazlıq və idarəetmə finiş mövqeyinə təsir edir. Qaydalara uyğun qoruyucu avadanlıq tələb olunur."
+      ],
+      "timeline": [
+        [
+          "1970-ci illər",
+          "Mütəşəkkil BMX yarışlarının inkişafı"
+        ],
+        [
+          "2008",
+          "Pekin Olimpiadasında debüt"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "az": {
+      "title": "BMX fristayl",
+      "date": "1970-ci illərin sonu–1980-ci illər; 2017 (UCI çempionatı)",
+      "place": "ABŞ",
+      "overview": [
+        "BMX fristayl BMX yarışlarından kənar hərəkətləri araşdıran velosipedçilərdən inkişaf etdi. Küçə, rampalar və xüsusi meydançalarda sürmək yeni üslubları təşviq etdi. UCI 2017-ci ildə beynəlxalq çempionat başlatdı; park formatı 2021-ci ildə keçirilən Tokio 2020 Olimpiadasına daxil edildi."
+      ],
+      "rules": [
+        "Fristayl yarışlarında hərəkət ardıcıllıqları çətinlik, icra və yaradıcılıq kimi meyarlarla qiymətləndirilir. Park növündə rampalar və maneələr istifadə olunur; digər növlər arasında fletlend də var."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "UCI dünya çempionatı mərhələsi"
+        ],
+        [
+          "2021",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "az": {
+      "title": "Velokross",
+      "date": "XX əsrin əvvəlləri; 1950 (UCI çempionatı)",
+      "place": "Fransa və Qərbi Avropa",
+      "overview": [
+        "Velokross Avropada mövsümdən kənar tarlalarda və qarışıq relyefdə velosiped yarışlarından inkişaf etdi. Növ velosipedçilərdən asfalt yollardan asılı olmaq əvəzinə palçıq, ot və maneələri keçməyi tələb edirdi. Beynəlxalq əlaqələndirmə 1950-ci ildə Parisdə ilk UCI dünya çempionatına gətirib çıxardı."
+      ],
+      "rules": [
+        "Velosipedçilər müxtəlif örtüklü trasda bir neçə dövrə tamamlayır və maneələri keçmək üçün velosipeddən düşə bilirlər. Nəticə finiş mövqeyindən asılıdır; idarəetmə və təkrarlanan güc səyləri vacibdir."
+      ],
+      "timeline": [
+        [
+          "XX əsrin əvvəlləri",
+          "Velokrossun inkişafı"
+        ],
+        [
+          "1950",
+          "İlk UCI dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "az": {
+      "title": "Qrevel velosiped idmanı",
+      "date": "XXI əsr (müasir yarışlar); 2022 (UCI çempionatı)",
+      "place": "ABŞ və beynəlxalq inkişaf; Veneto, İtaliya (2022)",
+      "overview": [
+        "Asfaltsız yollarda velosiped sürmək şose velosipedləri qədər qədimdir. Müasir qrevel yarışları qarışıq yollardakı dözümlülük yarışları və xüsusi velosipedlərin inkişafı vasitəsilə ayrı formata çevrildi. İlk UCI qrevel dünya çempionatı 2022-ci ildə İtaliyada keçirildi."
+      ],
+      "rules": [
+        "Qrevel yarışları asfaltsız yolları, hamar örtükləri və müxtəlif məsafələri birləşdirir. Avadanlıq seçimi səmərəlilik, rahatlıq və idarəetməni tarazlaşdırır; yarışlar dəstək və qaydalar baxımından fərqlənə bilər."
+      ],
+      "timeline": [
+        [
+          "XXI əsr",
+          "Müasir qrevel yarışlarının yayılması"
+        ],
+        [
+          "2022",
+          "İlk UCI qrevel dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "az": {
+      "title": "Velosiped spidveyi",
+      "date": "1940–1950-ci illər (müasir mütəşəkkil inkişaf)",
+      "place": "İngiltərə",
+      "overview": [
+        "Velosiped spidveyi motosiklet spidveyini təqlid edən yarışlardan yarandı. Xüsusilə İkinci Dünya müharibəsi zamanı və sonrasında Britaniya yerli klubları ilə əlaqəli idi. Xüsusi traslar və mütəşəkkil liqalar qeyri-rəsmi yarışların tənzimlənən idmana çevrilməsinə kömək etdi."
+      ],
+      "rules": [
+        "Velosipedçilər boş örtüklü kiçik oval traslarda qısa yarışlara qatılırlar. Xüsusi velosipedlər adətən bir ötürməli və əyləcsiz olur. Finiş mövqelərinə müvafiq qaydalara əsasən xal verilir."
+      ],
+      "timeline": [
+        [
+          "1940–1950-ci illər",
+          "Britaniya klublarının və mütəşəkkil yarışların inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "az": {
+      "title": "Sprint qaçışı",
+      "date": "1896 (müasir Olimpiya mərhələsi)",
+      "place": "Afina, Yunanıstan; dünyanın qədim kökləri",
+      "overview": [
+        "Qısa məsafəyə qaçış qədimdən mövcuddur. 100 və 400 metr ilk müasir Olimpiya oyunlarında 1896-cı ildə keçirildi. Standart yollar, start prosedurları və elektron vaxtölçmə sonralar nəticələrin müqayisəsini yaxşılaşdırdı."
+      ],
+      "rules": [
+        "İdmançılar qısa məsafələrdə, açıq stadionda adətən 100, 200 və ya 400 metr üzrə yarışırlar. Finiş vaxtı nəticəni müəyyənləşdirir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Müasir Olimpiadada 100 və 400 metr"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "az": {
+      "title": "Orta məsafəyə qaçış",
+      "date": "1896 (Olimpiya mərhələsi)",
+      "place": "Afina, Yunanıstan; İngiltərə və digər yerlərdə müasir qaçış ənənələri",
+      "overview": [
+        "Orta məsafəyə qaçış İngiltərədə imperiya ölçü vahidləri ilə keçirilən yarışlar da daxil olmaqla mütəşəkkil qaçış yarışları vasitəsilə inkişaf etdi. 800 və 1500 metr 1896-cı il Olimpiada proqramına daxil edildi. Qadınların 800 metr yarışı 1928-ci ildə Olimpiadaya daxil edildi və 1960-cı ildə geri qayıtdı."
+      ],
+      "rules": [
+        "800 və 1500 metr kimi yarışlar sürəti, dözümlülüyü və taktiki mövqeləri birləşdirir. Qaydalara riayət etməklə birinci finişə çatan idmançı qalibdir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiadada kişilərin 800 və 1500 metr yarışı"
+        ],
+        [
+          "1928",
+          "Qadınların 800 metr üzrə Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "az": {
+      "title": "Uzun məsafəyə qaçış",
+      "date": "1912 (Olimpiadada 5000 və 10000 metr mərhələsi)",
+      "place": "Stokholm, İsveç; dünyanın qədim kökləri",
+      "overview": [
+        "Uzun məsafəyə qaçış müxtəlif dözümlülük yarışları ənənələrindən yarandı. 5000 və 10000 metr 1912-ci ildə Stokholmda stadion Olimpiya növlərinə çevrildi. Beynəlxalq çempionatlar və standart yollar müasir məsafə qaçışının inkişafına kömək etdi."
+      ],
+      "rules": [
+        "İdmançılar uzun məsafədə dözümlülük və taktiki temp dəyişikliklərini tarazlaşdıraraq sürəti qoruyurlar. Stadion və şose qaçışları ayrı yarış mühitləridir."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "5000 və 10000 metr üzrə Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "az": {
+      "title": "Marafon",
+      "date": "1896 (müasir marafon)",
+      "place": "Afina, Yunanıstan",
+      "overview": [
+        "Müasir marafon qədim Marafonla bağlı rəvayətdən ilhamlanıb; o, qədim Olimpiya qaçışı deyildi. İlk müasir Olimpiya marafonu 1896-cı ildə keçirildi. 1908-ci ildə Londonda istifadə edilən məsafə 1921-ci ildə 42,195 kilometrlik standart məsafənin əsası oldu."
+      ],
+      "rules": [
+        "Marafon ölçülmüş marşrutlarda 42,195 kilometrlik dözümlülük qaçışıdır. Tempin bölüşdürülməsi, hazırlıq və uyğun maye qəbulu vacibdir. Qadın marafonu 1984-cü ildə Olimpiadaya daxil edildi."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "İlk Olimpiya marafonu"
+        ],
+        [
+          "1921",
+          "Məsafə standartlaşdırılır"
+        ],
+        [
+          "1984",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "az": {
+      "title": "İdman yerişi",
+      "date": "XIX əsr (mütəşəkkil yeriş yarışları)",
+      "place": "İngiltərə; sonrakı beynəlxalq inkişaf",
+      "overview": [
+        "İdman yerişi XIX əsrdə İngiltərədə və başqa yerlərdə populyar olan piyada yarışlarından (pedestrianism) inkişaf etdi. İdman 1908-ci ildə ayrıca növlərlə müasir Olimpiya proqramına daxil edildi. Beynəlxalq qaydalar sonralar onu qaçışdan fərqləndirdi."
+      ],
+      "rules": [
+        "Hakimlər yarışçıların insan gözü ilə görünən yer təmasını qoruyub-qorumadığını və irəlidəki ayağı tələb olunan şəkildə düz saxlayıb-saxlamadığını qiymətləndirirlər. Qayda pozuntuları cəzaya səbəb olur."
+      ],
+      "timeline": [
+        [
+          "XIX əsr",
+          "Piyada yarışlarının inkişafı"
+        ],
+        [
+          "1908",
+          "Olimpiadada ayrıca yeriş növləri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "az": {
+      "title": "Sədlərlə qaçış",
+      "date": "1896 (Olimpiadada 110 metr mərhələsi)",
+      "place": "İngiltərə (müasir köklər); Afina, Yunanıstan (Olimpiada)",
+      "overview": [
+        "Sədlərlə qaçış XIX əsrin Britaniya yüngül atletikasında inkişaf etdi. Kişilərin 110 metr sədlərlə qaçışı 1896-cı ildə ilk müasir Olimpiya oyunlarında keçirildi. Sədlərin standart hündürlüyü və aralıqları, həmçinin cığır qaydaları sonralar beynəlxalq yarışlara kömək etdi."
+      ],
+      "rules": [
+        "Qaçışçılar rəqiblərlə yarışaraq ardıcıl sədləri aşırlar. Məsafələrə 100, 110 və 400 metr daxildir; ölçülər yarış növünə görə dəyişir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Kişilərin 110 metr üzrə Olimpiya debütü"
+        ],
+        [
+          "1900",
+          "Kişilərin 400 metr üzrə Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "az": {
+      "title": "Stipl-çeyz (maneəli qaçış)",
+      "date": "1920 (Olimpiadada 3000 metr mərhələsi)",
+      "place": "İngiltərə (köklər); Antverpen, Belçika (Olimpiada)",
+      "overview": [
+        "Stipl-çeyz adını kənd ərazilərində kilsə qüllələri arasında keçirilən yarışlardan alıb. Müasir stadion növü maneəli qaçışlardan inkişaf etdi; kişilərin 3000 metr formatı 1920-ci il Olimpiadasında yer aldı. Qadın növü 2008-ci ildə Olimpiadaya daxil edildi."
+      ],
+      "rules": [
+        "3000 metr növü dözümlülük qaçışını sabit maneələrlə və su maneəsi üzərindən tullanma ilə birləşdirir. Maneələrinin möhkəm olması ilə adi sədlərlə qaçışdan fərqlənir."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olimpiya 3000 metr formatı"
+        ],
+        [
+          "2008",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "az": {
+      "title": "Kross qaçışı",
+      "date": "XIX əsr (müasir mütəşəkkil yarışlar)",
+      "place": "İngiltərə",
+      "overview": [
+        "Kross qaçışı İngiltərədə açıq havada təqib oyunları və klub yarışlarından inkişaf etdi. Beynəlxalq yarışlar XX əsrdə genişləndi; ilk IAAF kross dünya çempionatı 1973-cü ildə keçirildi. Təbii relyef marşrutun əsas xüsusiyyəti olaraq qaldı."
+      ],
+      "rules": [
+        "Qaçışçılar müxtəlif təbii səthlərdə, çox vaxt fərdi və komanda hesabında yarışırlar. Məsafələr və marşrut şəraiti yarışlar arasında fərqlənir."
+      ],
+      "timeline": [
+        [
+          "XIX əsr",
+          "Klub qaçışlarının inkişafı"
+        ],
+        [
+          "1973",
+          "İlk IAAF kross dünya çempionatı"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "az": {
+      "title": "Uzunluğa tullanma",
+      "date": "1896 (müasir Olimpiya mərhələsi)",
+      "place": "Qədim Yunanıstan; Afina, Yunanıstan (1896)",
+      "overview": [
+        "Məsafəyə tullanma qədim Yunanıstan pentatlonunun hissəsi idi; idmançılar əllərində ağırlıqlardan istifadə edirdilər. Müasir uzunluğa tullanma fərqli texnika inkişaf etdirdi və 1896-cı ildə kişilərin Olimpiya proqramına daxil edildi. Qadınların yarışları 1948-ci ildə Olimpiadada başladı."
+      ],
+      "rules": [
+        "İdmançılar qayda pozuntusu xəttindən əvvəl təkan alıb qum çuxuruna enirlər. Təkan xəttindən ən yaxın eniş izinə qədər məsafə nəticəni müəyyənləşdirir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Kişilərin Olimpiya debütü"
+        ],
+        [
+          "1948",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
   }
 }
