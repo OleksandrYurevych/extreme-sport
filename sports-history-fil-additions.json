@@ -2834,5 +2834,369 @@
         ]
       ]
     }
+  },
+  "Discus throw": {
+    "fil": {
+      "title": "Paghagis ng discus",
+      "date": "Sinaunang Greece; 1896 (makabagong Olimpiko)",
+      "place": "Sinaunang Greece; Athens, Greece (1896)",
+      "overview": [
+        "Bahagi ng sinaunang pentathlon ng mga Griyego ang paghagis ng discus. Muling isinama ito sa unang makabagong Olimpiko noong 1896, bagaman iba ang kagamitan at pamamaraan ngayon. Noong 1928, kabilang ang discus para sa kababaihan sa mga unang Olimpikong paligsahan sa atletika para sa kababaihan."
+      ],
+      "rules": [
+        "Naghahagis ang atleta ng bilog na kagamitan mula sa minarkahang bilog patungo sa itinakdang sektor. Ang pinakamalayong wastong hagis ang nagtatakda ng resulta. Ginaganap ang paligsahan sa protektadong lugar."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang paglahok ng kalalakihan sa makabagong Olimpiko"
+        ],
+        [
+          "1928",
+          "Unang paglahok ng kababaihan sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "fil": {
+      "title": "Paghagis ng sibat",
+      "date": "1908 (unang paglahok sa makabagong Olimpiko)",
+      "place": "Sinaunang Greece (makasaysayang pinagmulan); London, UK (1908)",
+      "overview": [
+        "Nagmula ang paghagis ng sibat sa pangangaso at mga sinaunang paligsahan, kabilang ang pentathlon ng mga Griyego. Isinama ang makabagong paligsahan para sa kalalakihan sa Olimpiko noong 1908 at ang para sa kababaihan noong 1932. Binago ng mga sumunod na pagbabago sa disenyo ng kagamitan ang paglipad nito at mga rekord."
+      ],
+      "rules": [
+        "Naghahagis ang atleta ng sibat na sumusunod sa pamantayan mula sa takbuhan patungo sa minarkahang sektor. Panalo ang pinakamalayong wastong hagis. Mahigpit ang mga patakaran sa kaligtasan sa lugar."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Unang paglahok ng kalalakihan sa Olimpiko"
+        ],
+        [
+          "1932",
+          "Unang paglahok ng kababaihan sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "fil": {
+      "title": "Paghagis ng martilyo",
+      "date": "1900 (unang paglahok sa Olimpiko)",
+      "place": "British Isles (tradisyonal na pinagmulan); Paris, France (1900)",
+      "overview": [
+        "Umunlad ang paghagis ng martilyo mula sa tradisyonal na mga paligsahan sa lakas sa British Isles. Hindi dapat ituring na tiyak na petsa ng pagkakatatag ang mga alamat tungkol sa mas sinaunang mga paligsahan sa paghagis. Isinama ang makabagong paligsahan para sa kalalakihan sa Olimpiko noong 1900 at para sa kababaihan noong 2000."
+      ],
+      "rules": [
+        "Binubuo ang kagamitang pang-isport ng metal na bola, kawad at hawakan. Nagpapaligsahan ang mga atleta sa layo ng hagis sa loob ng bilog at kulungang pangkaligtasan na sumusunod sa regulasyon."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Unang paglahok ng kalalakihan sa Olimpiko"
+        ],
+        [
+          "2000",
+          "Unang paglahok ng kababaihan sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "fil": {
+      "title": "Dekatlon",
+      "date": "1911 (makabagong format); 1912 (unang paglahok sa Olimpiko)",
+      "place": "Europe; Stockholm, Sweden (1912)",
+      "overview": [
+        "May sinaunang mga pinagmulan ang pinagsamang paligsahan sa atletika, lalo na ang pentathlon ng mga Griyego. Isinagawa ang makabagong format na may sampung disiplina noong 1911 at isinama sa Olimpiko sa Stockholm noong 1912, kung saan nanalo si Jim Thorpe. Umunlad ang mga talahanayan ng puntos upang maihambing ang mga resulta sa iba't ibang disiplina."
+      ],
+      "rules": [
+        "Binubuo ang panlabas na dekatlon ng sampung disiplina sa pagtakbo, pagtalon at paghagis sa loob ng dalawang araw. Ginagawang puntos ang mga resulta at nananalo ang may pinakamataas na kabuuan."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Isinagawa ang makabagong format"
+        ],
+        [
+          "1912",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
+  },
+  "Heptathlon": {
+    "fil": {
+      "title": "Heptatlon",
+      "date": "1981 (unang opisyal na pandaigdigang rekord ng kababaihan); 1984 (Olimpiko)",
+      "place": "Pandaigdigang atletika; Los Angeles, USA (1984)",
+      "overview": [
+        "Umunlad ang panlabas na heptatlon ng kababaihan mula sa naunang pentathlon. Naitala noong 1981 ang unang pandaigdigang rekord na kinilala ng IAAF. Pinalitan nito ang pentathlon ng kababaihan sa Olimpiko sa Los Angeles noong 1984. Ang panloob na heptatlon ng kalalakihan ay ibang format na may pitong disiplina."
+      ],
+      "rules": [
+        "Pinagsasama nito ang hurdles, high jump, shot put, 200 m, long jump, paghagis ng sibat at 800 m sa loob ng dalawang araw. Ginagawang puntos ang mga resulta at pinagsasama ang mga ito."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Unang opisyal na pandaigdigang rekord ng kababaihan"
+        ],
+        [
+          "1984",
+          "Unang paglahok ng kababaihan sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
+  },
+  "Triathlon": {
+    "fil": {
+      "title": "Triatlon",
+      "date": "1974 (mahalagang yugto ng makabagong paligsahan)",
+      "place": "San Diego, California, USA",
+      "overview": [
+        "May mga naunang paligsahan sa tibay na pinagsasama ang ilang isport sa iba't ibang bansa. Naging mahalagang yugto ng makabagong triatlon ang paligsahan sa San Diego noong 1974. Sumunod ang pandaigdigang organisasyon noong 1989 at isinama ang triatlon sa Olimpiko sa Sydney noong 2000."
+      ],
+      "rules": [
+        "Sunod-sunod na lumalangoy, nagbibisikleta at tumatakbo ang mga atleta. Kasama sa oras ng karera ang pagpapalit ng disiplina. May magkakaibang regulasyon ang sprint, standard at mas mahahabang distansiya."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Paligsahan sa San Diego"
+        ],
+        [
+          "1989",
+          "Itinatag ang pandaigdigang pederasyon"
+        ],
+        [
+          "2000",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "fil": {
+      "title": "Duatlon",
+      "date": "1990 (unang kampeonato sa mundo)",
+      "place": "Cathedral City, California, USA",
+      "overview": [
+        "Umunlad ang duatlon bilang format na pinagsasama ang pagtakbo at pagbibisikleta nang walang paglangoy. Mahalagang yugto ng organisasyon nito ang unang kampeonato sa mundo noong 1990; itinakda noong 1994 ang karaniwang distansiya sa kampeonato."
+      ],
+      "rules": [
+        "Tumatakbo, nagbibisikleta at muling tumatakbo ang mga atleta. Ang karaniwang format ay 10 km na pagtakbo, 40 km na pagbibisikleta at 5 km na pagtakbo; mayroon ding mas maiikli at off-road na format."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Unang kampeonato sa mundo"
+        ],
+        [
+          "1994",
+          "Itinakda ang karaniwang distansiya sa kampeonato"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "fil": {
+      "title": "Makabagong pentathlon",
+      "date": "1912",
+      "place": "Stockholm, Sweden",
+      "overview": [
+        "Itinaguyod ni Pierre de Coubertin ang makabagong bersiyon ng sinaunang konsepto ng pagsubok sa atleta sa maraming disiplina. Binubuo ang Olimpikong paligsahan noong 1912 ng eskrima, pagbaril, paglangoy, pagsakay sa kabayo at pagtakbo. Pagkatapos ng Olimpiko sa Paris noong 2024, pinalitan ng obstacle racing ang pagsakay sa kabayo; ginamit ang bagong format sa senior na paligsahan ng UIPM noong 2025."
+      ],
+      "rules": [
+        "Pinagsasama ng kasalukuyang format ang eskrima, obstacle racing, paglangoy, pagtakbo at laser shooting; pinagsama ang huling dalawa sa Laser Run. Ang resulta sa lahat ng disiplina ang nagtatakda ng kabuuang resulta."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Unang paglahok sa Olimpiko"
+        ],
+        [
+          "2024",
+          "Huling Olimpiko na may pagsakay sa kabayo"
+        ],
+        [
+          "2025",
+          "Ginamit ang obstacle racing sa senior na paligsahan"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "fil": {
+      "title": "Pagtakbo sa mga likas na landas",
+      "date": "2007 (unang kampeonato sa mundo); mas matatandang tradisyon",
+      "place": "Pandaigdigang pag-unlad",
+      "overview": [
+        "Matagal nang ginagawa ang pagtakbo sa mga likas na landas bago pa ang makabagong isport. Umunlad ito sa mga karera sa bundok at tibay; idinaos ng IAU ang unang kampeonato sa mundo noong 2007. Itinatag ang ITRA noong 2013 at pormal na kinilala ng IAAF ang trail running noong 2015."
+      ],
+      "rules": [
+        "Tumatakbo ang mga atleta sa pangunahing likas na lupain, na madalas ay may malaking pagbabago sa taas. Nag-iiba ang distansiya, lupain, suporta at kinakailangang kagamitan ayon sa tuntunin ng karera."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Unang kampeonato sa mundo ng trail running"
+        ],
+        [
+          "2013",
+          "Itinatag ang ITRA"
+        ],
+        [
+          "2015",
+          "Kinilala ng IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "fil": {
+      "title": "Karerang may mga hadlang",
+      "date": "Dekada 1980–1990 (makabagong format ng paligsahan)",
+      "place": "Pandaigdigang pag-unlad; walang iisang lugar ng pinagmulan",
+      "overview": [
+        "Nag-ugat ang mga paligsahang may hadlang sa pagsasanay militar, larong panlabas at karera sa tibay. Nakatulong ang mas maiikling adventure race noong dekada 1980 at 1990 sa pagbuo ng mga rutang may ginawang hadlang. Pinalawak ng komersiyal na serye ng mga karera ang paglahok at bumuo ang mga pandaigdigang organisasyon ng mga format ng paligsahan."
+      ],
+      "rules": [
+        "Tumatakbo at nilalampasan ng mga kalahok ang mga hadlang na sumusubok sa balanse, kapit, koordinasyon at tibay. Nag-iiba ang distansiya, parusa at pagmamarka ayon sa karera. Mahalaga sa kaligtasan ang pinangangasiwaang pasilidad at wastong paghahanda."
+      ],
+      "timeline": [
+        [
+          "1980s–1990s",
+          "Pag-unlad ng makabagong format ng karerang may hadlang"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "fil": {
+      "title": "Orienteering (nabigasyon sa mapa)",
+      "date": "1893–1897 (mga unang dokumentadong pampublikong paligsahan)",
+      "place": "Austria at Norway",
+      "overview": [
+        "May mas sinaunang praktikal at militar na pinagmulan ang nabigasyon gamit ang mapa. Tinukoy ng pananaliksik na inilathala ng IOF ang dokumentadong pampublikong karera sa nabigasyon gamit ang bisikleta sa Vienna noong 1893, bago ang kilalang pampublikong paligsahan sa paglalakad o pagtakbo sa Oslo noong 1897. Itinatag ang IOF sa Copenhagen noong 1961."
+      ],
+      "rules": [
+        "Naglalakbay ang mga atleta sa pagitan ng mga control point gamit ang mapa at, kung pinahihintulutan, kompas. Mahalaga ang bilis at pagpili ng ruta sa karamihan ng format; binibigyang-diin ng iba ang katumpakan ng nabigasyon."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Dokumentadong karera sa nabigasyon gamit ang bisikleta sa Vienna"
+        ],
+        [
+          "1897",
+          "Pampublikong paligsahan sa orienteering sa Oslo"
+        ],
+        [
+          "1961",
+          "Itinatag ang IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  },
+  "Adventure racing": {
+    "fil": {
+      "title": "Karera ng pakikipagsapalaran",
+      "date": "1989 (mahalagang yugto ng makabagong expedition race)",
+      "place": "New Zealand; mas malawak na pandaigdigang pinagmulan",
+      "overview": [
+        "Umunlad ang adventure racing mula sa mga ekspedisyon sa tibay, paligsahan sa nabigasyon at multisport event. May mga naunang karera sa ilang, ngunit nakatulong ang Raid Gauloises na inilunsad sa New Zealand noong 1989 sa pagbuo ng makabagong format ng expedition race. Sumunod na umunlad ang pandaigdigang serye ng mga karera."
+      ],
+      "rules": [
+        "Tinatapos ng mga koponan o indibidwal ang mga rutang pinagsasama ang nabigasyon at iba't ibang aktibidad, karaniwang trekking, mountain biking at pagsagwan. Mahalaga ang pagtutulungan, tibay at ligtas na pagpapasiya; may sariling tuntunin ang bawat paligsahan."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Inilunsad ang Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
   }
 }
