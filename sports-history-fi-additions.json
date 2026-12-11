@@ -4400,5 +4400,1143 @@
         ]
       ]
     }
+  },
+  "Kayaking": {
+    "fi": {
+      "title": "Melonta kajakilla",
+      "date": "Perinteiset arktiset juuret; 1866 (seuratoiminnan merkkipaalu)",
+      "place": "Arktiset alueet; Lontoo, Iso-Britannia (1866)",
+      "overview": [
+        "Kajakeilla on pitkät perinteet arktisten alkuperäiskansojen, myös inuiittiyhteisöjen, keskuudessa. Euroopassa 1800-luvun harrastemelonta edisti seurojen syntyä; Royal Canoe Club perustettiin Lontoossa vuonna 1866. Nykyiseen kajakkimelontaan kuuluvat retki- ja merimelonta sekä kilpailulajit."
+      ],
+      "rules": [
+        "Kajakkia liikutetaan kaksilapaisella melalla. Harrastus- ja kilpailumuodot vaihtelevat huomattavasti; koulutus, kelluntavarusteet ja sopivat olosuhteet ovat tärkeitä."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Royal Canoe Club perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "fi": {
+      "title": "Purjehdus",
+      "date": "1900",
+      "place": "Pariisi, Ranska (olympiadebyytti)",
+      "overview": [
+        "Purjehdus kehittyi käytännön merenkulusta ja huvijahtien kilpailuista. Olympiakilpailut alkoivat vuonna 1900, ja kansainvälinen kattojärjestö perustettiin Pariisissa vuonna 1907. Veneiden rakenteet ja kilpailuluokat ovat kehittyneet huomattavasti."
+      ],
+      "rules": [
+        "Miehistöt purjehtivat tuulen voimalla merkityllä radalla. Laivue- ja parikilpailuissa käytetään erilaisia pisteytyksiä; sää ja taktiset ratkaisut ovat keskeisiä."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympiadebyytti"
+        ],
+        [
+          "1907",
+          "Kansainvälinen kattojärjestö perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "fi": {
+      "title": "Suppailu (SUP)",
+      "date": "2012 (maailmanmestaruuskilpailujen merkkipaalu)",
+      "place": "Havaiji ja kansainvälinen kehitys",
+      "overview": [
+        "Laudalla seisten melomisella on edeltäjiä useissa kulttuureissa. Nykyaikainen SUP yhdistettiin laajalti havaijilaiseen surffikulttuuriin, ja se kehittyi kilpamelonnaksi ja aalloilla surffaamiseksi. ISA järjesti ensimmäiset maailmanmestaruuskilpailunsa vuonna 2012."
+      ],
+      "rules": [
+        "Urheilijat seisovat laudalla ja käyttävät melaa. Kilpamelonnassa ratkaisee nopeus, kun taas SUP-surffauksessa arvioidaan aalloilla suoriutumista. Kelluntavarusteet ja sopivat olosuhteet ovat tärkeitä."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Ensimmäiset ISA:n maailmanmestaruuskilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "fi": {
+      "title": "Vesihiihto",
+      "date": "1922",
+      "place": "Pepinjärvi, Minnesota, Yhdysvallat",
+      "overview": [
+        "Ralph Samuelson oli nykyaikaisen vesihiihdon uranuurtaja Minnesotassa vuonna 1922. Näytökset tekivät lajia tunnetuksi seuraavina vuosikymmeninä, ja järjestäytyneet kilpailut kehittyivät moottoriveneilyn rinnalla."
+      ],
+      "rules": [
+        "Vene vetää urheilijaa erityisillä suksilla. Perinteisiä kilpailulajeja ovat pujottelu, temput ja hyppy, joissa on erilaiset pisteytyssäännöt. Soveltuvat vesialueet ja koulutettu valvonta ovat välttämättömiä."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson esittelee vesihiihtoa"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "fi": {
+      "title": "Wakeboarding (vesilautailu)",
+      "date": "1985 (kehityksen merkkipaalu)",
+      "place": "Kalifornia, Yhdysvallat",
+      "overview": [
+        "Wakeboarding yhdisti surffauksen ja vesihiihdon vaikutteita. Tony Finn kehitti Skurfer-laudan vuonna 1985, mikä oli tärkeä askel nykyaikaisten lautojen kehityksessä. Myöhemmät välineuudistukset ja kilpailut vakiinnuttivat lajin."
+      ],
+      "rules": [
+        "Urheilijat liikkuvat laudalla veneen tai vaijerijärjestelmän vetäminä. Arvostelukilpailuissa arvioidaan hallittuja temppuja ja niiden suoritusta. Turvavarusteet ja valvotut suorituspaikat ovat tärkeitä."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Skurfer kehitetään"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "fi": {
+      "title": "Räpyläuinti",
+      "date": "1967 (EM-kilpailujen merkkipaalu)",
+      "place": "Angera, Italia",
+      "overview": [
+        "Räpyläuinti kehittyi vedenalaisten urheilulajien ja uintiräpylöiden kehityksen rinnalla. Vuoden 1967 vedenalaisten lajien Euroopan-mestaruuskilpailuihin kuului räpyläuinti. Erilliset räpyläuinnin EM-kilpailut seurasivat vuonna 1969."
+      ],
+      "rules": [
+        "Urheilijat kilpailevat räpylöillä tai monoräpylällä altaassa ja avovedessä. Säännöt vaihtelevat kilpailumuodon mukaan. Vedenalaiset kilpailut edellyttävät koulutettua turvallisuusvalvontaa."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Vedenalaisten lajien EM-kilpailut"
+        ],
+        [
+          "1969",
+          "Erilliset räpyläuinnin EM-kilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS:n jäsenliitto",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "fi": {
+      "title": "Lohikäärmevenemelonta",
+      "date": "Muinaiset kiinalaiset perinteet; 1991 (IDBF)",
+      "place": "Kiina; Hongkong (kansainvälinen liitto)",
+      "overview": [
+        "Lohikäärmevenekilpailuilla on pitkät kiinalaiset juhlaperinteet, jotka liittyvät Qu Yuanin muistamiseen. Nykyaikaiset kansainväliset kilpailut kehittyivät 1900-luvulla. IDBF perustettiin Hongkongissa vuonna 1991."
+      ],
+      "rules": [
+        "Miehistöt melovat pitkiä veneitä yhteisessä rytmissä rumpalin ja perämiehen johdolla. Kilpailumatkat ja miehistön koko riippuvat luokasta."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "IDBF perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "fi": {
+      "title": "Koskenlasku kumilautalla",
+      "date": "1980-luvun loppu (kansainvälisten kilpailujen merkkipaalu)",
+      "place": "Kansainvälinen kehitys",
+      "overview": [
+        "Lauttamatkailu on vanhempaa kuin koskenlasku harrastuslajina. Nykyaikaiset ilmatäytteiset lautat laajensivat jokimatkailun mahdollisuuksia, ja kansainvälisiä kilpailuja syntyi 1980-luvun lopulla. IRF:n kongressi hyväksyi viralliset opaskoulutusstandardit vuonna 1998."
+      ],
+      "rules": [
+        "Miehistöt melovat ilmatäytteisillä lautoilla joissa. Kilpailumuotoja ovat sprintti, pujottelu ja jokikilpailu. Pätevät oppaat, sopivat välineet ja turvallisuussuunnittelu ovat välttämättömiä."
+      ],
+      "timeline": [
+        [
+          "1980-luvun loppu",
+          "Varhaiset kansainväliset tapahtumat"
+        ],
+        [
+          "1998",
+          "IRF:n opaskoulutusjärjestelmä hyväksytään"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "fi": {
+      "title": "Squash",
+      "date": "Noin 1830",
+      "place": "Harrow'n koulu, Englanti",
+      "overview": [
+        "Squash kehittyi vanhemmasta rackets-pelistä Harrow'n koulussa. Pehmeämpi pallo kimposi eri tavalla ja edisti omaleimaisen pelityylin syntyä. Vuonna 1967 perustettiin kansainvälinen lajiliitto."
+      ],
+      "rules": [
+        "Pelaajat lyövät palloa vuorotellen etuseinään kentän rajojen sisällä. Pallo voi osua muihin seiniin, ja se on palautettava ennen toista lattiapomppua. Nykyisissä säännöissä jokaisesta pallorallista saa pisteen."
+      ],
+      "timeline": [
+        [
+          "Noin 1830",
+          "Varhainen kehitys Harrow'ssa"
+        ],
+        [
+          "1967",
+          "Kansainvälinen lajiliitto perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "fi": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Meksiko",
+      "overview": [
+        "Enrique Corcuera rakensi suljetun kentän Acapulcoon vuonna 1969, mikä merkitsi nykyaikaisen padelin alkua. Peli levisi Espanjaan ja muihin maihin. Ammattilaisten maailmankiertue perustettiin vuonna 2005."
+      ],
+      "rules": [
+        "Padelia pelataan yleensä nelinpelinä umpimailoilla seinien ympäröimällä kentällä. Seinät kuuluvat peliin erityisten sääntöjen mukaisesti, ja pisteytys perustuu tennikseen."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera luo nykyaikaisen kentän"
+        ],
+        [
+          "2005",
+          "Padel Pro Tour perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "fi": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, Yhdysvallat",
+      "overview": [
+        "Joel Pritchard, Bill Bell ja Barney McCallum kehittivät pickleballin vuonna 1965 perheiden ajanvietepeliksi. Useiden mailapelien piirteitä yhdistäneelle lajille laadittiin myöhemmin yhtenäiset säännöt ja järjestettiin turnauksia."
+      ],
+      "rules": [
+        "Kaksin- tai nelinpelissä käytetään umpimailoja ja rei'itettyä palloa pienellä kentällä. Pelille ovat ominaisia kahden pompun sääntö ja verkon lähellä oleva alue, jolla lentolyönnit ovat kiellettyjä."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Peli syntyy Bainbridge Islandilla"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "fi": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, Yhdysvallat",
+      "overview": [
+        "Joe Sobek kehitti vuonna 1950 lyhyen jänteillä varustetun mailan luodakseen uuden sisäkenttäpelin. Kansainvälinen järjestäytyminen seurasi vuonna 1979."
+      ],
+      "rules": [
+        "Pelaajat lyövät palloa vuorotellen etuseinään ennen sen toista lattiapomppua."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Maila kehitetään"
+        ],
+        [
+          "1979",
+          "Kansainvälinen lajiliitto perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "fi": {
+      "title": "Nurmikeilailu (lawn bowls)",
+      "date": "Keskiaika; nykyaikainen järjestäytyminen 1800-luvulla",
+      "place": "Britteinsaaret",
+      "overview": [
+        "Nurmikeilailu kehittyi perinteisistä eurooppalaisista pallopeleistä. Brittiläiset seurat auttoivat säilyttämään ja yhtenäistämään nykyaikaisen nurmipelin 1800-luvulla."
+      ],
+      "rules": [
+        "Pelaajat vierittävät sivulle kaartavia pelipalloja kohti pientä maalipalloa, jota kutsutaan jackiksi. Pisteitä saa maalipallon läheisyydestä."
+      ],
+      "timeline": [
+        [
+          "1800-luku",
+          "Nykyaikainen seuratoiminta"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "fi": {
+      "title": "Mäkihyppy",
+      "date": "1800-luku; 1924 (olympialaiset)",
+      "place": "Norja; Chamonix, Ranska (1924)",
+      "overview": [
+        "Mäkihyppy kehittyi Norjassa perinteisestä hiihdosta ja järjestetyistä hyppykilpailuista. Se kuului ensimmäisiin talviolympialaisiin vuonna 1924. Välineet, hyppyrimäkien rakenne ja arvostelu kehittyivät 1900-luvun aikana."
+      ],
+      "rules": [
+        "Tulokset muodostuvat hypyn pituudesta ja tyylistä sekä soveltuvissa kilpailuissa hyvityssäännöistä. Urheilijat kilpailevat erityisissä hyppyrimäissä."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympiadebyytti"
+        ],
+        [
+          "2014",
+          "Naisten olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "fi": {
+      "title": "Yhdistetty",
+      "date": "1924 (olympiadebyytti)",
+      "place": "Norja; Chamonix, Ranska",
+      "overview": [
+        "Yhdistetty sai alkunsa skandinaavisista hiihtokilpailuista, joissa testattiin sekä hyppytaitoa että kestävyyttä. Laji kuului ensimmäisiin talviolympialaisiin vuonna 1924. Nykymuodoissa yhdistetään kahden eri lajin tulokset."
+      ],
+      "rules": [
+        "Urheilijat kilpailevat mäkihypyssä ja maastohiihdossa. Takaa-ajomuodoissa mäkihypyn pisteet vaikuttavat lähtöjärjestykseen ja aikaeroihin."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "fi": {
+      "title": "Freestylehiihto",
+      "date": "1960–1970-luvut; 1992 (olympiamitalilajin debyytti)",
+      "place": "Pohjois-Amerikka; Albertville, Ranska (1992)",
+      "overview": [
+        "Freestylehiihto kehittyi ilmaisullisesta laskettelusta ja akrobaattisista kilpailuista Pohjois-Amerikassa ja Euroopassa. Kumparelaskusta tuli olympiamitalilaji vuonna 1992 ja hypyistä vuonna 1994. Myöhemmät kilpailumuodot laajensivat lajia."
+      ],
+      "rules": [
+        "Kumparelaskussa, hypyissä, skicrossissa ja freeski-lajeissa käytetään erilaisia ajanoton, arvostelun ja sijoituksen yhdistelmiä."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Kumparelaskun debyytti olympiamitalilajina"
+        ],
+        [
+          "1994",
+          "Hyppyjen olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "fi": {
+      "title": "Kaukalopikaluistelu (short track)",
+      "date": "1992 (olympiamitalilajin debyytti)",
+      "place": "Pohjois-Amerikka; Albertville, Ranska",
+      "overview": [
+        "Kaukalopikaluistelu kehittyi sisäradoilla järjestetyistä yhteislähtöluistelukilpailuista erityisesti Pohjois-Amerikassa. Kansainvälinen kilpailutoiminta kasvoi 1900-luvulla. Lajista tuli olympiamitalilaji vuonna 1992."
+      ],
+      "rules": [
+        "Luistelijat kilpailevat samanaikaisesti pienellä soikealla jääradalla. Henkilökohtaiset kilpailut ja viestit vaativat nopeutta, sijoittumista ja kontaktisääntöjen noudattamista."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Debyytti olympiamitalilajina"
+        ],
+        [
+          "2022",
+          "Sekaviestin olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "fi": {
+      "title": "Skeletonkelkkailu",
+      "date": "1928 (olympiadebyytti)",
+      "place": "St. Moritz, Sveitsi",
+      "overview": [
+        "Skeletonkelkkailu kehittyi Sveitsin Alppien harrastuskelkkakilpailuista. Se kuului St. Moritzin talviolympialaisiin vuosina 1928 ja 1948 ja palasi ohjelmaan vuonna 2002."
+      ],
+      "rules": [
+        "Urheilijat laskevat jäähdytettyä rataa vatsallaan pää edellä erityisellä kelkalla. Laskujen yhteenlaskettu aika ratkaisee tuloksen."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Olympiadebyytti"
+        ],
+        [
+          "2002",
+          "Paluu olympialaisiin"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "fi": {
+      "title": "Ohjaskelkkailu",
+      "date": "1800-luku; 1964 (olympiadebyytti)",
+      "place": "Euroopan Alpit; Innsbruck, Itävalta",
+      "overview": [
+        "Ohjaskelkkailu kehittyi perinteisestä kelkkailusta ja järjestetyistä alppikilpailuista. Kansainvälinen FIL-liitto perustettiin vuonna 1957, ja laji otettiin talviolympialaisiin vuonna 1964."
+      ],
+      "rules": [
+        "Urheilijat laskevat erityisesti suunniteltua rataa kelkalla jalat edellä. Tulokset määräytyvät sääntöjen mukaisiin laskuihin kuluneen ajan perusteella."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "FIL perustetaan"
+        ],
+        [
+          "1964",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "fi": {
+      "title": "Vuoristohiihto (skimo)",
+      "date": "1900-luku (järjestetyt kilpailut)",
+      "place": "Euroopan Alpit",
+      "overview": [
+        "Vuoristohiihto kehittyi käytännön talvisesta vuoristossa liikkumisesta ja alppiretkeilystä. Järjestetyt kestävyyskilpailut ja kansainvälinen lajinhallinta auttoivat vakiinnuttamaan kilpailumuodot."
+      ],
+      "rules": [
+        "Urheilijat nousevat ja laskevat vuoristoreittejä erikoissuksilla ja kulkevat osan reitistä jalan. Kilpailumuodot vaihtelevat; lumivyöry- ja vuoristoturvallisuus ovat olennaisia."
+      ],
+      "timeline": [
+        [
+          "1900-luku",
+          "Järjestetyt kilpailut kehittyvät"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "fi": {
+      "title": "Jääkiipeily",
+      "date": "1900-luku",
+      "place": "Alppialueet; kansainvälinen kehitys",
+      "overview": [
+        "Jääkiipeily kehittyi vuorikiipeilystä jäätiköillä ja jäätyneillä vesiputouksilla. Erikoisvälineet ja keinotekoiset kilpailurakenteet edistivät urheilumuotojen vakiintumista. UIAA järjestää kansainvälisiä jääkiipeilykilpailuja."
+      ],
+      "rules": [
+        "Vaikeuskiipeilyssä arvioidaan etenemistä reitillä ja nopeuskilpailuissa vertaillaan suoritusaikoja. Erikoiskoulutus ja valvotut turvajärjestelmät ovat välttämättömiä."
+      ],
+      "timeline": [
+        [
+          "1900-luku",
+          "Kilpailulaji kehittyy"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "fi": {
+      "title": "Jääpallo",
+      "date": "1891 (Englannin sääntöjen yhtenäistäminen)",
+      "place": "Englanti; Pohjois-Eurooppa",
+      "overview": [
+        "Jääpallo kehittyi aiemmista jäällä pelatuista maila- ja pallopeleistä. Englantilaiset säännöt yhtenäistettiin vuonna 1891, ja laji vakiintui erityisesti Pohjoismaissa. Kansainvälinen lajiliitto perustettiin vuonna 1955."
+      ],
+      "rules": [
+        "Yksitoistajäseniset joukkueet luistelevat suurella jääkentällä ja pyrkivät mailoilla ohjaamaan pallon vastustajan maaliin."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Englantilaiset säännöt yhtenäistetään"
+        ],
+        [
+          "1955",
+          "Kansainvälinen lajiliitto perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "fi": {
+      "title": "Rullaluistelu (inline)",
+      "date": "1980-luku (nykyaikainen yleistyminen)",
+      "place": "Minnesota, Yhdysvallat; aiemmat eurooppalaiset mallit",
+      "overview": [
+        "Rullaluistimia, joiden pyörät olivat peräkkäin, oli olemassa jo ennen 1900-lukua, mutta nykyaikaiset mallit yleistyivät Olsonin veljesten 1980-luvulla tekemien parannusten ansiosta. Harrastusluistelu kehittyi nopeus- ja taitolajien rinnalla."
+      ],
+      "rules": [
+        "Luistelijoiden kengissä on pyörät yhdessä rivissä. Nopeus-, taito- ja temppuluistelulla on omat kilpailusääntönsä."
+      ],
+      "timeline": [
+        [
+          "1980-luku",
+          "Nykyaikaisten inline-luistinten kehitys"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Rullaluistelu",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "fi": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, Yhdysvallat",
+      "overview": [
+        "Roller derby sai alkunsa Leo Seltzerin vuonna 1935 järjestämästä kaupallisesta kestävyysluistelunäytöksestä. Se kehittyi kontaktijoukkueurheiluksi. Ruohonjuuritason elpyminen 2000-luvun alussa teki tasaisella radalla kilpailemisesta suosittua."
+      ],
+      "rules": [
+        "Joukkueet luistelevat soikealla radalla. Nimetyt pisteitä keräävät luistelijat saavat pisteitä ohittamalla vastustajia sääntöjen mukaisesti, ja blokkerit tukevat joukkuettaan kontaktisääntöjen rajoissa."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Varhainen tapahtuma Chicagossa"
+        ],
+        [
+          "2005",
+          "WFTDA ottaa nykyisen nimensä"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historiallinen aikajana",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "fi": {
+      "title": "Kanjonivaellus (canyoning)",
+      "date": "1970-luku (järjestetyn harrastustoiminnan kehitys)",
+      "place": "Espanja ja Ranska",
+      "overview": [
+        "Kanjonien tutkimisella on vanhemmat juuret maantieteessä ja vuorikiipeilyssä. 1970-luvulla vuoristo-oppaat ja luolatutkimuksen ohjaajat alkoivat järjestää kanjonivaelluksia Sierra de Guarassa ja Ranskan eteläisillä Alpeilla."
+      ],
+      "rules": [
+        "Osallistujat kulkevat luonnonrotkoissa vaeltaen, uiden ja hallituilla köysitekniikoilla. Yhtenäistä maailmanlaajuista kilpailumuotoa ei ole. Ammattitaitoinen opastus sekä vesi- ja säävaarojen arviointi ovat välttämättömiä."
+      ],
+      "timeline": [
+        [
+          "1970-luku",
+          "Järjestetty kanjonivaellusharrastus kehittyy"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Kanjonivaelluksen historia",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "fi": {
+      "title": "Kouluratsastus",
+      "date": "1912 (olympiadebyytti)",
+      "place": "Eurooppalaiset ratsastusperinteet; Tukholma, Ruotsi",
+      "overview": [
+        "Kouluratsastus kehittyi klassisesta ratsastustaidosta ja ratsuväen koulutuksesta. Se otettiin olympiaohjelmaan vuonna 1912. FEI perustettiin vuonna 1921 järjestämään kansainvälistä hevosurheilua."
+      ],
+      "rules": [
+        "Hevonen ja ratsastaja suorittavat määrättyjä liikkeitä. Tuomarit arvioivat tarkkuutta, tasapainoa ja harmoniaa; hevosen hyvinvointi on perustavanlaatuista."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympiadebyytti"
+        ],
+        [
+          "1921",
+          "FEI perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympiahistoria",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "fi": {
+      "title": "Esteratsastus",
+      "date": "1900 (varhaiset olympialaisten estekilpailut)",
+      "place": "Eurooppa; Pariisi, Ranska",
+      "overview": [
+        "Esteratsastus kehittyi ratsastuksen estekilpailuista. Hyppykilpailuja järjestettiin Pariisin olympialaisissa vuonna 1900, ja lajista tuli säännöllinen olympialaji vuodesta 1912 lähtien. Ensimmäiset FEI:n esteratsastuksen maailmanmestaruuskilpailut järjestettiin Pariisissa vuonna 1953."
+      ],
+      "rules": [
+        "Hevonen ja ratsastaja suorittavat esteradan. Virhepisteet ja aika ratkaisevat tulokset sovellettavan kilpailumuodon mukaisesti."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Varhaiset olympialaisten estekilpailut"
+        ],
+        [
+          "1953",
+          "Ensimmäiset FEI:n esteratsastuksen MM-kilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Maailmanmestaruuskilpailut",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "fi": {
+      "title": "Kenttäratsastus",
+      "date": "1912",
+      "place": "Tukholma, Ruotsi",
+      "overview": [
+        "Kenttäratsastus sai alkunsa sotilaallisista kokeista, joilla testattiin hevosten ja ratsastajien monipuolisuutta ja kestävyyttä. Laji debytoi olympialaisissa vuonna 1912. Nykyaikainen kilpailu kehittyi kolmeksi toisiaan täydentäväksi osakokeeksi."
+      ],
+      "rules": [
+        "Koulu-, maasto- ja esteratsastuksessa testataan eri taitoja. Osakokeiden virhepisteet lasketaan yhteen, ja eläinlääkärintarkastukset sekä hyvinvointisäännöt suojelevat hevosia."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Kenttäratsastuksen historia",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "fi": {
+      "title": "Poolo",
+      "date": "Muinaiset juuret; tarkka ajankohta epävarma",
+      "place": "Aasia; myöhempi kansainvälinen kehitys",
+      "overview": [
+        "Poolo kehittyi Aasian muinaisista ratsain pelatuista pallopeleistä. Sen tarkka alkuperä on epävarma. Nykyaikainen seurapoolo levisi Intian ja Britannian kautta 1800-luvulla ja kehittyi sittemmin kansainvälisesti."
+      ],
+      "rules": [
+        "Ulkopoolossa kaksi neljän ratsastajan joukkuetta pyrkii lyömään pallon vastustajan maaliin pitkillä mailoilla. Ottelut jakautuvat chukka-nimisiin pelijaksoihin."
+      ],
+      "timeline": [
+        [
+          "1800-luku",
+          "Nykyaikainen seurapoolo laajenee"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — Historia",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "fi": {
+      "title": "Laukkakilpailut",
+      "date": "Muinaiset juuret; 1700-luku (kehitys Britanniassa)",
+      "place": "Maailmanlaajuiset muinaiset perinteet; Iso-Britannia",
+      "overview": [
+        "Hevoskilpailuilla on muinaisia edeltäjiä monissa yhteiskunnissa. Järjestetyistä laukkakilpailuista tuli tärkeä osa brittiläistä urheilukulttuuria 1700-luvulla, jolloin säännöt ja kilpailutapahtumat muuttuivat entistä muodollisemmiksi."
+      ],
+      "rules": [
+        "Hevoset kilpailevat määrätyllä matkalla, ja maaliintulojärjestys ratkaisee tuloksen. Sileän radan kilpailuilla ja estelaukkakilpailuilla on eri säännöt. Eläinlääkärivalvonta ja eläinten hyvinvointi ovat olennaisia."
+      ],
+      "timeline": [
+        [
+          "1700-luku",
+          "Järjestetyt brittiläiset laukkakilpailut laajenevat"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Laukkakilpailujen historia",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "fi": {
+      "title": "Vikellys",
+      "date": "1920 (olympiamerkkipaalu); 1983 (FEI:n tunnustus)",
+      "place": "Eurooppa; Antwerpen, Belgia (1920)",
+      "overview": [
+        "Vikellys kehittyi hevosen selässä tehtävistä voimisteluharjoituksista ja ratsastusperinteistä. Lajiin liittyvä vikellyskilpailu järjestettiin Antwerpenin olympialaisissa vuonna 1920. FEI tunnusti nykyaikaisen vikellyksen vuonna 1983."
+      ],
+      "rules": [
+        "Yksilöt tai joukkueet suorittavat voimisteluohjelmia ympyrällä liikkuvan hevosen selässä juoksuttajan ohjauksessa. Arvostelussa huomioidaan suoritus, taiteellisuus ja hevosen liike."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympialaisten vikellyskilpailu"
+        ],
+        [
+          "1983",
+          "FEI tunnustaa lajin"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Hevosurheilun historia",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "fi": {
+      "title": "Matkaratsastus",
+      "date": "1982 (FEI:n tunnustus)",
+      "place": "Kansainvälinen kehitys",
+      "overview": [
+        "Pitkän matkan ratsastuksen juuret ovat kuljetuksissa ja sotilasmatkoissa. Nykyaikaiset matkaratsastuskilpailut kehittyivät säännellyiksi kestävyyskokeiksi. FEI tunnusti lajin vuonna 1982."
+      ],
+      "rules": [
+        "Hevonen ja ratsastaja kulkevat määrätyn pitkän reitin. Eläinlääkärintarkastuksissa arvioidaan hevosen kyky jatkaa. Loppuaika merkitsee vain, jos hyvinvointi- ja kilpailusääntöjä noudatetaan."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "FEI tunnustaa lajin"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Hevosurheilun historia",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "fi": {
+      "title": "Shakki",
+      "date": "1924 (FIDE perustetaan)",
+      "place": "Intia ja Aasia (varhaiset juuret); Pariisi, Ranska (1924)",
+      "overview": [
+        "Shakki kehittyi aiemmista aasialaisista lautapeleistä ja sai suuren osan nykymuodostaan Euroopassa 1400-luvun loppuun mennessä. Kansainvälinen FIDE-liitto perustettiin Pariisissa vuonna 1924."
+      ],
+      "rules": [
+        "Kaksi pelaajaa siirtää nappuloita niiden omien sääntöjen mukaisesti 64-ruutuisella laudalla. Tavoitteena on matti; peli voi päättyä myös tasapeliin."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "FIDE perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "fi": {
+      "title": "Go",
+      "date": "Muinaiset juuret; 1982 (IGF)",
+      "place": "Kiina; myöhemmin Japani, Korea ja muu maailma",
+      "overview": [
+        "Go sai alkunsa muinaisessa Kiinassa, ja sille kehittyi omaleimaisia perinteitä eri puolilla Itä-Aasiaa. Tarkkaa keksimisajankohtaa ei tunneta. Kansainvälinen go-liitto perustettiin Tokiossa vuonna 1982."
+      ],
+      "rules": [
+        "Pelaajat asettavat vuorotellen mustia ja valkoisia kiviä ruudukkoon, joka on yleensä 19 × 19. Tavoitteena on hallita aluetta ja vangita vastustajan kiviä sovellettavien pisteytyssääntöjen mukaan."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "IGF perustetaan Tokiossa"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "fi": {
+      "title": "Elektroninen urheilu (e-urheilu)",
+      "date": "1972 (varhainen dokumentoitu turnaus)",
+      "place": "Stanfordin yliopisto, Kalifornia, Yhdysvallat",
+      "overview": [
+        "Varhainen dokumentoitu videopeliturnaus järjestettiin Stanfordissa 19. lokakuuta 1972 Spacewar!-pelissä. Pelihallikilpailut, verkotetut tietokoneet ja verkkomoninpelit tukivat myöhemmin ammattilaisliigojen ja kansainvälisten kilpailujen kehitystä."
+      ],
+      "rules": [
+        "Yksilöt tai joukkueet kilpailevat videopeleissä pelikohtaisten sääntöjen mukaisesti. Reilu peli, huijausten torjunta, turnausmuodot ja pelaajien hyvinvointi ovat tärkeitä."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Spacewar-turnaus Stanfordissa"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "fi": {
+      "title": "Breaking (breikkaus)",
+      "date": "1970-luku",
+      "place": "Bronx, New York, Yhdysvallat",
+      "overview": [
+        "Breaking kehittyi Bronxissa osana hiphop-kulttuuria musiikin, tanssiyhteisöjen ja luovien tanssitaistelujen vaikutuksesta. Myöhemmin syntyi järjestettyjä kansainvälisiä kilpailuja. Laji debytoi Pariisin olympialaisissa vuonna 2024."
+      ],
+      "rules": [
+        "Tanssijat kilpailevat vastakkain improvisoiden musiikin tahtiin ja osoittaen tekniikkaa, omaperäisyyttä, musikaalisuutta ja suoritustaitoa. Arvostelujärjestelmät vaihtelevat tapahtuman mukaan."
+      ],
+      "timeline": [
+        [
+          "1970-luku",
+          "Breaking syntyy"
+        ],
+        [
+          "2024",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "fi": {
+      "title": "Kilpatanssi",
+      "date": "1900-luku",
+      "place": "Eurooppa; kansainvälinen kehitys",
+      "overview": [
+        "Kilpailullinen paritanssi kehittyi tanssikoulujen, seurojen ja kansainvälisten tapahtumien kautta 1900-luvulla. Kansainväliset järjestöt yhtenäistivät sääntöjä ja arvostelua ja kehittyivät lopulta World DanceSport Federationiksi."
+      ],
+      "rules": [
+        "Parit tai ryhmät tanssivat musiikin tahtiin. Vakio- ja latinalaistansseilla on omat tyylinsä; tuomarit arvioivat rytmiä, tekniikkaa, koordinaatiota ja esitystä."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Varhainen televisioitu kilpailu Saksassa"
+        ],
+        [
+          "2012",
+          "WDSF-nimi otetaan käyttöön"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — Historia",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "fi": {
+      "title": "Kilpataitolento",
+      "date": "1960 (ensimmäiset maailmanmestaruuskilpailut)",
+      "place": "Bratislava, Tšekkoslovakia (1960)",
+      "overview": [
+        "Taitolento kehittyi varhaisista ilmailunäytöksistä ja järjestetystä tarkkuuslentämisestä. FAI järjesti ensimmäiset taitolennon maailmanmestaruuskilpailunsa Bratislavassa vuonna 1960. Moottori- ja purjelentotaitolentoon kehittyi erilliset kilpailuluokat."
+      ],
+      "rules": [
+        "Lentäjät suorittavat määrättyjä tai vapaasti koottuja lentoliikesarjoja säännellyssä ilmatilassa. Tuomarit arvioivat tarkkuutta ja suoritusta. Ammattitaitoinen koulutus ja ilmailuturvallisuusvaatimukset ovat välttämättömiä."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Ensimmäiset FAI:n maailmanmestaruuskilpailut"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Taitolento",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "fi": {
+      "title": "Lentokilpailut",
+      "date": "1909 (varhainen kansainvälinen merkkipaalu)",
+      "place": "Reims, Ranska",
+      "overview": [
+        "Lentokilpailut syntyivät pian moottorilennon jälkeen. Vuoden 1909 suuressa ilmailutapahtumassa Reimsin lähellä järjestettiin nopeuskilpailuja. Myöhemmät tapahtumat kannustivat kehittämään lentokoneiden suorituskykyä ja erityisiä kilpakonemalleja."
+      ],
+      "rules": [
+        "Lentokoneet kilpailevat määrätyillä reiteillä tai kelloa vastaan tapahtumakohtaisten sääntöjen mukaisesti. Lentolupakirjat, valvottu ilmatila ja turvallisuusvalvonta ovat perustavanlaatuisia."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Reimsin ilmailutapahtuma"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "fi": {
+      "title": "Frisbeegolf",
+      "date": "1976 (PDGA perustetaan)",
+      "place": "Yhdysvallat",
+      "overview": [
+        "Frisbeegolf kehittyi lentävillä kiekoilla pelatuista harrastustarkkuuspeleistä. Järjestettyjä turnauksia syntyi 1970-luvulla erityisten maalien ja ratojen rinnalla. Professional Disc Golf Association perustettiin vuonna 1976."
+      ],
+      "rules": [
+        "Pelaajat heittävät kiekkoja kohti määrättyjä koreja ja pyrkivät suorittamaan jokaisen väylän mahdollisimman vähillä heitoilla. Pienin kokonaisheittomäärä yleensä voittaa."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "PDGA perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — Historia",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "fi": {
+      "title": "Köydenveto",
+      "date": "1900 (olympiadebyytti)",
+      "place": "Maailmanlaajuiset perinteiset juuret; Pariisi, Ranska (1900)",
+      "overview": [
+        "Köydenvedolla on pitkät perinteet monissa kulttuureissa. Se kuului olympiaohjelmaan vuodesta 1900 vuoteen 1920. Kansainvälinen köydenvetoliitto perustettiin Lontoossa vuonna 1960."
+      ],
+      "rules": [
+        "Joukkueet vetävät köyden vastakkaisista päistä siirtääkseen merkityn kohdan määrätyn viivan yli. Kilpailuissa käytetään painoluokkia, määriteltyjä joukkuekokoja ja turvallisuusmääräyksiä."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympiadebyytti"
+        ],
+        [
+          "1920",
+          "Viimeinen esiintyminen olympialaisissa"
+        ],
+        [
+          "1960",
+          "TWIF perustetaan"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Köydenveto",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "fi": {
+      "title": "Trampoliinivoimistelu",
+      "date": "1964 (ensimmäiset maailmanmestaruuskilpailut)",
+      "place": "Lontoo, Iso-Britannia (1964)",
+      "overview": [
+        "Trampolining on toinen nimitys trampoliinivoimistelulle eikä erillinen laji luettelon Trampoline-merkintään verrattuna. Ensimmäiset maailmanmestaruuskilpailut järjestettiin Lontoossa vuonna 1964. Kansainvälinen lajinhallinta yhdistettiin FIG:hen vuonna 1998, ja olympiakilpailut alkoivat vuonna 2000."
+      ],
+      "rules": [
+        "Urheilijat suorittavat hallittuja ilmaliikesarjoja trampoliinilla. Laajempaan kilpailulajiperheeseen kuuluvat yksilö- ja synkronitrampoliini, kaksoisminitrampoliini sekä tumbling. Asiantunteva valvonta on välttämätöntä."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Ensimmäiset maailmanmestaruuskilpailut"
+        ],
+        [
+          "1998",
+          "Yhdistyminen FIG:hen"
+        ],
+        [
+          "2000",
+          "Olympiadebyytti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoliinivoimistelun historia",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
