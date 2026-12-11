@@ -3683,5 +3683,722 @@
         ]
       ]
     }
+  },
+  "Lacrosse": {
+    "hu": {
+      "title": "Lacrosse",
+      "date": "Évszázadokkal az európaiakkal való kapcsolat előtt; 1860-as évek (kodifikáció)",
+      "place": "Észak-Amerika őslakosai; Montréal, Kanada",
+      "overview": [
+        "A lacrosse Észak-Amerika őslakosai körében alakult ki, kulturális és szertartási jelentőséggel. William George Beers később segített a modern versenyváltozat szabályainak kodifikálásában Kanadában. Az első férfi világbajnokságot 1967-ben Torontóban rendezték."
+      ],
+      "rules": [
+        "A játékosok hálós végű ütőkkel hordják, passzolják és kapják el a labdát, és az ellenfél kapujába próbálnak gólt szerezni. A field, box és sixes formátumok eltérnek."
+      ],
+      "timeline": [
+        [
+          "1860-as évek",
+          "A modern szabályok kialakulása"
+        ],
+        [
+          "1967",
+          "Férfi világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "hu": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani 1930-ban Uruguayban alkotta meg a labdarúgás teremváltozatát. A játék Dél-Amerikában, majd az egész világon elterjedt. A FIFA 1989-ben Hollandiában rendezte az első világbajnokságot."
+      ],
+      "rules": [
+        "Csapatonként öt játékos versenyez kemény borításon, csökkentett pattanású labdával. A formátum a szoros labdakontrollt, a gyors passzokat és a cseréket hangsúlyozza."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani megalkotja a futsalt"
+        ],
+        [
+          "1989",
+          "Az első FIFA-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "hu": {
+      "title": "Strandlabdarúgás",
+      "date": "1992 (modern kodifikáció)",
+      "place": "Brazil strandhagyományok; nemzetközi fejlődés",
+      "overview": [
+        "A kötetlen strandlabdarúgás évtizedek óta létezett, különösen erős hagyománya volt Brazíliában. A modern egységesített versenyek az 1990-es évek elején fejlődtek ki. Az 1993-as miami nemzetközi torna növelte a sport ismertségét; a FIFA strandlabdarúgó-világbajnoksága 2005-ben indult."
+      ],
+      "rules": [
+        "Az ötfős csapatok mezítláb versenyeznek a homokon. A mérkőzések három harmadból állnak; a talaj sajátos labdakezelést és légi játékot ösztönöz."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Nemzetközi torna Miamiban"
+        ],
+        [
+          "2005",
+          "Az első FIFA strandlabdarúgó-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
+  },
+  "Beach volleyball": {
+    "hu": {
+      "title": "Strandröplabda",
+      "date": "1910-es–1930-as évek; 1996 (olimpia)",
+      "place": "Hawaii és Kalifornia, USA",
+      "overview": [
+        "A strandröplabda a teremröplabda szabadtéri változataiból alakult ki. A hawaii strandokon játszott korai játékok és a későbbi kaliforniai párosversenyek hozzájárultak a szakág kialakulásához. Az 1996-os atlantai olimpián vált érmes sportággá."
+      ],
+      "rules": [
+        "Csapatonként két játékos versenyez homokon, háló fölött. A csapatok általában legfeljebb három érintéssel juttathatják vissza a labdát, beleértve a sáncérintést is."
+      ],
+      "timeline": [
+        [
+          "1910-es–1930-as évek",
+          "Korai fejlődés a strandokon"
+        ],
+        [
+          "1996",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "hu": {
+      "title": "Netball",
+      "date": "1890-es évek",
+      "place": "Egyesült Királyság; az amerikai kosárlabdában gyökerezik",
+      "overview": [
+        "A netball a kosárlabda korai változataiból fejlődött ki az 1890-es években. A brit testnevelési iskolák segítettek meghonosítani az önálló játékot, amely az iskolákban és a Nemzetközösség országaiban terjedt el. A nemzetközi szerveződés rendszeres bajnokságokat tett lehetővé."
+      ],
+      "rules": [
+        "Csapatonként hét játékos foglal el meghatározott posztokat a pályán. A játékosok labdavezetés helyett passzolnak, a kijelölt dobójátékosok pedig magasra helyezett gyűrűbe próbálnak találni."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "A sajátos korai játék kialakulása"
+        ],
+        [
+          "1963",
+          "Az első világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "hu": {
+      "title": "Floorball",
+      "date": "1970-es évek; 1986 (IFF)",
+      "place": "Svédország",
+      "overview": [
+        "A modern floorball Svédországban fejlődött ki az 1970-es években könnyű ütőkkel és műanyag labdával. Svédország, Finnország és Svájc 1986-ban megalapította a Nemzetközi Floorball Szövetséget. A világbajnokságok az 1990-es években következtek."
+      ],
+      "rules": [
+        "A csapatok teremben játszanak, oldalanként öt mezőnyjátékossal és egy kapussal. A játékosok ütőkkel próbálnak gólt szerezni a lyukacsos műanyag labdával."
+      ],
+      "timeline": [
+        [
+          "1970-es évek",
+          "A modern játék fejlődése"
+        ],
+        [
+          "1986",
+          "Az IFF megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
+  },
+  "Sepak takraw": {
+    "hu": {
+      "title": "Sepak takraw",
+      "date": "1965 (regionális versenymérföldkő)",
+      "place": "Délkelet-Ázsia",
+      "overview": [
+        "A fonott labdák rúgásán alapuló hagyományos játékok egész Délkelet-Ázsiában fejlődtek. A modern hálós változatokat Thaiföldön és Malájföldön az 1930-as években kezdték szervezni. A regionális szabályok és az ázsiai szövetség hozzájárultak ahhoz, hogy a sepak takraw az 1965-ös SEAP-játékokon érmes versenyszám legyen."
+      ],
+      "rules": [
+        "A csapatok a kéz és a kar kivételével az engedélyezett testrészekkel juttatják vissza a labdát a háló fölött. A regu formátumban általában három játékos szerepel oldalanként."
+      ],
+      "timeline": [
+        [
+          "1930-as évek",
+          "A szervezett modern változatok kialakulása"
+        ],
+        [
+          "1965",
+          "SEAP-játékok és ázsiai szövetség"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "hu": {
+      "title": "Kabaddi",
+      "date": "20. század (modern szerveződés); 1990 (Ázsiai Játékok)",
+      "place": "Dél-Ázsia, különösen India",
+      "overview": [
+        "A kabaddi hagyományos dél-ázsiai csapatversenyekből nőtt ki. A nemzeti szerveződés és az írásos szabályok segítették a modern versenyek fejlődését. A sport 1990-ben bekerült az Ázsiai Játékok programjába, a nemzetközi szerveződés pedig a 2004-es első mumbai világkupával bővült."
+      ],
+      "rules": [
+        "A szabványos formátumban a támadó az ellenfél térfelére lép, hogy megérintse a védőket, majd a szabályok szerint biztonságosan visszatérjen. A védők megpróbálják megállítani. A csapatok felváltva támadnak és pontokat szereznek."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Az Ázsiai Játékok érmes versenyszáma"
+        ],
+        [
+          "2004",
+          "Világkupa és nemzetközi szövetségi mérföldkő"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "hu": {
+      "title": "Ausztrál futball",
+      "date": "1859 (írásos szabályok)",
+      "place": "Melbourne, Ausztrália",
+      "overview": [
+        "Az 1858-as korai melbourne-i mérkőzések megelőzték az 1859 májusában megfogalmazott első hivatalos szabályokat. A játék klubok és regionális ligák révén önálló ausztrál futballváltozattá fejlődött. A későbbi országos versenysorozat az egész ország csapatait egyesítette."
+      ],
+      "rules": [
+        "A játékosok rúgással vagy kézzel történő elütéssel továbbítják az ovális labdát. A megfelelő rúgásból érkező labda tiszta elkapása markot eredményezhet. A gólok és behindok pontértéke különbözik."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Korai dokumentált mérkőzések"
+        ],
+        [
+          "1859",
+          "Az első hivatalos szabályok"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "hu": {
+      "title": "Gael futball",
+      "date": "1884–1885 (modern kodifikáció)",
+      "place": "Írország",
+      "overview": [
+        "A hagyományos ír futballjátékok megelőzték a modern változatot. A Gaelic Athletic Association 1884-es thurles-i megalapítása elősegítette a nemzeti játékok megőrzését és szervezését. Az írásos szabályok a következő tél folyamán fejlődtek ki, és hozzájárultak az egységes klubversenyek létrehozásához."
+      ],
+      "rules": [
+        "A csapatok engedélyezett rúgásokkal, labdacipeléssel és kézzel adott passzokkal továbbítják a kerek labdát. A szabályok szerint a keresztléc fölött vagy a kapuba juttatva szerezhetnek pontot."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "A GAA megalapítása"
+        ],
+        [
+          "1885",
+          "Korai kodifikáció"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "hu": {
+      "title": "Hurling",
+      "date": "Ősi ír gyökerek; 1884 (modern szerveződés)",
+      "place": "Írország",
+      "overview": [
+        "A hurling mélyen gyökerezik az ír kultúrában, történelmi feljegyzések különböző helyi változatait dokumentálják. A 19. században a játék újjáélesztésére irányuló törekvések klubok szervezéséhez vezettek. A GAA 1884-es megalapítása és az azt követő hivatalos szabályok modern nemzeti sporttá alakították a regionális hagyományokat."
+      ],
+      "rules": [
+        "A játékosok hurley nevű faütővel ütik a sliotar nevű kis labdát. A kapuba vagy a keresztléc fölé juttatással szereznek pontot; a szervezett játékban kötelező a védősisak."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "A GAA megalapítása"
+        ],
+        [
+          "1885",
+          "Korai hivatalos szabályok"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Ultimate": {
+    "hu": {
+      "title": "Ultimate frizbi",
+      "date": "1968 (első ismert játék)",
+      "place": "Maplewood, New Jersey, USA",
+      "overview": [
+        "A Columbia High School diákjai az 1960-as évek végén repülő koronggal játszott csapatjátékot hoztak létre. Az első ismert mérkőzést 1968-ban rendezték. Az egyetemi csapatok, majd a nemzetközi bajnokságok szélesítették a részvételt, hangsúlyozva a játékosok felelősségét és a fair playt."
+      ],
+      "rules": [
+        "A csapatok az ellenfél célzónájában elkapott koronggal szereznek pontot. A korongot birtokló játékos nem futhat vele. A Spirit of the Game a sportszerűséget és a játékosok önálló bíráskodását hangsúlyozza."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Az első ismert játék"
+        ],
+        [
+          "1986",
+          "Nemzeti csapatok világbajnoksága a WFDF égisze alatt"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "hu": {
+      "title": "Kötöttfogású birkózás",
+      "date": "19. század; 1896 (olimpiai bemutatkozás)",
+      "place": "Kontinentális Európa; Athén, Görögország (1896)",
+      "overview": [
+        "Neve ellenére a modern kötöttfogású stílus európai birkózóhagyományokból alakult ki, nem az ókori versenyek közvetlen újjáélesztésével. Az 1896-os első modern olimpián szerepelt, és 1908-ban végleg visszatért a programba."
+      ],
+      "rules": [
+        "A birkózók tusgyőzelemre vagy pontozásos győzelemre törekednek. Ebben a stílusban tilos a derék alatti fogás és a lábak aktív használata az ellenféllel szemben."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olimpiai bemutatkozás"
+        ],
+        [
+          "1908",
+          "Tartós visszatérés az olimpiai programba"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "hu": {
+      "title": "Szabadfogású birkózás",
+      "date": "1904 (olimpiai bemutatkozás)",
+      "place": "Nagy-Britannia és Észak-Amerika; St. Louis, USA (1904)",
+      "overview": [
+        "A modern szabadfogás több birkózóhagyományból fejlődött ki, különösen a brit és észak-amerikai catch wrestlingből. Az 1904-es St. Louis-i olimpián jelent meg. A nemzetközi szabályok később megkülönböztették a kötöttfogástól; a női szabadfogás 2004-ben került az olimpiára."
+      ],
+      "rules": [
+        "A birkózók kontrollált levitelekkel, az ellenfél veszélyes helyzetbe hozásával és más engedélyezett akciókkal szereznek pontokat, vagy tussal győznek. A kötöttfogástól eltérően a szabályok lehetővé teszik a lábak használatával végzett támadásokat."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "A férfiak olimpiai bemutatkozása"
+        ],
+        [
+          "2004",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "hu": {
+      "title": "Kendó",
+      "date": "1952 (háború utáni szövetség); 1970 (nemzetközi szövetség)",
+      "place": "Japán",
+      "overview": [
+        "A kendó japán vívóiskolákból fejlődött ki. A bambuszkarddal és védőpáncéllal végzett edzés évszázadokon keresztül alakult. Az Összjapán Kendó Szövetséget 1952-ben alapították, elősegítve a háború utáni újjáéledést; a nemzetközi szövetség és az első világbajnokság 1970-ben következett."
+      ],
+      "rules": [
+        "A gyakorlók bambuszkarddal és védőpáncélban versenyeznek, szigorú sportszabályok szerinti érvényes találatokra törekedve. A hagyomány alapja az etikett, a fegyelem és a kontrollált edzés."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Az Összjapán Kendó Szövetség megalapítása"
+        ],
+        [
+          "1970",
+          "FIK és az első világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "hu": {
+      "title": "Vusu (wushu)",
+      "date": "Ősi kínai gyökerek; 1990 (nemzetközi szövetség)",
+      "place": "Kína",
+      "overview": [
+        "A vusu különféle kínai harcművészeteket foglal magában, amelyek testi edzésének, kulturális gyakorlatának és előadásainak hosszú története van. A 20. században egységesített versenyformák alakultak ki. 1985-ben Hszianban nemzetközi meghívásos tornát rendeztek, 1990-ben pedig megalapították az IWUF-ot."
+      ],
+      "rules": [
+        "A modern sportvusu a pontozott taolu formagyakorlatokat és a szabályozott sanda küzdelmeket foglalja magában. A technikai követelmények, pontozás és biztonsági szabályok e szakágakban eltérnek."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Nemzetközi meghívásos torna Hszianban"
+        ],
+        [
+          "1990",
+          "Az IWUF megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
+  },
+  "Savate": {
+    "hu": {
+      "title": "Savate (francia ökölvívás)",
+      "date": "19. század",
+      "place": "Franciaország",
+      "overview": [
+        "A francia ökölvívás a 19. századi francia népi küzdelmi hagyományokból és ökölvívóiskolákból fejlődött ki. A nemzetközi szerveződés az 1985-ös szövetségalapítással következett."
+      ],
+      "rules": [
+        "A sportmérkőzéseken szabályozott ütéseket és rúgásokat, védőfelszerelést és súlycsoportokat alkalmaznak. Az assaut a kontrollált kontaktust hangsúlyozza; a combat a szabályok szerint erősebb kontaktust enged."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "hu": {
+      "title": "Capoeira",
+      "date": "Gyarmati korszak; 2014 (UNESCO-elismerés)",
+      "place": "Brazília",
+      "overview": [
+        "A capoeira afro-brazil közösségekben fejlődött ki, a harci kifejezésmódot, a zenét, a mozgást és a kulturális identitást ötvözve. Keletkezésének pontos dátuma bizonytalan. Az UNESCO 2014-ben felvette a capoeira körét a szellemi kulturális örökség listájára."
+      ],
+      "rules": [
+        "A résztvevők a roda nevű körben zenére és énekre együttműködnek és egymás mozdulataira reagálnak. A stílusok és versenyformák eltérnek; a kulturális gyakorlat nem korlátozódik a sportra."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "A capoeira körének UNESCO-listára vétele"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "hu": {
+      "title": "Pankráció",
+      "date": "Kr. e. 648",
+      "place": "Olümpia, ókori Görögország",
+      "overview": [
+        "Az ókori pankráció a birkózást és az ökölvívást egyesítette, és Kr. e. 648-ban került az olimpiai ünnepségek programjába. A modern sportváltozatok különböznek az ókori versenytől, és mai biztonsági előírásokat alkalmaznak."
+      ],
+      "rules": [
+        "A modern formátumok szabályozott ütőtechnikákat és birkózótechnikákat kombinálnak. A szabályok az irányító szervezettől függnek; az ókori eljárások nem tekinthetők modern biztonsági szabványoknak."
+      ],
+      "timeline": [
+        [
+          "Kr. e. 648",
+          "Bemutatkozás az ókori olimpián"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
+  },
+  "Aikido": {
+    "hu": {
+      "title": "Aikidó",
+      "date": "20. század",
+      "place": "Japán",
+      "overview": [
+        "Uesiba Morihei a japán harcművészeti hagyományokból és saját harmóniafilozófiájából alkotta meg az aikidót. A Kobukan dódzsó 1931-ben nyílt meg. A művészet később iskolák és egyesületek révén nemzetközileg elterjedt."
+      ],
+      "rules": [
+        "Számos iskola a versengés helyett az edzés közbeni együttműködést, az egyensúlyt, a kontrollált mozgást és az etikettet hangsúlyozza. Egyes stílusok versenyformákat is alkalmaznak."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "A Kobukan dódzsó megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "hu": {
+      "title": "Krav maga",
+      "date": "A 20. század közepe",
+      "place": "Közép-Európa és Izrael",
+      "overview": [
+        "Imi Lichtenfeld központi szerepet játszott a krav maga fejlesztésében, testi felkészítési és önvédelmi tapasztalataira támaszkodva. A rendszer Izraelben fejlődött, majd a civil oktatásban is elterjedt."
+      ],
+      "rules": [
+        "A krav maga elsősorban önvédelmi rendszer, nem szabványosított versenysport. Az iskolák tananyaga eltér; a felügyelt edzés a biztonságot és a szükségtelen konfliktusok megelőzését hangsúlyozza."
+      ],
+      "timeline": [
+        [
+          "1960-as évek",
+          "Elterjedés a civil oktatásban"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "hu": {
+      "title": "Cheerleading",
+      "date": "1898 (korai szervezeti mérföldkő)",
+      "place": "Minnesota, USA",
+      "overview": [
+        "A szervezett cheerleading az amerikai egyetemi sport körül fejlődött ki. A Minnesotai Egyetemhez kapcsolódik egy jelentős 1898-as korai esemény. A versenygyakorlatok később önálló sporttá fejlődtek; az ICU 2004-ben alakult."
+      ],
+      "rules": [
+        "A csapatok összehangolt gyakorlatokat mutatnak be, amelyek ugrásokat, táncot, akrobatikát és szabályozott csoportos elemeket tartalmaznak. Az értékelés és a biztonsági követelmények kategóriánként eltérnek."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Minnesotai mérföldkő"
+        ],
+        [
+          "2004",
+          "Az ICU megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "hu": {
+      "title": "Nyílt vízi úszás",
+      "date": "1991 (világbajnoki mérföldkő)",
+      "place": "Nemzetközi fejlődés",
+      "overview": [
+        "A folyókban, tavakban és tengerekben rendezett úszóversenyek hosszú múltra tekintenek vissza. A nyílt vízi úszás 1991-ben bekerült a vizes sportok világbajnokságának programjába. A 10 km-es olimpiai maratoni úszás 2008-ban Pekingben mutatkozott be."
+      ],
+      "rules": [
+        "Az úszók kijelölt távokat teljesítenek természetes vizekben. A teljesítményt a tájékozódás, az állóképesség és a körülmények befolyásolják; szervezett mentési támogatás nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Világbajnokság"
+        ],
+        [
+          "2008",
+          "A maratoni úszás olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "hu": {
+      "title": "Gyorsasági kajak-kenu",
+      "date": "1936 (olimpiai bemutatkozás érmes szakágként)",
+      "place": "Európa; Berlin, Németország (1936)",
+      "overview": [
+        "A síkvízi versenyevezés a kenuk és kajakok régebbi hagyományaiból fejlődött ki. A nemzetközi szerveződés 1924-ben kezdődött, az olimpiai érmes versenyek 1936-ban következtek, az első világbajnokságot pedig 1938-ban Svédországban rendezték."
+      ],
+      "rules": [
+        "A sportolók kijelölt pályákon versenyeznek nyugodt vízen. A kajaklapát két-, a kenulapát egytollú; a hajóosztályok és távok eltérnek."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "A nemzetközi szövetség megalapítása"
+        ],
+        [
+          "1936",
+          "Olimpiai bemutatkozás érmes szakágként"
+        ],
+        [
+          "1938",
+          "Az első világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "hu": {
+      "title": "Kajak-kenu szlalom",
+      "date": "1933",
+      "place": "Svájc",
+      "overview": [
+        "A kajak-kenu szlalom Svájcban a síszlalom nyári megfelelőjeként született, majd vadvízi szakággá fejlődött. A világbajnokságok 1949-ben kezdődtek. Az olimpián 1972-ben jelent meg, és 1992-ben tartósan visszatért."
+      ],
+      "rules": [
+        "A versenyzők áramló vízen kialakított pályán kapuk sorozatán haladnak át. Az eredményt az idő és a büntetések határozzák meg. Fontosak a speciális sportlétesítmények és a képzett biztonsági személyzet."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Korai verseny"
+        ],
+        [
+          "1949",
+          "Világbajnokság"
+        ],
+        [
+          "1972",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "1992",
+          "Tartós visszatérés az olimpiai programba"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
   }
 }
