@@ -1026,5 +1026,905 @@
         ]
       ]
     }
+  },
+  "Powerlifting": {
+    "id": {
+      "title": "Powerlifting (angkat berat)",
+      "date": "1971–1973 (tonggak internasional)",
+      "place": "Amerika Serikat",
+      "overview": [
+        "Powerlifting tumbuh dari kompetisi kekuatan dengan jenis angkatan yang berbeda dari angkat besi Olimpiade. Kejuaraan internasional diselenggarakan di York, Pennsylvania, pada 1971. IPF didirikan pada 1972; kejuaraan dunia resmi pertamanya berlangsung pada 1973 di Harrisburg."
+      ],
+      "rules": [
+        "Tiga angkatan kompetitif adalah squat, bench press, dan deadlift. Jumlah percobaan terbaik yang berhasil pada setiap angkatan menentukan hasil dalam kategori yang berlaku."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "International Powerlifting Federation didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "id": {
+      "title": "Strongman",
+      "date": "1977 (debut World's Strongest Man)",
+      "place": "Amerika Serikat; tradisi kekuatan lebih tua di seluruh dunia",
+      "overview": [
+        "Aksi kekuatan tradisional telah ada jauh sebelum kompetisi strongman terorganisasi. Kontes World's Strongest Man dimulai pada 1977, dengan Bruce Wilhelm sebagai pemenang edisi perdana. Format ini menyatukan beragam tugas kekuatan dalam satu kompetisi televisi dan membantu memopulerkan olahraga modern tersebut."
+      ],
+      "rules": [
+        "Nomor pertandingan dapat melibatkan membawa, menarik, mendorong, atau memuat benda berat. Hasil bergantung pada waktu, jarak, repetisi, atau berat, dengan poin digabungkan dari berbagai nomor."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Kontes World's Strongest Man pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "id": {
+      "title": "Panco",
+      "date": "1970-an (kejuaraan internasional terdokumentasi)",
+      "place": "Berbagai negara; kompetisi modern terorganisasi di Amerika Utara dan tempat lain",
+      "overview": [
+        "Panco merupakan kontes kekuatan tradisional yang tersebar luas tanpa satu penemu yang dapat dipastikan. Catatan turnamen dari 1970-an mendokumentasikan pertumbuhan kejuaraan internasional terorganisasi. Federasi khusus kemudian mengembangkan standar meja, perwasitan, dan kategori."
+      ],
+      "rules": [
+        "Lawan saling menggenggam tangan di atas meja dan berusaha menekan tangan lawan sesuai aturan. Kompetisi membedakan lengan kanan dan kiri serta menggunakan kategori berat badan atau usia."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Turnamen dunia WAWF yang terdokumentasi"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "id": {
+      "title": "Olahraga kettlebell",
+      "date": "1948 (tonggak kompetisi terorganisasi)",
+      "place": "Moskwa, Uni Soviet",
+      "overview": [
+        "Angkat kettlebell berkembang dari tradisi kekuatan dan budaya jasmani yang lebih tua. Kompetisi Soviet yang terdokumentasi di Moskwa pada 1948 menandai tahap penting dalam perkembangan terorganisasinya. Standardisasi berikutnya memperkenalkan set berbatas waktu dan kelas berat, serta kompetisi internasional berkembang."
+      ],
+      "rules": [
+        "Disiplin klasik meliputi jerk, snatch, dan long cycle. Atlet melakukan angkatan berulang dalam batas waktu; aturan berbeda menurut federasi dan nomor."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Kompetisi kettlebell terorganisasi di Moskwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "id": {
+      "title": "Street workout",
+      "date": "2011 (tonggak kejuaraan dunia pertama)",
+      "place": "Riga, Latvia; gerakan berkembang secara internasional",
+      "overview": [
+        "Street workout berkembang melalui komunitas latihan berat badan di luar ruangan yang menggunakan palang umum dan peralatan lain. Tidak ada tanggal pendirian yang disepakati secara universal. Pada 2011, kejuaraan internasional dan kesepakatan peserta dari sembilan negara menandai pembentukan gerakan internasional terorganisasi."
+      ],
+      "rules": [
+        "Format kompetitif meliputi rangkaian gaya bebas dan nomor berbasis kekuatan. Penjurian dapat mempertimbangkan kesulitan teknik, pelaksanaan, kombinasi, dan repetisi sesuai aturan nomor."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Kejuaraan dunia WSWCF pertama dan kesepakatan internasional"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "id": {
+      "title": "Kebugaran fungsional",
+      "date": "2007 (tonggak CrossFit Games)",
+      "place": "California, Amerika Serikat; akar latihan lebih luas",
+      "overview": [
+        "Latihan fungsional merupakan pendekatan luas, bukan olahraga dengan satu penemu. Kebugaran fungsional kompetitif semakin dikenal pada 2000-an, terutama melalui CrossFit Games pertama pada 2007. Format ini menggabungkan berbagai tes kapasitas fisik, bukan mengkhususkan diri pada satu gerakan."
+      ],
+      "rules": [
+        "Nomor dapat menggabungkan angkatan, senam, dan tugas daya tahan. Atlet diperingkat berdasarkan waktu, repetisi, beban, atau pengukuran lain yang ditetapkan; aturan berbeda menurut penyelenggara."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "CrossFit Games pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "id": {
+      "title": "Parkour",
+      "date": "1990-an",
+      "place": "Lisses dan Évry, Prancis",
+      "overview": [
+        "Parkour modern berkembang di pinggiran Paris pada 1990-an melalui kelompok praktisi yang menjelajahi gerakan efisien melintasi rintangan. David Belle dan anggota kolektif Yamakasi berkontribusi pada tradisi gerakan terkait. Film dan media kemudian memperkenalkan praktik ini kepada khalayak internasional."
+      ],
+      "rules": [
+        "Parkour melibatkan berlari, melompat, melompati, dan memanjat rintangan. Format kompetitif dapat menilai kecepatan atau penampilan gaya bebas, sedangkan banyak praktisi mengikuti latihan gerakan nonkompetitif."
+      ],
+      "timeline": [
+        [
+          "1990-an",
+          "Perkembangan di Lisses dan Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "id": {
+      "title": "Seluncur indah",
+      "date": "1882",
+      "place": "Wina, Austria",
+      "overview": [
+        "Seluncur es berkembang dari sarana perjalanan dan rekreasi menjadi pertunjukan artistik. Kompetisi internasional di Wina pada 1882 dan pendirian ISU pada 1892 membantu menetapkan standar bersama. Seluncur indah tampil pada Olimpiade Musim Panas 1908, sebelum Olimpiade Musim Dingin pertama tahun 1924."
+      ],
+      "rules": [
+        "Nomor tunggal, pasangan, dan tari es memiliki unsur teknik serta kriteria penilaian berbeda. Peseluncur memadukan kendali sisi bilah, langkah, dan gerakan berkoreografi."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "ISU didirikan"
+        ],
+        [
+          "1908",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "id": {
+      "title": "Seluncur cepat",
+      "date": "1893 (kejuaraan dunia resmi)",
+      "place": "Amsterdam, Belanda; tradisi Eropa Utara yang lebih tua",
+      "overview": [
+        "Berseluncur di jalur air beku memenuhi kebutuhan praktis selama berabad-abad. Tradisi seluncur jarak jauh Belanda menggambarkan peralihan menuju perlombaan terorganisasi. Setelah tata kelola internasional dimulai pada 1892, Amsterdam menjadi tuan rumah kejuaraan dunia resmi ISU tahun 1893."
+      ],
+      "rules": [
+        "Atlet lintasan panjang berlomba melawan waktu pada lintasan oval, biasanya sepanjang 400 meter. Nomor jarak menguji pengaturan tempo, teknik, dan daya tahan; start massal menggunakan format kompetitif berbeda."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Kejuaraan dunia resmi ISU"
+        ],
+        [
+          "1924",
+          "Debut Olimpiade Musim Dingin"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "id": {
+      "title": "Biatlon",
+      "date": "1960 (debut Olimpiade modern)",
+      "place": "Skandinavia (akar); Squaw Valley, Amerika Serikat (debut Olimpiade)",
+      "overview": [
+        "Biatlon tumbuh dari tradisi ski yang berkaitan dengan perburuan dan perjalanan militer di Eropa Utara. Patroli militer pada Olimpiade Musim Dingin 1924 merupakan pendahulu kompetisi modern. Nomor individu modern memulai debut Olimpiade pada 1960; nomor putri menyusul pada 1992."
+      ],
+      "rules": [
+        "Atlet menggabungkan ski lintas alam dan menembak sasaran. Tembakan meleset dikenai penalti waktu atau jarak tergantung nomor. Format meliputi individu, sprint, pursuit, start massal, dan estafet."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Patroli militer di Chamonix"
+        ],
+        [
+          "1960",
+          "Debut Olimpiade modern"
+        ],
+        [
+          "1992",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "id": {
+      "title": "Ski lintas alam",
+      "date": "Awal abad ke-19 (perlombaan terorganisasi)",
+      "place": "Skandinavia",
+      "overview": [
+        "Ski telah digunakan sebagai sarana transportasi selama ribuan tahun. Tradisi perlombaan Skandinavia berkembang menjadi kompetisi terorganisasi pada awal abad ke-19. Pendirian FIS di Chamonix pada 1924 mendukung standardisasi internasional, dan ski lintas alam tampil pada Olimpiade Musim Dingin perdana tersebut."
+      ],
+      "rules": [
+        "Atlet melintasi medan bersalju yang beragam menggunakan teknik klasik atau gaya bebas. Perlombaan mencakup sprint, nomor jarak, dan estafet dengan format start berbeda."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olimpiade Musim Dingin pertama dan pendirian FIS"
+        ],
+        [
+          "1952",
+          "Nomor putri Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "id": {
+      "title": "Ski alpen",
+      "date": "1911 (perlombaan downhill awal yang terdokumentasi)",
+      "place": "Montana, Swiss",
+      "overview": [
+        "Perlombaan ski alpen berkembang dari ski rekreasi di wilayah pegunungan. Perlombaan downhill yang terdokumentasi berlangsung di Montana pada 1911, disusul kompetisi slalom di Mürren pada 1922. Ski alpen masuk Olimpiade pada 1936 sebagai nomor kombinasi."
+      ],
+      "rules": [
+        "Peski menuruni lintasan bertanda melawan waktu. Downhill dan super-G menekankan kecepatan; slalom dan slalom raksasa menekankan belokan terkendali melewati gerbang."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Perlombaan downhill di Montana"
+        ],
+        [
+          "1922",
+          "Slalom di Mürren"
+        ],
+        [
+          "1936",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "id": {
+      "title": "Snowboarding",
+      "date": "1965 (prototipe Snurfer)",
+      "place": "Michigan, Amerika Serikat",
+      "overview": [
+        "Snowboarding berkembang dari eksperimen meluncur menyamping di atas salju. Prototipe Snurfer buatan Sherman Poppen tahun 1965 merupakan tonggak penting, bukan satu-satunya pendahulu papan modern. Peralatan dan kompetisi terorganisasi berikutnya memperluas disiplin ini, yang bergabung dengan Olimpiade Musim Dingin 1998 di Nagano."
+      ],
+      "rules": [
+        "Atlet menggunakan satu papan untuk menuruni medan bersalju. Format kompetitif meliputi lomba waktu, snowboard cross, dan nomor gaya bebas yang dinilai seperti halfpipe dan slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Prototipe Snurfer"
+        ],
+        [
+          "1998",
+          "Debut Olimpiade di Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "id": {
+      "title": "Bobsleigh",
+      "date": "1897 (klub pertama)",
+      "place": "St. Moritz, Swiss",
+      "overview": [
+        "Bobsleigh berkembang dari kegiatan kereta luncur rekreasi di Alpen Swiss. Pengunjung musim dingin membantu membentuk perlombaan terorganisasi dan kereta khusus yang dapat dikendalikan. St. Moritz Bobsleigh Club didirikan pada 1897, dan olahraga ini tampil pada Olimpiade Musim Dingin pertama tahun 1924."
+      ],
+      "rules": [
+        "Awak menuruni lintasan es khusus dengan kereta luncur yang dapat dikendalikan. Akselerasi awal, kemudi, dan jalur yang mulus memengaruhi waktu tempuh. Format kompetisi meliputi kereta dua dan empat orang serta monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Klub St. Moritz didirikan"
+        ],
+        [
+          "1924",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "id": {
+      "title": "Curling",
+      "date": "1838 (adopsi aturan formal)",
+      "place": "Edinburgh, Skotlandia; tradisi Skotlandia lebih tua",
+      "overview": [
+        "Curling berkembang di jalur air beku Skotlandia sebelum es buatan tersedia. Klub Skotlandia mengorganisasi permainan, dan para pemukim membawanya ke negara lain. Grand Caledonian Curling Club, didirikan di Edinburgh pada 1838, secara resmi mengadopsi aturan yang mendukung kompetisi konsisten."
+      ],
+      "rules": [
+        "Tim meluncurkan batu menuju sasaran melingkar yang disebut house. Penyapuan dapat memengaruhi perjalanan batu. Tim mencetak angka sesuai posisi batunya relatif terhadap batu lawan yang paling dekat dengan pusat pada akhir setiap end."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Grand Caledonian Curling Club didirikan"
+        ],
+        [
+          "1924",
+          "Kompetisi Olimpiade"
+        ],
+        [
+          "1998",
+          "Kembali sebagai cabang perebutan medali"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "id": {
+      "title": "Loncat indah",
+      "date": "1904 (debut Olimpiade)",
+      "place": "Eropa; St. Louis, Amerika Serikat (debut Olimpiade)",
+      "overview": [
+        "Loncat indah kompetitif modern berkembang dari renang dan tradisi senam Eropa. Penampilan Olimpiade pertamanya pada 1904 menandai peralihan ke kompetisi yang diakui secara internasional. Olahraga ini kemudian mengembangkan standar peralatan, tingkat kesulitan, dan penjurian."
+      ],
+      "rules": [
+        "Atlet melakukan gerakan akrobatik dari papan lentur atau platform. Juri menilai pelaksanaan dan kesulitan; nomor sinkron juga menilai koordinasi."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Debut Olimpiade"
+        ],
+        [
+          "2000",
+          "Loncat indah sinkron masuk program Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "id": {
+      "title": "Renang artistik",
+      "date": "1923 (klub balet air)",
+      "place": "Chicago, Amerika Serikat; akar internasional lebih luas",
+      "overview": [
+        "Renang artistik berkembang dari balet air dan pertunjukan akuatik. Katherine Curtis mendirikan klub di University of Chicago pada 1923, dan kelompoknya tampil di Chicago World's Fair 1934. Kejuaraan internasional dan pengakuan Olimpiade mengubah tradisi pertunjukan menjadi olahraga yang dinilai."
+      ],
+      "rules": [
+        "Atlet menampilkan rangkaian gerakan air berkoreografi dengan musik. Kesulitan, pelaksanaan, dan penyajian artistik dinilai menurut aturan nomor."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Klub balet air Chicago"
+        ],
+        [
+          "1973",
+          "Kejuaraan dunia"
+        ],
+        [
+          "1984",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "id": {
+      "title": "Polo air",
+      "date": "1900 (tonggak Olimpiade)",
+      "place": "Britania Raya (akar modern); Paris, Prancis (Olimpiade)",
+      "overview": [
+        "Polo air berkembang dari permainan bola di air di Britania pada abad ke-19. Versi awal berbeda dari olahraga kolam yang diatur saat ini. Kompetisi internasional mendorong aturan bersama, dan nomor putra tampil pada Olimpiade Paris 1900. Kompetisi Olimpiade putri menyusul seabad kemudian."
+      ],
+      "rules": [
+        "Dua tim berusaha mencetak gol dengan melempar bola ke gawang lawan. Renang, operan, dan posisi bertahan sangat penting; pelanggaran dan batas penguasaan bola diatur."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debut Olimpiade putra"
+        ],
+        [
+          "2000",
+          "Debut Olimpiade putri"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Rowing": {
+    "id": {
+      "title": "Dayung",
+      "date": "1829 (perlombaan Oxford–Cambridge)",
+      "place": "Inggris; tradisi mendayung lebih tua di seluruh dunia",
+      "overview": [
+        "Mendayung telah digunakan untuk transportasi dan perdagangan selama ribuan tahun. Dayung kompetitif modern berkembang di Inggris, tempat perlombaan Oxford–Cambridge pertama diselenggarakan pada 1829. Tata kelola internasional dimulai di Turin pada 1892, mendukung perlombaan baku dan regata internasional."
+      ],
+      "rules": [
+        "Awak menggerakkan perahu dengan dayung sambil menghadap berlawanan arah perjalanan. Sweep rowing menggunakan satu dayung per atlet, sedangkan sculling menggunakan dua. Kelas perahu mencakup nomor individu dan awak."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Perlombaan Oxford–Cambridge pertama"
+        ],
+        [
+          "1892",
+          "Federasi internasional didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "id": {
+      "title": "Selancar",
+      "date": "Tradisi kuno; 1964 (kejuaraan dunia)",
+      "place": "Polinesia, terutama Hawaii; Manly, Australia (1964)",
+      "overview": [
+        "Menunggang ombak berakar kuat dalam budaya Polinesia, khususnya Hawaii, dan tidak dapat dikaitkan dengan satu tahun penemuan. Papan modern, perjalanan internasional, dan kontes terorganisasi memperluas selancar pada abad ke-20. Kejuaraan tahun 1964 di Manly merupakan tonggak kompetisi internasional."
+      ],
+      "rules": [
+        "Peselancar menunggang ombak yang pecah dan dalam kompetisi dinilai berdasarkan kualitas, kesulitan, serta pelaksanaan manuver. Kelas papan dan kriteria penjurian berbeda menurut disiplin."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Kejuaraan dunia di Manly"
+        ],
+        [
+          "2021",
+          "Debut Olimpiade Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "id": {
+      "title": "Selancar angin",
+      "date": "1960-an (perkembangan papan layar modern)",
+      "place": "Amerika Serikat dan pusat pengembangan awal lainnya",
+      "overview": [
+        "Selancar angin muncul melalui eksperimen yang menggabungkan berlayar dan menunggang papan. Beberapa penemu berkontribusi pada desain awal sehingga atribusi kepada satu orang diperdebatkan. Jim Drake dan Hoyle Schweitzer mengajukan permohonan paten AS pada 1968; produksi komersial membantu penyebaran internasional."
+      ],
+      "rules": [
+        "Atlet mengarahkan papan dengan layar yang dapat digerakkan. Disiplin kompetitif meliputi perlombaan lintasan, slalom, menunggang ombak, dan gaya bebas. Kelas peralatan dan aturan berbeda."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Permohonan paten Drake dan Schweitzer"
+        ],
+        [
+          "1984",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "id": {
+      "title": "Kitesurfing",
+      "date": "1984 (pengajuan paten layang-layang tiup)",
+      "place": "Prancis; perkembangan internasional berikutnya",
+      "overview": [
+        "Perjalanan di air dengan tenaga layang-layang memiliki beberapa pendahulu. Pada 1984, saudara asal Prancis Bruno dan Dominique Legaignoux mengajukan paten desain layang-layang tiup yang membantu mengatasi masalah peluncuran ulang dari air. Peralatan komersial muncul pada 1990-an dan format kompetitif meluas secara internasional."
+      ],
+      "rules": [
+        "Atlet menggunakan layang-layang penarik untuk bergerak di air dengan papan. Balapan, gaya bebas, dan menunggang ombak memiliki format berbeda. Pengajaran profesional dan kondisi yang sesuai penting bagi keselamatan."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Pengajuan paten layang-layang tiup"
+        ],
+        [
+          "1997",
+          "Peralatan komersial Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "id": {
+      "title": "Selam bebas",
+      "date": "Asal-usul kuno; 1992 (AIDA didirikan)",
+      "place": "Mediterania, Asia Timur, Pasifik, dan wilayah lain",
+      "overview": [
+        "Menyelam dengan menahan napas telah lama digunakan untuk mengumpulkan hasil laut, menangkap ikan, dan tujuan praktis lain dalam banyak budaya. Upaya memecahkan rekor dan kompetisi terorganisasi pada abad ke-20 mengubah sebagian tradisi ini menjadi selam bebas kompetitif. AIDA didirikan pada 1992 untuk mengembangkan aturan dan pengawasan."
+      ],
+      "rules": [
+        "Disiplin kolam menilai durasi atau jarak; nomor kedalaman menilai kedalaman menurut aturan tertentu. Menyelam dengan menahan napas berisiko menyebabkan kehilangan kesadaran dan tenggelam serta tidak boleh dilakukan sendirian; pengawasan keselamatan terlatih sangat penting."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "AIDA didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "id": {
+      "title": "Skateboard",
+      "date": "1950-an",
+      "place": "California, Amerika Serikat",
+      "overview": [
+        "Skateboard tumbuh dari eksperimen papan beroda dan budaya selancar California. Peselancar ingin meniru sensasi menunggang ombak di darat. Tidak ada satu penemu yang dapat dipastikan. Papan komersial, roda yang ditingkatkan, dan taman khusus membantu kegiatan ini berkembang menjadi olahraga global."
+      ],
+      "rules": [
+        "Kompetisi street dan park menghargai trik terkendali, kesulitan, dan pelaksanaan. Skateboard memulai debut Olimpiade di Tokyo 2020 yang berlangsung pada 2021."
+      ],
+      "timeline": [
+        [
+          "1950-an",
+          "Perkembangan komersial awal"
+        ],
+        [
+          "2021",
+          "Debut Olimpiade"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "id": {
+      "title": "Pendakian gunung",
+      "date": "1786 (pendakian bersejarah)",
+      "place": "Mont Blanc, Alpen",
+      "overview": [
+        "Orang telah mendaki gunung untuk tujuan praktis dan budaya jauh sebelum pendakian rekreasi. Jacques Balmat dan Michel-Gabriel Paccard mencapai puncak Mont Blanc pada 1786, tonggak eksplorasi Alpen. Abad ke-19 menyaksikan pendirian klub, termasuk Alpine Club pada 1857, yang membantu memopulerkan kegiatan ini."
+      ],
+      "rules": [
+        "Pendakian gunung memadukan perjalanan di medan pegunungan, navigasi, dan pemanjatan. Tidak ada satu format kompetisi universal. Cuaca, ketinggian, dan medan menimbulkan bahaya serius yang membutuhkan pelatihan dan pertimbangan profesional."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Pendakian pertama Mont Blanc yang tercatat"
+        ],
+        [
+          "1857",
+          "Alpine Club didirikan"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "id": {
+      "title": "Panjat tebing olahraga",
+      "date": "1985 (tonggak kompetisi)",
+      "place": "Bardonecchia, Italia",
+      "overview": [
+        "Panjat tebing olahraga berkembang dari pemanjatan batu dengan semakin menekankan prestasi atletik dan jalur baku. Acara SportRoccia pada 1985 menandai titik balik kompetisi internasional. Dinding buatan kemudian memungkinkan kompetisi yang lebih konsisten tanpa bergantung pada medan alami."
+      ],
+      "rules": [
+        "Panjat lead mengukur kemajuan sepanjang jalur; panjat speed membandingkan waktu; bouldering menilai penyelesaian jalur pendek. Setiap disiplin menggunakan standar penilaian dan keselamatan sendiri."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Kompetisi SportRoccia"
+        ],
+        [
+          "2021",
+          "Debut Olimpiade Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "id": {
+      "title": "Bouldering",
+      "date": "1998 (pengakuan kompetisi formal)",
+      "place": "Komunitas panjat internasional; akar lebih awal di Eropa dan AS",
+      "overview": [
+        "Bouldering bermula dari memanjat jalur batu pendek, baik sebagai latihan maupun kegiatan tersendiri. Asal-usul tepatnya tidak dapat dikaitkan dengan satu orang. Kompetisi internasional mengakui bouldering sebagai disiplin tersendiri pada 1998, disusul nomor Piala Dunia pada 1999."
+      ],
+      "rules": [
+        "Atlet mencoba jalur pendek yang menantang, disebut problem. Penilaian kompetisi mempertimbangkan problem yang diselesaikan, pegangan antara, dan jumlah percobaan sesuai format. Matras dan pengawasan yang sesuai mengurangi tetapi tidak menghilangkan risiko cedera."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Pengakuan kompetisi formal"
+        ],
+        [
+          "1999",
+          "Nomor Piala Dunia bouldering pertama"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "id": {
+      "title": "Terjun payung",
+      "date": "1797 (tonggak parasut terdokumentasi)",
+      "place": "Paris, Prancis",
+      "overview": [
+        "André-Jacques Garnerin melakukan penerjunan parasut bersejarah dari balon pada 22 Oktober 1797. Ini merupakan tonggak penggunaan parasut, bukan awal terjun payung kompetitif modern. Pada abad ke-20, teknologi penerbangan dan parasut memungkinkan disiplin rekreasi dan olahraga terorganisasi."
+      ],
+      "rules": [
+        "Disiplin kompetisi mencakup ketepatan pendaratan, formasi terjun payung, dan nomor artistik. Kegiatan ini melibatkan risiko serius dan membutuhkan instruksi bersertifikat, peralatan yang sesuai, dan kepatuhan terhadap peraturan penerbangan."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Penerjunan Garnerin yang terdokumentasi"
+        ],
+        [
+          "Abad ke-20",
+          "Perkembangan olahraga terjun payung terorganisasi"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "id": {
+      "title": "Paralayang",
+      "date": "1970-an (perkembangan modern)",
+      "place": "Eropa, terutama Prancis; akar teknologi internasional",
+      "overview": [
+        "Paralayang berkembang dari teknologi parasut dan eksperimen penerbangan bebas pribadi. Pada 1970-an dan dekade berikutnya, sayap tiup yang disempurnakan memungkinkan kegiatan ini berkembang secara terpisah dari terjun payung konvensional. Klub dan organisasi internasional mendorong latihan serta kompetisi."
+      ],
+      "rules": [
+        "Pilot menerbangkan sayap fleksibel ringan tanpa mesin. Format kompetitif meliputi penerbangan lintas alam dan nomor ketepatan. Penilaian cuaca, pelatihan berkualifikasi, dan penggunaan ruang udara yang diatur sangat penting."
+      ],
+      "timeline": [
+        [
+          "1970-an",
+          "Perkembangan pesat penerbangan bebas modern"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "id": {
+      "title": "Gantole",
+      "date": "1960-an–1970-an",
+      "place": "Australia, Amerika Serikat, dan pusat pengembangan lainnya",
+      "overview": [
+        "Gantole berakar pada eksperimen penerbangan awal. Pada pertengahan abad ke-20, desain sayap fleksibel baru membuat pesawat layang pribadi ringan lebih praktis. John Dickenson termasuk perintis penting. Kegiatan ini menyebar secara internasional selama 1970-an."
+      ],
+      "rules": [
+        "Gantole merupakan pesawat tanpa mesin yang biasanya dikendalikan melalui pergeseran berat badan pilot. Kompetisi dapat melibatkan tugas jarak dan lintas alam. Penerbangan memerlukan pelatihan khusus dan kondisi lingkungan yang sesuai."
+      ],
+      "timeline": [
+        [
+          "1960-an",
+          "Perkembangan gantole modern"
+        ],
+        [
+          "1970-an",
+          "Perluasan internasional"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "id": {
+      "title": "BASE jumping",
+      "date": "1978 (popularisasi modern)",
+      "place": "California, Amerika Serikat",
+      "overview": [
+        "BASE jumping berkembang dari penerjunan parasut dari objek tetap, bukan pesawat. Contoh sebelumnya mendahului gerakan modern. Film Carl Boenish yang mendokumentasikan lompatan di California pada 1978 membantu memperluas pengenalan kegiatan ini dan membentuk identitasnya."
+      ],
+      "rules": [
+        "Nama BASE merujuk pada bangunan, antena, bentangan jembatan, dan formasi bumi. Berbeda dari olahraga terjun payung arus utama, kegiatan ini melibatkan risiko yang sangat berat dan pembatasan hukum. Tinjauan historis ini bukan panduan praktis."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish mendokumentasikan disiplin yang sedang muncul"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "id": {
+      "title": "Sandboarding",
+      "date": "Pertengahan hingga akhir abad ke-20 (perkembangan modern)",
+      "place": "Amerika Serikat, Amerika Selatan, dan wilayah lain",
+      "overview": [
+        "Meluncur menuruni lereng pasir memiliki asal-usul historis yang tidak pasti. Klaim tentang sandboarding kuno belum terbukti kuat. Menunggang papan di bukit pasir secara modern berkembang di beberapa wilayah pada abad ke-20, termasuk Amerika Serikat bagian barat daya, dan kemudian populer di Amerika Selatan serta tempat lain."
+      ],
+      "rules": [
+        "Atlet menuruni lereng pasir dengan papan khusus. Acara terorganisasi dapat menilai kecepatan atau manuver menurut aturan lokal. Panas, medan, dan jatuh merupakan bahaya penting."
+      ],
+      "timeline": [
+        [
+          "1960-an–1970-an",
+          "Pertumbuhan praktik rekreasi modern"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
   }
 }
