@@ -1,0 +1,1030 @@
+{
+  "Football": {
+    "vi": {
+      "title": "Bóng đá",
+      "date": "1863 (luật hiện đại)",
+      "place": "Luân Đôn, Anh",
+      "overview": [
+        "Các trò chơi dùng chân đá bóng đã tồn tại trong nhiều xã hội từ lâu trước bóng đá hiện đại. Không có một người phát minh được ghi nhận cho mọi hình thức lịch sử của trò chơi.",
+        "Ở Anh thế kỷ XIX, các trường học và câu lạc bộ chơi theo những luật khác nhau. Việc thành lập Hiệp hội Bóng đá tại Luân Đôn năm 1863 tạo ra khuôn khổ chung cho bóng đá hiệp hội, khác với các trò chơi kiểu rugby.",
+        "Môn thể thao lan rộng qua các câu lạc bộ, trường học và giải đấu quốc tế. Sức hấp dẫn nằm ở mục tiêu đơn giản: đưa bóng vào khung thành đối phương bằng kỹ thuật cá nhân kết hợp chiến thuật đồng đội."
+      ],
+      "rules": [
+        "Hai đội tìm cách ghi bàn; thể thức ngoài trời tiêu chuẩn có 11 người mỗi đội. Cầu thủ ngoài sân nhìn chung không được cố ý dùng tay chơi bóng."
+      ],
+      "timeline": [
+        [
+          "1863",
+          "Thành lập Hiệp hội Bóng đá"
+        ],
+        [
+          "1970",
+          "Thẻ đỏ và thẻ vàng được đưa vào FIFA World Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "The FA — History",
+          "https://www.thefa.com/about-football-association/who-we-are/history"
+        ],
+        [
+          "IFAB — History of the Laws",
+          "https://theifab.com/history/"
+        ]
+      ]
+    }
+  },
+  "Basketball": {
+    "vi": {
+      "title": "Bóng rổ",
+      "date": "1891",
+      "place": "Springfield, Massachusetts, Hoa Kỳ",
+      "overview": [
+        "James Naismith sáng tạo bóng rổ năm 1891 tại cơ sở hiện nay là Springfield College. Nhiệm vụ của ông là xây dựng hoạt động trong nhà phù hợp với giáo dục thể chất mùa đông.",
+        "Trò chơi ban đầu sử dụng những chiếc giỏ đặt cao và bộ luật ngắn gọn. Nó chú trọng chuyền bóng và ghi điểm thay vì va chạm thể chất thường gặp ở một số trò chơi ngoài trời.",
+        "Khi bóng rổ lan rộng, thiết bị và luật lệ cũng phát triển. Các giải đấu có tổ chức giúp biến hoạt động học đường thành môn thể thao đồng đội quốc tế."
+      ],
+      "rules": [
+        "Các đội ghi điểm bằng cách ném bóng qua vành rổ đặt cao. Thể thức sân đầy đủ tiêu chuẩn có năm người mỗi đội; 3x3 là thể thức thi đấu riêng."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Naismith sáng tạo bóng rổ"
+        ],
+        [
+          "1892",
+          "Công bố luật ban đầu"
+        ]
+      ],
+      "sources": [
+        [
+          "Springfield College — Birthplace of Basketball",
+          "https://springfield.edu/about/birthplace-of-basketball"
+        ],
+        [
+          "YMCA — Basketball History",
+          "https://www.ymca.org/who-we-are/our-history/basketball-history"
+        ]
+      ]
+    }
+  },
+  "Volleyball": {
+    "vi": {
+      "title": "Bóng chuyền",
+      "date": "1895",
+      "place": "Holyoke, Massachusetts, Hoa Kỳ",
+      "overview": [
+        "William G. Morgan sáng tạo bóng chuyền năm 1895 khi làm công tác giáo dục thể chất tại YMCA ở Holyoke. Ông muốn có trò chơi ít tiếp xúc cơ thể hơn bóng rổ.",
+        "Ban đầu mang tên Mintonette, hoạt động này phát triển thành môn thi đấu qua lưới. Sự phổ biến ở nhiều quốc gia thúc đẩy việc áp dụng luật quốc tế chung.",
+        "Việc thành lập FIVB năm 1947 và đưa bóng chuyền trong nhà vào Olympic 1964 là những cột mốc quan trọng trong quá trình phát triển quốc tế."
+      ],
+      "rules": [
+        "Hai đội cách nhau bởi lưới tìm cách đưa bóng chạm sân đối phương. Bóng chuyền trong nhà thường có sáu người mỗi đội, bóng chuyền bãi biển có hai."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Morgan sáng tạo trò chơi"
+        ],
+        [
+          "1947",
+          "Thành lập FIVB"
+        ],
+        [
+          "1964",
+          "Ra mắt Olympic tại Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB — History",
+          "https://www.fivb.com/volleyball/the-game/history/"
+        ],
+        [
+          "FIVB — 126 years of volleyball",
+          "https://www.fivb.com/celebrating-126-years-of-volleyball/"
+        ]
+      ]
+    }
+  },
+  "Boxing": {
+    "vi": {
+      "title": "Quyền Anh",
+      "date": "688 TCN (ra mắt Olympic cổ đại)",
+      "place": "Olympia, Hy Lạp cổ đại; có nguồn gốc sớm hơn ở nơi khác",
+      "overview": [
+        "Đấu bằng nắm đấm xuất hiện trước thể thao hiện đại có tổ chức. Không thể xác định chính xác năm xuất hiện đầu tiên hay một người phát minh duy nhất.",
+        "Quyền Anh được đưa vào chương trình Olympic cổ đại năm 688 TCN. Những cuộc đấu thời cổ khác đáng kể so với quyền Anh hiện đại có luật lệ.",
+        "Quyền Anh hiện đại phát triển hệ thống hiệp đấu, hạng cân, găng tay và trọng tài. Môn này xuất hiện tại Olympic hiện đại năm 1904."
+      ],
+      "rules": [
+        "Hai võ sĩ sử dụng những cú đấm được phép theo luật xác định. Trọng tài và biện pháp an toàn y tế là thiết yếu; luật thay đổi theo thể thức."
+      ],
+      "timeline": [
+        [
+          "688 TCN",
+          "Quyền Anh tại Olympic cổ đại"
+        ],
+        [
+          "1904",
+          "Ra mắt Olympic hiện đại"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture — Boxing",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pugmaxia/index.html"
+        ],
+        [
+          "Olympedia — Boxing",
+          "https://www.olympedia.org/sports/BOX"
+        ]
+      ]
+    }
+  },
+  "Athletics": {
+    "vi": {
+      "title": "Điền kinh",
+      "date": "1896 (Olympic hiện đại); 1912 (liên đoàn quốc tế)",
+      "place": "Athens, Hy Lạp; Stockholm, Thụy Điển",
+      "overview": [
+        "Chạy, nhảy và ném là những vận động cơ bản của con người, có lịch sử thi đấu lâu đời. Không thể quy điền kinh cổ đại cho một người phát minh duy nhất.",
+        "Điền kinh có mặt tại Olympic hiện đại đầu tiên ở Athens năm 1896. Việc chuẩn hóa phép đo và luật thi đấu khiến kết quả ngày càng dễ so sánh.",
+        "Năm 1912, đại diện các liên đoàn quốc gia thành lập IAAF tại Stockholm, tổ chức hiện mang tên World Athletics. Công tác quản lý quốc tế hỗ trợ luật chung và công nhận kỷ lục."
+      ],
+      "rules": [
+        "Điền kinh gồm chạy trên đường piste, nhảy, ném, nhiều môn phối hợp, chạy đường bộ và đi bộ thể thao. Kết quả được đánh giá bằng thời gian, khoảng cách, độ cao hoặc điểm tùy nội dung."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympic hiện đại tại Athens"
+        ],
+        [
+          "1912",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — History",
+          "https://worldathletics.org/heritage/history"
+        ],
+        [
+          "World Athletics — Early origins",
+          "https://worldathletics.org/heritage/history/early-origins-to-1930s"
+        ]
+      ]
+    }
+  },
+  "Judo": {
+    "vi": {
+      "title": "Judo (Nhu đạo)",
+      "date": "1882",
+      "place": "Tokyo, Nhật Bản",
+      "overview": [
+        "Jigoro Kano thành lập Judo Kodokan năm 1882, phát triển một hệ thống giáo dục từ truyền thống nhu thuật Nhật Bản lâu đời hơn.",
+        "Thay vì coi chiến đấu là mục đích tự thân, Kano chú trọng phát triển thể chất, giáo dục trí tuệ và đạo đức. Tập luyện kết hợp bài quyền định sẵn (kata) và thực hành tự do (randori).",
+        "Judo phát triển thành môn thi đấu quốc tế và ra mắt Olympic tại Tokyo năm 1964."
+      ],
+      "rules": [
+        "Judo thi đấu chú trọng các đòn quật và khống chế có kiểm soát; có thể thắng bằng ippon. Luật hạn chế kỹ thuật nguy hiểm."
+      ],
+      "timeline": [
+        [
+          "1882",
+          "Thành lập Kodokan"
+        ],
+        [
+          "1964",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "International Judo Federation — History",
+          "https://ijf.org/page/history"
+        ]
+      ]
+    }
+  },
+  "Wrestling": {
+    "vi": {
+      "title": "Đấu vật",
+      "date": "708 TCN (cột mốc Olympic cổ đại)",
+      "place": "Olympia, Hy Lạp cổ đại; các truyền thống sớm hơn trên thế giới",
+      "overview": [
+        "Đấu vật là hình thức thi đấu thể chất cổ xưa, có truyền thống ở nhiều nền văn hóa. Không thể gán sự phát minh đầu tiên cho một người hay một năm duy nhất.",
+        "Đấu vật xuất hiện trong chương trình Olympic cổ đại năm 708 TCN. Đấu vật hiện đại có tổ chức về sau phát triển luật chuẩn hóa và các phong cách riêng.",
+        "Vật cổ điển Greco-Roman có mặt tại Athens 1896, Olympic hiện đại đầu tiên. Vật tự do sau đó trở thành một nội dung Olympic quan trọng khác."
+      ],
+      "rules": [
+        "Các đô vật tìm cách khống chế, ghì vai đối thủ hoặc thắng bằng điểm. Vật cổ điển và tự do khác nhau về cách nắm giữ được phép và việc sử dụng chân."
+      ],
+      "timeline": [
+        [
+          "708 TCN",
+          "Đấu vật tại Olympic cổ đại"
+        ],
+        [
+          "1896",
+          "Vật cổ điển tại Olympic hiện đại"
+        ]
+      ],
+      "sources": [
+        [
+          "United World Wrestling — History",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Swimming": {
+    "vi": {
+      "title": "Bơi lội",
+      "date": "1837 (cột mốc thi đấu có tổ chức)",
+      "place": "Anh; nguồn gốc cổ xưa trên thế giới",
+      "overview": [
+        "Bơi lội phục vụ sinh tồn, đi lại và giải trí từ thời cổ đại. Bản thân việc bơi không có ngày thành lập duy nhất.",
+        "Hiệp hội Bơi lội Quốc gia được thành lập tại Anh năm 1837, phản ánh sự xuất hiện của thi đấu bơi có tổ chức trong thế kỷ XIX.",
+        "Bơi lội có mặt tại Olympic hiện đại năm 1896. Tổ chức quốc tế và luật thi đấu chung tiếp tục phát triển trong thế kỷ XX."
+      ],
+      "rules": [
+        "Bơi trong bể gồm tự do, ngửa, ếch, bướm và hỗn hợp. Bơi nước mở là thể thức thi đấu riêng."
+      ],
+      "timeline": [
+        [
+          "1837",
+          "Hiệp hội Bơi lội Quốc gia"
+        ],
+        [
+          "1896",
+          "Ra mắt Olympic hiện đại"
+        ],
+        [
+          "1908",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — Swimming history",
+          "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation"
+        ]
+      ]
+    }
+  },
+  "Weightlifting": {
+    "vi": {
+      "title": "Cử tạ",
+      "date": "1896 (cột mốc Olympic hiện đại)",
+      "place": "Athens, Hy Lạp; truyền thống sức mạnh lâu đời trên thế giới",
+      "overview": [
+        "Nâng vật nặng để thử sức đã tồn tại hàng thế kỷ trong nhiều nền văn hóa. Các cuộc thi sức mạnh lâu đời hơn nhiều so với môn cử tạ đòn hiện đại.",
+        "Cử tạ được đưa vào Olympic hiện đại đầu tiên ở Athens năm 1896, khi thể thức thi đấu khác ngày nay.",
+        "Sự phát triển của quản lý quốc tế từ năm 1905 và việc chuẩn hóa động tác nâng cùng hạng cân sau đó biến cử tạ thành môn thể thao có quy định chặt chẽ."
+      ],
+      "rules": [
+        "Cử tạ Olympic hiện đại gồm cử giật và cử đẩy. Vận động viên thi theo hạng cân; tổng mức tạ tốt nhất thực hiện thành công quyết định kết quả."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympic hiện đại đầu tiên"
+        ],
+        [
+          "1905",
+          "Nguồn gốc liên đoàn quốc tế"
+        ],
+        [
+          "1913",
+          "Các hạng cân ban đầu"
+        ]
+      ],
+      "sources": [
+        [
+          "International Weightlifting Federation — History",
+          "https://iwf.sport/weightlifting_/history/"
+        ]
+      ]
+    }
+  },
+  "Tennis": {
+    "vi": {
+      "title": "Quần vợt",
+      "date": "Thập niên 1870 (quần vợt sân cỏ hiện đại)",
+      "place": "Anh; tiền thân ở châu Âu thời trung cổ",
+      "overview": [
+        "Quần vợt hiện đại bắt nguồn từ các trò chơi sân đấu châu Âu trước đó, gồm cả những trò đánh bóng bằng tay hoặc vợt.",
+        "Quần vợt sân cỏ phát triển ở Anh thế kỷ XIX, với thiết bị di động và luật được công bố giúp phổ biến trong thập niên 1870. Wimbledon bắt đầu năm 1877.",
+        "Các giải quốc tế và luật chuẩn hóa giúp quần vợt trở thành môn thể thao toàn cầu. Thể thức gồm đánh đơn, đôi và đôi nam nữ."
+      ],
+      "rules": [
+        "Người chơi đánh bóng qua lưới vào sân đối phương. Hệ thống tính điểm gồm điểm, game và set; mặt sân và thể thức ảnh hưởng chiến thuật."
+      ],
+      "timeline": [
+        [
+          "thập niên 1870",
+          "Phổ biến quần vợt sân cỏ"
+        ],
+        [
+          "1877",
+          "Giải Wimbledon đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "ITF — History of tennis",
+          "https://www.world.tennis/en/news-and-media/articles/history-of-tennis/"
+        ]
+      ]
+    }
+  },
+  "Calisthenics": {
+    "vi": {
+      "title": "Thể dục trọng lượng cơ thể",
+      "date": "Đầu thế kỷ XIX (phong trào giáo dục được ghi nhận)",
+      "place": "Anh và châu Âu; truyền thống tập luyện lâu đời trên thế giới",
+      "overview": [
+        "Tập luyện bằng trọng lượng cơ thể không có một người phát minh duy nhất. Ở Anh thế kỷ XIX, calisthenics trở thành phương pháp giáo dục thể chất dễ nhận biết, trong đó có hoạt động giảng dạy của Marian Mason. Không nên nhầm các truyền thống tập luyện trước đó với việc hình thành môn thi đấu hiện đại."
+      ],
+      "rules": [
+        "Ngày nay thuật ngữ bao gồm các bài tập dùng trọng lượng cơ thể như chống đẩy, kéo xà và giữ tư thế có kiểm soát. Street workout thi đấu có liên quan nhưng phát triển riêng."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XIX",
+          "Calisthenics phát triển thành hệ thống giáo dục thể chất"
+        ]
+      ],
+      "sources": [
+        [
+          "Ulster University — Historical research on calisthenics",
+          "https://pure.ulster.ac.uk/en/publications/an-elegant-and-able-practitioner-marian-mason-and-the-rise-of-wom/"
+        ]
+      ]
+    }
+  },
+  "Acrobatics": {
+    "vi": {
+      "title": "Nhào lộn",
+      "date": "Thời đại đồ đồng (bằng chứng nghệ thuật sớm); 1999 (cột mốc giải FIG)",
+      "place": "Các nền văn hóa cổ đại; Ghent, Bỉ (1999)",
+      "overview": [
+        "Động tác nhào lộn có nguồn gốc sâu xa trong biểu diễn và văn hóa thể chất. Hình ảnh thời đại đồ đồng mô tả các kỳ công như nhảy qua bò, nhưng không xác lập một nơi khai sinh duy nhất. Xiếc, thăng bằng đôi và nhào lộn trên sàn sau đó phát triển thành các truyền thống khác nhau."
+      ],
+      "rules": [
+        "Thể dục nhào lộn thi đấu gồm các đôi và nhóm biểu diễn bài thăng bằng, động lực và kết hợp theo nhạc. Trọng tài đánh giá kỹ thuật thực hiện, độ khó và nghệ thuật. Năm 1999 Ghent tổ chức giải vô địch thế giới đầu tiên thời kỳ FIG."
+      ],
+      "timeline": [
+        [
+          "1999",
+          "Giải vô địch nhào lộn thế giới đầu tiên dưới FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Acrobatics history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/acro-history.php"
+        ]
+      ]
+    }
+  },
+  "Artistic gymnastics": {
+    "vi": {
+      "title": "Thể dục dụng cụ",
+      "date": "1881 (cột mốc liên đoàn); 1896 (Olympic)",
+      "place": "Châu Âu; Athens, Hy Lạp (1896)",
+      "overview": [
+        "Thể dục hiện đại phát triển từ truyền thống giáo dục thể chất châu Âu, với tiền thân lâu đời ở nhiều nền văn hóa. Liên đoàn quốc tế được thành lập năm 1881 và thể dục dụng cụ có mặt tại Olympic hiện đại đầu tiên năm 1896. Theo thời gian, dụng cụ và hệ thống chấm điểm được chuẩn hóa."
+      ],
+      "rules": [
+        "Vận động viên biểu diễn trên dụng cụ, kết hợp sức mạnh, thăng bằng, độ dẻo và chính xác. Nội dung nam và nữ khác nhau về dụng cụ; độ khó và kỹ thuật thực hiện được chấm điểm."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Thể dục dụng cụ tại Olympic hiện đại đầu tiên"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.gymnastics.sport/site/pages/disciplines/gfa-history.php"
+        ]
+      ]
+    }
+  },
+  "Karate": {
+    "vi": {
+      "title": "Karate",
+      "date": "Đầu thế kỷ XX (phổ biến hiện đại)",
+      "place": "Okinawa và Nhật Bản đại lục",
+      "overview": [
+        "Karate phát triển từ truyền thống võ thuật Okinawa, gồm phương pháp gọi là Te. Không thể xác định chính xác một năm khởi đầu. Gichin Funakoshi góp phần giới thiệu môn này tới Nhật Bản đại lục, sau đó việc giảng dạy có tổ chức lan ra quốc tế."
+      ],
+      "rules": [
+        "Karate thể thao gồm kata, đánh giá các chuỗi động tác chuẩn hóa, và kumite, đối kháng có kiểm soát. Luật và chấm điểm tùy tổ chức."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "JKA bắt đầu cử huấn luyện viên ra nước ngoài"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Karate Association — History",
+          "https://www.jka.or.jp/en/about-jka/history/"
+        ]
+      ]
+    }
+  },
+  "Mixed martial arts (MMA)": {
+    "vi": {
+      "title": "Võ thuật tổng hợp (MMA)",
+      "date": "1993 (ra mắt UFC, phổ biến hiện đại)",
+      "place": "Hoa Kỳ; các truyền thống đối kháng hỗn hợp trước đó trên thế giới",
+      "overview": [
+        "Võ thuật tổng hợp kết hợp kỹ thuật từ nhiều môn đối kháng. Những cuộc đấu trước đó tồn tại ở nhiều quốc gia, vì vậy năm 1993 không phải thời điểm phát minh ra đối kháng hỗn hợp. Việc ra mắt UFC năm 1993 đưa thể thức hiện đại đến sự chú ý rộng rãi trên thế giới. Thay đổi quy định trong thập niên sau giúp chuẩn hóa môn thể thao."
+      ],
+      "rules": [
+        "MMA kết hợp đánh đứng và vật trong khuôn khổ luật thi đấu xác định. Hạng cân, trọng tài và biện pháp an toàn y tế phân biệt thi đấu có quản lý với đánh nhau không kiểm soát."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Ra mắt UFC"
+        ]
+      ],
+      "sources": [
+        [
+          "IMMAF — What is MMA?",
+          "https://immaf.org/about/what-is-mma/"
+        ]
+      ]
+    }
+  },
+  "Rugby union": {
+    "vi": {
+      "title": "Rugby 15 người",
+      "date": "1871 (trận quốc tế đầu tiên)",
+      "place": "Anh",
+      "overview": [
+        "Rugby phát triển từ bóng đá học đường ở Anh. Câu chuyện William Webb Ellis nhặt bóng năm 1823 là truyền thuyết khai sinh chứ không phải phát minh được xác nhận chắc chắn. Các câu lạc bộ dần áp dụng luật chung, tạo điều kiện thi đấu có tổ chức.",
+        "Năm 1871, Scotland và Anh chơi trận rugby union quốc tế đầu tiên. Rugby union phát triển riêng với rugby league sau cuộc chia tách năm 1895. Thi đấu quốc tế giúp môn này lan ra ngoài Anh."
+      ],
+      "rules": [
+        "Các đội 15 người đưa bóng tiến lên bằng chạy, đá và chuyền về phía sau. Try, conversion, penalty và drop goal đều đóng góp vào điểm số."
+      ],
+      "timeline": [
+        [
+          "1823",
+          "Truyền thuyết khai sinh"
+        ],
+        [
+          "1871",
+          "Trận quốc tế đầu tiên"
+        ],
+        [
+          "1895",
+          "Chia tách union và league"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rugby — History",
+          "https://www.world.rugby/the-game/beginners-guide/history?lang=en"
+        ],
+        [
+          "World Rugby — First international",
+          "https://www.world.rugby/news/568540/on-this-day-the-birth-of-international-rugby?lang=en"
+        ]
+      ]
+    }
+  },
+  "Baseball": {
+    "vi": {
+      "title": "Bóng chày",
+      "date": "1845 (luật Knickerbocker)",
+      "place": "New York, Hoa Kỳ",
+      "overview": [
+        "Bóng chày phát triển từ các trò chơi gậy và bóng trước đó. Không xác định được một người phát minh duy nhất. Câu lạc bộ New York Knickerbocker thông qua luật thành văn tháng 9 năm 1845, một cột mốc của trò chơi hiện đại.",
+        "Ghi chép về các trận năm 1845 cho thấy không nên gọi trận nổi tiếng năm 1846 là trận bóng chày đầu tiên trong lịch sử. Các câu lạc bộ, giải chuyên nghiệp và luật chuẩn hóa sau đó định hình môn thể thao."
+      ],
+      "rules": [
+        "Hai đội luân phiên đánh bóng và phòng thủ. Người đánh tìm cách đến các chốt và ghi điểm; đội phòng thủ tìm cách loại đối thủ. Trận chuyên nghiệp tiêu chuẩn có chín hiệp."
+      ],
+      "timeline": [
+        [
+          "1845",
+          "Thông qua luật Knickerbocker"
+        ],
+        [
+          "1846",
+          "Trận đấu được ghi nhận tại Elysian Fields"
+        ]
+      ],
+      "sources": [
+        [
+          "Society for American Baseball Research — Early games",
+          "https://sabr.org/gamesproj/game/october-1845-the-first-recorded-baseball-games-in-new-york/"
+        ]
+      ]
+    }
+  },
+  "Cricket": {
+    "vi": {
+      "title": "Cricket",
+      "date": "1744 (luật thành văn sớm)",
+      "place": "Anh",
+      "overview": [
+        "Cricket bắt nguồn ở Anh trước khi luật chính thức đầu tiên được viết ra. Bộ luật năm 1744 và những sửa đổi sau đó đặt nền tảng cho thi đấu thống nhất.",
+        "Trò chơi lan ra quốc tế nhờ đi lại, thương mại và mở rộng thuộc địa. Năm 1844 Hoa Kỳ và Canada thi đấu quốc tế; các trận Anh–Australia năm 1877 được công nhận là những trận Test đầu tiên."
+      ],
+      "rules": [
+        "Hai đội 11 người luân phiên đánh bóng và phòng thủ. Điểm được ghi bằng chạy giữa các wicket hoặc đánh bóng tới ranh giới. Test, one-day và Twenty20 khác nhau về thời lượng và thể thức."
+      ],
+      "timeline": [
+        [
+          "1744",
+          "Viết các luật đầu tiên"
+        ],
+        [
+          "1844",
+          "Trận quốc tế Hoa Kỳ–Canada"
+        ],
+        [
+          "1877",
+          "Các trận Test đầu tiên được công nhận"
+        ]
+      ],
+      "sources": [
+        [
+          "ICC — Early cricket",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/early-cricket"
+        ],
+        [
+          "ICC — Nineteenth century",
+          "https://www.icc-cricket.com/about/cricket/history-of-cricket/19th-century"
+        ]
+      ]
+    }
+  },
+  "Ice hockey": {
+    "vi": {
+      "title": "Khúc côn cầu trên băng",
+      "date": "1875 (trận trong nhà có tổ chức)",
+      "place": "Montreal, Canada",
+      "overview": [
+        "Khúc côn cầu trên băng phát triển từ các trò gậy và bóng chơi trên băng trước đó. Không thể quy sự phát triển cho một phát minh duy nhất. Một trận trong nhà có tổ chức diễn ra tại sân Victoria Skating Rink ở Montreal ngày 3 tháng 3 năm 1875.",
+        "Luật và các câu lạc bộ phát triển ở Canada cuối thế kỷ XIX. Liên đoàn quốc tế thành lập năm 1908, tạo cơ sở thể chế cho thi đấu quốc tế."
+      ],
+      "rules": [
+        "Các đội dùng gậy đưa đĩa puck vào khung thành đối phương. Thể thức tiêu chuẩn có năm cầu thủ trượt băng và một thủ môn mỗi đội, có thay người, hình phạt và ba hiệp."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Trận có tổ chức tại Montreal"
+        ],
+        [
+          "1908",
+          "Thành lập liên đoàn quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "IIHF — History",
+          "https://www.iihf.com/who-we-are"
+        ],
+        [
+          "McGill University — Organized hockey in 1875",
+          "https://www.mcgill.ca/channels/news/week-history-worlds-first-organized-hockey-game-was-played-march-3-1875-104900"
+        ]
+      ]
+    }
+  },
+  "Handball": {
+    "vi": {
+      "title": "Bóng ném",
+      "date": "Đầu thế kỷ XX; ra mắt Olympic 1936",
+      "place": "Bắc và Trung Âu",
+      "overview": [
+        "Bóng ném hiện đại phát triển từ các trò chơi bóng và truyền thống giáo dục thể chất châu Âu. Cả thể thức ngoài trời lẫn trong nhà đều xuất hiện; không một ngày nào bao quát toàn bộ quá trình.",
+        "Bóng ném sân lớn xuất hiện tại Berlin 1936. Liên đoàn quốc tế thành lập năm 1946. Bóng ném nam trong nhà vào Olympic Munich 1972, nội dung nữ tiếp nối năm 1976."
+      ],
+      "rules": [
+        "Đội trong nhà có bảy người kể cả thủ môn. Cầu thủ chuyền, dẫn và ném bóng vào khung thành đối phương."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Bóng ném sân lớn tại Olympic"
+        ],
+        [
+          "1946",
+          "Thành lập IHF"
+        ],
+        [
+          "1972",
+          "Ra mắt Olympic nam trong nhà"
+        ],
+        [
+          "1976",
+          "Ra mắt Olympic nữ"
+        ]
+      ],
+      "sources": [
+        [
+          "IHF — Timeline of milestones",
+          "https://www.ihf.info/media-center/news/international-handball-federation-timeline-milestones"
+        ]
+      ]
+    }
+  },
+  "American football": {
+    "vi": {
+      "title": "Bóng bầu dục Mỹ",
+      "date": "Thập niên 1880 (luật hiện đại)",
+      "place": "Hoa Kỳ",
+      "overview": [
+        "Bóng bầu dục Mỹ phát triển từ truyền thống bóng đá và rugby tại các trường đại học Mỹ. Trận Rutgers–Princeton năm 1869 gần với bóng đá hơn môn bóng bầu dục Mỹ ngày nay.",
+        "Walter Camp góp phần cải tổ lối chơi kiểu rugby trong thập niên 1880, đưa vào hệ thống quyền kiểm soát bóng và lượt tấn công riêng biệt. Thi đấu chuyên nghiệp sau đó phát triển từ các câu lạc bộ thể thao."
+      ],
+      "rules": [
+        "Các đội đưa bóng tiến lên bằng chạy và chuyền, nhằm ghi touchdown hoặc field goal. Chuỗi lượt tấn công giới hạn cơ hội tiến bóng."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Trận đại học Rutgers–Princeton"
+        ],
+        [
+          "thập niên 1880",
+          "Camp cải cách luật"
+        ],
+        [
+          "1892",
+          "Khoản thù lao chuyên nghiệp sớm được ghi nhận"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "vi": {
+      "title": "Bóng bàn",
+      "date": "Cuối thế kỷ XIX; 1926 (cột mốc liên đoàn)",
+      "place": "Anh; Berlin và Luân Đôn (1926)",
+      "overview": [
+        "Bóng bàn phát triển thành biến thể trong nhà của các môn vợt sau khi quần vợt sân cỏ phổ biến cuối thế kỷ XIX. Thiết bị ban đầu rất đa dạng.",
+        "Tổ chức quốc tế năm 1926 thiết lập cơ cấu thi đấu chung và giải vô địch thế giới đầu tiên tại Luân Đôn. Bóng bàn vào Olympic năm 1988."
+      ],
+      "rules": [
+        "Người chơi đơn hoặc đôi đánh bóng nhẹ qua lưới trên bàn. Độ xoáy, vị trí bóng và tốc độ phản ứng định hình chiến thuật."
+      ],
+      "timeline": [
+        [
+          "thập niên 1880",
+          "Quần vợt sân cỏ phổ biến thúc đẩy biến thể trong nhà"
+        ],
+        [
+          "1926",
+          "ITTF và giải vô địch thế giới đầu tiên"
+        ],
+        [
+          "1988",
+          "Ra mắt Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "vi": {
+      "title": "Cầu lông",
+      "date": "Thế kỷ XIX; 1934 (cột mốc liên đoàn)",
+      "place": "Ấn Độ thuộc Anh và Anh",
+      "overview": [
+        "Các trò chơi cầu đã tồn tại ở nhiều nền văn hóa. Cầu lông hiện đại phát triển qua hoạt động chơi tại Ấn Độ thuộc Anh và Anh trong thế kỷ XIX, thay vì một ngày phát minh được xác định chắc chắn.",
+        "Liên đoàn quốc tế được thành lập tại Luân Đôn ngày 5 tháng 7 năm 1934. Cầu lông trở thành môn tranh huy chương Olympic năm 1992, liên đoàn lấy tên BWF năm 2006."
+      ],
+      "rules": [
+        "Người chơi dùng vợt đánh quả cầu qua lưới. Đánh đơn và đôi đòi hỏi sự nhanh nhẹn, đặt cầu chính xác và đổi hướng nhanh."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XIX",
+          "Trò chơi hiện đại phát triển"
+        ],
+        [
+          "1934",
+          "Thành lập liên đoàn quốc tế"
+        ],
+        [
+          "1992",
+          "Ra mắt nội dung tranh huy chương Olympic"
+        ],
+        [
+          "2006",
+          "Thông qua tên BWF"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "vi": {
+      "title": "Golf",
+      "date": "1457 (bằng chứng văn bản); 1744 (luật thành văn)",
+      "place": "Scotland",
+      "overview": [
+        "Thời điểm phát minh golf chính xác chưa rõ. Đạo luật nghị viện Scotland năm 1457 cấm golf và bóng đá chứng tỏ golf đã được biết đến lúc đó.",
+        "Luật thi đấu thành văn xuất hiện ở Edinburgh năm 1744. Các câu lạc bộ và sân golf sau đó phát triển quy ước chung, gồm vòng 18 hố quen thuộc."
+      ],
+      "rules": [
+        "Người chơi tìm cách hoàn thành sân với ít gậy nhất. Đấu gậy và đấu đối kháng là các thể thức tính điểm khác nhau."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Ghi chép nghị viện Scotland"
+        ],
+        [
+          "1744",
+          "Luật thi đấu thành văn"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "vi": {
+      "title": "Đấu kiếm",
+      "date": "1896 (cột mốc Olympic hiện đại)",
+      "place": "Châu Âu; Athens, Hy Lạp (Olympic)",
+      "overview": [
+        "Đấu kiếm thể thao hiện đại phát triển từ kiếm thuật lịch sử và truyền thống giảng dạy châu Âu. Quá trình chuyển từ chiến đấu thực tế sang thi đấu có luật bao gồm thay đổi thiết bị và tính điểm.",
+        "Đấu kiếm có mặt tại Olympic hiện đại đầu tiên năm 1896. Việc thành lập liên đoàn quốc tế năm 1913 giúp điều phối luật và thi đấu quốc tế."
+      ],
+      "rules": [
+        "Đấu kiếm thi đấu có ba loại kiếm: kiếm liễu, kiếm ba cạnh và kiếm chém. Vùng đích hợp lệ và quy tắc ghi điểm khác nhau; trang bị bảo hộ là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Ra mắt Olympic hiện đại"
+        ],
+        [
+          "1913",
+          "Thành lập FIE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  },
+  "Taekwondo": {
+    "vi": {
+      "title": "Taekwondo",
+      "date": "Giữa thế kỷ XX",
+      "place": "Hàn Quốc",
+      "overview": [
+        "Taekwondo hiện đại phát triển tại các trường võ thuật Hàn Quốc sau Thế chiến II. Nhiều trường phái đóng góp vào phát triển kỹ thuật và tổ chức; truyền thống đối kháng lâu đời của Hàn Quốc là một phần nền tảng văn hóa.",
+        "Liên đoàn quốc tế thành lập năm 1973. Sau các lần biểu diễn tại Seoul và Barcelona, taekwondo trở thành môn tranh huy chương Olympic tại Sydney năm 2000."
+      ],
+      "rules": [
+        "Đối kháng thi đấu chú trọng cú đá và đấm có kiểm soát theo luật tính điểm xác định. Quyền biểu diễn, gọi là poomsae, là nội dung khác."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Thành lập liên đoàn quốc tế"
+        ],
+        [
+          "1988",
+          "Biểu diễn tại Olympic"
+        ],
+        [
+          "2000",
+          "Ra mắt nội dung tranh huy chương Olympic"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "vi": {
+      "title": "Sambo",
+      "date": "16 tháng 11 năm 1938 (công nhận chính thức)",
+      "place": "Liên Xô",
+      "overview": [
+        "Sambo xuất hiện từ quá trình xây dựng các hệ thống tự vệ tay không và đấu vật thi đấu ở Liên Xô. Kỹ thuật dựa trên judo và nhiều truyền thống vật địa phương. Liên đoàn quốc tế xem ngày 16 tháng 11 năm 1938 là cột mốc thành lập chính thức.",
+        "Giải vô địch thế giới đầu tiên diễn ra tại Tehran năm 1973. Liên đoàn quốc tế độc lập được thành lập năm 1984, hỗ trợ phát triển môn này trên thế giới."
+      ],
+      "rules": [
+        "Sambo thể thao sử dụng đòn quật, ghì và khóa khớp được phép. Sambo chiến đấu có bộ luật khác gồm cả đòn đánh; bảo hộ và trọng tài là thiết yếu."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Công nhận chính thức"
+        ],
+        [
+          "1973",
+          "Giải vô địch thế giới đầu tiên"
+        ],
+        [
+          "1984",
+          "Thành lập FIAS"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "vi": {
+      "title": "Kickboxing",
+      "date": "Thập niên 1960–1970",
+      "place": "Nhật Bản và Hoa Kỳ",
+      "overview": [
+        "Kickboxing hiện đại xuất hiện từ nhiều truyền thống thi đấu đánh đứng có quản lý. Nhật Bản tiếp thu karate và Muay Thái, trong khi karate toàn tiếp xúc Mỹ phát triển thể thức riêng. Không có một ngày thành lập chung duy nhất.",
+        "Các tổ chức quốc tế giúp xây dựng hạng thi đấu, tiêu chuẩn và phân biệt nội dung trên võ đài với trên thảm. Các tổ chức chuyên nghiệp và nghiệp dư vẫn có luật riêng."
+      ],
+      "rules": [
+        "Kickboxing kết hợp đấm quyền Anh với đá. Kỹ thuật được phép, mức tiếp xúc và tính điểm thay đổi theo nội dung."
+      ],
+      "timeline": [
+        [
+          "thập niên 1960",
+          "Phát triển kickboxing Nhật Bản"
+        ],
+        [
+          "thập niên 1970",
+          "Mở rộng thi đấu toàn tiếp xúc Mỹ và tổ chức quốc tế"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "vi": {
+      "title": "Muay Thái",
+      "date": "Truyền thống Thái Lan; 1993 (IFMA)",
+      "place": "Thái Lan",
+      "overview": [
+        "Muay Thái phát triển từ truyền thống võ thuật Thái Lan, gắn với huấn luyện quân sự, lễ hội và các cuộc đấu địa phương. Không xác định được năm phát minh chính xác. Thi đấu thể thao hiện đại phát triển qua việc sử dụng võ đài, hiệp tính giờ và tiêu chuẩn thiết bị.",
+        "Thi đấu tại sân vận động trở thành phần quan trọng của văn hóa thể thao Thái Lan trong thế kỷ XX. IFMA thành lập năm 1993 để điều phối thi đấu và phát triển quốc tế."
+      ],
+      "rules": [
+        "Muay Thái cho phép đấm, đá, gối, chỏ và ôm ghì có quản lý tùy hạng thi đấu. Nghi thức như Wai Kru phản ánh di sản văn hóa."
+      ],
+      "timeline": [
+        [
+          "thế kỷ XX",
+          "Phát triển thi đấu sân vận động có quy định"
+        ],
+        [
+          "1993",
+          "Thành lập IFMA"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "vi": {
+      "title": "Nhu thuật Brazil (BJJ)",
+      "date": "Đầu thế kỷ XX",
+      "place": "Brazil; nguồn gốc võ thuật Nhật Bản",
+      "overview": [
+        "Nhu thuật Brazil xuất hiện từ việc thích nghi truyền thống vật khóa Nhật Bản tại Brazil. Các võ sư Nhật, gồm Mitsuyo Maeda, cùng những giáo viên và người tập Brazil khác đóng góp vào sự phát triển. Nghiên cứu lịch sử ghi nhận hoạt động trước khi Maeda đến, nên không thể quy môn này cho một người sáng lập duy nhất.",
+        "Gia đình Gracie có vai trò đáng kể trong việc phổ biến môn này. Trong thế kỷ XX, trường võ và giải đấu hình thành văn hóa thi đấu riêng, sau đó lan ra quốc tế."
+      ],
+      "rules": [
+        "Thi đấu chú trọng khống chế vị trí và buộc đối thủ đầu hàng. Thể thức có võ phục và không võ phục khác nhau về trang phục, cách nắm được phép. Luật tùy tuổi, cấp đai và tổ chức."
+      ],
+      "timeline": [
+        [
+          "Đầu những năm 1900",
+          "Võ thuật Nhật được giảng dạy tại Brazil"
+        ],
+        [
+          "thập niên 1910–thập niên 1920",
+          "Phát triển trường võ và truyền thống Brazil"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "vi": {
+      "title": "Sumo",
+      "date": "Nguồn gốc cổ đại; 712 và 720 (văn bản)",
+      "place": "Nhật Bản",
+      "overview": [
+        "Sumo có nguồn gốc trong văn hóa tôn giáo, nghi lễ và thể chất Nhật Bản. Biên niên sử sớm như Kojiki và Nihon Shoki chứa các cuộc thi sức mạnh mang tính truyền thuyết. Những ghi chép này chứng minh tầm quan trọng văn hóa chứ không xác định ngày phát minh.",
+        "Sumo gắn với nghi lễ nông nghiệp và cung đình. Thời Edo, các nhóm chuyên nghiệp có tổ chức phát triển, đặt nền tảng cho môn thể thao chuyên nghiệp sau này."
+      ],
+      "rules": [
+        "Đô vật thắng khi đẩy đối thủ ra khỏi vòng đấu hoặc khiến bộ phận cơ thể ngoài lòng bàn chân chạm đất theo luật. Sumo chuyên nghiệp duy trì nghi thức phong phú và hệ thống xếp hạng."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Biên soạn Kojiki"
+        ],
+        [
+          "720",
+          "Biên soạn Nihon Shoki"
+        ],
+        [
+          "1603–1868",
+          "Phát triển chuyên nghiệp thời Edo"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "vi": {
+      "title": "Thể hình",
+      "date": "1901 (cuộc thi hiện đại)",
+      "place": "Luân Đôn, Vương quốc Anh",
+      "overview": [
+        "Văn hóa thể chất thế kỷ XIX góp phần hình thành thể hình, môn chú trọng phát triển và trình diễn cơ bắp. Eugen Sandow tổ chức cuộc thi hình thể hiện đại lớn tại Royal Albert Hall ngày 14 tháng 9 năm 1901. Các cuộc thi và tổ chức chuyên ngành sau đó mở rộng môn thể thao ra quốc tế."
+      ],
+      "rules": [
+        "Khác cử tạ, thi hình thể đánh giá phát triển cơ bắp, tỷ lệ, đối xứng và trình diễn thay vì mức tạ nâng được. Tiêu chí chấm thay đổi theo hạng mục."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "Cuộc thi Great Competition tại Luân Đôn"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  }
+}
