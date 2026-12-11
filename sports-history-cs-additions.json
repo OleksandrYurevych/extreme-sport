@@ -3683,5 +3683,963 @@
         ]
       ]
     }
+  },
+  "Lacrosse": {
+    "cs": {
+      "title": "Lakros",
+      "date": "Staletí před kontaktem s Evropany; 60. léta 19. století (kodifikace)",
+      "place": "Původní obyvatelé Severní Ameriky; Montreal, Kanada",
+      "overview": [
+        "Lakros vznikl mezi původními obyvateli Severní Ameriky a měl kulturní a obřadní význam. William George Beers později pomohl kodifikovat moderní soutěžní verzi v Kanadě. První mistrovství světa mužů proběhlo v Torontu roku 1967."
+      ],
+      "rules": [
+        "Hráči nesou, přihrávají a chytají míč pomocí holí se síťkou a snaží se skórovat do soupeřovy branky. Formáty field, box a sixes se liší."
+      ],
+      "timeline": [
+        [
+          "60. léta 19. století",
+          "Vznik moderních pravidel"
+        ],
+        [
+          "1967",
+          "Mistrovství světa mužů"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    }
+  },
+  "Futsal": {
+    "cs": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani vytvořil v Uruguayi roku 1930 halovou variantu fotbalu. Hra se rozšířila po Jižní Americe a později do celého světa. FIFA uspořádala první mistrovství světa roku 1989 v Nizozemsku."
+      ],
+      "rules": [
+        "Pět hráčů v každém týmu soutěží na tvrdém povrchu s míčem s omezeným odskokem. Formát klade důraz na těsnou kontrolu míče, rychlé přihrávky a střídání."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani vytváří futsal"
+        ],
+        [
+          "1989",
+          "První mistrovství světa FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    }
+  },
+  "Beach soccer": {
+    "cs": {
+      "title": "Plážový fotbal",
+      "date": "1992 (moderní kodifikace)",
+      "place": "Brazilské plážové tradice; mezinárodní vývoj",
+      "overview": [
+        "Neformální plážový fotbal existoval po desetiletí, zvláště silnou tradici měl v Brazílii. Moderní standardizované soutěže se rozvíjely na počátku 90. let. Mezinárodní turnaj v Miami roku 1993 zvýšil povědomí o sportu; mistrovství světa FIFA v plážovém fotbale začalo roku 2005."
+      ],
+      "rules": [
+        "Pětičlenné týmy soutěží bosé na písku. Zápasy se skládají ze tří třetin; povrch podporuje specifické ovládání míče a hru ve vzduchu."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Mezinárodní turnaj v Miami"
+        ],
+        [
+          "2005",
+          "První mistrovství světa FIFA v plážovém fotbale"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    }
+  },
+  "Beach volleyball": {
+    "cs": {
+      "title": "Plážový volejbal",
+      "date": "10.–30. léta 20. století; 1996 (olympijské hry)",
+      "place": "Havaj a Kalifornie, USA",
+      "overview": [
+        "Plážový volejbal vznikl z venkovních variant halového volejbalu. Rané hry na havajských plážích a pozdější soutěže dvojic v Kalifornii pomohly utvářet disciplínu. Medailovým sportem se stal na olympijských hrách v Atlantě roku 1996."
+      ],
+      "rules": [
+        "Dva hráči v každém týmu soutěží na písku přes síť. Týmy mají zpravidla nejvýše tři doteky k vrácení míče, včetně doteku při bloku."
+      ],
+      "timeline": [
+        [
+          "10.–30. léta 20. století",
+          "Raný vývoj na plážích"
+        ],
+        [
+          "1996",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    }
+  },
+  "Netball": {
+    "cs": {
+      "title": "Netball",
+      "date": "90. léta 19. století",
+      "place": "Spojené království; kořeny v americkém basketbalu",
+      "overview": [
+        "Netball se vyvinul z raných úprav basketbalu v 90. letech 19. století. Britské školy tělesné výchovy pomohly etablovat svébytnou hru, která se rozšířila ve školách a zemích Commonwealthu. Mezinárodní organizace umožnila pravidelné mistrovské soutěže."
+      ],
+      "rules": [
+        "Sedm hráčů v každém týmu zaujímá stanovené pozice na hřišti. Hráči přihrávají namísto driblinku a určení střelci se snaží skórovat do vyvýšené obruče."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Formování svébytné rané hry"
+        ],
+        [
+          "1963",
+          "První mistrovství světa"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    }
+  },
+  "Floorball": {
+    "cs": {
+      "title": "Florbal",
+      "date": "70. léta 20. století; 1986 (IFF)",
+      "place": "Švédsko",
+      "overview": [
+        "Moderní florbal se rozvíjel ve Švédsku v 70. letech s lehkými holemi a plastovým míčkem. Švédsko, Finsko a Švýcarsko založily Mezinárodní florbalovou federaci roku 1986. Mistrovství světa následovala v 90. letech."
+      ],
+      "rules": [
+        "Týmy hrají v hale s pěti hráči v poli a brankářem na každé straně. Hráči používají hole ke vstřelení branek děrovaným plastovým míčkem."
+      ],
+      "timeline": [
+        [
+          "70. léta 20. století",
+          "Vývoj moderní hry"
+        ],
+        [
+          "1986",
+          "Založení IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    }
+  },
+  "Sepak takraw": {
+    "cs": {
+      "title": "Sepak takraw",
+      "date": "1965 (mezník regionálních soutěží)",
+      "place": "Jihovýchodní Asie",
+      "overview": [
+        "Tradiční hry založené na kopání do pletených míčů se rozvíjely po celé jihovýchodní Asii. Moderní varianty se sítí se začaly organizovat v Thajsku a Malajsku ve 30. letech 20. století. Regionální pravidla a asijská federace pomohly zařadit sepak takraw mezi medailové disciplíny her SEAP roku 1965."
+      ],
+      "rules": [
+        "Týmy vracejí míč přes síť povolenými částmi těla kromě rukou a paží. Formát regu obvykle využívá tři hráče na každé straně."
+      ],
+      "timeline": [
+        [
+          "30. léta 20. století",
+          "Vznik organizovaných moderních variant"
+        ],
+        [
+          "1965",
+          "Hry SEAP a asijská federace"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    }
+  },
+  "Kabaddi": {
+    "cs": {
+      "title": "Kabaddi",
+      "date": "20. století (moderní organizace); 1990 (Asijské hry)",
+      "place": "Jižní Asie, zejména Indie",
+      "overview": [
+        "Kabaddi vyrostlo z tradičních jihoasijských týmových soutěží. Národní organizace a písemná pravidla pomohly rozvinout moderní soutěže. Sport vstoupil na Asijské hry roku 1990 a mezinárodní organizace se rozšířila s prvním Světovým pohárem v Bombaji roku 2004."
+      ],
+      "rules": [
+        "Ve standardním formátu vstupuje útočník na soupeřovu polovinu, aby se dotkl obránců a podle pravidel se bezpečně vrátil. Obránci se jej snaží zastavit. Týmy se střídají v útocích a sbírají body."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Medailová disciplína Asijských her"
+        ],
+        [
+          "2004",
+          "Světový pohár a mezník mezinárodní federace"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    }
+  },
+  "Australian rules football": {
+    "cs": {
+      "title": "Australský fotbal",
+      "date": "1859 (písemná pravidla)",
+      "place": "Melbourne, Austrálie",
+      "overview": [
+        "Rané zápasy v Melbourne roku 1858 předcházely prvním oficiálním pravidlům sepsaným v květnu 1859. Hra se prostřednictvím klubů a regionálních lig vyvinula v samostatnou australskou variantu fotbalu. Pozdější celostátní soutěž spojila týmy z celé země."
+      ],
+      "rules": [
+        "Hráči posouvají oválný míč kopáním nebo odbitím rukou. Čisté chycení míče po odpovídajícím kopu může přinést mark. Góly a behindy mají rozdílnou bodovou hodnotu."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Rané zaznamenané zápasy"
+        ],
+        [
+          "1859",
+          "První oficiální pravidla"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    }
+  },
+  "Gaelic football": {
+    "cs": {
+      "title": "Gaelský fotbal",
+      "date": "1884–1885 (moderní kodifikace)",
+      "place": "Irsko",
+      "overview": [
+        "Tradiční irské fotbalové hry předcházely moderní variantě. Založení Gaelic Athletic Association v Thurles roku 1884 podpořilo zachování a organizaci národních zábav. Písemná pravidla se vyvíjela během následující zimy a pomohla ustavit společné klubové soutěže."
+      ],
+      "rules": [
+        "Týmy posouvají kulatý míč povolenými kopy, nesením a přihrávkami rukou. Podle pravidel lze skórovat nad břevno nebo do branky."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Založení GAA"
+        ],
+        [
+          "1885",
+          "Raná kodifikace"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Hurling": {
+    "cs": {
+      "title": "Hurling",
+      "date": "Starověké irské kořeny; 1884 (moderní organizace)",
+      "place": "Irsko",
+      "overview": [
+        "Hurling má hluboké kořeny v irské kultuře a historické záznamy dokládají různé místní formy. V 19. století vedly snahy o oživení hry k organizaci klubů. Založení GAA roku 1884 a následná formální pravidla pomohly proměnit regionální tradice v moderní národní sport."
+      ],
+      "rules": [
+        "Hráči používají dřevěnou hůl hurley k úderům do malého míče zvaného sliotar. Skóruje se do branky nebo nad břevno; v organizované hře jsou povinné ochranné přilby."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Založení GAA"
+        ],
+        [
+          "1885",
+          "Raná formální pravidla"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    }
+  },
+  "Ultimate": {
+    "cs": {
+      "title": "Ultimate frisbee",
+      "date": "1968 (první známá hra)",
+      "place": "Maplewood, New Jersey, USA",
+      "overview": [
+        "Studenti Columbia High School vytvořili koncem 60. let týmovou hru s létajícím diskem. První známý zápas se konal roku 1968. Univerzitní týmy a později mezinárodní šampionáty rozšířily účast s důrazem na odpovědnost hráčů a fair play."
+      ],
+      "rules": [
+        "Týmy skórují chycením disku v soupeřově koncové zóně. Hráč držící disk s ním nesmí běžet. Spirit of the Game zdůrazňuje fair play a rozhodování samotnými hráči."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "První známá hra"
+        ],
+        [
+          "1986",
+          "Mistrovství světa národních týmů pod záštitou WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    }
+  },
+  "Greco-Roman wrestling": {
+    "cs": {
+      "title": "Řecko-římský zápas",
+      "date": "19. století; 1896 (olympijská premiéra)",
+      "place": "Kontinentální Evropa; Athény, Řecko (1896)",
+      "overview": [
+        "Navzdory názvu vznikl moderní řecko-římský styl z evropských zápasnických tradic, nikoli přímým obnovením antických soutěží. Objevil se na prvních moderních olympijských hrách roku 1896 a trvale se do programu vrátil roku 1908."
+      ],
+      "rules": [
+        "Zápasníci usilují o vítězství na lopatky nebo na body. Chvaty pod pasem a aktivní používání nohou proti soupeři jsou v tomto stylu zakázány."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderní olympijská premiéra"
+        ],
+        [
+          "1908",
+          "Trvalý návrat do olympijského programu"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    }
+  },
+  "Freestyle wrestling": {
+    "cs": {
+      "title": "Zápas ve volném stylu",
+      "date": "1904 (olympijská premiéra)",
+      "place": "Británie a Severní Amerika; St. Louis, USA (1904)",
+      "overview": [
+        "Moderní volný styl se vyvinul z několika zápasnických tradic, zejména catch wrestlingu v Británii a Severní Americe. Objevil se na olympijských hrách v St. Louis roku 1904. Mezinárodní pravidla jej následně odlišila od řecko-římského zápasu; ženský volný styl vstoupil na olympijské hry roku 2004."
+      ],
+      "rules": [
+        "Zápasníci získávají body za kontrolované strhy, uvedení soupeře do nebezpečné polohy a další povolené akce nebo vítězí na lopatky. Na rozdíl od řecko-římského zápasu pravidla umožňují útoky s využitím nohou."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Olympijská premiéra mužů"
+        ],
+        [
+          "2004",
+          "Olympijská premiéra žen"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    }
+  },
+  "Kendo": {
+    "cs": {
+      "title": "Kendó",
+      "date": "1952 (poválečná federace); 1970 (mezinárodní federace)",
+      "place": "Japonsko",
+      "overview": [
+        "Kendó se vyvinulo z japonských škol šermu. Trénink s bambusovými meči a ochrannou zbrojí se vyvíjel po staletí. Celojaponská federace kendó byla založena roku 1952 a podpořila poválečnou obnovu; mezinárodní federace a první mistrovství světa následovaly roku 1970."
+      ],
+      "rules": [
+        "Cvičenci soutěží s bambusovými meči a ochrannou zbrojí a usilují o platné zásahy podle přísných sportovních pravidel. Základem tradice jsou etiketa, disciplína a kontrolovaný trénink."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Založení celojaponské federace kendó"
+        ],
+        [
+          "1970",
+          "FIK a první mistrovství světa"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    }
+  },
+  "Wushu": {
+    "cs": {
+      "title": "Wu-šu",
+      "date": "Starověké čínské kořeny; 1990 (mezinárodní federace)",
+      "place": "Čína",
+      "overview": [
+        "Wu-šu zahrnuje rozmanitá čínská bojová umění s dlouhou historií tělesného tréninku, kulturní praxe a vystoupení. Během 20. století vznikly standardizované soutěžní formy. Mezinárodní turnaj na pozvání se konal v Si-anu roku 1985 a IWUF byla založena roku 1990."
+      ],
+      "rules": [
+        "Moderní sportovní wu-šu zahrnuje hodnocené sestavy taolu a regulované zápasy sanda. Technické požadavky, bodování a bezpečnostní pravidla se mezi těmito disciplínami liší."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Mezinárodní turnaj na pozvání v Si-anu"
+        ],
+        [
+          "1990",
+          "Založení IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    }
+  },
+  "Savate": {
+    "cs": {
+      "title": "Savate (francouzský box)",
+      "date": "19. století",
+      "place": "Francie",
+      "overview": [
+        "Francouzský box se vyvinul z lidových francouzských bojových tradic a boxerských škol 19. století. Mezinárodní organizace následovala vznikem federace roku 1985."
+      ],
+      "rules": [
+        "Sportovní zápasy využívají regulované údery a kopy, ochranné vybavení a hmotnostní kategorie. Assaut klade důraz na kontrolovaný kontakt; combat dovoluje silnější kontakt podle pravidel."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Založení mezinárodní federace"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    }
+  },
+  "Capoeira": {
+    "cs": {
+      "title": "Capoeira",
+      "date": "Koloniální období; 2014 (uznání UNESCO)",
+      "place": "Brazílie",
+      "overview": [
+        "Capoeira se rozvíjela v afro-brazilských komunitách a spojovala bojový projev, hudbu, pohyb a kulturní identitu. Přesné datum vzniku je nejisté. UNESCO zapsalo kruh capoeiry roku 2014."
+      ],
+      "rules": [
+        "Účastníci spolupracují a vzájemně reagují v kruhu zvaném roda za doprovodu hudby a zpěvu. Styly a soutěžní formáty se liší; kulturní praxe se neomezuje na sport."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Zápis kruhu capoeiry na seznam UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    }
+  },
+  "Pankration": {
+    "cs": {
+      "title": "Pankration",
+      "date": "648 př. n. l.",
+      "place": "Olympie, starověké Řecko",
+      "overview": [
+        "Antický pankration spojoval zápas a box a byl zařazen do olympijských slavností roku 648 př. n. l. Moderní sportovní obnovy se od antické soutěže liší a používají současné bezpečnostní předpisy."
+      ],
+      "rules": [
+        "Moderní formáty kombinují regulované údery a zápasnické techniky. Pravidla se liší podle řídící organizace; antické postupy nejsou moderními bezpečnostními standardy."
+      ],
+      "timeline": [
+        [
+          "648 př. n. l.",
+          "Premiéra na antických olympijských hrách"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    }
+  },
+  "Aikido": {
+    "cs": {
+      "title": "Aikidó",
+      "date": "20. století",
+      "place": "Japonsko",
+      "overview": [
+        "Morihei Uešiba vytvořil aikidó z japonských bojových tradic a své filozofie harmonie. Dódžó Kobukan bylo otevřeno roku 1931. Umění se později rozšířilo mezinárodně prostřednictvím škol a sdružení."
+      ],
+      "rules": [
+        "Mnohé školy zdůrazňují spolupráci při tréninku, rovnováhu, kontrolovaný pohyb a etiketu spíše než soutěžení. Některé styly mají soutěžní formáty."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Založení dódžó Kobukan"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    }
+  },
+  "Krav maga": {
+    "cs": {
+      "title": "Krav maga",
+      "date": "Polovina 20. století",
+      "place": "Střední Evropa a Izrael",
+      "overview": [
+        "Imi Lichtenfeld sehrál ústřední roli při vývoji krav maga, přičemž čerpal ze zkušeností s tělesnou přípravou a sebeobranou. Systém se rozvíjel v Izraeli a později se rozšířil do civilní výuky."
+      ],
+      "rules": [
+        "Krav maga je především systém sebeobrany, nikoli standardizovaný soutěžní sport. Školy se liší obsahem výuky; trénink pod dohledem zdůrazňuje bezpečnost a předcházení zbytečným konfliktům."
+      ],
+      "timeline": [
+        [
+          "60. léta 20. století",
+          "Rozšíření do civilní výuky"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    }
+  },
+  "Cheerleading": {
+    "cs": {
+      "title": "Cheerleading",
+      "date": "1898 (raný organizační mezník)",
+      "place": "Minnesota, USA",
+      "overview": [
+        "Organizovaný cheerleading se rozvíjel kolem amerického univerzitního sportu. University of Minnesota je spojena s významnou ranou událostí roku 1898. Soutěžní sestavy se později vyvinuly v samostatný sport; ICU vznikla roku 2004."
+      ],
+      "rules": [
+        "Týmy předvádějí koordinované sestavy zahrnující skoky, tanec, akrobacii a regulované skupinové prvky. Hodnocení a bezpečnostní požadavky se liší podle kategorie."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Mezník v Minnesotě"
+        ],
+        [
+          "2004",
+          "Založení ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    }
+  },
+  "Open water swimming": {
+    "cs": {
+      "title": "Dálkové plavání na otevřené vodě",
+      "date": "1991 (mezník mistrovství světa)",
+      "place": "Mezinárodní vývoj",
+      "overview": [
+        "Plavecké závody v řekách, jezerech a mořích mají dlouhou historii. Plavání na otevřené vodě vstoupilo na mistrovství světa v plaveckých sportech roku 1991. Olympijský maraton na 10 km debutoval v Pekingu roku 2008."
+      ],
+      "rules": [
+        "Plavci absolvují vyznačené tratě v přírodních vodách. Výkon ovlivňují orientace, vytrvalost a podmínky; nezbytná je organizovaná záchranná podpora."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Mistrovství světa"
+        ],
+        [
+          "2008",
+          "Olympijská premiéra plaveckého maratonu"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Canoe sprint": {
+    "cs": {
+      "title": "Rychlostní kanoistika",
+      "date": "1936 (olympijská medailová premiéra)",
+      "place": "Evropa; Berlín, Německo (1936)",
+      "overview": [
+        "Soutěžní pádlování na klidné vodě se vyvinulo ze starších tradic kanoí a kajaků. Mezinárodní organizace začala roku 1924, olympijské medailové soutěže následovaly roku 1936 a první mistrovství světa proběhlo ve Švédsku roku 1938."
+      ],
+      "rules": [
+        "Sportovci závodí ve vyznačených drahách na klidné vodě. Kajakářská pádla mají dva listy, kanoistická jeden; lodní třídy a vzdálenosti se liší."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Založení mezinárodní federace"
+        ],
+        [
+          "1936",
+          "Olympijská medailová premiéra"
+        ],
+        [
+          "1938",
+          "První mistrovství světa"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    }
+  },
+  "Canoe slalom": {
+    "cs": {
+      "title": "Vodní slalom",
+      "date": "1933",
+      "place": "Švýcarsko",
+      "overview": [
+        "Vodní slalom vznikl ve Švýcarsku jako letní obdoba lyžařského slalomu a vyvinul se v disciplínu na divoké vodě. Mistrovství světa začala roku 1949. Na olympijských hrách se objevil roku 1972 a trvale se vrátil roku 1992."
+      ],
+      "rules": [
+        "Závodníci projíždějí sledem branek na trati s proudící vodou. Výsledek určuje čas a penalizace. Důležitá jsou specializovaná sportoviště a vyškolený bezpečnostní personál."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Raná soutěž"
+        ],
+        [
+          "1949",
+          "Mistrovství světa"
+        ],
+        [
+          "1972",
+          "Olympijská premiéra"
+        ],
+        [
+          "1992",
+          "Trvalý návrat do olympijského programu"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    }
+  },
+  "Kayaking": {
+    "cs": {
+      "title": "Kajakářství",
+      "date": "Tradiční arktický původ; 1866 (klubový mezník)",
+      "place": "Arktické oblasti; Londýn, Spojené království (1866)",
+      "overview": [
+        "Kajaky mají hluboké kořeny mezi původními obyvateli Arktidy včetně Inuitů. Rekreační pádlování v Evropě 19. století podpořilo vznik klubů; Royal Canoe Club byl založen v Londýně roku 1866. Moderní kajakářství zahrnuje turistiku, mořský kajak a soutěžní disciplíny."
+      ],
+      "rules": [
+        "Kajak se pohání dvoulistým pádlem. Rekreační a soutěžní formáty se výrazně liší; důležité jsou výcvik, vztlakové pomůcky a vhodné podmínky."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Založení Royal Canoe Club"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "cs": {
+      "title": "Jachting",
+      "date": "1900",
+      "place": "Paříž, Francie (olympijská premiéra)",
+      "overview": [
+        "Jachting se vyvinul z praktické plavby a rekreačních závodů plachetnic. Olympijské soutěže začaly roku 1900 a mezinárodní řídící organizace vznikla v Paříži roku 1907. Konstrukce lodí a soutěžní třídy se výrazně vyvíjely."
+      ],
+      "rules": [
+        "Posádky využívají sílu větru k plavbě po vyznačené trati. Závody flotil a souboje dvojic mají odlišné systémy bodování; zásadní jsou počasí a taktická rozhodnutí."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympijská premiéra"
+        ],
+        [
+          "1907",
+          "Založení mezinárodní řídící organizace"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "cs": {
+      "title": "Paddleboarding (SUP)",
+      "date": "2012 (mezník mistrovství světa)",
+      "place": "Havaj a mezinárodní vývoj",
+      "overview": [
+        "Pádlování ve stoje na prkně má předchůdce v několika kulturách. Moderní SUP se výrazně spojil s havajskou surfařskou kulturou a vyvinul se v závodní disciplíny a jízdu na vlnách. ISA uspořádala první mistrovství světa roku 2012."
+      ],
+      "rules": [
+        "Sportovci stojí na prkně a používají pádlo. V závodech rozhoduje rychlost v cíli, při SUP surfingu se hodnotí jízda na vlnách. Důležité jsou vztlakové pomůcky a vhodné podmínky."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "První mistrovství světa ISA"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "cs": {
+      "title": "Vodní lyžování",
+      "date": "1922",
+      "place": "Jezero Pepin, Minnesota, USA",
+      "overview": [
+        "Ralph Samuelson byl průkopníkem moderního vodního lyžování v Minnesotě roku 1922. Exhibice pomáhaly aktivitu popularizovat v následujících desetiletích a organizované soutěže se rozvíjely spolu s rekreační motorovou plavbou."
+      ],
+      "rules": [
+        "Loď táhne sportovce na speciálních lyžích. Tradiční turnajové disciplíny zahrnují slalom, triky a skoky s různými pravidly bodování. Nezbytné jsou vyhrazené vodní plochy a vyškolený dohled."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson předvádí vodní lyžování"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "cs": {
+      "title": "Wakeboarding",
+      "date": "1985 (vývojový mezník)",
+      "place": "Kalifornie, USA",
+      "overview": [
+        "Wakeboarding spojil vlivy surfování a vodního lyžování. Tony Finn vytvořil Skurfer roku 1985, což byl významný krok ve vývoji moderních prken. Následné změny vybavení a soutěže etablovaly disciplínu."
+      ],
+      "rules": [
+        "Sportovci jedou na prkně taženém lodí nebo kabelovým vlekem. V hodnocených disciplínách se posuzují kontrolované triky a jejich provedení. Důležité jsou bezpečnostní vybavení a sportoviště s dohledem."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Vývoj Skurferu"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "cs": {
+      "title": "Plavání s ploutvemi",
+      "date": "1967 (mezník mistrovství Evropy)",
+      "place": "Angera, Itálie",
+      "overview": [
+        "Plavání s ploutvemi se vyvíjelo spolu s podvodními sporty a zdokonalováním ploutví. Mistrovství Evropy v podvodních aktivitách roku 1967 zahrnovalo plavání s ploutvemi. Samostatné mistrovství Evropy následovalo roku 1969."
+      ],
+      "rules": [
+        "Sportovci závodí s ploutvemi nebo monoploutví v bazénech i na otevřené vodě. Pravidla se liší podle disciplíny. Podvodní závody vyžadují vyškolený bezpečnostní dohled."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Mistrovství Evropy v podvodních aktivitách"
+        ],
+        [
+          "1969",
+          "Samostatné mistrovství Evropy v plavání s ploutvemi"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS member federation",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "cs": {
+      "title": "Závody dračích lodí",
+      "date": "Starověké čínské tradice; 1991 (IDBF)",
+      "place": "Čína; Hongkong (mezinárodní federace)",
+      "overview": [
+        "Závody dračích lodí mají dlouholetou tradici čínských slavností spojených s připomínkou básníka Čchü Jüana. Moderní mezinárodní soutěže se rozvíjely ve 20. století. IDBF byla založena v Hongkongu roku 1991."
+      ],
+      "rules": [
+        "Posádky pádlují v dlouhých lodích v koordinovaném rytmu s bubeníkem a kormidelníkem. Závodní vzdálenosti a velikosti posádek závisejí na třídě."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Založení IDBF"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "cs": {
+      "title": "Rafting",
+      "date": "Konec 80. let 20. století (mezník mezinárodních soutěží)",
+      "place": "Mezinárodní vývoj",
+      "overview": [
+        "Cestování na vorech předcházelo rekreačním sportům na divoké vodě. Moderní nafukovací čluny rozšířily rekreační plavbu po řekách a mezinárodní raftingové soutěže vznikly koncem 80. let. Formální standardy výcviku průvodců schválil kongres IRF roku 1998."
+      ],
+      "rules": [
+        "Posádky pádlují na nafukovacích raftech po řekách. Soutěžní formáty zahrnují sprint, slalom a sjezd. Nezbytní jsou kvalifikovaní průvodci, vhodné vybavení a bezpečnostní plánování."
+      ],
+      "timeline": [
+        [
+          "Konec 80. let 20. století",
+          "Rané mezinárodní soutěže"
+        ],
+        [
+          "1998",
+          "Schválení systému výcviku průvodců IRF"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "cs": {
+      "title": "Squash",
+      "date": "Kolem roku 1830",
+      "place": "Harrow School, Anglie",
+      "overview": [
+        "Squash vznikl ze starší hry rackets na škole Harrow. Měkčí míček se odrážel jinak a podpořil svébytný styl hry. Roku 1967 vznikla mezinárodní federace pro řízení tohoto sportu."
+      ],
+      "rules": [
+        "Hráči se střídají v úderech míčkem proti přední stěně v hranicích kurtu. Míček se může dotknout dalších stěn a musí být vrácen před druhým odrazem od podlahy. Podle moderních pravidel se boduje každá výměna."
+      ],
+      "timeline": [
+        [
+          "Kolem roku 1830",
+          "Raný vývoj na škole Harrow"
+        ],
+        [
+          "1967",
+          "Založení mezinárodní federace"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
   }
 }
