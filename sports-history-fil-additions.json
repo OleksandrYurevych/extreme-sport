@@ -3198,5 +3198,353 @@
         ]
       ]
     }
+  },
+  "Rhythmic gymnastics": {
+    "fil": {
+      "title": "Ritmikong himnastika",
+      "date": "1963 (unang kampeonato sa mundo)",
+      "place": "Europe; Budapest, Hungary (1963)",
+      "overview": [
+        "Umunlad ang ritmikong himnastika mula sa edukasyon sa paggalaw, sayaw at mga tradisyon ng ekspresibong himnastika sa Europe. Idinaos sa Budapest ang unang kampeonato sa mundo noong 1963, nang maging bahagi ng FIG ang disiplina. Isinama sa Olimpiko ang indibidwal na paligsahan noong 1984 at ang panggrupo noong 1996."
+      ],
+      "rules": [
+        "Pinagsasama ng mga gymnast ang nakakoreograpiyang galaw at mga kagamitang tulad ng hoop, bola, clubs at laso. Sinusuri ng mga hurado ang antas ng hirap, kasiningan at pagganap ayon sa umiiral na kodigo."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Unang kampeonato sa mundo"
+        ],
+        [
+          "1984",
+          "Unang indibidwal na paligsahan sa Olimpiko"
+        ],
+        [
+          "1996",
+          "Unang panggrupong paligsahan sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "fil": {
+      "title": "Himnastika sa trampoline",
+      "date": "Ika-20 siglo; 2000 (unang paglahok sa Olimpiko)",
+      "place": "United States (pag-unlad ng makabagong kagamitan); Sydney, Australia (2000)",
+      "overview": [
+        "Umunlad ang makabagong himnastika sa trampoline sa pamamagitan ng pagpapahusay ng kagamitang patalbog at organisadong pagsasanay sa akrobatika noong ika-20 siglo. Itinatag ng pandaigdigang kompetisyon ang trampoline bilang natatanging disiplina ng himnastika. Unang isinama ang indibidwal na paligsahan sa Olimpiko sa Sydney noong 2000."
+      ],
+      "rules": [
+        "Gumagawa ang mga atleta ng serye ng kontroladong galaw sa ere gamit ang trampoline. Isinasaalang-alang sa puntos ang hirap, pagganap at iba pang sukat ayon sa disiplina. Hiwalay na format ng paligsahan ang synchronized trampoline."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Pag-unlad ng trampoline bilang kompetitibong isport"
+        ],
+        [
+          "2000",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "fil": {
+      "title": "Aerobikong himnastika",
+      "date": "1995 (unang kampeonato sa mundo ng FIG)",
+      "place": "Pandaigdigang pag-unlad; Paris, France (1995)",
+      "overview": [
+        "Nagmula ang aerobikong himnastika sa mga ehersisyong sinasabayan ng musika at kompetitibong aerobics. Idinaos ng FIG ang unang kampeonato sa mundo noong 1995 at pormal na kinilala ang disiplina noong 1996. Naitatag sa pag-unlad na ito ang isang sistematikong pandaigdigang sistema ng paghusga at paligsahan."
+      ],
+      "rules": [
+        "Gumaganap ang mga atleta ng tuloy-tuloy at masidhing mga galaw na may musika, kasama ang mahihirap na elemento, koordinasyon at masining na pagtatanghal. Sinusuri ang indibidwal at panggrupong format ayon sa kaukulang kodigo."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Unang kampeonato sa mundo ng FIG"
+        ],
+        [
+          "1996",
+          "Opisyal na pagkilala ng FIG sa disiplina"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
+  },
+  "Archery": {
+    "fil": {
+      "title": "Pamamana",
+      "date": "1900 (unang paglahok sa Olimpiko); 1931 (pederasyon)",
+      "place": "Sinaunang pinagmulan sa buong mundo; Paris, France (1900)",
+      "overview": [
+        "May sinaunang pinagmulan ang pamamana sa pangangaso at mga tradisyong pangkultura sa maraming rehiyon. Umunlad ang organisadong paligsahan sa pagtudla bilang makabagong isport. Isinama ang pamamana sa Olimpiko sa Paris noong 1900; itinatag ang pandaigdigang pederasyon noong 1931 at permanenteng ibinalik ito sa programa ng Olimpiko noong 1972."
+      ],
+      "rules": [
+        "Sinusukat ng pamamanang pang-isport ang katumpakan sa pagtudla sa ilalim ng mga regulasyon. May iba't ibang sistema ng puntos ang target, field at iba pang format. Mahalaga ang kwalipikadong pangangasiwa at itinakdang pasilidad."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Unang paglahok sa Olimpiko"
+        ],
+        [
+          "1931",
+          "Itinatag ang pandaigdigang pederasyon"
+        ],
+        [
+          "1972",
+          "Permanenteng pagbabalik sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "fil": {
+      "title": "Pamamaril bilang isport",
+      "date": "1896 (mahalagang yugto sa Olimpiko); 1907 (pederasyon)",
+      "place": "Europe; Zurich, Switzerland (1907)",
+      "overview": [
+        "Umunlad ang organisadong target shooting sa pamamagitan ng mga pambansang club at paligsahan bago ang makabagong Olimpiko. Bahagi ito ng Olimpiko sa Athens noong 1896. Noong 1907, itinatag ng mga delegadong nagpulong sa Zurich ang pandaigdigang pederasyong kilala ngayon bilang ISSF upang suportahan ang magkakatulad na regulasyon at pandaigdigang kampeonato."
+      ],
+      "rules": [
+        "Ang sport shooting ay paligsahan sa katumpakan na ginaganap sa awtorisadong pasilidad sa ilalim ng mahigpit na pangangasiwa at tuntunin sa kaligtasan. Kabilang sa mga disiplina sa Olimpiko ang rifle, pistol at shotgun, na may magkakaibang sistema ng puntos."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Unang paglahok sa makabagong Olimpiko"
+        ],
+        [
+          "1907",
+          "Itinatag ang pandaigdigang pederasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "fil": {
+      "title": "Darts",
+      "date": "1925 (National Darts Association)",
+      "place": "England",
+      "overview": [
+        "Umunlad ang makabagong darts mula sa mga libangang laro sa pagtudla sa Britain. Lumawak ang mga liga sa pub at brewery noong unang bahagi ng ika-20 siglo, kaya kinailangan ang magkakatulad na tuntunin. Itinatag ang National Darts Association noong 1925, at nakatulong ang mga sumunod na pambansang torneo upang maging organisadong isport na pinapanood ng publiko ang laro."
+      ],
+      "rules": [
+        "Naghahagis ang mga manlalaro ng dart sa tablang may mga numero. Sa karaniwang format na 501, binabawasan nila ang panimulang puntos hanggang eksaktong sero, karaniwang nagtatapos sa double. May sariling tuntunin ang ibang format."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Itinatag ang National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "fil": {
+      "title": "Bilyar",
+      "date": "1923 (mahalagang yugto ng pandaigdigang pederasyon)",
+      "place": "Europe; pinagtatalunan ang mas naunang pinagmulan",
+      "overview": [
+        "Ang bilyar ay pamilya ng mga isport na gumagamit ng cue at umunlad sa Europe sa loob ng maraming siglo. Nagkaroon ng iba't ibang mesa at sistema ng puntos ang makabagong carom billiards at mga larong may bulsa. Itinatag ang pandaigdigang pederasyon ng amateur na bilyar na UIFAB noong 1923; itinatag naman noong 1959 ang kahalili nitong UMB para sa carom billiards."
+      ],
+      "rules": [
+        "Sa mga disiplina ng carom, nakakakuha ng puntos ang manlalaro sa itinakdang pagdikit ng mga bola sa mesang walang bulsa. Isang pangunahing format ang three-cushion billiards. May magkahiwalay na tuntunin ang pocket billiards at snooker."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Itinatag ang UIFAB"
+        ],
+        [
+          "1959",
+          "Itinatag ang UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "fil": {
+      "title": "Snooker",
+      "date": "1875 (tradisyonal na petsa ng pinagmulan)",
+      "place": "Jabalpur, India",
+      "overview": [
+        "Karaniwang iniuugnay ang pinagmulan ng snooker sa mga opisyal ng militar ng Britain sa Jabalpur, India, bandang 1875, na nag-eksperimento sa umiiral na mga larong may cue at karagdagang makukulay na bola. Lumaganap ang laro sa Britain at umunlad bilang propesyonal na paligsahan. Naging pangunahing personalidad si Joe Davis sa mga unang propesyonal na kampeonato."
+      ],
+      "rules": [
+        "Ginagamit ng mga manlalaro ang cue ball upang maipasok sa bulsa ang mga pulang bola at may kulay na bola ayon sa takdang pagkakasunod-sunod. May nakalaang puntos ang bawat bola. Panalo sa frame ang may mas mataas na puntos; binubuo ang laban ng itinakdang bilang ng mga frame."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Tradisyonal na petsa ng pinagmulan sa India"
+        ],
+        [
+          "1927",
+          "Nanalo si Joe Davis sa unang yugto ng propesyonal na kampeonato"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "fil": {
+      "title": "Pool (bilyar na may bulsa)",
+      "date": "Ika-19 na siglo (makabagong pag-unlad sa America)",
+      "place": "United States; mga pinagmulan ng cue sports sa Europe",
+      "overview": [
+        "Umunlad ang American pocket billiards mula sa ilang laro noong ika-19 na siglo, kabilang ang fifteen-ball pool. Nakatulong sa paglawak nito ang pagpapahusay ng kagamitan at mga pamantayan sa paligsahan. Lumitaw ang makabagong eight-ball at nine-ball bilang magkahiwalay na format noong unang bahagi ng ika-20 siglo; karaniwang itinatakda sa bandang 1920 ang pinagmulan ng nine-ball."
+      ],
+      "rules": [
+        "Ginagamit ng mga manlalaro ang cue upang itulak ang cue ball patungo sa ibang mga bola at maipasok ang mga iyon sa bulsa. Magkaiba ang pagkakasunod-sunod ng mga target at kondisyon ng pagkapanalo sa eight-ball at nine-ball."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Pag-unlad ng American pocket billiards"
+        ],
+        [
+          "Around 1920",
+          "Paglitaw ng nine-ball"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "fil": {
+      "title": "Bowling",
+      "date": "1895 (mahalagang yugto ng organisasyon ng tenpin)",
+      "place": "New York, USA; mas matatandang tradisyon ng bowling sa Europe",
+      "overview": [
+        "May mga laro nang nagpapagulong ng bola patungo sa mga pin o target bago pa ang makabagong bowling. Umunlad ang tenpin bowling sa United States mula sa mas naunang tradisyon. Itinatag sa New York ang American Bowling Congress noong 1895 upang itaguyod ang magkakatulad na tuntunin at kagamitan."
+      ],
+      "rules": [
+        "Sa tenpin bowling, nagpapagulong ang manlalaro ng bola sa lane upang pabagsakin ang sampung pin. Binubuo ang isang laro ng sampung frame; may bonus ang strike at spare. Iba ang kagamitan at pagmamarka sa ibang uri ng bowling."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Itinatag ang American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "fil": {
+      "title": "Bocce",
+      "date": "1947 (mahalagang yugto ng liga sa Italy)",
+      "place": "Italy; mas matatandang tradisyon ng larong bola",
+      "overview": [
+        "Kabilang ang bocce sa malawak na pamilya ng tradisyonal na mga larong bola na umunlad sa paligid ng Mediterranean at sa iba pang lugar. Lumaganap sa ibang bansa ang makabagong larong Italyano sa pamamagitan ng mga komunidad at migrasyon. Noong 1947, bumuo ng liga sa Italy ang mga koponan sa paligid ng Rivoli, malapit sa Turin, bilang mahalagang yugto ng pormal na organisasyon."
+      ],
+      "rules": [
+        "Nagpapagulong o naghahagis ang mga manlalaro ng bola patungo sa mas maliit na target na tinatawag na pallino. Nakabatay ang puntos sa lapit sa target sa pagtatapos ng round. May tiyak na regulasyon sa court at paghagis ang iba't ibang disiplina ng bocce."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Binuo ang unang liga sa Italy sa paligid ng Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "fil": {
+      "title": "Pétanque",
+      "date": "1907–1910 (tradisyonal na pinagmulan at unang paligsahan)",
+      "place": "La Ciotat, Provence, France",
+      "overview": [
+        "Umunlad ang pétanque mula sa mga larong bola sa Provence noong unang bahagi ng ika-20 siglo. Itinatakda ng tradisyonal na salaysay sa 1907 ang paglitaw nito; tinutukoy naman ng imbentaryo ng pamanang pangkultura ng France ang unang paligsahan sa La Ciotat noong 1910. Itinatag ang pambansang pederasyon noong 1945."
+      ],
+      "rules": [
+        "Naghahagis ang mga manlalaro ng metal na bola mula sa minarkahang bilog patungo sa maliit na bolang kahoy na target. Nakakakuha ng puntos ang koponan sa mga bolang mas malapit sa target kaysa sa pinakamalapit na bola ng kalaban. Mahalaga ang katumpakan at taktikal na paglalagay."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Tradisyonal na petsa ng pinagmulan"
+        ],
+        [
+          "1910",
+          "Unang paligsahang nakatala sa imbentaryo ng pamana"
+        ],
+        [
+          "1945",
+          "Itinatag ang pambansang pederasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
   }
 }
