@@ -29090,6 +29090,28 @@
         ]
       ],
       "title": "Paragliding"
+    },
+    "sv": {
+      "date": "1970-talet (modern utveckling)",
+      "place": "Europa, särskilt Frankrike; internationella tekniska rötter",
+      "overview": [
+        "Skärmflygning utvecklades ur fallskärmsteknik och experiment med personlig friflygning. Under 1970-talet och senare årtionden gjorde förbättrade uppblåsbara vingar att aktiviteten kunde utvecklas oberoende av konventionell fallskärmshoppning. Klubbar och internationella organisationer främjade utbildning och tävling."
+      ],
+      "rules": [
+        "Piloter flyger med lätta, flexibla vingar utan motor. Tävlingsformerna omfattar distansflygning och precisionstävlingar. Väderbedömning, kvalificerad utbildning och reglerad användning av luftrummet är nödvändiga."
+      ],
+      "timeline": [
+        [
+          "1970-talet",
+          "Snabb utveckling av modern friflygning"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI – Friflygningens historia",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
     }
   },
   "Hang gliding": {
@@ -29519,6 +29541,32 @@
         ]
       ],
       "title": "Deltavliegen"
+    },
+    "sv": {
+      "date": "1960- och 1970-talen",
+      "place": "Australien, USA och andra utvecklingscentrum",
+      "overview": [
+        "Hängflygning har rötter i tidiga flygexperiment. Under mitten av 1900-talet gjorde nya flexibla vingkonstruktioner lätta personliga glidflygplan mer praktiska. John Dickenson var en av de viktiga pionjärerna. Aktiviteten spreds internationellt under 1970-talet."
+      ],
+      "rules": [
+        "Hängglidare är motorlösa luftfartyg som vanligen styrs genom att piloten förskjuter sin vikt. Tävlingar kan omfatta distans- och sträckflygning. Flygning kräver specialiserad utbildning och lämpliga omgivningsförhållanden."
+      ],
+      "timeline": [
+        [
+          "1960-talet",
+          "Moderna hängglidare utvecklas"
+        ],
+        [
+          "1970-talet",
+          "Internationell spridning"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI – Vår sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
     }
   },
   "BASE jumping": {
@@ -29884,6 +29932,28 @@
         ]
       ],
       "title": "BASE-jumpen"
+    },
+    "sv": {
+      "date": "1978 (modern popularisering)",
+      "place": "Kalifornien, USA",
+      "overview": [
+        "BASE-hoppning utvecklades ur fallskärmshopp från fasta föremål i stället för flygplan. Tidigare exempel föregick den moderna rörelsen. Carl Boenishs filmer som dokumenterade hopp i Kalifornien 1978 bidrog till att göra aktiviteten mer synlig och forma dess identitet."
+      ],
+      "rules": [
+        "Namnet syftar på byggnader, antenner, brospann och naturliga formationer. Till skillnad från vanlig fallskärmssport innebär aktiviteten särskilt allvarliga risker och juridiska begränsningar. Denna historiska översikt är inte en praktisk vägledning."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish dokumenterar den framväxande disciplinen"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum – Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
     }
   },
   "Sandboarding": {
@@ -30249,6 +30319,28 @@
         ]
       ],
       "title": "Sandboarden"
+    },
+    "sv": {
+      "date": "Mitten till slutet av 1900-talet (modern utveckling)",
+      "place": "USA, Sydamerika och andra regioner",
+      "overview": [
+        "Åkning nedför sandiga sluttningar har osäkert historiskt ursprung. Påståenden om forntida sandboarding är inte säkert belagda. Modern brädåkning på sanddyner utvecklades i flera regioner under 1900-talet, bland annat i sydvästra USA, och blev senare populär i Sydamerika och på andra platser."
+      ],
+      "rules": [
+        "Åkarna tar sig nedför sandiga sluttningar på specialkonstruerade brädor. Organiserade tävlingar kan bedöma fart eller manövrer enligt lokala regler. Värme, terräng och fall utgör viktiga risker."
+      ],
+      "timeline": [
+        [
+          "1960- och 1970-talen",
+          "Modern fritidsutövning växer"
+        ]
+      ],
+      "sources": [
+        [
+          "REI – Sandboardingens historia och utveckling",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
     }
   },
   "Slacklining": {
@@ -30614,6 +30706,28 @@
         ]
       ],
       "title": "Slacklinen"
+    },
+    "sv": {
+      "date": "Tidigt 1980-tal",
+      "place": "Yosemite, Kalifornien, USA",
+      "overview": [
+        "Slackline växte fram bland klättrare i Yosemite som en självständig aktivitet på flexibla band. Till skillnad från traditionell lindans rör sig det elastiska bandet under utövaren. Fritidsutövningen spreds till parker, utbildningsmiljöer och specialiserade tävlingsformer."
+      ],
+      "rules": [
+        "Grenarna omfattar balansgång och trickline, med sträcka eller bedömda prestationer beroende på format. Highline är en separat högriskvariant som kräver specialkunskap och säkerhetssystem."
+      ],
+      "timeline": [
+        [
+          "Tidigt 1980-tal",
+          "Slackline växer fram som självständig aktivitet"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association – Vad är slackline?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
     }
   },
   "Formula racing": {
@@ -30979,6 +31093,28 @@
         ]
       ],
       "title": "Formuleracen"
+    },
+    "sv": {
+      "date": "1950",
+      "place": "Silverstone, Storbritannien (första deltävlingen i F1-VM)",
+      "overview": [
+        "Formelbilsracing utvecklades ur tidiga Grand Prix-tävlingar och använder tekniska regler som definierar vilka bilar som får delta. FIA startade världsmästerskapet i Formel 1 år 1950. Andra formelklasser skapade därefter olika tävlingsnivåer och utvecklingsvägar för förare."
+      ],
+      "rules": [
+        "Förarna tävlar i specialbyggda ensitsiga bilar på reglerade banor. Resultaten avgörs av målgångsplaceringen, med tekniska och sportsliga regler för varje serie."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Första världsmästerskapet i Formel 1"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA – Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
     }
   },
   "Rally": {
@@ -31408,6 +31544,32 @@
         ]
       ],
       "title": "Rallysport"
+    },
+    "sv": {
+      "date": "1911 (milstolpe i Monte Carlo)",
+      "place": "Monaco och Europa",
+      "overview": [
+        "Tidiga rallyn kombinerade navigering och färd mellan kontrollpunkter. Det första Monte Carlo-rallyt 1911 blev en milstolpe i disciplinen. Tidtagna specialsträckor som infördes under senare årtionden försköt tävlingen mot fart på kontrollerade vägar, och internationella mästerskap utvecklades."
+      ],
+      "rules": [
+        "Förare och kartläsare samarbetar på tidtagna sträckor. Lägsta sammanlagda tid inklusive straff avgör normalt vinnaren. Tävlingskörning hör hemma på godkända sträckor."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Första Monte Carlo-rallyt"
+        ],
+        [
+          "1953",
+          "Tidigt internationellt FIA-rallymästerskap"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA – Rallysportens historia",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
     }
   },
   "Karting": {
@@ -31773,6 +31935,28 @@
         ]
       ],
       "title": "Karten"
+    },
+    "sv": {
+      "date": "1950-talet",
+      "place": "USA",
+      "overview": [
+        "Modern karting utvecklades ur kompakta motorfordon som byggdes av entusiaster i USA under 1950-talet. Specialbanor och organiserade klasser gjorde därefter karting till en tillgänglig form av motorsport. Den blev en viktig träningsmiljö för många banracingförare."
+      ],
+      "rules": [
+        "Förarna tävlar i lätta öppna fordon på särskilda banor. Klasserna skiljer sig efter ålder, motor och tekniska specifikationer; tävlingarna genomförs enligt sport- och säkerhetsregler."
+      ],
+      "timeline": [
+        [
+          "1950-talet",
+          "Moderna gokartar utvecklas"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting – Förbundets officiella webbplats",
+          "https://www.fiakarting.com/"
+        ]
+      ]
     }
   },
   "Drifting": {
@@ -32202,6 +32386,32 @@
         ]
       ],
       "title": "Driften"
+    },
+    "sv": {
+      "date": "1970-talet (japanska rötter); 2017 (FIA-milstolpe)",
+      "place": "Japan",
+      "overview": [
+        "Drifting växte fram ur japansk bilkultur och utvecklades till en bedömd tävlingsform. Professionella evenemang flyttade aktiviteten till kontrollerade anläggningar, och internationella serier utvidgade publiken. År 2017 införde FIA enhetliga regler och sin första Intercontinental Drifting Cup i Tokyo."
+      ],
+      "rules": [
+        "Domarna bedömer kontrollerad sladdkörning utifrån kriterier som spårval, vinkel och utförande. Solo- och tandemtävlingar har fastställda regler; aktiviteten får inte utföras på allmän väg."
+      ],
+      "timeline": [
+        [
+          "1970-talet",
+          "Japanska rötter"
+        ],
+        [
+          "2017",
+          "Första FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA – Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
     }
   },
   "Motocross": {
@@ -32631,6 +32841,32 @@
         ]
       ],
       "title": "Motorcross"
+    },
+    "sv": {
+      "date": "1957 (världsmästerskap)",
+      "place": "Europa",
+      "overview": [
+        "Motocross utvecklades ur tidiga motorcykeltävlingar i terräng. Internationella lagtävlingar bidrog till att sprida disciplinen efter andra världskriget. Europamästerskapet i 500-kubiksklassen fick VM-status 1957, följt av 250-kubiksklassen 1962."
+      ],
+      "rules": [
+        "Förarna tävlar på avstängda terrängbanor med ojämnt underlag och hinder. Resultaten beror på loppens placeringar och mästerskapspoäng. Skyddsutrustning och reglerade anläggningar är nödvändiga."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Världsmästerskap i 500-kubiksklassen"
+        ],
+        [
+          "1962",
+          "Världsmästerskap i 250-kubiksklassen"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM – Historia 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
     }
   },
   "Motorcycle road racing": {
@@ -32996,6 +33232,28 @@
         ]
       ],
       "title": "Motorracen op circuits"
+    },
+    "sv": {
+      "date": "1949 (Grand Prix-världsmästerskap)",
+      "place": "Europa",
+      "overview": [
+        "Roadracing växte fram parallellt med den tidiga motorcykeltekniken. Organiserade tävlingar utvecklades till internationella Grand Prix-lopp, och FIM startade sitt världsmästerskap 1949. Tekniska klasser och särskilda banor formade därefter modern motorcykelracing."
+      ],
+      "rules": [
+        "Förarna tävlar över ett fastställt antal varv eller en tävlingssträcka. Tekniska kategorier, kvalificering och säkerhetsregler styr tävlingen. Modern Grand Prix-racing och mästerskap med produktionsbaserade motorcyklar är skilda format."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "Världsmästerskapet i Grand Prix-roadracing startar"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM – Historia och kulturarv",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
     }
   },
   "Speedway": {
@@ -33361,6 +33619,28 @@
         ]
       ],
       "title": "Speedway"
+    },
+    "sv": {
+      "date": "1936 (första världsfinalen)",
+      "place": "Wembley, London, Storbritannien; äldre internationella rötter",
+      "overview": [
+        "Motorcykelspeedway växte fram ur dirt track-tävlingar i flera länder under början av 1900-talet. Organiserade stadiontävlingar spreds brett, och Wembley stod värd för den första officiella världsfinalen 1936. Internationella mästerskap utvecklades kring specialbyggda motorcyklar och korta lopp på ovala banor."
+      ],
+      "rules": [
+        "Förarna tävlar i korta heat på ovala banor med löst underlag. Poäng tilldelas efter målgångsordning, och mästerskapsformaten kombinerar flera heat."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Första officiella världsfinalen på Wembley"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM – 110-årsjubileum",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
     }
   },
   "Drag racing": {
@@ -33726,6 +34006,28 @@
         ]
       ],
       "title": "Dragracen"
+    },
+    "sv": {
+      "date": "1951 (NHRA grundas)",
+      "place": "USA",
+      "overview": [
+        "Dragracing utvecklades ur amerikanska accelerationstävlingar och hot rod-kultur. Wally Parks grundade NHRA 1951 för att organisera reglerad tävling och främja säkerhetsstandarder. Särskilda dragracingbanor och tekniska klasser bidrog till att förvandla informella tävlingar till en erkänd sport."
+      ],
+      "rules": [
+        "Fordon tävlar i acceleration på rak bana över en fastställd sträcka. Tidtagning registrerar prestationerna och avgör resultaten enligt klasspecifika regler. Tävling måste ske på godkända dragracingbanor."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "NHRA grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA – Historia",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
     }
   },
   "Endurance racing": {
@@ -34091,6 +34393,28 @@
         ]
       ],
       "title": "Enduranceracen"
+    },
+    "sv": {
+      "date": "1923 (milstolpe i Le Mans)",
+      "place": "Le Mans, Frankrike",
+      "overview": [
+        "Långloppsracing prövar uthållig prestation och mekanisk tillförlitlighet snarare än enbart fart. Det första Le Mans 24-timmarsloppet ägde rum den 26–27 maj 1923. Med tiden främjade loppet och närliggande mästerskap utveckling av fordonens hållbarhet, effektivitet och lagstrategi."
+      ],
+      "rules": [
+        "Lagen försöker tillryggalägga största möjliga sträcka inom en fastställd tid enligt klassreglerna. Förarbyten, depåstopp, tillförlitlighet och tävlingsledning påverkar resultaten."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Första Le Mans 24-timmarsloppet"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans – Loppets historia",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
     }
   },
   "Trials riding": {
@@ -34520,6 +34844,32 @@
         ]
       ],
       "title": "Motortrial"
+    },
+    "sv": {
+      "date": "1964 (internationell utmaning); 1975 (världsmästerskap)",
+      "place": "Europa, särskilt Storbritannien",
+      "overview": [
+        "Motorcykeltrial utvecklades ur tidiga prov av maskinernas tillförlitlighet och förarnas kontroll i svår terräng. En internationell tävlingsserie etablerades 1964 och blev senare ett europamästerskap. VM-status följde 1975."
+      ],
+      "rules": [
+        "Förarna tar sig genom markerade hindersektioner med betoning på balans och kontroll snarare än fart. Straffpoäng ges för fel, exempelvis att sätta ned en fot, enligt gällande regler."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Internationell tävlingsserie etableras"
+        ],
+        [
+          "1975",
+          "FIM-världsmästerskap"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM – Trialvärldsmästerskapets korta historia",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
     }
   },
   "Road cycling": {
