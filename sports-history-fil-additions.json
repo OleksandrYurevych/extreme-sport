@@ -4890,5 +4890,653 @@
         ]
       ]
     }
+  },
+  "Luge": {
+    "fil": {
+      "title": "Luge",
+      "date": "Ika-19 na siglo; 1964 (unang paglahok sa Olimpiko)",
+      "place": "Mga rehiyong Alpine ng Europe; Innsbruck, Austria",
+      "overview": [
+        "Umunlad ang luge mula sa tradisyonal na pagsakay sa sled at organisadong mga karera sa Alps. Itinatag ang pandaigdigang pederasyon na FIL noong 1957 at isinama ang luge sa Winter Olympics noong 1964."
+      ],
+      "rules": [
+        "Bumababa ang mga atleta sa espesyal na track sakay ng sled na nauuna ang mga paa. Nakabatay ang resulta sa kabuuang oras ng itinakdang mga takbo."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Itinatag ang FIL"
+        ],
+        [
+          "1964",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "fil": {
+      "title": "Pamumundok gamit ang ski",
+      "date": "Ika-20 siglo (organisadong karera)",
+      "place": "European Alps",
+      "overview": [
+        "Umunlad ang ski mountaineering mula sa praktikal na paglalakbay sa bundok tuwing taglamig at paglilibot sa Alps. Nakatulong ang organisadong karera sa tibay at pandaigdigang pamamahala sa pagtatatag ng kompetitibong format."
+      ],
+      "rules": [
+        "Umaakyat at bumababa ang mga atleta sa mga ruta sa bundok gamit ang espesyal na ski, at naglalakad sa ilang bahagi. Nag-iiba ang format ng karera; mahalaga ang kaligtasan laban sa avalanche at iba pang panganib sa bundok."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Umunlad ang organisadong karera"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "fil": {
+      "title": "Pag-akyat sa yelo",
+      "date": "Ika-20 siglo",
+      "place": "Mga rehiyong Alpine; pandaigdigang pag-unlad",
+      "overview": [
+        "Umunlad ang ice climbing mula sa pamumundok sa mga glacier at nagyelong talon. Nakatulong ang espesyal na kagamitan at artipisyal na istruktura sa pagtatatag ng kompetitibong format. Nag-oorganisa ang UIAA ng pandaigdigang paligsahan sa ice climbing."
+      ],
+      "rules": [
+        "Sinusukat sa lead event ang narating na bahagi ng ruta, samantalang inihahambing sa speed event ang oras ng pagtatapos. Mahalaga ang espesyal na pagsasanay at kontroladong sistema ng kaligtasan."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Umunlad ang kompetitibong disiplina"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "fil": {
+      "title": "Bandy",
+      "date": "1891 (pagtatakda ng tuntunin sa England)",
+      "place": "England; Hilagang Europe",
+      "overview": [
+        "Umunlad ang bandy mula sa mas naunang mga larong gumagamit ng stick at bola sa yelo. Itinakda ang mga tuntunin sa England noong 1891, samantalang naging partikular na matatag ang isport sa mga bansang Nordic. Itinatag ang pandaigdigang pederasyon noong 1955."
+      ],
+      "rules": [
+        "Nag-i-skate ang mga koponang may tig-11 manlalaro sa malawak na ice field at gumagamit ng stick upang maipasok ang bola sa goal ng kalaban."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Itinakda ang mga tuntunin sa England"
+        ],
+        [
+          "1955",
+          "Itinatag ang pandaigdigang pederasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "fil": {
+      "title": "Inline skating",
+      "date": "Dekada 1980 (makabagong pagpapalaganap)",
+      "place": "Minnesota, USA; mas naunang disenyo sa Europe",
+      "overview": [
+        "May inline skates na bago pa ang ika-20 siglo, ngunit naging popular ang makabagong disenyo dahil sa mga pagpapahusay ng magkapatid na Olson noong dekada 1980. Umunlad ang libangang skating kasabay ng mga karera at artistikong disiplina."
+      ],
+      "rules": [
+        "Gumagamit ang mga skater ng sapatos na may mga gulong na nakaayos sa iisang linya. May magkakaibang tuntunin ang speed, artistic at aggressive skating."
+      ],
+      "timeline": [
+        [
+          "1980s",
+          "Pag-unlad ng makabagong inline skate"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "fil": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, USA",
+      "overview": [
+        "Nagsimula ang roller derby bilang komersiyal na palabas sa skating na sumusubok sa tibay at itinaguyod ni Leo Seltzer noong 1935. Umunlad ito bilang contact team sport. Isang muling pagsigla mula sa mga lokal na komunidad noong unang bahagi ng ika-21 siglo ang nagpasikat sa paligsahan sa patag na track."
+      ],
+      "rules": [
+        "Nag-i-skate ang mga koponan sa hugis-itlog na track. Nakakakuha ng puntos ang mga itinalagang scorer sa legal na paglampas sa kalaban, habang sinusuportahan ng mga blocker ang kasamahan ayon sa tuntunin sa contact."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Maagang paligsahan sa Chicago"
+        ],
+        [
+          "2005",
+          "Ginamit ng WFTDA ang kasalukuyang pangalan nito"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "fil": {
+      "title": "Canyoning",
+      "date": "Dekada 1970 (organisadong pag-unlad bilang libangan)",
+      "place": "Spain at France",
+      "overview": [
+        "May mas matatandang pinagmulan ang paggalugad ng canyon sa heograpiya at pamumundok. Noong dekada 1970, nagsimulang mag-organisa ng libangang canyoning ang mga gabay sa bundok at instruktor sa paggalugad ng kuweba sa Sierra de Guara at timog na French Alps."
+      ],
+      "rules": [
+        "Naglalakbay ang mga kalahok sa likas na bangin sa pamamagitan ng paglalakad, paglangoy at kontroladong paggamit ng lubid. Walang iisang pandaigdigang format ng paligsahan. Mahalaga ang propesyonal na paggabay at pagsusuri sa panganib ng tubig at panahon."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Umunlad ang organisadong libangang canyoning"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "fil": {
+      "title": "Dressage",
+      "date": "1912 (unang paglahok sa Olimpiko)",
+      "place": "Mga tradisyon ng pagsakay sa kabayo sa Europe; Stockholm, Sweden",
+      "overview": [
+        "Umunlad ang dressage mula sa klasikong sining ng pagsakay sa kabayo at pagsasanay ng kabalyerya. Isinama ito sa programa ng Olimpiko noong 1912. Itinatag ang FEI noong 1921 upang organisahin ang pandaigdigang equestrian sport."
+      ],
+      "rules": [
+        "Gumaganap ang kabayo at sakay ng itinakdang mga galaw. Sinusuri ng mga hurado ang katumpakan, balanse at pagkakasundo; pangunahing mahalaga ang kapakanan ng kabayo."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Unang paglahok sa Olimpiko"
+        ],
+        [
+          "1921",
+          "Itinatag ang FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "fil": {
+      "title": "Show jumping (paglundag ng kabayo sa mga hadlang)",
+      "date": "1900 (mga unang paligsahan sa paglundag sa Olimpiko)",
+      "place": "Europe; Paris, France",
+      "overview": [
+        "Umunlad ang show jumping mula sa mga paligsahan sa paglampas sa hadlang sakay ng kabayo. Lumitaw ang mga paligsahan sa paglundag sa Olimpiko sa Paris noong 1900 at naging regular na disiplina sa Olimpiko mula 1912. Idinaos sa Paris ang unang FEI world championship sa jumping noong 1953."
+      ],
+      "rules": [
+        "Nilalampasan ng kabayo at sakay ang rutang may mga hadlang. Ang mga parusa at oras ang nagtatakda ng resulta ayon sa format."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Mga unang paligsahan sa paglundag sa Olimpiko"
+        ],
+        [
+          "1953",
+          "Unang FEI world championship sa jumping"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "fil": {
+      "title": "Eventing",
+      "date": "1912",
+      "place": "Stockholm, Sweden",
+      "overview": [
+        "Nagmula ang eventing sa mga pagsusulit militar sa kakayahang umangkop at tibay ng mga kabayo at sakay. Una itong isinama sa Olimpiko noong 1912. Umunlad ang makabagong paligsahan bilang tatlong magkakaugnay na yugto."
+      ],
+      "rules": [
+        "Sinusubok ng dressage, cross-country at show jumping ang magkakaibang kasanayan. Pinagsasama ang mga parusa sa lahat ng yugto, at pinoprotektahan ng pagsusuring beterinaryo at mga tuntunin sa kapakanan ang mga kabayo."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "fil": {
+      "title": "Polo",
+      "date": "Sinaunang pinagmulan; hindi tiyak ang eksaktong petsa",
+      "place": "Asia; sumunod na pandaigdigang pag-unlad",
+      "overview": [
+        "Nagmula ang polo sa mga sinaunang larong bola na nilalaro habang nakasakay sa kabayo sa Asia. Hindi tiyak ang eksaktong pinagmulan nito. Lumaganap ang makabagong club polo sa India at Britain noong ika-19 na siglo at kalaunan ay umunlad sa buong mundo."
+      ],
+      "rules": [
+        "Sa panlabas na polo, dalawang koponang may tig-apat na sakay ang gumagamit ng mallet upang maipasok ang bola sa goal ng kalaban. Hinahati ang laban sa mga yugtong tinatawag na chukka."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Lumawak ang makabagong club polo"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "fil": {
+      "title": "Karera ng kabayo",
+      "date": "Sinaunang pinagmulan; ika-18 siglo (pag-unlad sa Britain)",
+      "place": "Mga sinaunang tradisyon sa buong mundo; Great Britain",
+      "overview": [
+        "May mga sinaunang pinagmulan ang karera ng kabayo sa maraming lipunan. Naging mahalagang bahagi ng kulturang pampalakasan sa Britain ang organisadong karera noong ika-18 siglo, na may lalong pormal na tuntunin at mga pagtitipon para sa karera."
+      ],
+      "rules": [
+        "Nag-uunahan ang mga kabayo sa itinakdang distansiya at nakabatay ang resulta sa pagkakasunod-sunod ng pagtatapos. May magkahiwalay na regulasyon ang patag na karera at karerang may hadlang. Mahalaga ang pangangasiwang beterinaryo at kapakanan ng hayop."
+      ],
+      "timeline": [
+        [
+          "18th century",
+          "Paglawak ng organisadong karera sa Britain"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "fil": {
+      "title": "Himnastika sa ibabaw ng kabayo",
+      "date": "1920 (mahalagang yugto sa Olimpiko); 1983 (pagkilala ng FEI)",
+      "place": "Europe; Antwerp, Belgium (1920)",
+      "overview": [
+        "Umunlad ang equestrian vaulting mula sa mga ehersisyong himnastiko sa ibabaw ng kabayo at mga tradisyon ng pagsakay. Lumitaw ang kaugnay na paligsahan sa Olimpiko sa Antwerp noong 1920. Kinilala ng FEI ang makabagong vaulting noong 1983."
+      ],
+      "rules": [
+        "Gumaganap ang mga indibidwal o koponan ng rutinang himnastiko sa ibabaw ng kabayong umiikot sa ilalim ng kontrol ng lunger. Isinasaalang-alang sa paghusga ang pagganap, kasiningan at galaw ng kabayo."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Paligsahan sa vaulting sa Olimpiko"
+        ],
+        [
+          "1983",
+          "Kinilala ng FEI ang disiplina"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "fil": {
+      "title": "Pagsakay sa kabayo sa malayuang ruta",
+      "date": "1982 (pagkilala ng FEI)",
+      "place": "Pandaigdigang pag-unlad",
+      "overview": [
+        "May pinagmulan sa transportasyon at paglalakbay militar ang malayuang pagsakay sa kabayo. Umunlad ang makabagong endurance competition bilang reguladong pagsusulit sa tibay. Kinilala ng FEI ang endurance noong 1982."
+      ],
+      "rules": [
+        "Tinatapos ng kabayo at sakay ang itinakdang mahabang ruta. Sinusuri ng mga beterinaryo kung kaya pa ng kabayo na magpatuloy. Mahalaga lamang ang oras ng pagtatapos kasabay ng pagsunod sa tuntunin ng kapakanan at paligsahan."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Kinilala ng FEI ang disiplina"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "fil": {
+      "title": "Ahedres",
+      "date": "1924 (pagtatatag ng FIDE)",
+      "place": "India at Asia (maagang pinagmulan); Paris, France (1924)",
+      "overview": [
+        "Umunlad ang ahedres mula sa mas naunang mga larong tabla sa Asia at nakuha ang malaking bahagi ng makabagong anyo nito sa Europe bago matapos ang ika-15 siglo. Itinatag sa Paris ang pandaigdigang pederasyong FIDE noong 1924."
+      ],
+      "rules": [
+        "Iginagalaw ng dalawang manlalaro ang mga piyesa ayon sa magkakaibang tuntunin sa tablang may 64 na parisukat. Ang layunin ay checkmate; maaari ring magtapos sa tabla ang laro."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Itinatag ang FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "fil": {
+      "title": "Go",
+      "date": "Sinaunang pinagmulan; 1982 (IGF)",
+      "place": "China; kalaunan ay Japan, Korea at buong mundo",
+      "overview": [
+        "Nagmula ang Go sa sinaunang China at nagkaroon ng natatanging tradisyon sa buong East Asia. Hindi alam ang eksaktong petsa ng pagkakalikha nito. Binuo sa Tokyo ang International Go Federation noong 1982."
+      ],
+      "rules": [
+        "Nagsasalitan ang mga manlalaro sa paglalagay ng itim at puting bato sa grid, karaniwang 19 por 19. Layunin ang pagkontrol ng teritoryo at paghuli sa mga bato ng kalaban ayon sa naaangkop na tuntunin sa puntos."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Binuo ang IGF sa Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "fil": {
+      "title": "Esports",
+      "date": "1972 (maagang dokumentadong torneo)",
+      "place": "Stanford University, California, USA",
+      "overview": [
+        "Naganap sa Stanford noong 19 Oktubre 1972 ang isang maagang dokumentadong torneo ng video game na nagtatampok sa Spacewar! Kalaunan, sinuportahan ng mga arcade contest, networked computer at online multiplayer game ang mga propesyonal na liga at pandaigdigang paligsahan."
+      ],
+      "rules": [
+        "Naglalaban ang mga indibidwal o koponan sa video game ayon sa mga tuntuning natatangi sa bawat laro. Mahalaga ang patas na laro, pagpigil sa pandaraya, format ng torneo at kapakanan ng manlalaro."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Torneo ng Spacewar sa Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "fil": {
+      "title": "Breaking (breakdance)",
+      "date": "Dekada 1970",
+      "place": "Bronx, New York, USA",
+      "overview": [
+        "Umunlad ang breaking sa Bronx bilang bahagi ng kulturang hip-hop, na hinubog ng musika, mga komunidad ng mananayaw at malikhaing battle. Sumunod ang organisadong pandaigdigang paligsahan. Una itong isinama sa Olimpiko sa Paris noong 2024."
+      ],
+      "rules": [
+        "Naglalaban ang mga mananayaw sa battle, nag-iimprovise ayon sa musika at nagpapakita ng teknika, orihinalidad, musikalidad at pagganap. Nag-iiba ang sistema ng paghusga ayon sa paligsahan."
+      ],
+      "timeline": [
+        [
+          "1970s",
+          "Lumitaw ang breaking"
+        ],
+        [
+          "2024",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "fil": {
+      "title": "DanceSport (kompetitibong pagsasayaw)",
+      "date": "Ika-20 siglo",
+      "place": "Europe; pandaigdigang pag-unlad",
+      "overview": [
+        "Umunlad ang kompetitibong ballroom dancing sa pamamagitan ng mga paaralan ng sayaw, club at pandaigdigang paligsahan noong ika-20 siglo. Pinag-isa ng mga pandaigdigang organisasyon ang tuntunin at paghusga, na kalaunan ay humantong sa World DanceSport Federation."
+      ],
+      "rules": [
+        "Gumaganap ang mga pares o grupo ng mga sayaw na may musika. May natatanging estilo ang Standard at Latin; sinusuri ng mga hurado ang tiyempo, teknika, koordinasyon at pagtatanghal."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Maagang paligsahang ipinalabas sa telebisyon sa Germany"
+        ],
+        [
+          "2012",
+          "Ginamit ang pangalang WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "fil": {
+      "title": "Akrobatikong paglipad bilang isport",
+      "date": "1960 (unang kampeonato sa mundo)",
+      "place": "Bratislava, Czechoslovakia (1960)",
+      "overview": [
+        "Umunlad ang aerobatics mula sa mga unang pagtatanghal ng aviation at organisadong paglipad na may mataas na katumpakan. Itinatag ng FAI ang unang pandaigdigang kampeonato sa aerobatics sa Bratislava noong 1960. Nagkaroon ng magkahiwalay na kompetitibong kategorya ang paglipad gamit ang eroplanong may makina at glider."
+      ],
+      "rules": [
+        "Gumaganap ang mga piloto ng itinakda o malayang binuong pagkakasunod-sunod ng mga galaw sa himpapawid sa reguladong airspace. Sinusuri ng mga hurado ang katumpakan at pagganap. Mahalaga ang propesyonal na pagsasanay at mga kinakailangan sa kaligtasan ng aviation."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Unang kampeonato sa mundo ng FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "fil": {
+      "title": "Karera ng eroplano",
+      "date": "1909 (maagang pandaigdigang yugto)",
+      "place": "Reims, France",
+      "overview": [
+        "Lumitaw ang air racing hindi nagtagal matapos ang pag-unlad ng paglipad gamit ang makina. Kabilang ang mga paligsahan sa bilis sa malaking pagtitipon ng aviation malapit sa Reims noong 1909. Hinikayat ng mga sumunod na paligsahan ang pagpapahusay ng pagganap ng eroplano at mga natatanging disenyo para sa karera."
+      ],
+      "rules": [
+        "Naglalaban ang mga eroplano sa itinakdang ruta o laban sa oras ayon sa tuntunin ng paligsahan. Pangunahing mahalaga ang lisensiya sa aviation, kontroladong airspace at pangangasiwa sa kaligtasan."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Pagtitipon ng aviation sa Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "fil": {
+      "title": "Disc golf",
+      "date": "1976 (pagtatatag ng PDGA)",
+      "place": "United States",
+      "overview": [
+        "Umunlad ang disc golf mula sa mga libangang larong gumagamit ng lumilipad na disc upang tumama sa target. Lumitaw ang mga organisadong torneo noong dekada 1970 kasabay ng mga espesyal na target at kurso. Itinatag ang Professional Disc Golf Association noong 1976."
+      ],
+      "rules": [
+        "Naghahagis ang mga manlalaro ng disc patungo sa mga itinakdang basket, na naglalayong tapusin ang bawat hole sa pinakamakaunting hagis. Karaniwang nananalo ang may pinakamababang kabuuang puntos."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Itinatag ang PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "fil": {
+      "title": "Hilang lubid",
+      "date": "1900 (unang paglahok sa Olimpiko)",
+      "place": "Mga tradisyon sa buong mundo; Paris, France (1900)",
+      "overview": [
+        "May matagal nang tradisyon ang hilang lubid sa maraming kultura. Bahagi ito ng programa ng Olimpiko mula 1900 hanggang 1920. Itinatag sa London ang Tug of War International Federation noong 1960."
+      ],
+      "rules": [
+        "Hinihila ng mga koponan ang magkabilang dulo ng lubid upang mailipat ang minarkahang bahagi lampas sa itinakdang linya. Gumagamit ang mga paligsahan ng kategorya ng timbang, itinakdang bilang ng manlalaro at regulasyon sa kaligtasan."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Unang paglahok sa Olimpiko"
+        ],
+        [
+          "1920",
+          "Huling paglahok sa Olimpiko"
+        ],
+        [
+          "1960",
+          "Itinatag ang TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "fil": {
+      "title": "Trampolining (himnastika sa trampoline)",
+      "date": "1964 (unang kampeonato sa mundo)",
+      "place": "London, United Kingdom (1964)",
+      "overview": [
+        "Ang trampolining ay ibang tawag sa trampoline gymnastics, hindi isang hiwalay na isport mula sa entry na Trampoline sa katalogo. Idinaos sa London ang unang kampeonato sa mundo noong 1964. Isinama ang pandaigdigang pamamahala nito sa FIG noong 1998, na sinundan ng paligsahan sa Olimpiko noong 2000."
+      ],
+      "rules": [
+        "Gumaganap ang mga atleta ng kontroladong rutina sa ere gamit ang trampoline. Kabilang sa mas malawak na pamilya ng paligsahan ang indibidwal at synchronized trampoline, double mini-trampoline at tumbling. Mahalaga ang pangangasiwa ng espesyalista."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Unang kampeonato sa mundo"
+        ],
+        [
+          "1998",
+          "Pagsasama sa FIG"
+        ],
+        [
+          "2000",
+          "Unang paglahok sa Olimpiko"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
