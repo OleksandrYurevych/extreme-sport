@@ -2217,5 +2217,738 @@
         ]
       ]
     }
+  },
+  "Road cycling": {
+    "hu": {
+      "title": "Országúti kerékpározás",
+      "date": "1896 (olimpiai mérföldkő)",
+      "place": "Európa; Athén, Görögország (olimpiai játékok)",
+      "overview": [
+        "Az országúti kerékpározás a 19. századi kerékpárversenyekből alakult ki. A kerékpárok szerkezetének és az utak minőségének javulásával nőtt a hosszú távú versenyek népszerűsége. Az országúti kerékpározás az első modern olimpiai játékokon, 1896-ban szerepelt, majd az UCI 1900-as megalapítása után kialakult a nemzetközi bajnokságok rendszere."
+      ],
+      "rules": [
+        "Az országúti versenyek az állóképességet, a taktikát és a mezőnyben elfoglalt helyzetet teszik próbára. Az időfutamokon egyének vagy csapatok idejét hasonlítják össze meghatározott pályán. A szakaszversenyek több nap eredményeit összesítik."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "1900",
+          "Az UCI megalapítása"
+        ],
+        [
+          "1921",
+          "Az első UCI amatőr országúti világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "hu": {
+      "title": "Pályakerékpározás",
+      "date": "1893 (világbajnoki mérföldkő)",
+      "place": "Chicago, USA; régebbi európai és amerikai gyökerek",
+      "overview": [
+        "A pályakerékpározás a speciálisan épített ovális pályákon rendezett versenyekből nőtt ki. Az 1893-as chicagói világbajnokság jelentős nemzetközi mérföldkő volt. A pályakerékpározás 1896-ban bekerült a modern olimpiai programba, és sprint-, valamint állóképességi versenyszámokat alakított ki."
+      ],
+      "rules": [
+        "A versenyzők döntött kanyarú velodromban, speciális kerékpárokkal versenyeznek. A sprint, az üldözéses verseny, a pontverseny és más számok a gyorsaság, az állóképesség és a taktika különböző kombinációit teszik próbára."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Pályakerékpáros világbajnokság Chicagóban"
+        ],
+        [
+          "1896",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "hu": {
+      "title": "Hegyikerékpározás (MTB)",
+      "date": "1970-es évek (modern fejlődés); 1990 (UCI-világbajnokság)",
+      "place": "Kalifornia, USA; tágabb terepkerékpáros hagyományok",
+      "overview": [
+        "Az országúton kívüli kerékpározás megelőzte a modern hegyikerékpár kialakulását. Az 1970-es években kaliforniai kerékpáros közösségek segítettek a nehéz terepre szánt speciális kerékpárok fejlesztésében. A nemzetközi versenyek elterjedtek; az első UCI hegyikerékpáros világbajnokságot 1990-ben Durangóban rendezték, az olimpiai bemutatkozás 1996-ban következett."
+      ],
+      "rules": [
+        "A cross-country változatos terepen ötvözi az emelkedőket és a lejtőket. A downhill a mért lejtmenetekre összpontosít, míg más formátumok, például az enduro, több szakaszt kombinálnak eltérő szabályok szerint."
+      ],
+      "timeline": [
+        [
+          "1970-es évek",
+          "A modern hegyikerékpárok fejlesztése"
+        ],
+        [
+          "1990",
+          "UCI-világbajnokság Durangóban"
+        ],
+        [
+          "1996",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "hu": {
+      "title": "BMX-versenyzés",
+      "date": "1970-es évek; 2008 (olimpiai bemutatkozás)",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "A BMX akkor alakult ki, amikor fiatal kerékpárosok földpályákon utánozták a motorkerékpár-versenyeket. A szervezett klubok és speciális kompakt kerékpárok önálló versenyszakággá tették a BMX-et. A 2008-as pekingi olimpián került a programba."
+      ],
+      "rules": [
+        "A versenyzők együtt indulnak rövid, döntött kanyarokkal és ugratókkal kialakított pályákon. A befutási sorrendet a gyorsulás, az egyensúly és a kerékpár irányítása befolyásolja. A versenyszabályok védőfelszerelést írnak elő."
+      ],
+      "timeline": [
+        [
+          "1970-es évek",
+          "A szervezett BMX-versenyek fejlődése"
+        ],
+        [
+          "2008",
+          "Olimpiai bemutatkozás Pekingben"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "hu": {
+      "title": "BMX freestyle",
+      "date": "Az 1970-es évek vége és az 1980-as évek; 2017 (UCI-világbajnokság)",
+      "place": "USA",
+      "overview": [
+        "A BMX freestyle akkor alakult ki, amikor a kerékpárosok a verseny-BMX keretein túlmutató trükköket kezdtek felfedezni. A városi kerékpározás, a rámpák és a speciális parkok új stílusokat ösztönöztek. Az UCI 2017-ben nemzetközi bajnokságokat vezetett be; a park szakág a 2021-ben megrendezett Tokió 2020 játékokon mutatkozott be az olimpián."
+      ],
+      "rules": [
+        "A freestyle versenyeken a gyakorlatokat nehézség, kivitelezés és eredetiség szerint értékelik. A park rámpákat és akadályokat használ, más formák közé tartozik a flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "UCI-világbajnoki mérföldkő"
+        ],
+        [
+          "2021",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "hu": {
+      "title": "Ciklokrossz (cyclocross)",
+      "date": "A 20. század eleje; 1950 (UCI-világbajnokság)",
+      "place": "Franciaország és Nyugat-Európa",
+      "overview": [
+        "A ciklokrossz Európában a szezonon kívüli, mezőkön és vegyes terepen rendezett kerékpárversenyekből fejlődött ki. A szakág a szilárd burkolatú utak helyett a sárhoz, fűhöz és akadályokhoz való alkalmazkodást követelte meg. A nemzetközi szerveződés 1950-ben Párizsban az első UCI-világbajnoksághoz vezetett."
+      ],
+      "rules": [
+        "A versenyzők különböző felületű körpályán ismételten haladnak végig, és az akadályok leküzdésekor leszállhatnak a kerékpárról. Az eredmény a befutási sorrendtől függ; fontos a kerékpár kezelése és az ismételt intenzív erőkifejtés."
+      ],
+      "timeline": [
+        [
+          "A 20. század eleje",
+          "A ciklokrossz fejlődése"
+        ],
+        [
+          "1950",
+          "Az első UCI-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "hu": {
+      "title": "Gravel kerékpározás",
+      "date": "21. század (modern versenyek); 2022 (UCI-világbajnokság)",
+      "place": "USA és nemzetközi fejlődés; Veneto, Olaszország (2022)",
+      "overview": [
+        "A burkolatlan utakon történő kerékpározás egyidős az országúti kerékpározással. A modern gravel versenyek a vegyes útfelületeken rendezett állóképességi események és a speciális kerékpárok fejlesztése révén váltak önálló formátummá. Az első UCI gravel világbajnokságot 2022-ben Olaszországban rendezték."
+      ],
+      "rules": [
+        "A gravel versenyek burkolatlan utakat, simább felületeket és különböző távokat kombinálnak. A felszerelés kiválasztásakor a hatékonyság, a kényelem és az irányíthatóság közötti egyensúly fontos; a támogatási és versenyszabályok eseményenként eltérhetnek."
+      ],
+      "timeline": [
+        [
+          "21. század",
+          "A modern gravel versenyek fellendülése"
+        ],
+        [
+          "2022",
+          "Az első UCI gravel világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "hu": {
+      "title": "Kerékpáros salakpályaverseny (cycle speedway)",
+      "date": "1940-es és 1950-es évek (modern szervezett fejlődés)",
+      "place": "Nagy-Britannia",
+      "overview": [
+        "A kerékpáros salakpályaverseny a motoros salakpályaversenyek által ihletett futamokból alakult ki. A második világháború alatt és után különösen a brit helyi klubokhoz kötődött. A speciális pályák és szervezett ligák segítettek az informális versenyeket szabályozott sporttá alakítani."
+      ],
+      "rules": [
+        "A versenyzők rövid futamokban, kis, laza burkolatú oválpályákon versenyeznek. A speciális kerékpárok általában egysebességesek és fék nélküliek. A pontokat a befutási sorrend és a vonatkozó szabályok szerint osztják ki."
+      ],
+      "timeline": [
+        [
+          "1940-es és 1950-es évek",
+          "A brit klubok és szervezett versenyek fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "hu": {
+      "title": "Sprintfutás",
+      "date": "1896 (modern olimpiai mérföldkő)",
+      "place": "Athén, Görögország; ókori gyökerek világszerte",
+      "overview": [
+        "A rövid távú futás az ókor óta létezik. A 100 és 400 méteres versenyek az első modern olimpiai játékok részét képezték 1896-ban. A szabványos pályák, rajteljárások és az elektronikus időmérés később javították az eredmények összehasonlíthatóságát."
+      ],
+      "rules": [
+        "Az atléták rövid távokon versenyeznek, szabadtéren általában 100, 200 vagy 400 méteren. Az eredményt a célban mért idő határozza meg."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 és 400 méteres futás a modern olimpián"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "hu": {
+      "title": "Középtávfutás",
+      "date": "1896 (olimpiai mérföldkő)",
+      "place": "Athén, Görögország; modern versenyhagyományok Nagy-Britanniában és másutt",
+      "overview": [
+        "A középtávfutás szervezett futóversenyeken keresztül fejlődött, köztük a brit, angolszász mértékegységekben meghatározott távokon. A 800 és 1500 méteres futás 1896-ban került az olimpiai programba. A női 800 méter 1928-ban szerepelt először, majd 1960-ban visszatért."
+      ],
+      "rules": [
+        "A 800 és 1500 méteres versenyek a gyorsaságot, az állóképességet és a taktikai helyezkedést ötvözik. Az a versenyző nyer, aki elsőként, a szabályok betartásával ér célba."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Férfi 800 és 1500 méteres futás az olimpián"
+        ],
+        [
+          "1928",
+          "A női 800 méteres futás olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "hu": {
+      "title": "Hosszútávfutás",
+      "date": "1912 (az 5000 és 10 000 méter olimpiai mérföldköve)",
+      "place": "Stockholm, Svédország; régebbi gyökerek világszerte",
+      "overview": [
+        "A hosszútávfutás számos állóképességi versenyhagyományból alakult ki. Az 5000 és 10 000 méteres futás az 1912-es stockholmi olimpián vált pályaversenyszámmá. A nemzetközi bajnokságok és szabványos pályák elősegítették a modern hosszútávversenyek fejlődését."
+      ],
+      "rules": [
+        "Az atléták hosszú távon tartják a tempót, az állóképességet taktikai sebességváltásokkal ötvözve. A pálya- és országúti futás eltérő versenykörnyezetet jelent."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Az 5000 és 10 000 méteres futás olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "hu": {
+      "title": "Maratonfutás",
+      "date": "1896 (modern maraton)",
+      "place": "Athén, Görögország",
+      "overview": [
+        "A modern maratont az ókori Marathónhoz kapcsolódó legenda ihlette, nem egy ókori olimpiai verseny. Az első modern olimpiai maratont 1896-ban rendezték. Az 1908-as londoni táv lett az 1921-ben bevezetett, 42,195 km-es szabványos távolság alapja."
+      ],
+      "rules": [
+        "A maratonok pontosan kimért, 42,195 kilométeres pályákon rendezett állóképességi versenyek. Fontos a tempó, a felkészülés és a megfelelő folyadékpótlás. A női olimpiai maraton 1984-ben mutatkozott be."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Az első olimpiai maraton"
+        ],
+        [
+          "1921",
+          "A távolság egységesítése"
+        ],
+        [
+          "1984",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "hu": {
+      "title": "Sportgyaloglás",
+      "date": "19. század (szervezett gyaloglóversenyek)",
+      "place": "Nagy-Britannia; későbbi nemzetközi fejlődés",
+      "overview": [
+        "A sportgyaloglás a 19. században Nagy-Britanniában és másutt népszerű gyaloglóversenyekből fejlődött ki. 1908-ban önálló versenyszámokként került a modern olimpiai programba. A nemzetközi szabályok később megkülönböztették a futástól."
+      ],
+      "rules": [
+        "A bírók azt vizsgálják, hogy a versenyző emberi szemmel láthatóan fenntartja-e a talajjal való érintkezést, és az előrelépő lábát a szabályok szerint nyújtva tartja-e. A szabályszegések büntetést vonnak maguk után."
+      ],
+      "timeline": [
+        [
+          "19. század",
+          "A versenygyaloglás fellendülése"
+        ],
+        [
+          "1908",
+          "Önálló olimpiai gyaloglóversenyszámok"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "hu": {
+      "title": "Gátfutás",
+      "date": "1896 (a 110 méter olimpiai mérföldköve)",
+      "place": "Nagy-Britannia (modern gyökerek); Athén, Görögország (olimpia)",
+      "overview": [
+        "A gátfutás a 19. századi brit atlétikában fejlődött ki. A férfi 110 méteres gátfutás az első modern olimpiai játékok része volt 1896-ban. A gátmagasságok, távolságok és pályaszabályok egységesítése később elősegítette a nemzetközi versenyzést."
+      ],
+      "rules": [
+        "A futók az ellenfeleikkel versenyezve gátsorozatot küzdenek le. A távok között 100, 110 és 400 méter szerepel; a paraméterek versenyszámonként eltérnek."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "A férfi 110 méteres gátfutás olimpiai bemutatkozása"
+        ],
+        [
+          "1900",
+          "A férfi 400 méteres gátfutás olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "hu": {
+      "title": "3000 méteres akadályfutás (steeplechase)",
+      "date": "1920 (a 3000 méter olimpiai mérföldköve)",
+      "place": "Nagy-Britannia (gyökerek); Antwerpen, Belgium (olimpia)",
+      "overview": [
+        "A steeplechase elnevezés a templomtornyok közötti terepversenyekből ered. A modern pályaversenyszám az akadályversenyekből fejlődött ki; a férfi 3000 méteres formátum 1920-ban jelent meg az olimpián. A női olimpiai versenyszám 2008-ban mutatkozott be."
+      ],
+      "rules": [
+        "A 3000 méteres versenyszám az állóképességi futást rögzített akadályokkal és vizesárkokkal kombinálja. A hagyományos gátfutástól a rögzített akadályok különböztetik meg."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "A 3000 méteres olimpiai formátum"
+        ],
+        [
+          "2008",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "hu": {
+      "title": "Mezei futás",
+      "date": "19. század (szervezett modern versenyek)",
+      "place": "Nagy-Britannia",
+      "overview": [
+        "A mezei futás brit szabadtéri üldözős játékokból és klubversenyekből fejlődött ki. A nemzetközi versenyek a 20. században terjedtek el; az első IAAF mezeifutó-világbajnokságot 1973-ban rendezték. A pályák fő jellemzője továbbra is a természetes terep."
+      ],
+      "rules": [
+        "A futók változatos természetes felületeken versenyeznek, gyakran egyéni és csapatértékeléssel. A távok és a pályaviszonyok versenyenként eltérnek."
+      ],
+      "timeline": [
+        [
+          "19. század",
+          "A klubversenyek fejlődése"
+        ],
+        [
+          "1973",
+          "Az első IAAF mezeifutó-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "hu": {
+      "title": "Távolugrás",
+      "date": "1896 (modern olimpiai mérföldkő)",
+      "place": "Ókori Görögország; Athén, Görögország (1896)",
+      "overview": [
+        "A távolugrás az ókori görög öttusa része volt, amelyben az atléták kézben tartott súlyokat használtak. A modern távolugrás más technikákat alakított ki, és 1896-ban bekerült a férfi olimpiai programba. A női olimpiai versenyek 1948-ban kezdődtek."
+      ],
+      "rules": [
+        "Az atléták az elugróvonal átlépése nélkül rugaszkodnak el, és homokos leérkezőhelyre érkeznek. Az eredményt az elugróvonaltól a leérkezés után maradt legközelebbi nyomig mért távolság határozza meg."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "A férfiak olimpiai bemutatkozása"
+        ],
+        [
+          "1948",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "hu": {
+      "title": "Magasugrás",
+      "date": "A 19. század eleje; 1896 (olimpia)",
+      "place": "Skócia; Athén, Görögország (1896)",
+      "overview": [
+        "A magasugróversenyek a 19. század elején népszerűek voltak Skóciában. A férfi versenyszám 1896-ban, a női 1928-ban került a modern olimpiai programba. A Fosbury-flop az 1968-as olimpián világszerte figyelmet kapott, és átalakította a technikát."
+      ],
+      "rules": [
+        "Az atléták egy lábról elrugaszkodva jutnak át a vízszintes léc fölött. Három egymást követő sikertelen kísérlet kiesést jelent; az alapvető eredmény a legnagyobb szabályosan átugrott magasság."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "A férfiak olimpiai bemutatkozása"
+        ],
+        [
+          "1928",
+          "A nők olimpiai bemutatkozása"
+        ],
+        [
+          "1968",
+          "A Fosbury-flop nemzetközi figyelmet kap"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "hu": {
+      "title": "Hármasugrás",
+      "date": "1896 (olimpiai bemutatkozás)",
+      "place": "Athén, Görögország; régebbi európai ugróhagyományok",
+      "overview": [
+        "A hármasugrás hagyományos ugróversenyekben gyökerezik. Az 1896-os olimpián a mozdulatsor eltért a modern szakágtól. A szökdelés, lépés és ugrás sorrendjét 1908-ban egységesítették. A női hármasugrás 1996-ban lett olimpiai versenyszám."
+      ],
+      "rules": [
+        "Az atléták egymás után szökdelést, lépést és ugrást végeznek, majd homokba érkeznek. Az eredményt a leghosszabb érvényes távolság határozza meg."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiai bemutatkozás"
+        ],
+        [
+          "1908",
+          "A modern mozdulatsor egységesítése"
+        ],
+        [
+          "1996",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "hu": {
+      "title": "Rúdugrás",
+      "date": "1896 (modern olimpiai mérföldkő)",
+      "place": "Európa és Észak-Amerika; Athén, Görögország (1896)",
+      "overview": [
+        "Régen rudakat használtak természetes akadályok leküzdésére. A rúddal végzett versenyszerű magasugrás modern atlétikai szakággá fejlődött, és 1896-ban megjelent az olimpián. A merev rudakról a rugalmas kompozit rudakra való áttérés átalakította a sportot. A női olimpiai rúdugrás 2000-ben indult."
+      ],
+      "rules": [
+        "Az atléták speciális rúd segítségével jutnak át a vízszintes léc fölött, majd védőmatracra érkeznek. Az alapvető eredmény a legnagyobb szabályosan teljesített magasság. Szakszerű irányítás és megfelelő sportlétesítmény nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "A férfiak olimpiai bemutatkozása"
+        ],
+        [
+          "2000",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "hu": {
+      "title": "Súlylökés",
+      "date": "19. század (modern fejlődés); 1896 (olimpia)",
+      "place": "Skócia; Athén, Görögország (1896)",
+      "overview": [
+        "A kőhajító versenyeknek ókori előzményeik vannak. A modern súlylökés részben a skót Highland Games versenyeiből fejlődött ki, ahol a résztvevők nehéz tárgyakat löktek egy vonal mögül. A férfi súlylökés 1896-ban, a női 1948-ban jelent meg az olimpián."
+      ],
+      "rules": [
+        "Az atléták a kijelölt körön belül a váll mellől löknek el egy nehéz gömb alakú eszközt. A leghosszabb érvényes lökés nyer. Az eszköz és a dobókör szabályai kategóriánként szabványosítottak."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "A férfiak olimpiai bemutatkozása"
+        ],
+        [
+          "1948",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
+  },
+  "Discus throw": {
+    "hu": {
+      "title": "Diszkoszvetés",
+      "date": "Ókori Görögország; 1896 (modern olimpiai mérföldkő)",
+      "place": "Ókori Görögország; Athén, Görögország (1896)",
+      "overview": [
+        "A diszkoszvetés az ókori görög öttusa része volt. A versenyszámot az első modern olimpián, 1896-ban élesztették újjá, bár a modern eszközök és technikák eltérnek az ókori gyakorlattól. A női diszkoszvetés 1928-ban az első női olimpiai atlétikai versenyszámok közé tartozott."
+      ],
+      "rules": [
+        "Az atléták a kijelölt dobókörből meghatározott szektorba hajítják a korong alakú eszközt. Az eredményt a leghosszabb érvényes dobás határozza meg. A verseny biztosított területen zajlik."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "A férfiak modern olimpiai bemutatkozása"
+        ],
+        [
+          "1928",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "hu": {
+      "title": "Gerelyhajítás",
+      "date": "1908 (modern olimpiai bemutatkozás)",
+      "place": "Ókori Görögország (történelmi gyökerek); London, Egyesült Királyság (1908)",
+      "overview": [
+        "A gerelyhajítás a vadászatban és az ókori atlétikai versenyekben, köztük a görög öttusában gyökerezik. A modern férfi olimpiai versenyszámot 1908-ban vezették be; a női verseny 1932-ben következett. Az eszköz későbbi szerkezeti változtatásai befolyásolták a repülési tulajdonságokat és a versenyrekordokat."
+      ],
+      "rules": [
+        "Az atléták szabványos sportgerelyt hajítanak nekifutópályáról kijelölt szektorba. A leghosszabb érvényes dobás nyer. A versenyterületre szigorú biztonsági eljárások vonatkoznak."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "A férfiak olimpiai bemutatkozása"
+        ],
+        [
+          "1932",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "hu": {
+      "title": "Kalapácsvetés",
+      "date": "1900 (olimpiai bemutatkozás)",
+      "place": "Brit-szigetek (hagyományos gyökerek); Párizs, Franciaország (1900)",
+      "overview": [
+        "A kalapácsvetés a Brit-szigetek hagyományos erőversenyeiből fejlődött ki. A jóval korábbi dobásokról szóló legendás elbeszélések nem tekinthetők igazolt keletkezési dátumoknak. A modern férfi versenyszám 1900-ban került az olimpiára; a női 2000-ben követte."
+      ],
+      "rules": [
+        "A sporteszköz fémgömbből, huzalból és fogantyúból áll. Az atléták védőketreccel ellátott szabályos dobókörből versenyeznek a dobás távolságában."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "A férfiak olimpiai bemutatkozása"
+        ],
+        [
+          "2000",
+          "A nők olimpiai bemutatkozása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "hu": {
+      "title": "Tízpróba",
+      "date": "1911 (modern formátum); 1912 (olimpiai bemutatkozás)",
+      "place": "Európa; Stockholm, Svédország (1912)",
+      "overview": [
+        "Az összetett atlétikai versenyeknek ókori előzményeik vannak, különösen a görög öttusa. A modern tízszámos formátumban 1911-ben rendeztek versenyt, majd 1912-ben a stockholmi olimpián mutatkozott be, ahol Jim Thorpe győzött. A ponttáblázatokat a különböző versenyszámok teljesítményeinek összehasonlítására fejlesztették ki."
+      ],
+      "rules": [
+        "A szabadtéri tízpróba tíz futó-, ugró- és dobóversenyszámot foglal magában két nap alatt. A teljesítményeket pontokra váltják, és a legmagasabb összpontszám nyer."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Verseny modern formátumban"
+        ],
+        [
+          "1912",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
   }
 }
