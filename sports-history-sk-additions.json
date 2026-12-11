@@ -2217,5 +2217,738 @@
         ]
       ]
     }
+  },
+  "Road cycling": {
+    "sk": {
+      "title": "Cestná cyklistika",
+      "date": "1896 (olympijský míľnik)",
+      "place": "Európa; Atény, Grécko (olympijské hry)",
+      "overview": [
+        "Cestná cyklistika vznikla z cyklistických pretekov 19. storočia. So zdokonaľovaním konštrukcie bicyklov a ciest rástla obľuba diaľkových pretekov. Cestná cyklistika sa objavila na prvých moderných olympijských hrách v roku 1896 a po založení UCI v roku 1900 sa rozvíjal systém medzinárodných šampionátov."
+      ],
+      "rules": [
+        "Cestné preteky preverujú vytrvalosť, taktiku a pozíciu v skupine. V časovkách sa porovnávajú časy jednotlivcov alebo tímov na stanovenej trati. Etapové preteky spájajú výsledky z viacerých dní."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympijská premiéra"
+        ],
+        [
+          "1900",
+          "Založenie UCI"
+        ],
+        [
+          "1921",
+          "Prvé amatérske majstrovstvá sveta UCI v cestnej cyklistike"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "sk": {
+      "title": "Dráhová cyklistika",
+      "date": "1893 (míľnik majstrovstiev sveta)",
+      "place": "Chicago, USA; staršie európske a americké korene",
+      "overview": [
+        "Dráhová cyklistika vyrástla z pretekov na špeciálne vybudovaných oválnych dráhach. Majstrovstvá sveta v Chicagu v roku 1893 boli významným medzinárodným míľnikom. Dráhová cyklistika vstúpila do moderného olympijského programu v roku 1896 a rozvíjala šprintérske i vytrvalostné disciplíny."
+      ],
+      "rules": [
+        "Jazdci súťažia na klopenom velodróme na špecializovaných bicykloch. Šprint, stíhacie preteky, bodovacie preteky a ďalšie disciplíny preverujú rôzne kombinácie rýchlosti, vytrvalosti a taktiky."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Majstrovstvá sveta v dráhovej cyklistike v Chicagu"
+        ],
+        [
+          "1896",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "sk": {
+      "title": "Horská cyklistika",
+      "date": "70. roky 20. storočia (moderný vývoj); 1990 (MS UCI)",
+      "place": "Kalifornia, USA; širšie tradície terénnej cyklistiky",
+      "overview": [
+        "Jazda na bicykli mimo ciest predchádzala vzniku moderného horského bicykla. V 70. rokoch pomáhali kalifornské komunity cyklistov vyvíjať špecializované bicykle do náročného terénu. Medzinárodné súťaže sa rozšírili; prvé majstrovstvá sveta UCI horských bicyklov sa konali v Durangu v roku 1990 a olympijská premiéra nasledovala v roku 1996."
+      ],
+      "rules": [
+        "Cross-country kombinuje stúpania a zjazdy v rozmanitom teréne. Downhill kladie dôraz na merané zjazdy, zatiaľ čo ďalšie formáty, napríklad enduro, kombinujú viacero úsekov podľa odlišných pravidiel."
+      ],
+      "timeline": [
+        [
+          "70. roky 20. storočia",
+          "Vývoj moderných horských bicyklov"
+        ],
+        [
+          "1990",
+          "Majstrovstvá sveta UCI v Durangu"
+        ],
+        [
+          "1996",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Evolution of mountain bike",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "sk": {
+      "title": "Preteky BMX",
+      "date": "70. roky 20. storočia; 2008 (olympijská premiéra)",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "Bikros vznikol, keď mladí cyklisti napodobňovali motocyklové preteky na hlinených tratiach. Organizované kluby a špecializované kompaktné bicykle pomohli etablovať BMX ako samostatnú súťažnú disciplínu. Do olympijského programu vstúpila v Pekingu v roku 2008."
+      ],
+      "rules": [
+        "Jazdci pretekajú spoločne na krátkych tratiach s klopenými zákrutami a skokmi. Poradie v cieli ovplyvňuje zrýchlenie, rovnováha a ovládanie bicykla. Súťažné pravidlá vyžadujú ochranné vybavenie."
+      ],
+      "timeline": [
+        [
+          "70. roky 20. storočia",
+          "Rozvoj organizovaných pretekov BMX"
+        ],
+        [
+          "2008",
+          "Olympijská premiéra v Pekingu"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — What is BMX Racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "sk": {
+      "title": "BMX freestyle",
+      "date": "Koniec 70. rokov až 80. roky 20. storočia; 2017 (MS UCI)",
+      "place": "USA",
+      "overview": [
+        "BMX freestyle vznikol, keď jazdci začali skúmať triky nad rámec pretekárskeho BMX. Jazda v meste, rampy a špecializované parky podporili nové štýly. UCI zaviedla medzinárodné šampionáty v roku 2017; parková disciplína mala olympijskú premiéru na hrách Tokio 2020 konaných v roku 2021."
+      ],
+      "rules": [
+        "Freestylové súťaže hodnotia zostavy podľa obťažnosti, predvedenia a originality. Park využíva rampy a prekážky, ďalšie formy zahŕňajú flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Míľnik majstrovstiev sveta UCI"
+        ],
+        [
+          "2021",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "sk": {
+      "title": "Cyklokros",
+      "date": "Začiatok 20. storočia; 1950 (MS UCI)",
+      "place": "Francúzsko a západná Európa",
+      "overview": [
+        "Cyklokros sa vyvinul v Európe z mimosezónnych cyklistických pretekov cez polia a zmiešaný terén. Disciplína vyžadovala prispôsobenie sa blatu, tráve a prekážkam namiesto jazdy po spevnených cestách. Medzinárodná organizácia viedla k prvým majstrovstvám sveta UCI v Paríži v roku 1950."
+      ],
+      "rules": [
+        "Jazdci opakovane obchádzajú okruh s rôznymi povrchmi a môžu zosadnúť pri prekonávaní prekážok. Výsledky závisia od poradia v cieli; dôležité sú ovládanie bicykla a opakované intenzívne úsilie."
+      ],
+      "timeline": [
+        [
+          "Začiatok 20. storočia",
+          "Vývoj cyklokrosu"
+        ],
+        [
+          "1950",
+          "Prvé majstrovstvá sveta UCI"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — History",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "sk": {
+      "title": "Gravel cyklistika",
+      "date": "21. storočie (moderné súťaže); 2022 (MS UCI)",
+      "place": "USA a medzinárodný vývoj; Benátsko, Taliansko (2022)",
+      "overview": [
+        "Jazda po nespevnených cestách je rovnako stará ako cestná cyklistika. Moderné gravel preteky vznikli ako samostatný formát vďaka vytrvalostným podujatiam na zmiešaných komunikáciách a vývoju špecializovaných bicyklov. Prvé majstrovstvá sveta UCI v gravel cyklistike sa konali v Taliansku v roku 2022."
+      ],
+      "rules": [
+        "Gravel preteky kombinujú nespevnené cesty, hladšie povrchy a rôzne vzdialenosti. Voľba vybavenia vyvažuje účinnosť, pohodlie a ovládateľnosť; preteky sa môžu líšiť pravidlami podpory a súťaže."
+      ],
+      "timeline": [
+        [
+          "21. storočie",
+          "Rozmach moderných gravel pretekov"
+        ],
+        [
+          "2022",
+          "Prvé majstrovstvá sveta UCI v gravel cyklistike"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI — Gravel history",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "sk": {
+      "title": "Cyklistická plochá dráha",
+      "date": "40.–50. roky 20. storočia (moderný organizovaný vývoj)",
+      "place": "Veľká Británia",
+      "overview": [
+        "Cyklistická plochá dráha sa vyvinula z pretekov inšpirovaných motocyklovou plochou dráhou. Počas druhej svetovej vojny a po nej bola spojená najmä s britskými komunitnými klubmi. Špecializované trate a organizované ligy pomohli premeniť neformálne preteky na regulovaný šport."
+      ],
+      "rules": [
+        "Jazdci súťažia v krátkych rozjazdách na malých oválnych tratiach so sypkým povrchom. Špecializované bicykle majú spravidla jediný prevod a nemajú brzdy. Body sa prideľujú podľa poradia v cieli a príslušných pravidiel."
+      ],
+      "timeline": [
+        [
+          "40.–50. roky 20. storočia",
+          "Rozvoj britských klubov a organizovaných pretekov"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling — About cycle speedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "sk": {
+      "title": "Šprint",
+      "date": "1896 (moderný olympijský míľnik)",
+      "place": "Atény, Grécko; staroveké korene po celom svete",
+      "overview": [
+        "Behy na krátke vzdialenosti existujú od staroveku. Preteky na 100 a 400 metrov boli súčasťou prvých moderných olympijských hier v roku 1896. Štandardizované dráhy, štartovacie postupy a elektronická časomiera následne zlepšili porovnateľnosť výsledkov."
+      ],
+      "rules": [
+        "Atléti pretekajú na krátke vzdialenosti, vonku zvyčajne 100, 200 alebo 400 metrov. Výsledok určuje čas v cieli."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Behy na 100 a 400 m na moderných olympijských hrách"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "sk": {
+      "title": "Beh na stredné trate",
+      "date": "1896 (olympijský míľnik)",
+      "place": "Atény, Grécko; moderné pretekárske tradície v Británii a inde",
+      "overview": [
+        "Beh na stredné trate sa rozvíjal prostredníctvom organizovaných bežeckých pretekov vrátane britských pretekov na vzdialenosti v imperiálnych jednotkách. Behy na 800 a 1500 metrov boli zaradené do olympijského programu v roku 1896. Ženský beh na 800 metrov vstúpil do programu v roku 1928 a vrátil sa v roku 1960."
+      ],
+      "rules": [
+        "Preteky na 800 a 1500 metrov kombinujú rýchlosť, vytrvalosť a taktické postavenie. Víťazí prvý atlét, ktorý v súlade s pravidlami dokončí preteky."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mužské behy na 800 a 1500 m na olympijských hrách"
+        ],
+        [
+          "1928",
+          "Olympijská premiéra žien na 800 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "sk": {
+      "title": "Beh na dlhé trate",
+      "date": "1912 (olympijský míľnik na 5000 a 10 000 m)",
+      "place": "Štokholm, Švédsko; staršie celosvetové korene",
+      "overview": [
+        "Diaľkové behy vznikli z mnohých tradícií vytrvalostných súťaží. Behy na 5000 a 10 000 metrov sa stali olympijskými dráhovými disciplínami v Štokholme v roku 1912. Medzinárodné šampionáty a štandardizované dráhy podporili rozvoj moderných diaľkových pretekov."
+      ],
+      "rules": [
+        "Atléti udržiavajú tempo na dlhých vzdialenostiach a vyvažujú vytrvalosť s taktickými zmenami rýchlosti. Dráhové a cestné behy predstavujú odlišné súťažné prostredia."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympijská premiéra behov na 5000 a 10 000 m"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "sk": {
+      "title": "Maratón",
+      "date": "1896 (moderný maratón)",
+      "place": "Atény, Grécko",
+      "overview": [
+        "Moderný maratón inšpirovala legenda spojená s antickým Maratónom, nie staroveké olympijské preteky. Prvý moderný olympijský maratón sa konal v roku 1896. Vzdialenosť použitá v Londýne v roku 1908 sa stala základom štandardnej dĺžky 42,195 km zavedenej v roku 1921."
+      ],
+      "rules": [
+        "Maratóny sú vytrvalostné preteky na presne zmeraných tratiach s dĺžkou 42,195 kilometra. Dôležité sú tempo, príprava a primeraná hydratácia. Ženský olympijský maratón debutoval v roku 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Prvý olympijský maratón"
+        ],
+        [
+          "1921",
+          "Štandardizácia vzdialenosti"
+        ],
+        [
+          "1984",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "sk": {
+      "title": "Športová chôdza",
+      "date": "19. storočie (organizované pešie súťaže)",
+      "place": "Veľká Británia; neskorší medzinárodný vývoj",
+      "overview": [
+        "Športová chôdza sa vyvinula z peších súťaží obľúbených v 19. storočí v Británii i inde. Do moderného olympijského programu vstúpila ako samostatné disciplíny v roku 1908. Medzinárodné pravidlá ju následne odlíšili od behu."
+      ],
+      "rules": [
+        "Rozhodcovia posudzujú, či pretekár udržiava kontakt so zemou viditeľný ľudským okom a či predsunutú nohu narovnáva podľa pravidiel. Porušenie pravidiel sa penalizuje."
+      ],
+      "timeline": [
+        [
+          "19. storočie",
+          "Rozmach súťažnej chôdze"
+        ],
+        [
+          "1908",
+          "Samostatné olympijské disciplíny chôdze"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "sk": {
+      "title": "Prekážkový beh",
+      "date": "1896 (olympijský míľnik na 110 m)",
+      "place": "Británia (moderné korene); Atény, Grécko (olympijské hry)",
+      "overview": [
+        "Prekážkové preteky sa rozvíjali v britskej atletike 19. storočia. Mužský beh na 110 metrov prekážok bol súčasťou prvých moderných olympijských hier v roku 1896. Štandardizovaná výška a rozostupy prekážok i pravidlá dráh neskôr podporili medzinárodné súťaže."
+      ],
+      "rules": [
+        "Bežci prekonávajú rad prekážok v pretekoch so súpermi. Vzdialenosti zahŕňajú 100, 110 a 400 metrov; parametre sa líšia podľa disciplíny."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympijská premiéra mužov na 110 m prekážok"
+        ],
+        [
+          "1900",
+          "Olympijská premiéra mužov na 400 m prekážok"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "sk": {
+      "title": "Beh na 3000 m prekážok (steeplechase)",
+      "date": "1920 (olympijský míľnik na 3000 m)",
+      "place": "Veľká Británia (korene); Antverpy, Belgicko (olympijské hry)",
+      "overview": [
+        "Názov steeplechase pochádza z pretekov krajinou medzi kostolnými vežami. Moderná dráhová disciplína sa vyvinula z prekážkových pretekov a mužský formát na 3000 metrov sa objavil na olympijských hrách v roku 1920. Ženská olympijská disciplína debutovala v roku 2008."
+      ],
+      "rules": [
+        "Disciplína na 3000 metrov kombinuje vytrvalostný beh s pevnými prekážkami a vodnými priekopami. Od bežného prekážkového behu sa líši pevnými bariérami."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympijský formát na 3000 m"
+        ],
+        [
+          "2008",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "sk": {
+      "title": "Cezpoľný beh",
+      "date": "19. storočie (organizované moderné súťaže)",
+      "place": "Veľká Británia",
+      "overview": [
+        "Cezpoľný beh sa vyvinul z vonkajších naháňačiek a klubových pretekov v Británii. Medzinárodné súťaže sa rozšírili v 20. storočí; prvé majstrovstvá sveta IAAF v cezpoľnom behu sa konali v roku 1973. Prírodný terén zostáva hlavnou črtou tratí."
+      ],
+      "rules": [
+        "Bežci pretekajú na rôznych prírodných povrchoch, často v hodnotení jednotlivcov i družstiev. Vzdialenosti a podmienky tratí sa medzi súťažami líšia."
+      ],
+      "timeline": [
+        [
+          "19. storočie",
+          "Rozvoj klubových pretekov"
+        ],
+        [
+          "1973",
+          "Prvé majstrovstvá sveta IAAF v cezpoľnom behu"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "sk": {
+      "title": "Skok do diaľky",
+      "date": "1896 (moderný olympijský míľnik)",
+      "place": "Staroveké Grécko; Atény, Grécko (1896)",
+      "overview": [
+        "Skok do diaľky bol súčasťou starovekého gréckeho päťboja, pri ktorom atléti používali závažia držané v rukách. Moderný skok do diaľky vyvinul iné techniky a vstúpil do mužského olympijského programu v roku 1896. Ženské olympijské súťaže sa začali v roku 1948."
+      ],
+      "rules": [
+        "Atléti sa odrážajú pred čiarou prešľapu a dopadajú do pieskového doskočiska. Výsledok určuje vzdialenosť od odrazovej čiary k najbližšej stope po dopade."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympijská premiéra mužov"
+        ],
+        [
+          "1948",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Long jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "sk": {
+      "title": "Skok do výšky",
+      "date": "Začiatok 19. storočia; 1896 (olympijské hry)",
+      "place": "Škótsko; Atény, Grécko (1896)",
+      "overview": [
+        "Súťaže v skoku do výšky boli v Škótsku obľúbené na začiatku 19. storočia. Mužská disciplína vstúpila na moderné olympijské hry v roku 1896 a ženská v roku 1928. Fosburyho flop získal svetovú pozornosť na olympijských hrách v roku 1968 a zmenil techniku."
+      ],
+      "rules": [
+        "Atléti sa odrážajú z jednej nohy a prekonávajú vodorovnú latku. Tri po sebe nasledujúce neúspešné pokusy znamenajú vyradenie; hlavným výsledkom je najvyššia platne prekonaná výška."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympijská premiéra mužov"
+        ],
+        [
+          "1928",
+          "Olympijská premiéra žien"
+        ],
+        [
+          "1968",
+          "Fosburyho flop získava medzinárodnú pozornosť"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "sk": {
+      "title": "Trojskok",
+      "date": "1896 (olympijská premiéra)",
+      "place": "Atény, Grécko; staršie európske skokanské tradície",
+      "overview": [
+        "Trojskok má korene v tradičných skokanských súťažiach. Na olympijských hrách v roku 1896 sa postupnosť líšila od modernej disciplíny. Sled poskoku, kroku a skoku bol štandardizovaný v roku 1908. Ženský trojskok sa stal olympijskou disciplínou v roku 1996."
+      ],
+      "rules": [
+        "Atléti postupne vykonajú poskok, krok a skok pred dopadom do piesku. Výsledok určuje najdlhšia platná vzdialenosť."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympijská premiéra"
+        ],
+        [
+          "1908",
+          "Štandardizácia modernej postupnosti"
+        ],
+        [
+          "1996",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "sk": {
+      "title": "Skok o žrdi",
+      "date": "1896 (moderný olympijský míľnik)",
+      "place": "Európa a Severná Amerika; Atény, Grécko (1896)",
+      "overview": [
+        "Žrde sa v minulosti používali na prekonávanie prírodných prekážok. Súťažný skok do výšky pomocou žrde sa vyvinul na modernú atletickú disciplínu a objavil sa na olympijských hrách v roku 1896. Prechod od pevných žrdí k pružným kompozitným žrdiam šport premenil. Ženský olympijský skok o žrdi sa začal v roku 2000."
+      ],
+      "rules": [
+        "Atléti pomocou špeciálnej žrde prekonávajú vodorovnú latku a dopadajú na ochranné doskočisko. Hlavným výsledkom je najvyššia platne prekonaná výška. Nevyhnutné sú odborné vedenie a zodpovedajúce športovisko."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympijská premiéra mužov"
+        ],
+        [
+          "2000",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "sk": {
+      "title": "Vrh guľou",
+      "date": "19. storočie (moderný vývoj); 1896 (olympijské hry)",
+      "place": "Škótsko; Atény, Grécko (1896)",
+      "overview": [
+        "Súťaže vo vrhu kameňmi majú starovekých predchodcov. Moderný vrh guľou sa sčasti vyvinul zo škótskych Highland Games, kde súťažiaci vrhali ťažké predmety spoza čiary. Mužský vrh guľou sa objavil na olympijských hrách v roku 1896, ženský v roku 1948."
+      ],
+      "rules": [
+        "Atléti vrhajú ťažké guľové náčinie od ramena vo vyznačenom kruhu. Víťazí najdlhší platný vrh. Náčinie a pravidlá kruhu sú štandardizované podľa kategórie."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympijská premiéra mužov"
+        ],
+        [
+          "1948",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
+  },
+  "Discus throw": {
+    "sk": {
+      "title": "Hod diskom",
+      "date": "Staroveké Grécko; 1896 (moderný olympijský míľnik)",
+      "place": "Staroveké Grécko; Atény, Grécko (1896)",
+      "overview": [
+        "Hod diskom bol súčasťou starovekého gréckeho päťboja. Disciplína bola obnovená na prvých moderných olympijských hrách v roku 1896, hoci moderné náčinie a techniky sa líšia od antickej praxe. Ženský hod diskom patril k prvým ženským olympijským atletickým disciplínam v roku 1928."
+      ],
+      "rules": [
+        "Atléti hádžu kruhové náčinie z vyznačeného kruhu do stanoveného sektora. Výsledok určuje najdlhší platný hod. Súťaž prebieha v zabezpečenom priestore."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderná olympijská premiéra mužov"
+        ],
+        [
+          "1928",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "sk": {
+      "title": "Hod oštepom",
+      "date": "1908 (moderná olympijská premiéra)",
+      "place": "Staroveké Grécko (historické korene); Londýn, Spojené kráľovstvo (1908)",
+      "overview": [
+        "Hod oštepom má korene v love a starovekých atletických súťažiach vrátane gréckeho päťboja. Moderná mužská olympijská disciplína bola zavedená v roku 1908; ženská súťaž nasledovala v roku 1932. Neskoršie konštrukčné zmeny náčinia ovplyvnili letové vlastnosti a súťažné rekordy."
+      ],
+      "rules": [
+        "Atléti hádžu štandardizovaný športový oštep z rozbehovej dráhy do vyznačeného sektora. Víťazí najdlhší platný hod. Súťažný priestor podlieha prísnym bezpečnostným postupom."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Olympijská premiéra mužov"
+        ],
+        [
+          "1932",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "sk": {
+      "title": "Hod kladivom",
+      "date": "1900 (olympijská premiéra)",
+      "place": "Britské ostrovy (tradičné korene); Paríž, Francúzsko (1900)",
+      "overview": [
+        "Hod kladivom sa vyvinul z tradičných silových súťaží na Britských ostrovoch. Legendárne rozprávania o oveľa starších hodoch nemožno považovať za potvrdené dátumy vzniku. Moderná mužská disciplína vstúpila na olympijské hry v roku 1900; ženská nasledovala v roku 2000."
+      ],
+      "rules": [
+        "Športové náčinie tvorí kovová guľa, lanko a držadlo. Atléti súťažia v dĺžke hodu z regulovaného kruhu s ochrannou klietkou."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympijská premiéra mužov"
+        ],
+        [
+          "2000",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "sk": {
+      "title": "Desaťboj",
+      "date": "1911 (moderný formát); 1912 (olympijská premiéra)",
+      "place": "Európa; Štokholm, Švédsko (1912)",
+      "overview": [
+        "Atletické viacboje majú starovekých predchodcov, najmä grécky päťboj. Moderný desaťdielny formát sa súťažne uskutočnil v roku 1911 a vstúpil na olympijské hry v Štokholme v roku 1912, kde zvíťazil Jim Thorpe. Bodovacie tabuľky sa vyvíjali na porovnávanie výkonov v rôznych disciplínach."
+      ],
+      "rules": [
+        "Vonkajší desaťboj zahŕňa desať bežeckých, skokanských a vrhačských disciplín počas dvoch dní. Výkony sa prevádzajú na body a víťazí najvyšší súčet."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Súťaž v modernom formáte"
+        ],
+        [
+          "1912",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
   }
 }
