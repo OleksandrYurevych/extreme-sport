@@ -33369,6 +33369,60 @@
           "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
         ]
       ]
+    },
+    "it": {
+      "title": "Ginnastica aerobica",
+      "date": "1995 (primo campionato mondiale FIG)",
+      "place": "Sviluppo internazionale; Parigi, Francia (1995)",
+      "overview": [
+        "La ginnastica aerobica nacque dalle pratiche di esercizio a ritmo di musica e dall'aerobica agonistica. La FIG organizzò i primi campionati mondiali nel 1995 e riconobbe formalmente la disciplina nel 1996. Questo sviluppo stabilì un sistema internazionale strutturato di giudizio e competizione."
+      ],
+      "rules": [
+        "Gli atleti eseguono sequenze continue di movimenti ad alta intensità a ritmo di musica, integrando elementi di difficoltà, coordinazione e presentazione artistica. I formati individuali e di gruppo sono valutati secondo il codice pertinente."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Primo campionato mondiale FIG"
+        ],
+        [
+          "1996",
+          "Riconoscimento ufficiale della disciplina da parte della FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Ginástica aeróbica",
+      "date": "1995 (primeiro campeonato mundial FIG)",
+      "place": "Desenvolvimento internacional; Paris, França (1995)",
+      "overview": [
+        "A ginástica aeróbica surgiu das práticas de exercício com música e da aeróbica competitiva. A FIG organizou os primeiros campeonatos mundiais em 1995 e reconheceu formalmente a disciplina em 1996. Este desenvolvimento estabeleceu um sistema internacional estruturado de avaliação e competição."
+      ],
+      "rules": [
+        "Os atletas executam sequências contínuas de movimentos de alta intensidade ao som de música, integrando elementos de dificuldade, coordenação e apresentação artística. Os formatos individuais e de grupo são avaliados segundo o código aplicável."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Primeiro campeonato mundial FIG"
+        ],
+        [
+          "1996",
+          "Reconhecimento oficial da disciplina pela FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
     }
   },
   "Archery": {
@@ -33645,6 +33699,68 @@
           "https://www.worldarchery.sport/sport/history"
         ]
       ]
+    },
+    "it": {
+      "title": "Tiro con l'arco",
+      "date": "1900 (debutto olimpico); 1931 (federazione)",
+      "place": "Radici antiche in tutto il mondo; Parigi, Francia (1900)",
+      "overview": [
+        "Il tiro con l'arco ha radici antiche nella caccia e nelle tradizioni culturali di numerose regioni. Le gare organizzate di tiro al bersaglio si evolsero nello sport moderno. Il tiro con l'arco apparve alle Olimpiadi di Parigi nel 1900; la federazione internazionale fu istituita nel 1931 e la disciplina tornò definitivamente nel programma olimpico nel 1972."
+      ],
+      "rules": [
+        "Il tiro con l'arco sportivo valuta la precisione sui bersagli in condizioni regolamentate. Tiro alla targa, tiro di campagna e altri formati hanno sistemi di punteggio differenti. Sono indispensabili supervisione qualificata e strutture sportive dedicate."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debutto olimpico"
+        ],
+        [
+          "1931",
+          "Istituzione della federazione internazionale"
+        ],
+        [
+          "1972",
+          "Ritorno olimpico definitivo"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Tiro com arco",
+      "date": "1900 (estreia olímpica); 1931 (federação)",
+      "place": "Raízes antigas em todo o mundo; Paris, França (1900)",
+      "overview": [
+        "O tiro com arco tem raízes antigas na caça e nas tradições culturais de muitas regiões. As competições organizadas de tiro ao alvo evoluíram para o desporto moderno. O tiro com arco esteve presente nos Jogos de Paris em 1900; a federação internacional foi estabelecida em 1931 e a modalidade regressou definitivamente ao programa olímpico em 1972."
+      ],
+      "rules": [
+        "O tiro com arco desportivo avalia a precisão em alvos sob condições regulamentadas. O tiro ao alvo, o tiro de campo e outros formatos têm sistemas de pontuação distintos. São essenciais a supervisão qualificada e as instalações desportivas próprias."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Estreia olímpica"
+        ],
+        [
+          "1931",
+          "Criação da federação internacional"
+        ],
+        [
+          "1972",
+          "Regresso olímpico definitivo"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
     }
   },
   "Sport shooting": {
@@ -33885,6 +34001,60 @@
           "https://www.issf-sports.org/issf/history"
         ]
       ]
+    },
+    "it": {
+      "title": "Tiro sportivo",
+      "date": "1896 (tappa olimpica); 1907 (federazione)",
+      "place": "Europa; Zurigo, Svizzera (1907)",
+      "overview": [
+        "Il tiro al bersaglio organizzato si sviluppò attraverso club nazionali e gare prima delle Olimpiadi moderne. Il tiro figurò ai Giochi di Atene del 1896. Nel 1907 delegati riuniti a Zurigo fondarono la federazione internazionale oggi nota come ISSF, favorendo regole comuni e campionati internazionali."
+      ],
+      "rules": [
+        "Il tiro sportivo è una gara di precisione svolta in strutture autorizzate sotto rigorosa supervisione e norme di sicurezza. Le discipline olimpiche comprendono prove di carabina, pistola e fucile a canna liscia con sistemi di punteggio distinti."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutto olimpico moderno"
+        ],
+        [
+          "1907",
+          "Fondazione della federazione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Tiro desportivo",
+      "date": "1896 (marco olímpico); 1907 (federação)",
+      "place": "Europa; Zurique, Suíça (1907)",
+      "overview": [
+        "O tiro ao alvo organizado desenvolveu-se através de clubes nacionais e competições antes dos Jogos Olímpicos modernos. O tiro esteve presente nos Jogos de Atenas em 1896. Em 1907, delegados reunidos em Zurique estabeleceram a federação internacional hoje conhecida como ISSF, favorecendo regras comuns e campeonatos internacionais."
+      ],
+      "rules": [
+        "O tiro desportivo é uma competição de precisão realizada em instalações autorizadas sob supervisão rigorosa e normas de segurança. As disciplinas olímpicas incluem provas de carabina, pistola e espingarda com sistemas de pontuação distintos."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Estreia olímpica moderna"
+        ],
+        [
+          "1907",
+          "Fundação da federação internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
     }
   },
   "Darts": {
@@ -34081,6 +34251,52 @@
         [
           "1925",
           "Creación de la National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Freccette",
+      "date": "1925 (National Darts Association)",
+      "place": "Inghilterra",
+      "overview": [
+        "Le freccette moderne nacquero dai giochi ricreativi britannici di tiro al bersaglio. Le leghe di pub e birrifici si diffusero all'inizio del Novecento, creando la necessità di regole uniformi. La National Darts Association fu istituita nel 1925 e i successivi tornei nazionali contribuirono a trasformare il gioco in uno sport organizzato per il pubblico."
+      ],
+      "rules": [
+        "I giocatori lanciano freccette verso un bersaglio numerato. Nel comune formato 501 riducono il punteggio iniziale esattamente a zero, normalmente terminando con un doppio. I diversi formati hanno regole proprie."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Istituzione della National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Dardos",
+      "date": "1925 (National Darts Association)",
+      "place": "Inglaterra",
+      "overview": [
+        "Os dardos modernos surgiram de jogos recreativos britânicos de pontaria. As ligas de pubs e cervejeiras expandiram-se no início do século XX, criando a necessidade de regras uniformes. A National Darts Association foi estabelecida em 1925 e os torneios nacionais posteriores ajudaram a transformar o jogo num desporto organizado para espectadores."
+      ],
+      "rules": [
+        "Os jogadores lançam dardos para um alvo numerado. No formato habitual de 501, reduzem a pontuação inicial até exatamente zero, normalmente terminando com um duplo. Os diferentes formatos têm regras próprias."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Criação da National Darts Association"
         ]
       ],
       "sources": [
@@ -34329,6 +34545,60 @@
           "https://www.umb-carom.org/org/history"
         ]
       ]
+    },
+    "it": {
+      "title": "Biliardo (carambola)",
+      "date": "1923 (tappa federale internazionale)",
+      "place": "Europa; origini precedenti controverse",
+      "overview": [
+        "Il biliardo è una famiglia di sport con stecca evolutasi in Europa nel corso dei secoli. La carambola moderna e i giochi con buche svilupparono tavoli e sistemi di punteggio differenti. La federazione internazionale di biliardo amatoriale UIFAB fu istituita nel 1923; l'UMB, sua erede nella carambola, fu fondata nel 1959."
+      ],
+      "rules": [
+        "Nelle discipline di carambola i giocatori segnano punti mediante contatti prescritti tra le bilie su un tavolo senza buche. Il biliardo a tre sponde è uno dei principali formati. Pool e snooker hanno regole distinte."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Istituzione della UIFAB"
+        ],
+        [
+          "1959",
+          "Fondazione dell'UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Bilhar de carambola",
+      "date": "1923 (marco federativo internacional)",
+      "place": "Europa; origens anteriores controversas",
+      "overview": [
+        "O bilhar é uma família de desportos de taco que evoluiu durante séculos na Europa. O bilhar de carambola moderno e os jogos com bolsas desenvolveram mesas e sistemas de pontuação diferentes. A federação internacional de bilhar amador UIFAB foi estabelecida em 1923; a UMB, sua sucessora na carambola, foi fundada em 1959."
+      ],
+      "rules": [
+        "Nas disciplinas de carambola, os jogadores pontuam mediante contactos prescritos entre bolas numa mesa sem bolsas. O bilhar de três tabelas é um dos principais formatos. O pool e o snooker têm regras distintas."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Criação da UIFAB"
+        ],
+        [
+          "1959",
+          "Fundação da UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
     }
   },
   "Snooker": {
@@ -34561,6 +34831,60 @@
         [
           "1927",
           "Joe Davis gana uno de los primeros campeonatos profesionales"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Snooker",
+      "date": "1875 (data tradizionale di origine)",
+      "place": "Jabalpur, India",
+      "overview": [
+        "Lo snooker viene generalmente ricondotto agli ufficiali militari britannici a Jabalpur, in India, intorno al 1875, che sperimentarono giochi di biliardo esistenti aggiungendo bilie colorate. Il gioco si diffuse in Gran Bretagna e divenne una competizione professionistica. Joe Davis fu una figura centrale dei primi campionati professionistici."
+      ],
+      "rules": [
+        "I giocatori utilizzano la bilia battente per imbucare le rosse e le colorate nell'ordine prescritto. Ogni bilia ha un valore in punti. Il punteggio più alto vince il frame e gli incontri comprendono un numero definito di frame."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Origine tradizionalmente datata in India"
+        ],
+        [
+          "1927",
+          "Joe Davis vince un primo campionato professionistico"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Snooker",
+      "date": "1875 (data tradicional de origem)",
+      "place": "Jabalpur, Índia",
+      "overview": [
+        "O snooker é geralmente associado a oficiais militares britânicos em Jabalpur, na Índia, por volta de 1875, que experimentaram jogos de bilhar existentes com bolas coloridas adicionais. O jogo difundiu-se na Grã-Bretanha e tornou-se uma competição profissional. Joe Davis foi uma figura central dos primeiros campeonatos profissionais."
+      ],
+      "rules": [
+        "Os jogadores utilizam a bola branca para embolsar as vermelhas e as coloridas pela ordem prescrita. Cada bola tem um valor em pontos. A pontuação mais elevada vence o frame e os encontros compreendem um número definido de frames."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Origem tradicionalmente datada na Índia"
+        ],
+        [
+          "1927",
+          "Joe Davis vence um dos primeiros campeonatos profissionais"
         ]
       ],
       "sources": [
@@ -34809,6 +35133,60 @@
           "https://bca-pool.com/page/37"
         ]
       ]
+    },
+    "it": {
+      "title": "Biliardo americano (pool)",
+      "date": "XIX secolo (sviluppo americano moderno)",
+      "place": "Stati Uniti; radici europee del biliardo",
+      "overview": [
+        "Il biliardo americano con buche si sviluppò da diversi giochi dell'Ottocento, tra cui il pool a quindici bilie. I miglioramenti dell'attrezzatura e gli standard agonistici ne favorirono l'espansione. Palla otto e palla nove moderne emersero come formati distinti all'inizio del Novecento; palla nove viene comunemente datata intorno al 1920."
+      ],
+      "rules": [
+        "I giocatori usano una stecca per dirigere la bilia battente contro le bilie bersaglio e imbucarle. Palla otto e palla nove hanno sequenze di bersagli e condizioni di vittoria diverse."
+      ],
+      "timeline": [
+        [
+          "XIX secolo",
+          "Sviluppo del biliardo americano con buche"
+        ],
+        [
+          "Intorno al 1920",
+          "Nascita di palla nove"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Bilhar americano (pool)",
+      "date": "Século XIX (desenvolvimento americano moderno)",
+      "place": "Estados Unidos; raízes europeias do bilhar",
+      "overview": [
+        "O bilhar americano com bolsas desenvolveu-se através de vários jogos do século XIX, incluindo o pool de quinze bolas. As melhorias do equipamento e as normas competitivas favoreceram a sua expansão. As modalidades modernas de bola oito e bola nove surgiram como formatos distintos no início do século XX; a bola nove é habitualmente datada de cerca de 1920."
+      ],
+      "rules": [
+        "Os jogadores utilizam um taco para dirigir a bola branca contra as bolas-alvo e embolsá-las. A bola oito e a bola nove têm sequências de alvos e condições de vitória distintas."
+      ],
+      "timeline": [
+        [
+          "Século XIX",
+          "Desenvolvimento do bilhar americano com bolsas"
+        ],
+        [
+          "Cerca de 1920",
+          "Aparecimento da bola nove"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
     }
   },
   "Bowling": {
@@ -35013,6 +35391,52 @@
           "https://bowl.com/about-us/history-of-bowling"
         ]
       ]
+    },
+    "it": {
+      "title": "Bowling a dieci birilli",
+      "date": "1895 (tappa organizzativa del bowling a dieci birilli)",
+      "place": "New York, Stati Uniti; tradizioni europee più antiche",
+      "overview": [
+        "I giochi in cui si fanno rotolare palle verso birilli o bersagli esistevano molto prima del bowling moderno. Il bowling a dieci birilli si sviluppò negli Stati Uniti da tradizioni precedenti. L'American Bowling Congress fu organizzato a New York nel 1895, promuovendo regole e attrezzature standardizzate."
+      ],
+      "rules": [
+        "Nel bowling a dieci birilli il giocatore fa rotolare una palla lungo una pista per abbattere dieci birilli. Una partita comprende dieci frame; strike e spare assegnano bonus. Altre varianti adottano attrezzature e punteggi differenti."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Organizzazione dell'American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Bowling de dez pinos",
+      "date": "1895 (marco organizativo do bowling de dez pinos)",
+      "place": "Nova Iorque, Estados Unidos; tradições europeias mais antigas",
+      "overview": [
+        "Os jogos em que se fazem rolar bolas em direção a pinos ou alvos existiam muito antes do bowling moderno. O bowling de dez pinos desenvolveu-se nos Estados Unidos a partir de tradições anteriores. O American Bowling Congress foi organizado em Nova Iorque em 1895, promovendo regras e equipamento normalizados."
+      ],
+      "rules": [
+        "No bowling de dez pinos, o jogador faz rolar uma bola numa pista para derrubar dez pinos. Um jogo tem dez frames; strikes e spares atribuem bónus. Outras variantes utilizam equipamento e pontuações diferentes."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Organização do American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
     }
   },
   "Bocce": {
@@ -35209,6 +35633,52 @@
         [
           "1947",
           "Formación de la primera liga italiana alrededor de Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Bocce",
+      "date": "1947 (tappa della lega italiana)",
+      "place": "Italia; tradizioni più antiche di giochi con le bocce",
+      "overview": [
+        "Le bocce appartengono a un'ampia famiglia di giochi tradizionali sviluppatisi nel Mediterraneo e altrove. Il gioco italiano moderno si diffuse internazionalmente attraverso comunità e migrazioni. Nel 1947 squadre della zona di Rivoli, vicino a Torino, formarono una lega italiana, segnando una tappa importante dell'organizzazione formale."
+      ],
+      "rules": [
+        "I giocatori fanno rotolare o lanciano le bocce verso una boccia bersaglio più piccola chiamata pallino. I punti dipendono dalla vicinanza al bersaglio al termine della mano. Le diverse discipline prevedono regole specifiche per campo e lanci."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Formazione della prima lega italiana nella zona di Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Bocha italiana (bocce)",
+      "date": "1947 (marco da liga italiana)",
+      "place": "Itália; tradições mais antigas de jogos de bolas",
+      "overview": [
+        "O bocce pertence a uma ampla família de jogos tradicionais de bolas desenvolvidos no Mediterrâneo e noutros locais. O jogo italiano moderno difundiu-se internacionalmente através de comunidades e migrações. Em 1947, equipas da zona de Rivoli, perto de Turim, formaram uma liga italiana, marcando uma etapa importante da organização formal."
+      ],
+      "rules": [
+        "Os jogadores fazem rolar ou lançam bolas em direção a uma bola-alvo menor chamada pallino. Os pontos dependem da proximidade ao alvo no final de uma ronda. As diferentes disciplinas utilizam regras específicas de campo e lançamento."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Formação da primeira liga italiana na zona de Rivoli"
         ]
       ],
       "sources": [
@@ -35493,6 +35963,68 @@
           "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
         ]
       ]
+    },
+    "it": {
+      "title": "Pétanque",
+      "date": "1907–1910 (origine tradizionale e prima gara)",
+      "place": "La Ciotat, Provenza, Francia",
+      "overview": [
+        "La pétanque nacque dai giochi di bocce provenzali all'inizio del Novecento. Il racconto tradizionale ne colloca la nascita nel 1907; l'inventario francese del patrimonio culturale identifica una prima gara a La Ciotat nel 1910. Una federazione nazionale fu istituita nel 1945."
+      ],
+      "rules": [
+        "I giocatori lanciano bocce metalliche da un cerchio delimitato verso un piccolo bersaglio di legno. Le squadre segnano per le bocce più vicine al bersaglio rispetto alla migliore boccia avversaria. Precisione e piazzamento tattico sono centrali."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Data tradizionale di origine"
+        ],
+        [
+          "1910",
+          "Prima gara registrata nell'inventario del patrimonio"
+        ],
+        [
+          "1945",
+          "Creazione della federazione nazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Petanca",
+      "date": "1907–1910 (origem tradicional e primeira competição)",
+      "place": "La Ciotat, Provença, França",
+      "overview": [
+        "A petanca desenvolveu-se a partir dos jogos de bolas provençais no início do século XX. O relato tradicional situa o seu aparecimento em 1907; o inventário francês do património cultural identifica uma primeira competição em La Ciotat em 1910. Uma federação nacional foi estabelecida em 1945."
+      ],
+      "rules": [
+        "Os jogadores lançam bolas metálicas a partir de um círculo marcado em direção a uma pequena bola-alvo de madeira. As equipas pontuam pelas bolas mais próximas do alvo do que a bola adversária mais próxima. A precisão e o posicionamento tático são centrais."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Data tradicional de origem"
+        ],
+        [
+          "1910",
+          "Primeira competição registada no inventário do património"
+        ],
+        [
+          "1945",
+          "Criação da federação nacional"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
     }
   },
   "Croquet": {
@@ -35733,6 +36265,60 @@
           "https://worldcroquet.org/croquet-information/association-croquet/"
         ]
       ]
+    },
+    "it": {
+      "title": "Croquet",
+      "date": "1856 (regole registrate)",
+      "place": "Irlanda e Inghilterra",
+      "overview": [
+        "L'origine precisa del croquet moderno rimane controversa. Si diffuse dall'Irlanda all'Inghilterra nell'Ottocento e Isaac Spratt registrò una descrizione scritta del gioco a Londra nel 1856. L'All England Croquet Club fu fondato a Wimbledon nel 1868."
+      ],
+      "rules": [
+        "I giocatori colpiscono le palle con mazze per farle passare attraverso archetti su un prato. Association croquet e golf croquet hanno strutture dei turni e regole tattiche differenti. Il punteggio dipende dal completamento degli obiettivi prescritti."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt registra le regole scritte"
+        ],
+        [
+          "1868",
+          "Fondazione dell'All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Croqué",
+      "date": "1856 (regras registadas)",
+      "place": "Irlanda e Inglaterra",
+      "overview": [
+        "A origem exata do croqué moderno continua controversa. Difundiu-se da Irlanda para Inglaterra durante o século XIX e Isaac Spratt registou uma descrição escrita do jogo em Londres em 1856. O All England Croquet Club foi fundado em Wimbledon em 1868."
+      ],
+      "rules": [
+        "Os jogadores batem nas bolas com malhos para as fazer passar por arcos num relvado. O croqué de associação e o croqué de golfe utilizam estruturas de turnos e regras táticas diferentes. A pontuação depende do cumprimento dos objetivos prescritos."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt regista as regras escritas"
+        ],
+        [
+          "1868",
+          "Fundação do All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
     }
   },
   "Rugby league": {
@@ -35937,6 +36523,52 @@
           "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
         ]
       ]
+    },
+    "it": {
+      "title": "Rugby a 13",
+      "date": "1895",
+      "place": "Huddersfield, Inghilterra",
+      "overview": [
+        "I club di rugby dell'Inghilterra settentrionale fondarono la Northern Rugby Football Union il 29 agosto 1895 dopo disaccordi sulla compensazione dei giocatori per le assenze dal lavoro. Il nuovo codice sviluppò gradualmente regole proprie e si diffuse internazionalmente."
+      ],
+      "rules": [
+        "Squadre di tredici giocatori cercano di segnare mete e calci tra i pali. Il possesso è limitato da un conteggio dei placcaggi."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Fondazione della Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Râguebi de treze",
+      "date": "1895",
+      "place": "Huddersfield, Inglaterra",
+      "overview": [
+        "Os clubes de râguebi do norte de Inglaterra formaram a Northern Rugby Football Union a 29 de agosto de 1895, após divergências sobre a compensação dos jogadores pelas faltas ao trabalho. O novo código desenvolveu gradualmente regras próprias e difundiu-se internacionalmente."
+      ],
+      "rules": [
+        "As equipas de treze jogadores procuram marcar ensaios e golos. A posse é limitada por uma contagem de placagens."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Fundação da Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
     }
   },
   "Canadian football": {
@@ -36133,6 +36765,52 @@
         [
           "1958",
           "Formación de la CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Football canadese",
+      "date": "XIX secolo; 1958 (CFL)",
+      "place": "Canada",
+      "overview": [
+        "Il football canadese si evolse dai giochi di tipo rugbistico nelle scuole e nei club canadesi. Le competizioni regionali svilupparono convenzioni distinte. Nel 1958 le leghe fondatrici orientale e occidentale si unirono nella Canadian Football League."
+      ],
+      "rules": [
+        "Il gioco canadese convenzionale prevede dodici giocatori per parte e tre down per avanzare di dieci iarde. Il punteggio comprende touchdown e field goal."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Formazione della CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Futebol canadiano",
+      "date": "Século XIX; 1958 (CFL)",
+      "place": "Canadá",
+      "overview": [
+        "O futebol canadiano evoluiu a partir de jogos semelhantes ao râguebi nas escolas e nos clubes canadianos. As competições regionais desenvolveram convenções próprias. Em 1958, as ligas fundadoras oriental e ocidental reuniram-se na Canadian Football League."
+      ],
+      "rules": [
+        "O jogo canadiano convencional utiliza doze jogadores de cada lado e três tentativas para avançar dez jardas. A pontuação inclui touchdowns e field goals."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Formação da CFL"
         ]
       ],
       "sources": [
@@ -36381,6 +37059,60 @@
           "https://www.wbsc.org/"
         ]
       ]
+    },
+    "it": {
+      "title": "Softball",
+      "date": "1887 (origine tradizionale)",
+      "place": "Chicago, Stati Uniti",
+      "overview": [
+        "Il softball viene tradizionalmente ricondotto a una partita di baseball al coperto organizzata da George Hancock a Chicago nel 1887. Successivamente si svilupparono versioni all'aperto e attrezzature standardizzate. Il softball fastpitch divenne uno sport olimpico nel 1996."
+      ],
+      "rules": [
+        "Le squadre alternano battuta e difesa. Il lancio dal basso distingue il softball dal baseball; fastpitch e slowpitch adottano regolamenti differenti."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Origine tradizionale a Chicago"
+        ],
+        [
+          "1996",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Softbol",
+      "date": "1887 (origem tradicional)",
+      "place": "Chicago, Estados Unidos",
+      "overview": [
+        "O softbol é tradicionalmente associado a um jogo de basebol em recinto coberto organizado por George Hancock em Chicago, em 1887. Desenvolveram-se posteriormente versões ao ar livre e equipamento normalizado. O softbol de lançamento rápido tornou-se desporto olímpico em 1996."
+      ],
+      "rules": [
+        "As equipas alternam entre bater e defender. O lançamento por baixo distingue o softbol do basebol; as variantes de lançamento rápido e lento utilizam regulamentos diferentes."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Origem tradicional em Chicago"
+        ],
+        [
+          "1996",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
     }
   },
   "Field hockey": {
@@ -36621,6 +37353,60 @@
           "https://www.fih.hockey/about-fih/history"
         ]
       ]
+    },
+    "it": {
+      "title": "Hockey su prato",
+      "date": "1876 (regole moderne)",
+      "place": "Regno Unito",
+      "overview": [
+        "I giochi con bastone e palla hanno antecedenti antichi. L'hockey su prato moderno si sviluppò nei club britannici, con regole scritte nel 1876. L'organizzazione internazionale seguì con la fondazione della FIH nel 1924."
+      ],
+      "rules": [
+        "Le squadre utilizzano bastoni per muovere una palla e segnare reti. L'hockey standard all'aperto prevede undici giocatori per squadra; l'hockey indoor è distinto."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Stesura delle regole moderne"
+        ],
+        [
+          "1924",
+          "Fondazione della FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Hóquei em campo",
+      "date": "1876 (regras modernas)",
+      "place": "Reino Unido",
+      "overview": [
+        "Os jogos de taco e bola têm antecedentes antigos. O hóquei em campo moderno desenvolveu-se nos clubes britânicos, com regras escritas em 1876. A organização internacional seguiu-se com a criação da FIH em 1924."
+      ],
+      "rules": [
+        "As equipas utilizam tacos para deslocar uma bola e marcar golos. O hóquei convencional ao ar livre utiliza onze jogadores por equipa; o hóquei de pavilhão é distinto."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Redação das regras modernas"
+        ],
+        [
+          "1924",
+          "Fundação da FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
     }
   },
   "Lacrosse": {
@@ -36849,6 +37635,60 @@
         [
           "Década de 1860",
           "Desarrollo de las reglas modernas"
+        ],
+        [
+          "1967",
+          "Campeonato mundial masculino"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Lacrosse",
+      "date": "Secoli prima del contatto europeo; anni 1860 (codificazione)",
+      "place": "Popoli indigeni del Nord America; Montréal, Canada",
+      "overview": [
+        "Il lacrosse nacque tra i popoli indigeni del Nord America, con significato culturale e cerimoniale. William George Beers contribuì poi a codificare una versione agonistica moderna in Canada. Il primo campionato mondiale maschile si svolse a Toronto nel 1967."
+      ],
+      "rules": [
+        "I giocatori trasportano, passano e ricevono una palla con bastoni muniti di rete e cercano di segnare nella porta avversaria. I formati field, box e sixes differiscono."
+      ],
+      "timeline": [
+        [
+          "Anni 1860",
+          "Sviluppo delle regole moderne"
+        ],
+        [
+          "1967",
+          "Campionato mondiale maschile"
+        ]
+      ],
+      "sources": [
+        [
+          "World Lacrosse",
+          "https://worldlacrosse.sport/origin-history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Lacrosse",
+      "date": "Séculos antes do contacto europeu; década de 1860 (codificação)",
+      "place": "Povos indígenas da América do Norte; Montreal, Canadá",
+      "overview": [
+        "O lacrosse teve origem entre os povos indígenas da América do Norte, com significado cultural e cerimonial. William George Beers ajudou posteriormente a codificar uma versão competitiva moderna no Canadá. O primeiro campeonato mundial masculino realizou-se em Toronto em 1967."
+      ],
+      "rules": [
+        "Os jogadores transportam, passam e recebem uma bola com tacos munidos de rede e procuram marcar na baliza adversária. Os formatos de campo, recinto fechado e seis jogadores diferem."
+      ],
+      "timeline": [
+        [
+          "Década de 1860",
+          "Desenvolvimento das regras modernas"
         ],
         [
           "1967",
@@ -37101,6 +37941,60 @@
           "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
         ]
       ]
+    },
+    "it": {
+      "title": "Calcio a 5",
+      "date": "1930",
+      "place": "Montevideo, Uruguay",
+      "overview": [
+        "Juan Carlos Ceriani sviluppò un formato di calcio al coperto in Uruguay nel 1930. Il gioco si diffuse in Sud America e poi in tutto il mondo. La FIFA organizzò il primo campionato mondiale nel 1989 nei Paesi Bassi."
+      ],
+      "rules": [
+        "Cinque giocatori per squadra competono su un campo a superficie dura utilizzando un pallone a rimbalzo ridotto. Il formato privilegia controllo ravvicinato, passaggi rapidi e sostituzioni."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani sviluppa il calcio a 5"
+        ],
+        [
+          "1989",
+          "Primo campionato mondiale FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Futsal",
+      "date": "1930",
+      "place": "Montevidéu, Uruguai",
+      "overview": [
+        "Juan Carlos Ceriani desenvolveu um formato de futebol de salão no Uruguai em 1930. O jogo difundiu-se pela América do Sul e depois por todo o mundo. A FIFA organizou o primeiro campeonato mundial em 1989 nos Países Baixos."
+      ],
+      "rules": [
+        "Cinco jogadores por equipa competem num campo de superfície dura com uma bola de ressalto reduzido. O formato privilegia controlo próximo, passes rápidos e substituições."
+      ],
+      "timeline": [
+        [
+          "1930",
+          "Ceriani desenvolve o futsal"
+        ],
+        [
+          "1989",
+          "Primeiro campeonato mundial da FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "UEFA",
+          "https://www.uefa.com/news/0271-1438e727bc8a-6d37946072f6-1000--uefa-and-futsal-a-timeline/"
+        ]
+      ]
     }
   },
   "Beach soccer": {
@@ -37333,6 +38227,60 @@
         [
           "2005",
           "Primera Copa Mundial de Fútbol Playa de la FIFA"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Beach soccer",
+      "date": "1992 (codificazione moderna)",
+      "place": "Tradizioni balneari brasiliane; sviluppo internazionale",
+      "overview": [
+        "Il calcio informale sulla spiaggia esisteva da decenni, con una tradizione particolarmente forte in Brasile. Le competizioni moderne standardizzate si svilupparono all'inizio degli anni 1990. Un torneo internazionale a Miami nel 1993 aumentò la visibilità; la Coppa del Mondo FIFA di beach soccer iniziò nel 2005."
+      ],
+      "rules": [
+        "Squadre di cinque giocatori gareggiano a piedi nudi sulla sabbia. Le partite comprendono tre periodi; la superficie favorisce un particolare controllo della palla e il gioco aereo."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Torneo internazionale a Miami"
+        ],
+        [
+          "2005",
+          "Prima Coppa del Mondo FIFA di beach soccer"
+        ]
+      ],
+      "sources": [
+        [
+          "FIFA",
+          "https://inside.fifa.com/tournaments/mens/beachsoccerworldcup/russia2021/news/the-history-of-beach-soccer"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Futebol de praia",
+      "date": "1992 (codificação moderna)",
+      "place": "Tradições balneares brasileiras; desenvolvimento internacional",
+      "overview": [
+        "O futebol informal na praia existia há décadas, com uma tradição particularmente forte no Brasil. A competição moderna normalizada desenvolveu-se no início da década de 1990. Um torneio internacional em Miami em 1993 aumentou a visibilidade; o Campeonato do Mundo de Futebol de Praia da FIFA começou em 2005."
+      ],
+      "rules": [
+        "Equipas de cinco jogadores competem descalças na areia. Os jogos têm três períodos; a superfície favorece um controlo distinto da bola e o jogo aéreo."
+      ],
+      "timeline": [
+        [
+          "1993",
+          "Torneio internacional em Miami"
+        ],
+        [
+          "2005",
+          "Primeiro Campeonato do Mundo de Futebol de Praia da FIFA"
         ]
       ],
       "sources": [
@@ -37581,6 +38529,60 @@
           "https://www.fivb.com/beach-volleyball/the-game/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Beach volley",
+      "date": "Anni 1910–1930; 1996 (Olimpiadi)",
+      "place": "Hawaii e California, Stati Uniti",
+      "overview": [
+        "Il beach volley nacque da adattamenti all'aperto della pallavolo indoor. Le prime partite sulle spiagge hawaiane e le successive gare a due giocatori in California contribuirono a definire la disciplina. Divenne uno sport olimpico con medaglie ad Atlanta nel 1996."
+      ],
+      "rules": [
+        "Due giocatori per squadra competono sulla sabbia ai lati di una rete. Le squadre hanno generalmente fino a tre tocchi per rinviare la palla, incluso il tocco a muro nel beach volley."
+      ],
+      "timeline": [
+        [
+          "Anni 1910–1930",
+          "Primi sviluppi sulle spiagge"
+        ],
+        [
+          "1996",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Voleibol de praia",
+      "date": "Décadas de 1910 a 1930; 1996 (Jogos Olímpicos)",
+      "place": "Havai e Califórnia, Estados Unidos",
+      "overview": [
+        "O voleibol de praia surgiu de adaptações ao ar livre do voleibol de pavilhão. Os primeiros jogos nas praias havaianas e as posteriores competições de dois jogadores na Califórnia ajudaram a definir a disciplina. Tornou-se um desporto olímpico com medalhas em Atlanta, em 1996."
+      ],
+      "rules": [
+        "Dois jogadores por equipa competem na areia separados por uma rede. As equipas dispõem geralmente de até três toques para devolver a bola, incluindo o toque de bloco no voleibol de praia."
+      ],
+      "timeline": [
+        [
+          "Décadas de 1910 a 1930",
+          "Primeiros desenvolvimentos nas praias"
+        ],
+        [
+          "1996",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "FIVB",
+          "https://www.fivb.com/beach-volleyball/the-game/history/"
+        ]
+      ]
     }
   },
   "Netball": {
@@ -37813,6 +38815,60 @@
         [
           "1963",
           "Primer campeonato mundial"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Netball",
+      "date": "Anni 1890",
+      "place": "Regno Unito; radici nella pallacanestro americana",
+      "overview": [
+        "Il netball nacque dai primi adattamenti della pallacanestro negli anni 1890. Gli istituti britannici di educazione fisica contribuirono a stabilire un gioco distinto che si diffuse ampiamente nelle scuole e nei paesi del Commonwealth. L'organizzazione internazionale rese possibili campionati regolari."
+      ],
+      "rules": [
+        "Sette giocatori per squadra occupano posizioni definite in campo. I giocatori passano la palla invece di palleggiare e i tiratori designati cercano di segnare attraverso un anello rialzato."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Definizione delle prime caratteristiche distintive del gioco"
+        ],
+        [
+          "1963",
+          "Primo campionato mondiale"
+        ]
+      ],
+      "sources": [
+        [
+          "World Netball",
+          "https://netball.sport/game/history-of-netball/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Netball",
+      "date": "Década de 1890",
+      "place": "Reino Unido; raízes no basquetebol americano",
+      "overview": [
+        "O netball desenvolveu-se a partir das primeiras adaptações do basquetebol na década de 1890. Os institutos britânicos de educação física ajudaram a estabelecer um jogo distinto que se difundiu amplamente nas escolas e nos países da Commonwealth. A organização internacional permitiu a realização regular de campeonatos."
+      ],
+      "rules": [
+        "Sete jogadores por equipa ocupam posições definidas no campo. Os jogadores passam a bola em vez de driblar e os lançadores designados tentam marcar através de um aro elevado."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Definição das primeiras características distintivas do jogo"
+        ],
+        [
+          "1963",
+          "Primeiro campeonato mundial"
         ]
       ],
       "sources": [
