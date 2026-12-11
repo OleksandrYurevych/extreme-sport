@@ -2950,5 +2950,738 @@
         ]
       ]
     }
+  },
+  "Heptathlon": {
+    "sk": {
+      "title": "Sedemboj",
+      "date": "1981 (prvý ratifikovaný svetový rekord žien); 1984 (olympijské hry)",
+      "place": "Medzinárodná atletika; Los Angeles, USA (1984)",
+      "overview": [
+        "Ženský vonkajší sedemboj sa vyvinul z predchádzajúceho päťboja. Prvý svetový rekord žien v sedemboji ratifikovaný IAAF bol dosiahnutý v roku 1981. Disciplína nahradila ženský olympijský päťboj v Los Angeles v roku 1984. Mužský halový sedemboj je samostatný sedemdielny formát."
+      ],
+      "rules": [
+        "Ženský vonkajší sedemboj zahŕňa prekážkový beh, skok do výšky, vrh guľou, beh na 200 m, skok do diaľky, hod oštepom a beh na 800 m počas dvoch dní. Výkony sa prevádzajú na body a sčítavajú."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Prvý ratifikovaný svetový rekord žien"
+        ],
+        [
+          "1984",
+          "Olympijská premiéra žien"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
+  },
+  "Triathlon": {
+    "sk": {
+      "title": "Triatlon",
+      "date": "1974 (míľnik moderných súťaží)",
+      "place": "San Diego, Kalifornia, USA",
+      "overview": [
+        "Skoršie vytrvalostné viacboje existovali vo viacerých krajinách. Preteky v San Diegu v roku 1974 sa stali dôležitým míľnikom moderného triatlonu. Medzinárodná organizácia nasledovala v roku 1989 a triatlon vstúpil do olympijského programu v Sydney v roku 2000."
+      ],
+      "rules": [
+        "Športovci postupne absolvujú plávanie, cyklistiku a beh. Prechody medzi disciplínami sú súčasťou pretekového času. Šprintérske, štandardné a dlhšie preteky majú odlišné pravidlá."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Preteky v San Diegu"
+        ],
+        [
+          "1989",
+          "Založenie medzinárodnej federácie"
+        ],
+        [
+          "2000",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "sk": {
+      "title": "Duatlon",
+      "date": "1990 (prvé majstrovstvá sveta)",
+      "place": "Cathedral City, Kalifornia, USA",
+      "overview": [
+        "Duatlon sa vyvinul ako viacboj kombinujúci beh a cyklistiku bez plaveckého úseku. Prvé majstrovstvá sveta v roku 1990 boli významným organizačným míľnikom; štandardná majstrovská vzdialenosť bola stanovená v roku 1994."
+      ],
+      "rules": [
+        "Športovci bežia, jazdia na bicykli a znova bežia. Štandardný formát tvorí 10 km behu, 40 km cyklistiky a 5 km behu; existujú aj kratšie a terénne formáty."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Prvé majstrovstvá sveta"
+        ],
+        [
+          "1994",
+          "Stanovenie štandardnej majstrovskej vzdialenosti"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "sk": {
+      "title": "Moderný päťboj",
+      "date": "1912",
+      "place": "Štokholm, Švédsko",
+      "overview": [
+        "Pierre de Coubertin presadzoval modernú verziu starovekej koncepcie preverovania športovca vo viacerých disciplínach. Olympijská súťaž v roku 1912 zahŕňala šerm, streľbu, plávanie, jazdu na koni a beh. Po hrách v Paríži v roku 2024 nahradili jazdu na koni prekážkové preteky; upravený formát vstúpil do seniorských súťaží UIPM v roku 2025."
+      ],
+      "rules": [
+        "Súčasný formát kombinuje šerm, prekážkové preteky, plávanie, beh a laserovú streľbu, pričom posledné dve disciplíny tvoria Laser Run. Výsledky všetkých disciplín určujú celkové poradie."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympijská premiéra"
+        ],
+        [
+          "2024",
+          "Posledné olympijské hry s jazdou na koni"
+        ],
+        [
+          "2025",
+          "Seniorské súťaže zavádzajú prekážkové preteky"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "sk": {
+      "title": "Trailový beh",
+      "date": "2007 (prvé majstrovstvá sveta); staršie tradície",
+      "place": "Medzinárodný vývoj",
+      "overview": [
+        "Beh po prírodných chodníkoch predchádza modernému športu. Disciplína sa rozvíjala prostredníctvom horských a vytrvalostných pretekov; IAU usporiadala prvé majstrovstvá sveta v trailovom behu v roku 2007. ITRA vznikla v roku 2013 a trailový beh získal formálne uznanie IAAF v roku 2015."
+      ],
+      "rules": [
+        "Športovci bežia prevažne v prírodnom teréne, často s výrazným prevýšením. Vzdialenosti, terén, podpora a povinná výbava sa líšia podľa pravidiel pretekov."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Prvé majstrovstvá sveta v trailovom behu"
+        ],
+        [
+          "2013",
+          "Založenie ITRA"
+        ],
+        [
+          "2015",
+          "Uznanie zo strany IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "sk": {
+      "title": "Prekážkové preteky (OCR)",
+      "date": "80.–90. roky 20. storočia (moderné súťažné formáty)",
+      "place": "Medzinárodný vývoj; bez jediného miesta vzniku",
+      "overview": [
+        "Prekážkové súťaže čerpajú z vojenskej telesnej prípravy, vonkajších hier a vytrvalostných pretekov. Kratšie dobrodružné preteky v 80. a 90. rokoch pomohli etablovať trate s vybudovanými prekážkami. Komerčné pretekové série neskôr rozšírili účasť a medzinárodné organizácie vyvinuli súťažné formáty."
+      ],
+      "rules": [
+        "Pretekári bežia a prekonávajú prekážky preverujúce rovnováhu, silu úchopu, koordináciu a vytrvalosť. Vzdialenosti, penalizácie a bodovanie sa líšia podľa pretekov. Pre bezpečnosť sú dôležité športoviská s dohľadom a vhodná príprava."
+      ],
+      "timeline": [
+        [
+          "80.–90. roky 20. storočia",
+          "Vývoj moderných formátov prekážkových pretekov"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "sk": {
+      "title": "Orientačný beh a orientačné športy",
+      "date": "1893–1897 (rané doložené verejné súťaže)",
+      "place": "Rakúsko a Nórsko",
+      "overview": [
+        "Orientácia pomocou máp má staršie praktické a vojenské korene. Výskum zverejnený IOF uvádza doložené verejné cyklistické orientačné preteky vo Viedni v roku 1893, ktoré predchádzali známym verejným peším orientačným pretekom v Osle v roku 1897. IOF bola založená v Kodani v roku 1961."
+      ],
+      "rules": [
+        "Športovci sa orientujú medzi kontrolnými bodmi pomocou mapy a tam, kde je to povolené, buzoly. Vo väčšine pretekových formátov rozhodujú rýchlosť a voľba postupu; iné kladú dôraz na presnosť orientácie."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Doložené cyklistické orientačné preteky vo Viedni"
+        ],
+        [
+          "1897",
+          "Verejné pešie orientačné preteky v Osle"
+        ],
+        [
+          "1961",
+          "Založenie IOF"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  },
+  "Adventure racing": {
+    "sk": {
+      "title": "Dobrodružné preteky (adventure racing)",
+      "date": "1989 (míľnik moderných expedičných pretekov)",
+      "place": "Nový Zéland; širšie medzinárodné korene",
+      "overview": [
+        "Dobrodružné preteky vznikli z vytrvalostných expedícií, orientačných súťaží a viacbojov. Preteky v divočine existovali už skôr, ale Raid Gauloises, ktorý sa začal na Novom Zélande v roku 1989, pomohol etablovať moderný expedičný formát. Následne vznikli medzinárodné pretekové série."
+      ],
+      "rules": [
+        "Tímy alebo jednotlivci absolvujú trate kombinujúce orientáciu a niekoľko aktivít, často pešie presuny, horskú cyklistiku a pádlovanie. Dôležité sú spolupráca, vytrvalosť a bezpečné rozhodovanie; každá súťaž má vlastné pravidlá."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Začiatok Raid Gauloises"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
+  },
+  "Rhythmic gymnastics": {
+    "sk": {
+      "title": "Moderná gymnastika",
+      "date": "1963 (prvé majstrovstvá sveta)",
+      "place": "Európa; Budapešť, Maďarsko (1963)",
+      "overview": [
+        "Moderná gymnastika sa vyvinula z európskych tradícií pohybovej výchovy, tanca a výrazovej gymnastiky. Prvé majstrovstvá sveta sa konali v Budapešti v roku 1963, keď sa disciplína stala súčasťou FIG. Súťaž jednotlivkýň vstúpila na olympijské hry v roku 1984 a skupinová súťaž v roku 1996."
+      ],
+      "rules": [
+        "Gymnastky kombinujú choreografický pohyb s náčiním, ako sú obruč, lopta, kužele a stuha. Rozhodcovia hodnotia obťažnosť, umelecký dojem a predvedenie podľa príslušných pravidiel."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "Prvé majstrovstvá sveta"
+        ],
+        [
+          "1984",
+          "Olympijská premiéra jednotlivkýň"
+        ],
+        [
+          "1996",
+          "Olympijská premiéra skupín"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "sk": {
+      "title": "Skoky na trampolíne",
+      "date": "20. storočie; 2000 (olympijská premiéra)",
+      "place": "USA (vývoj moderného náradia); Sydney, Austrália (2000)",
+      "overview": [
+        "Moderná gymnastika na trampolíne sa vyvinula vďaka zdokonaľovaniu odrazového náradia a organizovanému akrobatickému tréningu v 20. storočí. Medzinárodné súťaže etablovali trampolínu ako samostatnú gymnastickú disciplínu. Súťaž jednotlivcov mala olympijskú premiéru v Sydney v roku 2000."
+      ],
+      "rules": [
+        "Športovci vykonávajú na trampolíne sledy kontrolovaných akrobatických prvkov vo vzduchu. Bodovanie zohľadňuje obťažnosť, predvedenie a ďalšie merania špecifické pre disciplínu. Synchronizované skoky sú samostatným súťažným formátom."
+      ],
+      "timeline": [
+        [
+          "20. storočie",
+          "Vývoj súťažných skokov na trampolíne"
+        ],
+        [
+          "2000",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "sk": {
+      "title": "Športový aerobik",
+      "date": "1995 (prvé majstrovstvá sveta FIG)",
+      "place": "Medzinárodný vývoj; Paríž, Francúzsko (1995)",
+      "overview": [
+        "Športový aerobik vyrástol z cvičenia na hudbu a súťažného aerobiku. FIG usporiadala prvé majstrovstvá sveta v roku 1995 a disciplínu formálne uznala v roku 1996. Tento vývoj vytvoril štruktúrovaný medzinárodný systém hodnotenia a súťaží."
+      ],
+      "rules": [
+        "Športovci predvádzajú súvislé intenzívne pohybové zostavy na hudbu, spájajúce prvky obťažnosti, koordináciu a umelecký prejav. Individuálne a skupinové formáty sa hodnotia podľa príslušných pravidiel."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "Prvé majstrovstvá sveta FIG"
+        ],
+        [
+          "1996",
+          "Oficiálne uznanie disciplíny FIG"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
+  },
+  "Archery": {
+    "sk": {
+      "title": "Lukostreľba",
+      "date": "1900 (olympijská premiéra); 1931 (federácia)",
+      "place": "Staroveké korene po celom svete; Paríž, Francúzsko (1900)",
+      "overview": [
+        "Lukostreľba má staroveké korene v love a kultúrnych tradíciách mnohých oblastí. Organizované súťaže v streľbe na terč sa vyvinuli na moderný šport. Lukostreľba sa objavila na olympijských hrách v Paríži v roku 1900; medzinárodná federácia vznikla v roku 1931 a disciplína sa trvalo vrátila do olympijského programu v roku 1972."
+      ],
+      "rules": [
+        "Športová lukostreľba hodnotí presnosť streľby na terče za regulovaných podmienok. Terčová, terénna a ďalšie druhy lukostreľby majú odlišné systémy bodovania. Nevyhnutný je kvalifikovaný dohľad a vyhradené športoviská."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympijská premiéra"
+        ],
+        [
+          "1931",
+          "Založenie medzinárodnej federácie"
+        ],
+        [
+          "1972",
+          "Trvalý návrat do olympijského programu"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "sk": {
+      "title": "Športová streľba",
+      "date": "1896 (olympijský míľnik); 1907 (federácia)",
+      "place": "Európa; Zürich, Švajčiarsko (1907)",
+      "overview": [
+        "Organizovaná streľba na terč sa rozvíjala v národných kluboch a súťažiach už pred modernými olympijskými hrami. Streľba bola súčasťou hier v Aténach v roku 1896. V roku 1907 založili delegáti v Zürichu medzinárodnú federáciu dnes známu ako ISSF, ktorá podporila spoločné pravidlá a medzinárodné šampionáty."
+      ],
+      "rules": [
+        "Športová streľba je súťaž v presnosti na schválených športoviskách pod prísnym dohľadom a pri dodržiavaní bezpečnostných pravidiel. Olympijské disciplíny zahŕňajú puškové, pištoľové a brokové súťaže s odlišným bodovaním."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Moderná olympijská premiéra"
+        ],
+        [
+          "1907",
+          "Založenie medzinárodnej federácie"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "sk": {
+      "title": "Šípky",
+      "date": "1925 (National Darts Association)",
+      "place": "Anglicko",
+      "overview": [
+        "Moderné šípky vyrástli z britských rekreačných hier na terč. Ligy spojené s pohostinstvami a pivovarmi sa rozšírili na začiatku 20. storočia, čo vyvolalo potrebu jednotných pravidiel. National Darts Association vznikla v roku 1925 a neskoršie národné turnaje pomohli premeniť hru na organizovaný divácky šport."
+      ],
+      "rules": [
+        "Hráči hádžu šípky na očíslovaný terč. V bežnom formáte 501 znižujú východiskové skóre presne na nulu, spravidla zakončením dvojitej hodnoty. Rôzne formáty majú vlastné pravidlá."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "Založenie National Darts Association"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "sk": {
+      "title": "Karambol (biliard)",
+      "date": "1923 (míľnik medzinárodnej federácie)",
+      "place": "Európa; starší pôvod je sporný",
+      "overview": [
+        "Biliard je skupina športov s tágom, ktoré sa v Európe vyvíjali po stáročia. Moderný karambol a hry s vreckami vytvorili odlišné stoly a systémy bodovania. Medzinárodná amatérska biliardová federácia UIFAB vznikla v roku 1923; jej nástupkyňa v karambole UMB bola založená v roku 1959."
+      ],
+      "rules": [
+        "V karambolových disciplínach hráči získavajú body za predpísané kontakty medzi guľami na stole bez vreciek. Jedným z hlavných formátov je trojmantinel. Biliard s vreckami a snooker majú odlišné pravidlá."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Založenie UIFAB"
+        ],
+        [
+          "1959",
+          "Založenie UMB"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "sk": {
+      "title": "Snooker",
+      "date": "1875 (tradičný dátum vzniku)",
+      "place": "Džabalpur, India",
+      "overview": [
+        "Vznik snookeru sa spravidla spája s britskými vojenskými dôstojníkmi v indickom Džabalpure okolo roku 1875, ktorí experimentovali s existujúcimi hrami s tágom a ďalšími farebnými guľami. Hra sa rozšírila do Británie a vyvinula sa na profesionálnu súťaž. Joe Davis sa stal ústrednou postavou raných profesionálnych šampionátov."
+      ],
+      "rules": [
+        "Hráči pomocou bielej gule potápajú červené a farebné gule do vreciek v predpísanom poradí. Každá guľa má stanovenú bodovú hodnotu. Vyššie skóre rozhoduje o víťazovi framu; zápasy pozostávajú zo stanoveného počtu framov."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Tradične uvádzaný vznik v Indii"
+        ],
+        [
+          "1927",
+          "Joe Davis víťazí v ranom profesionálnom šampionáte"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "sk": {
+      "title": "Pool (biliard s vreckami)",
+      "date": "19. storočie (moderný americký vývoj)",
+      "place": "USA; európske korene športov s tágom",
+      "overview": [
+        "Americký biliard s vreckami sa vyvinul z niekoľkých hier 19. storočia vrátane poolu s pätnástimi guľami. Zdokonalenie vybavenia a súťažné štandardy podporili jeho rozšírenie. Moderná osmička a deviatka vznikli ako samostatné formáty na začiatku 20. storočia; vznik deviatky sa bežne datuje okolo roku 1920."
+      ],
+      "rules": [
+        "Hráči pomocou tága smerujú bielu guľu do ostatných gúľ a potápajú ich do vreciek. Osmička a deviatka majú odlišné poradie cieľových gúľ a podmienky víťazstva."
+      ],
+      "timeline": [
+        [
+          "19. storočie",
+          "Vývoj amerického biliardu s vreckami"
+        ],
+        [
+          "Okolo roku 1920",
+          "Vznik deviatky"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "sk": {
+      "title": "Bowling",
+      "date": "1895 (organizačný míľnik bowlingu s desiatimi kolkami)",
+      "place": "New York, USA; staršie európske tradície",
+      "overview": [
+        "Hry zahŕňajúce kotúľanie gúľ smerom ku kolkom či cieľom existovali dávno pred moderným bowlingom. Bowling s desiatimi kolkami sa vyvinul v USA zo starších tradícií. American Bowling Congress bol ustanovený v New Yorku v roku 1895 a podporoval štandardizáciu pravidiel a vybavenia."
+      ],
+      "rules": [
+        "V bowlingu s desiatimi kolkami hráč kotúľa guľu po dráhe s cieľom zraziť desať kolkov. Hra sa skladá z desiatich framov; strike a spare prinášajú bodové bonusy. Iné varianty používajú odlišné vybavenie a bodovanie."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Ustanovenie American Bowling Congress"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "sk": {
+      "title": "Bocce",
+      "date": "1947 (míľnik talianskej ligy)",
+      "place": "Taliansko; staršie tradície hier s guľami",
+      "overview": [
+        "Bocce patrí do širokej skupiny tradičných hier s guľami rozvíjaných v Stredomorí i inde. Moderná talianska hra sa rozšírila do sveta prostredníctvom komunít a migrácie. V roku 1947 vytvorili tímy v okolí Rivoli neďaleko Turína taliansku ligu, čo bolo dôležitou etapou formálnej organizácie."
+      ],
+      "rules": [
+        "Hráči kotúľajú alebo hádžu gule smerom k menšej cieľovej guľôčke nazývanej pallino. Body závisia od blízkosti cieľa na konci kola. Rôzne disciplíny bocce používajú špecifické pravidlá ihriska a hodov."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Vznik prvej talianskej ligy v okolí Rivoli"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "sk": {
+      "title": "Pétanque",
+      "date": "1907–1910 (tradičný vznik a prvá súťaž)",
+      "place": "La Ciotat, Provensalsko, Francúzsko",
+      "overview": [
+        "Pétanque sa vyvinul z provensalských hier s guľami na začiatku 20. storočia. Tradičné podanie datuje jeho vznik do roku 1907; francúzsky súpis kultúrneho dedičstva uvádza prvú súťaž v La Ciotat v roku 1910. Národná federácia bola založená v roku 1945."
+      ],
+      "rules": [
+        "Hráči hádžu kovové gule z vyznačeného kruhu smerom k malej drevenej cieľovej guľôčke. Tímy získavajú body za gule bližšie k cieľu než najbližšia súperova guľa. Zásadné sú presnosť a taktické umiestnenie."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Tradičný dátum vzniku"
+        ],
+        [
+          "1910",
+          "Prvá súťaž zaznamenaná v súpise kultúrneho dedičstva"
+        ],
+        [
+          "1945",
+          "Založenie národnej federácie"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
+  },
+  "Croquet": {
+    "sk": {
+      "title": "Kroket",
+      "date": "1856 (registrované pravidlá)",
+      "place": "Írsko a Anglicko",
+      "overview": [
+        "Presný pôvod moderného kroketu zostáva sporný. Počas 19. storočia sa rozšíril z Írska do Anglicka a Isaac Spratt v roku 1856 v Londýne zaregistroval písomný opis hry. All England Croquet Club bol založený vo Wimbledone v roku 1868."
+      ],
+      "rules": [
+        "Hráči udierajú palicami do gúľ a posielajú ich cez bránky na trávniku. Association croquet a golf croquet používajú odlišné usporiadanie ťahov a taktické pravidlá. Bodovanie závisí od splnenia predpísaných úloh."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt registruje písomné pravidlá"
+        ],
+        [
+          "1868",
+          "Založenie All England Croquet Club"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
+  },
+  "Rugby league": {
+    "sk": {
+      "title": "Ragby league (trinástkové ragby)",
+      "date": "1895",
+      "place": "Huddersfield, Anglicko",
+      "overview": [
+        "Ragbyové kluby zo severného Anglicka založili 29. augusta 1895 Northern Rugby Football Union po nezhodách týkajúcich sa náhrad hráčom za zameškanú prácu. Nová varianta postupne vytvorila vlastné pravidlá a rozšírila sa do sveta."
+      ],
+      "rules": [
+        "Trinásťčlenné tímy sa snažia skórovať položeniami lopty a kopmi na bránu. Držanie lopty je obmedzené počtom skládok."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Založenie Northern Union"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "sk": {
+      "title": "Kanadský futbal",
+      "date": "19. storočie; 1958 (CFL)",
+      "place": "Kanada",
+      "overview": [
+        "Kanadský futbal sa vyvinul z hier podobných ragby v kanadských školách a kluboch. Regionálne súťaže vytvorili odlišné zvyklosti. V roku 1958 sa východné a západné zakladajúce ligy spojili do Canadian Football League."
+      ],
+      "rules": [
+        "Bežná kanadská hra využíva dvanásť hráčov na každej strane a tri pokusy na prekonanie desiatich yardov. Bodovanie zahŕňa touchdowny a kopy na bránu."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "Vznik CFL"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "sk": {
+      "title": "Softbal",
+      "date": "1887 (tradičný vznik)",
+      "place": "Chicago, USA",
+      "overview": [
+        "Vznik softbalu sa tradične spája s halovým bejzbalovým zápasom, ktorý usporiadal George Hancock v Chicagu v roku 1887. Neskôr sa vyvinuli vonkajšie varianty a štandardizované vybavenie. Fastpitch softbal sa stal olympijským športom v roku 1996."
+      ],
+      "rules": [
+        "Tímy sa striedajú na pálke a v poli. Nadhod spodkom odlišuje softbal od bejzbalu; fastpitch a slowpitch majú odlišné pravidlá."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Tradične uvádzaný vznik v Chicagu"
+        ],
+        [
+          "1996",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
+  },
+  "Field hockey": {
+    "sk": {
+      "title": "Pozemný hokej",
+      "date": "1876 (moderné pravidlá)",
+      "place": "Spojené kráľovstvo",
+      "overview": [
+        "Hry s palicou a loptou majú starovekých predchodcov. Moderný pozemný hokej sa rozvíjal v britských kluboch a v roku 1876 získal písomné pravidlá. Medzinárodná organizácia nasledovala založením FIH v roku 1924."
+      ],
+      "rules": [
+        "Tímy používajú hokejky na presun loptičky a strelenie gólov. Štandardný vonkajší hokej má jedenásť hráčov v každom tíme; halový hokej je samostatným variantom."
+      ],
+      "timeline": [
+        [
+          "1876",
+          "Spísanie moderných pravidiel"
+        ],
+        [
+          "1924",
+          "Založenie FIH"
+        ]
+      ],
+      "sources": [
+        [
+          "FIH",
+          "https://www.fih.hockey/about-fih/history"
+        ]
+      ]
+    }
   }
 }
