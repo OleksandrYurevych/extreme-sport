@@ -50901,6 +50901,52 @@
           "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
         ]
       ]
+    },
+    "it": {
+      "title": "Pattinaggio in linea",
+      "date": "Anni 1980 (diffusione moderna)",
+      "place": "Minnesota, Stati Uniti; precedenti modelli europei",
+      "overview": [
+        "I pattini in linea esistevano prima del XX secolo, ma i modelli moderni divennero popolari grazie ai miglioramenti apportati dai fratelli Olson negli anni Ottanta. Il pattinaggio ricreativo si sviluppò insieme alle discipline di velocità e artistiche."
+      ],
+      "rules": [
+        "I pattinatori utilizzano calzature con ruote disposte su un'unica linea. Il pattinaggio di velocità, artistico e aggressivo prevede regolamenti agonistici distinti."
+      ],
+      "timeline": [
+        [
+          "Anni 1980",
+          "Sviluppo dei pattini in linea moderni"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Patinagem em linha",
+      "date": "Década de 1980 (popularização moderna)",
+      "place": "Minnesota, Estados Unidos; modelos europeus anteriores",
+      "overview": [
+        "Os patins em linha existiam antes do século XX, mas os modelos modernos ganharam popularidade graças aos aperfeiçoamentos dos irmãos Olson na década de 1980. A patinagem recreativa desenvolveu-se juntamente com as disciplinas de velocidade e artísticas."
+      ],
+      "rules": [
+        "Os patinadores utilizam botas com rodas dispostas numa única linha. As modalidades de velocidade, artística e agressiva têm regras competitivas distintas."
+      ],
+      "timeline": [
+        [
+          "Década de 1980",
+          "Desenvolvimento dos patins em linha modernos"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
     }
   },
   "Roller derby": {
@@ -51141,6 +51187,60 @@
           "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
         ]
       ]
+    },
+    "it": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, Stati Uniti",
+      "overview": [
+        "Il roller derby nacque nel 1935 come spettacolo commerciale di pattinaggio di resistenza promosso da Leo Seltzer. Si evolse in uno sport di squadra di contatto. Una rinascita dal basso all'inizio del XXI secolo rese popolari le competizioni su pista piana."
+      ],
+      "rules": [
+        "Le squadre pattinano su una pista ovale. Le pattinatrici o i pattinatori incaricati di segnare ottengono punti superando legalmente gli avversari, mentre i bloccanti sostengono i compagni nel rispetto delle regole di contatto."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Primo evento a Chicago"
+        ],
+        [
+          "2005",
+          "La WFTDA adotta il nome attuale"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, Estados Unidos",
+      "overview": [
+        "O roller derby começou em 1935 como espetáculo comercial de patinagem de resistência promovido por Leo Seltzer. Evoluiu para um desporto de equipa de contacto. Um renascimento de base comunitária no início do século XXI popularizou a competição em pista plana."
+      ],
+      "rules": [
+        "As equipas patinam numa pista oval. Os patinadores responsáveis pela pontuação ganham pontos ao ultrapassar legalmente os adversários, enquanto os bloqueadores apoiam os colegas dentro das regras de contacto."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Primeiro evento em Chicago"
+        ],
+        [
+          "2005",
+          "A WFTDA adota o nome atual"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
     }
   },
   "Canyoning": {
@@ -51337,6 +51437,52 @@
         [
           "Década de 1970",
           "Desarrollo del barranquismo recreativo organizado"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Torrentismo (canyoning)",
+      "date": "Anni 1970 (sviluppo ricreativo organizzato)",
+      "place": "Spagna e Francia",
+      "overview": [
+        "L'esplorazione delle gole ha radici più antiche nella geografia e nell'alpinismo. Negli anni Settanta guide alpine e istruttori di speleologia iniziarono a organizzare il torrentismo ricreativo nella Sierra de Guara e nelle Alpi francesi meridionali."
+      ],
+      "rules": [
+        "I partecipanti attraversano gole naturali camminando, nuotando e utilizzando tecniche controllate con corde. Non esiste un formato agonistico universale. Sono essenziali la guida professionale e la valutazione dei rischi legati all'acqua e al meteo."
+      ],
+      "timeline": [
+        [
+          "Anni 1970",
+          "Sviluppo del torrentismo ricreativo organizzato"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Canyoning",
+      "date": "Década de 1970 (desenvolvimento recreativo organizado)",
+      "place": "Espanha e França",
+      "overview": [
+        "A exploração de desfiladeiros tem raízes mais antigas na geografia e no montanhismo. Na década de 1970, guias de montanha e instrutores de espeleologia começaram a organizar canyoning recreativo na Sierra de Guara e nos Alpes franceses meridionais."
+      ],
+      "rules": [
+        "Os participantes atravessam desfiladeiros naturais caminhando, nadando e utilizando técnicas controladas com cordas. Não existe um formato competitivo universal. A orientação profissional e a avaliação dos perigos da água e da meteorologia são essenciais."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Desenvolvimento do canyoning recreativo organizado"
         ]
       ],
       "sources": [
@@ -51585,6 +51731,60 @@
           "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
         ]
       ]
+    },
+    "it": {
+      "title": "Dressage",
+      "date": "1912 (debutto olimpico)",
+      "place": "Tradizioni equestri europee; Stoccolma, Svezia",
+      "overview": [
+        "Il dressage si sviluppò dall'equitazione classica e dall'addestramento della cavalleria. Entrò nel programma olimpico nel 1912. La FEI fu istituita nel 1921 per organizzare lo sport equestre internazionale."
+      ],
+      "rules": [
+        "Cavallo e cavaliere eseguono movimenti prescritti. I giudici valutano precisione, equilibrio e armonia; il benessere del cavallo è fondamentale."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debutto olimpico"
+        ],
+        [
+          "1921",
+          "Istituzione della FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Dressage (ensino)",
+      "date": "1912 (estreia olímpica)",
+      "place": "Tradições equestres europeias; Estocolmo, Suécia",
+      "overview": [
+        "O dressage desenvolveu-se a partir da equitação clássica e do treino da cavalaria. Entrou no programa olímpico em 1912. A FEI foi criada em 1921 para organizar o desporto equestre internacional."
+      ],
+      "rules": [
+        "Cavalo e cavaleiro executam movimentos prescritos. Os juízes avaliam a precisão, o equilíbrio e a harmonia; o bem-estar do cavalo é fundamental."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Estreia olímpica"
+        ],
+        [
+          "1921",
+          "Criação da FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
     }
   },
   "Show jumping": {
@@ -51825,6 +52025,60 @@
           "https://www.fei.org/history/fei-world-championships/"
         ]
       ]
+    },
+    "it": {
+      "title": "Salto ostacoli",
+      "date": "1900 (prime prove olimpiche di salto)",
+      "place": "Europa; Parigi, Francia",
+      "overview": [
+        "Il salto ostacoli nacque dalle competizioni equestri con ostacoli. Le prove di salto comparvero alle Olimpiadi di Parigi del 1900 e la disciplina divenne una prova olimpica regolare dal 1912. Il primo campionato mondiale FEI di salto ostacoli si svolse a Parigi nel 1953."
+      ],
+      "rules": [
+        "Cavallo e cavaliere affrontano un percorso a ostacoli. Penalità e tempo determinano i risultati secondo il formato applicabile."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Prime prove olimpiche di salto"
+        ],
+        [
+          "1953",
+          "Primo campionato mondiale FEI di salto ostacoli"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Saltos de obstáculos",
+      "date": "1900 (primeiras provas olímpicas de saltos)",
+      "place": "Europa; Paris, França",
+      "overview": [
+        "Os saltos de obstáculos surgiram de competições equestres com obstáculos. As provas de saltos estiveram presentes nos Jogos Olímpicos de Paris de 1900 e a disciplina tornou-se uma prova olímpica regular a partir de 1912. O primeiro campeonato mundial de saltos da FEI realizou-se em Paris em 1953."
+      ],
+      "rules": [
+        "Cavalo e cavaleiro percorrem um circuito de obstáculos. As penalizações e o tempo determinam os resultados segundo o formato aplicável."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Primeiras provas olímpicas de saltos"
+        ],
+        [
+          "1953",
+          "Primeiro campeonato mundial de saltos da FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
     }
   },
   "Eventing": {
@@ -52021,6 +52275,52 @@
         [
           "1912",
           "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Concorso completo di equitazione",
+      "date": "1912",
+      "place": "Stoccolma, Svezia",
+      "overview": [
+        "Il concorso completo nacque dalle prove militari di versatilità e resistenza di cavalli e cavalieri. Il suo debutto olimpico avvenne nel 1912. La competizione moderna si sviluppò in tre fasi complementari."
+      ],
+      "rules": [
+        "Dressage, cross-country e salto ostacoli mettono alla prova capacità diverse. Le penalità delle fasi vengono sommate; controlli veterinari e norme sul benessere tutelano i cavalli."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Concurso completo de equitação",
+      "date": "1912",
+      "place": "Estocolmo, Suécia",
+      "overview": [
+        "O concurso completo surgiu de provas militares de versatilidade e resistência de cavalos e cavaleiros. A sua estreia olímpica ocorreu em 1912. A competição moderna desenvolveu-se em três fases complementares."
+      ],
+      "rules": [
+        "O ensino, o cross-country e os saltos de obstáculos testam capacidades diferentes. As penalizações das fases são somadas; inspeções veterinárias e regras de bem-estar protegem os cavalos."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Estreia olímpica"
         ]
       ],
       "sources": [
@@ -52233,6 +52533,52 @@
           "https://polomuseum.org/history-of-polo/"
         ]
       ]
+    },
+    "it": {
+      "title": "Polo",
+      "date": "Origini antiche; data esatta incerta",
+      "place": "Asia; successivo sviluppo internazionale",
+      "overview": [
+        "Il polo deriva da antichi giochi asiatici con la palla praticati a cavallo. La sua origine esatta è incerta. Il polo moderno dei club si diffuse attraverso l'India e la Gran Bretagna nel XIX secolo, sviluppandosi poi a livello internazionale."
+      ],
+      "rules": [
+        "Nel polo all'aperto due squadre di quattro cavalieri utilizzano mazze per indirizzare la palla nella porta avversaria. Le partite sono suddivise in periodi chiamati chukka."
+      ],
+      "timeline": [
+        [
+          "XIX secolo",
+          "Espansione del polo moderno nei club"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Polo",
+      "date": "Origens antigas; data exata incerta",
+      "place": "Ásia; posterior desenvolvimento internacional",
+      "overview": [
+        "O polo surgiu de antigos jogos asiáticos de bola praticados a cavalo. A sua origem exata é incerta. O polo moderno de clubes difundiu-se pela Índia e pela Grã-Bretanha durante o século XIX e desenvolveu-se posteriormente a nível internacional."
+      ],
+      "rules": [
+        "No polo ao ar livre, duas equipas de quatro cavaleiros utilizam tacos para direcionar a bola para a baliza adversária. Os jogos dividem-se em períodos chamados chukkas."
+      ],
+      "timeline": [
+        [
+          "Século XIX",
+          "Expansão do polo moderno de clubes"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
     }
   },
   "Horse racing": {
@@ -52429,6 +52775,52 @@
         [
           "Siglo XVIII",
           "Expansión de las carreras británicas organizadas"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Corse ippiche",
+      "date": "Origini antiche; XVIII secolo (sviluppo britannico)",
+      "place": "Antiche tradizioni mondiali; Gran Bretagna",
+      "overview": [
+        "Le corse ippiche hanno precedenti antichi in numerose società. Le corse organizzate divennero una parte importante della cultura sportiva britannica nel XVIII secolo, con regole e riunioni di gara sempre più formalizzate."
+      ],
+      "rules": [
+        "I cavalli gareggiano su una distanza prestabilita; l'ordine di arrivo determina il risultato. Le corse in piano e a ostacoli hanno regolamenti distinti. La supervisione veterinaria e il benessere animale sono essenziali."
+      ],
+      "timeline": [
+        [
+          "XVIII secolo",
+          "Espansione delle corse britanniche organizzate"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Corridas de cavalos",
+      "date": "Origens antigas; século XVIII (desenvolvimento britânico)",
+      "place": "Antigas tradições mundiais; Grã-Bretanha",
+      "overview": [
+        "As corridas de cavalos têm antecedentes antigos em muitas sociedades. As corridas organizadas tornaram-se uma parte importante da cultura desportiva britânica durante o século XVIII, com regras e reuniões de corrida cada vez mais formalizadas."
+      ],
+      "rules": [
+        "Os cavalos competem numa distância definida; a ordem de chegada determina o resultado. As corridas planas e de obstáculos têm regulamentos distintos. A supervisão veterinária e o bem-estar animal são essenciais."
+      ],
+      "timeline": [
+        [
+          "Século XVIII",
+          "Expansão das corridas britânicas organizadas"
         ]
       ],
       "sources": [
@@ -52677,6 +53069,60 @@
           "https://academic.oup.com/edited-volume/63510/chapter/580711980"
         ]
       ]
+    },
+    "it": {
+      "title": "Volteggio equestre",
+      "date": "1920 (traguardo olimpico); 1983 (riconoscimento FEI)",
+      "place": "Europa; Anversa, Belgio (1920)",
+      "overview": [
+        "Il volteggio equestre si sviluppò dagli esercizi ginnici a cavallo e dalle tradizioni dell'equitazione. Una competizione affine di volteggio comparve alle Olimpiadi di Anversa del 1920. La FEI riconobbe il volteggio moderno nel 1983."
+      ],
+      "rules": [
+        "Singoli atleti o squadre eseguono esercizi ginnici su un cavallo che si muove in cerchio sotto il controllo di un longeur. I giudici valutano l'esecuzione, la prestazione artistica e il movimento del cavallo."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Competizione olimpica di volteggio"
+        ],
+        [
+          "1983",
+          "Riconoscimento della disciplina da parte della FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Volteio equestre",
+      "date": "1920 (marco olímpico); 1983 (reconhecimento da FEI)",
+      "place": "Europa; Antuérpia, Bélgica (1920)",
+      "overview": [
+        "O volteio equestre desenvolveu-se a partir de exercícios ginásticos a cavalo e de tradições de equitação. Uma competição relacionada de volteio esteve presente nos Jogos Olímpicos de Antuérpia de 1920. A FEI reconheceu o volteio moderno em 1983."
+      ],
+      "rules": [
+        "Atletas individuais ou equipas executam rotinas ginásticas num cavalo que se move em círculo sob o controlo de um condutor à guia. A avaliação considera a execução, a apresentação artística e o movimento do cavalo."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Competição olímpica de volteio"
+        ],
+        [
+          "1983",
+          "Reconhecimento da disciplina pela FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
     }
   },
   "Endurance riding": {
@@ -52873,6 +53319,52 @@
         [
           "1982",
           "Reconocimiento de la disciplina por la FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Endurance equestre",
+      "date": "1982 (riconoscimento FEI)",
+      "place": "Sviluppo internazionale",
+      "overview": [
+        "L'equitazione su lunghe distanze ha radici nei trasporti e negli spostamenti militari. Le moderne competizioni di endurance si svilupparono come prove regolamentate di resistenza. La FEI riconobbe l'endurance nel 1982."
+      ],
+      "rules": [
+        "Cavallo e cavaliere percorrono un tracciato di lunga distanza definito. Le visite veterinarie valutano l'idoneità del cavallo a proseguire. Il tempo di arrivo conta solo nel rispetto delle norme di benessere e di gara."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Riconoscimento della disciplina da parte della FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Resistência equestre (endurance)",
+      "date": "1982 (reconhecimento da FEI)",
+      "place": "Desenvolvimento internacional",
+      "overview": [
+        "A equitação de longa distância tem raízes no transporte e nas deslocações militares. As competições modernas de endurance desenvolveram-se como provas regulamentadas de resistência. A FEI reconheceu a disciplina em 1982."
+      ],
+      "rules": [
+        "Cavalo e cavaleiro percorrem um trajeto definido de longa distância. As inspeções veterinárias avaliam a aptidão do cavalo para continuar. O tempo de chegada só conta em conjunto com o cumprimento das regras de bem-estar e de competição."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Reconhecimento da disciplina pela FEI"
         ]
       ],
       "sources": [
@@ -53085,6 +53577,52 @@
           "https://www.fide.com/about-fide/"
         ]
       ]
+    },
+    "it": {
+      "title": "Scacchi",
+      "date": "1924 (fondazione della FIDE)",
+      "place": "India e Asia (prime origini); Parigi, Francia (1924)",
+      "overview": [
+        "Gli scacchi si evolsero da precedenti giochi da tavolo asiatici e assunsero gran parte della forma moderna in Europa entro la fine del XV secolo. La federazione internazionale FIDE fu fondata a Parigi nel 1924."
+      ],
+      "rules": [
+        "Due giocatori muovono i pezzi secondo regole specifiche su una scacchiera di 64 caselle. L'obiettivo è lo scacco matto; le partite possono anche terminare in parità."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Fondazione della FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Xadrez",
+      "date": "1924 (fundação da FIDE)",
+      "place": "Índia e Ásia (primeiras raízes); Paris, França (1924)",
+      "overview": [
+        "O xadrez evoluiu de jogos de tabuleiro asiáticos anteriores e adquiriu grande parte da sua forma moderna na Europa até ao final do século XV. A federação internacional FIDE foi fundada em Paris em 1924."
+      ],
+      "rules": [
+        "Dois jogadores movimentam peças segundo regras distintas num tabuleiro de 64 casas. O objetivo é o xeque-mate; as partidas também podem terminar empatadas."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Fundação da FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
     }
   },
   "Go": {
@@ -53289,6 +53827,52 @@
           "https://intergofed.org/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Go",
+      "date": "Origini antiche; 1982 (IGF)",
+      "place": "Cina; successivamente Giappone, Corea e resto del mondo",
+      "overview": [
+        "Il go nacque nell'antica Cina e sviluppò tradizioni distinte in tutta l'Asia orientale. La data precisa della sua invenzione è sconosciuta. La Federazione internazionale di go fu costituita a Tokyo nel 1982."
+      ],
+      "rules": [
+        "I giocatori collocano a turno pietre nere e bianche su una griglia, generalmente di 19 per 19. L'obiettivo è controllare il territorio e catturare le pietre avversarie secondo le regole di punteggio applicabili."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Costituzione della IGF a Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Go",
+      "date": "Origens antigas; 1982 (IGF)",
+      "place": "China; posteriormente Japão, Coreia e resto do mundo",
+      "overview": [
+        "O go teve origem na China antiga e desenvolveu tradições distintas em toda a Ásia Oriental. A data precisa da sua invenção é desconhecida. A Federação Internacional de Go foi constituída em Tóquio em 1982."
+      ],
+      "rules": [
+        "Os jogadores colocam alternadamente pedras pretas e brancas numa grelha, normalmente de 19 por 19. O objetivo é controlar território e capturar pedras adversárias segundo as regras de pontuação aplicáveis."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Constituição da IGF em Tóquio"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
     }
   },
   "Esports": {
@@ -53485,6 +54069,52 @@
         [
           "1972",
           "Torneo de Spacewar en Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Esport",
+      "date": "1972 (primo torneo documentato)",
+      "place": "Università di Stanford, California, Stati Uniti",
+      "overview": [
+        "Uno dei primi tornei documentati di videogiochi si svolse a Stanford il 19 ottobre 1972, con il gioco Spacewar! In seguito le gare arcade, i computer collegati in rete e i giochi multigiocatore online favorirono la nascita di leghe professionistiche e competizioni internazionali."
+      ],
+      "rules": [
+        "Singoli giocatori o squadre competono nei videogiochi secondo regole specifiche per ciascun titolo. Fair play, controlli contro gli imbrogli, formati dei tornei e benessere dei giocatori sono importanti."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Torneo di Spacewar a Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Desportos eletrónicos (esports)",
+      "date": "1972 (primeiro torneio documentado)",
+      "place": "Universidade de Stanford, Califórnia, Estados Unidos",
+      "overview": [
+        "Um dos primeiros torneios documentados de videojogos realizou-se em Stanford a 19 de outubro de 1972, com o jogo Spacewar! Posteriormente, as competições de arcada, os computadores em rede e os jogos multijogador online favoreceram ligas profissionais e competições internacionais."
+      ],
+      "rules": [
+        "Jogadores individuais ou equipas competem em videojogos segundo regras específicas de cada título. O jogo limpo, os controlos contra batota, os formatos dos torneios e o bem-estar dos jogadores são importantes."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Torneio de Spacewar em Stanford"
         ]
       ],
       "sources": [
@@ -53733,6 +54363,60 @@
           "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
         ]
       ]
+    },
+    "it": {
+      "title": "Breaking",
+      "date": "Anni 1970",
+      "place": "Bronx, New York, Stati Uniti",
+      "overview": [
+        "Il breaking si sviluppò nel Bronx come parte della cultura hip-hop, plasmato dalla musica, dalle comunità di ballerini e dalle sfide creative. Seguirono competizioni internazionali organizzate. Debuttò alle Olimpiadi di Parigi 2024."
+      ],
+      "rules": [
+        "I ballerini si sfidano in battle, improvvisando sulla musica e dimostrando tecnica, originalità, musicalità ed esecuzione. I sistemi di giudizio variano secondo l'evento."
+      ],
+      "timeline": [
+        [
+          "Anni 1970",
+          "Nascita del breaking"
+        ],
+        [
+          "2024",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Breaking",
+      "date": "Década de 1970",
+      "place": "Bronx, Nova Iorque, Estados Unidos",
+      "overview": [
+        "O breaking desenvolveu-se no Bronx como parte da cultura hip-hop, moldado pela música, pelas comunidades de dança e pelas batalhas criativas. Seguiram-se competições internacionais organizadas. Estreou-se nos Jogos Olímpicos de Paris 2024."
+      ],
+      "rules": [
+        "Os bailarinos competem em batalhas, improvisando ao som da música e demonstrando técnica, originalidade, musicalidade e execução. Os sistemas de avaliação variam conforme o evento."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Surgimento do breaking"
+        ],
+        [
+          "2024",
+          "Estreia olímpica"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
     }
   },
   "DanceSport": {
@@ -53973,6 +54657,60 @@
           "https://www.worlddancesport.org/WDSF/History/History"
         ]
       ]
+    },
+    "it": {
+      "title": "Danza sportiva",
+      "date": "XX secolo",
+      "place": "Europa; sviluppo internazionale",
+      "overview": [
+        "Il ballo da sala agonistico si sviluppò attraverso scuole di danza, club ed eventi internazionali nel XX secolo. Le organizzazioni internazionali consolidarono regole e criteri di giudizio, dando infine origine alla World DanceSport Federation."
+      ],
+      "rules": [
+        "Coppie o gruppi eseguono danze accompagnate dalla musica. Le discipline standard e latino-americane hanno stili distinti; i giudici valutano ritmo, tecnica, coordinazione e presentazione."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Una delle prime competizioni televisive in Germania"
+        ],
+        [
+          "2012",
+          "Adozione del nome WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Dança desportiva",
+      "date": "Século XX",
+      "place": "Europa; desenvolvimento internacional",
+      "overview": [
+        "A dança de salão competitiva desenvolveu-se através de escolas de dança, clubes e eventos internacionais durante o século XX. As organizações internacionais consolidaram as regras e os critérios de avaliação, dando finalmente origem à World DanceSport Federation."
+      ],
+      "rules": [
+        "Pares ou grupos executam danças ao som de música. As disciplinas standard e latinas têm estilos distintos; os juízes avaliam o ritmo, a técnica, a coordenação e a apresentação."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Uma das primeiras competições televisionadas na Alemanha"
+        ],
+        [
+          "2012",
+          "Adoção do nome WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
     }
   },
   "Sport aerobatics": {
@@ -54169,6 +54907,52 @@
         [
           "1960",
           "Primer campeonato mundial de la FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Acrobazia aerea sportiva",
+      "date": "1960 (primo campionato mondiale)",
+      "place": "Bratislava, Cecoslovacchia (1960)",
+      "overview": [
+        "L'acrobazia aerea si sviluppò dalle prime dimostrazioni di aviazione e dal volo di precisione organizzato. La FAI istituì il suo primo campionato mondiale di acrobazia aerea a Bratislava nel 1960. L'acrobazia con velivoli a motore e quella con alianti svilupparono categorie agonistiche distinte."
+      ],
+      "rules": [
+        "I piloti eseguono sequenze prescritte o composte liberamente di figure aeree in uno spazio aereo regolamentato. I giudici valutano precisione ed esecuzione. Sono essenziali la formazione professionale e i requisiti di sicurezza aeronautica."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Primo campionato mondiale FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Acrobacia aérea desportiva",
+      "date": "1960 (primeiro campeonato mundial)",
+      "place": "Bratislava, Checoslováquia (1960)",
+      "overview": [
+        "A acrobacia aérea desenvolveu-se a partir das primeiras demonstrações de aviação e do voo de precisão organizado. A FAI instituiu o seu primeiro campeonato mundial de acrobacia aérea em Bratislava em 1960. A acrobacia com aeronaves motorizadas e com planadores desenvolveu categorias competitivas distintas."
+      ],
+      "rules": [
+        "Os pilotos executam sequências prescritas ou livremente compostas de figuras aéreas em espaço aéreo regulamentado. Os juízes avaliam a precisão e a execução. A formação profissional e os requisitos de segurança aeronáutica são essenciais."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Primeiro campeonato mundial da FAI"
         ]
       ],
       "sources": [
@@ -54381,6 +55165,52 @@
           "https://airandspace.si.edu/explore/stories/air-racing"
         ]
       ]
+    },
+    "it": {
+      "title": "Corse aeree",
+      "date": "1909 (primo traguardo internazionale)",
+      "place": "Reims, Francia",
+      "overview": [
+        "Le corse aeree nacquero poco dopo l'avvento dell'aviazione a motore. Il grande raduno aeronautico vicino a Reims nel 1909 comprendeva gare di velocità. Gli eventi successivi favorirono miglioramenti nelle prestazioni dei velivoli e nella progettazione di aerei da corsa specializzati."
+      ],
+      "rules": [
+        "I velivoli gareggiano su percorsi prestabiliti o contro il tempo secondo le regole specifiche dell'evento. Licenze aeronautiche, spazio aereo controllato e supervisione della sicurezza sono fondamentali."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Raduno aeronautico di Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Corridas aéreas",
+      "date": "1909 (primeiro marco internacional)",
+      "place": "Reims, França",
+      "overview": [
+        "As corridas aéreas surgiram pouco depois do aparecimento da aviação motorizada. O grande encontro de aviação perto de Reims em 1909 incluiu competições de velocidade. Eventos posteriores estimularam melhorias no desempenho das aeronaves e projetos especializados de aviões de corrida."
+      ],
+      "rules": [
+        "As aeronaves competem em percursos definidos ou contra o relógio segundo regras específicas do evento. O licenciamento aeronáutico, o espaço aéreo controlado e a supervisão de segurança são fundamentais."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Encontro de aviação de Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
     }
   },
   "Disc golf": {
@@ -54577,6 +55407,52 @@
         [
           "1976",
           "Fundación de la PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Disc golf",
+      "date": "1976 (fondazione della PDGA)",
+      "place": "Stati Uniti",
+      "overview": [
+        "Il disc golf si sviluppò dai giochi ricreativi di lancio del disco verso bersagli. Negli anni Settanta nacquero tornei organizzati, insieme a bersagli e percorsi specializzati. La Professional Disc Golf Association fu istituita nel 1976."
+      ],
+      "rules": [
+        "I giocatori lanciano dischi verso cestelli prestabiliti, cercando di completare ogni buca con il minor numero possibile di lanci. Di norma vince il punteggio totale più basso."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Fondazione della PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Disc golf",
+      "date": "1976 (fundação da PDGA)",
+      "place": "Estados Unidos",
+      "overview": [
+        "O disc golf desenvolveu-se a partir de jogos recreativos de lançamento de discos voadores para alvos. Os torneios organizados surgiram na década de 1970, juntamente com alvos e percursos especializados. A Professional Disc Golf Association foi criada em 1976."
+      ],
+      "rules": [
+        "Os jogadores lançam discos em direção a cestos designados, tentando completar cada buraco com o menor número possível de lançamentos. Normalmente vence a pontuação total mais baixa."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Fundação da PDGA"
         ]
       ],
       "sources": [
@@ -54861,6 +55737,68 @@
           "https://www.olympedia.org/sports/TOW"
         ]
       ]
+    },
+    "it": {
+      "title": "Tiro alla fune",
+      "date": "1900 (debutto olimpico)",
+      "place": "Origini tradizionali mondiali; Parigi, Francia (1900)",
+      "overview": [
+        "Il tiro alla fune vanta antiche tradizioni in molte culture. Fece parte del programma olimpico dal 1900 al 1920. La Tug of War International Federation fu fondata a Londra nel 1960."
+      ],
+      "rules": [
+        "Le squadre tirano le estremità opposte di una fune per spostare una sezione contrassegnata oltre una linea prestabilita. Le competizioni prevedono categorie di peso, dimensioni definite delle squadre e norme di sicurezza."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Debutto olimpico"
+        ],
+        [
+          "1920",
+          "Ultima presenza olimpica"
+        ],
+        [
+          "1960",
+          "Fondazione della TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Cabo de guerra",
+      "date": "1900 (estreia olímpica)",
+      "place": "Origens tradicionais mundiais; Paris, França (1900)",
+      "overview": [
+        "O cabo de guerra tem tradições antigas em muitas culturas. Fez parte do programa olímpico de 1900 a 1920. A Tug of War International Federation foi fundada em Londres em 1960."
+      ],
+      "rules": [
+        "As equipas puxam extremidades opostas de uma corda para deslocar uma secção marcada para além de uma linha definida. As competições utilizam categorias de peso, dimensões de equipa definidas e normas de segurança."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Estreia olímpica"
+        ],
+        [
+          "1920",
+          "Última presença olímpica"
+        ],
+        [
+          "1960",
+          "Fundação da TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
     }
   },
   "Trampolining": {
@@ -55129,6 +56067,68 @@
         [
           "2000",
           "Debut olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Ginnastica sul trampolino elastico",
+      "date": "1964 (primi campionati mondiali)",
+      "place": "Londra, Regno Unito (1964)",
+      "overview": [
+        "Trampolining è un altro nome della ginnastica sul trampolino elastico, non uno sport indipendente dalla voce Trampoline del catalogo. I primi campionati mondiali si tennero a Londra nel 1964. La gestione internazionale fu integrata nella FIG nel 1998, seguita dalle competizioni olimpiche nel 2000."
+      ],
+      "rules": [
+        "Gli atleti eseguono sequenze aeree controllate su un trampolino elastico. La più ampia famiglia agonistica comprende trampolino individuale e sincronizzato, doppio mini-trampolino e tumbling. La supervisione specialistica è essenziale."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Primi campionati mondiali"
+        ],
+        [
+          "1998",
+          "Integrazione nella FIG"
+        ],
+        [
+          "2000",
+          "Debutto olimpico"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Ginástica de trampolins",
+      "date": "1964 (primeiros campeonatos mundiais)",
+      "place": "Londres, Reino Unido (1964)",
+      "overview": [
+        "Trampolining é outra designação para a ginástica de trampolins, e não um desporto independente da entrada Trampoline do catálogo. Os primeiros campeonatos mundiais realizaram-se em Londres em 1964. A gestão internacional foi integrada na FIG em 1998, seguindo-se a competição olímpica em 2000."
+      ],
+      "rules": [
+        "Os atletas executam rotinas aéreas controladas num trampolim. A família competitiva mais ampla inclui trampolim individual e sincronizado, duplo minitrampolim e tumbling. A supervisão especializada é essencial."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Primeiros campeonatos mundiais"
+        ],
+        [
+          "1998",
+          "Integração na FIG"
+        ],
+        [
+          "2000",
+          "Estreia olímpica"
         ]
       ],
       "sources": [
