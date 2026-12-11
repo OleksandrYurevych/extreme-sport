@@ -1536,5 +1536,686 @@
         ]
       ]
     }
+  },
+  "Rowing": {
+    "hu": {
+      "title": "Evezés",
+      "date": "1829 (Oxford–Cambridge verseny)",
+      "place": "Anglia; régebbi evezőshagyományok világszerte",
+      "overview": [
+        "Az evezés évezredek óta szolgálja a közlekedést és a kereskedelmet. A modern versenyevezés Angliában fejlődött ki, ahol 1829-ben megrendezték az első Oxford–Cambridge versenyt. A nemzetközi irányító szervezet 1892-ben Torinóban jött létre, és elősegítette a versenyek egységesítését és a nemzetközi regatták fejlődését."
+      ],
+      "rules": [
+        "A legénység evezőkkel hajtja a hajót, a menetiránynak háttal ülve. A váltottevezésben minden versenyző egy, a párevezésben két evezőt használ. A hajóosztályok egyéni és csapatversenyeket foglalnak magukban."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Az első Oxford–Cambridge verseny"
+        ],
+        [
+          "1892",
+          "A nemzetközi szövetség megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "hu": {
+      "title": "Szörfözés",
+      "date": "Ősi hagyományok; 1964 (világbajnokság)",
+      "place": "Polinézia, különösen Hawaii; Manly, Ausztrália (1964)",
+      "overview": [
+        "A hullámlovaglás mélyen gyökerezik a polinéz kultúrában, különösen Hawaiin, és nem köthető egyetlen keletkezési évhez. A modern deszkák, a nemzetközi utazás és a szervezett versenyek a 20. században elterjesztették a szörfözést. Az 1964-es manlyi bajnokság a nemzetközi versenyzés mérföldköve volt."
+      ],
+      "rules": [
+        "A szörfösök megtörő hullámokon lovagolnak; a versenyeken a manőverek minőségét, nehézségét és kivitelezését értékelik. A deszkaosztályok és a pontozási szempontok szakáganként eltérnek."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Világbajnokság Manlyban"
+        ],
+        [
+          "2021",
+          "Olimpiai bemutatkozás a Tokió 2020 játékokon"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "hu": {
+      "title": "Széllovaglás (windsurf)",
+      "date": "1960-as évek (a modern vitorlás deszka fejlődése)",
+      "place": "USA és más korai fejlesztési központok",
+      "overview": [
+        "A széllovaglás a vitorlázás és a deszkázás ötvözésére irányuló kísérletekből született. Több feltaláló járult hozzá a korai konstrukciókhoz, ezért vitatott, hogy egyetlen személyhez köthető-e. Jim Drake és Hoyle Schweitzer 1968-ban szabadalmi bejelentést tett az USA-ban; a kereskedelmi gyártás segítette a sport világméretű terjedését."
+      ],
+      "rules": [
+        "A sportolók mozgatható vitorlával irányítják a deszkát. A versenyszámok közé tartozik a pályaverseny, a szlalom, a hullámlovaglás és a freestyle. A felszerelési osztályok és a szabályok eltérnek."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Drake és Schweitzer szabadalmi bejelentése"
+        ],
+        [
+          "1984",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "hu": {
+      "title": "Kiteszörfözés",
+      "date": "1984 (felfújható ernyő szabadalmi bejelentése)",
+      "place": "Franciaország; későbbi nemzetközi fejlődés",
+      "overview": [
+        "A vontatóernyővel történő vízi közlekedésnek több előzménye van. Bruno és Dominique Legaignoux francia testvérek 1984-ben szabadalmi bejelentést tettek egy felfújható ernyőre, amely segített megoldani a vízből történő újraindítás problémáját. A kereskedelmi felszerelések az 1990-es években jelentek meg, és a versenyformák nemzetközileg elterjedtek."
+      ],
+      "rules": [
+        "A sportolók vontatóernyő segítségével haladnak deszkán a vízen. A pályaverseny, a freestyle és a hullámlovaglás eltérő formátumú. A biztonsághoz szakszerű oktatás és megfelelő körülmények szükségesek."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Felfújható ernyő szabadalmi bejelentése"
+        ],
+        [
+          "1997",
+          "Wipika kereskedelmi felszerelés"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "hu": {
+      "title": "Szabadtüdős merülés (freediving)",
+      "date": "Ősi gyökerek; 1992 (az AIDA megalapítása)",
+      "place": "Földközi-tenger térsége, Kelet-Ázsia, Csendes-óceán térsége és más régiók",
+      "overview": [
+        "A lélegzetvisszatartással végzett merülés számos kultúrában régóta szolgálta a gyűjtögetést, a halászatot és más gyakorlati célokat. A 20. századi rekordkísérletek és szervezett versenyek e hagyomány egy részét versenyszerű szabadtüdős merüléssé alakították. Az AIDA 1992-ben alakult a szabályok és a felügyelet fejlesztésére."
+      ],
+      "rules": [
+        "A medencés szakágak a légzésvisszatartás időtartamát vagy a távolságot, a mélységi szakágak a szabályok szerint elért mélységet értékelik. Fennáll az eszméletvesztés és a fulladás veszélye; tilos egyedül edzeni, képzett biztonsági felügyelet szükséges."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Az AIDA megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "hu": {
+      "title": "Gördeszkázás",
+      "date": "1950-es évek",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "A gördeszkázás a kerekekkel felszerelt deszkákkal végzett kísérletekből és a kaliforniai szörfkultúrából született. A szörfösök a hullámlovaglás élményét akarták szárazföldön utánozni. Egyetlen feltaláló nem dokumentálható megbízhatóan. A kereskedelmi deszkák, a jobb kerekek és a speciális parkok hozzájárultak a világsport kialakulásához."
+      ],
+      "rules": [
+        "A street és park versenyeken a kontrollált trükköket, nehézségüket és kivitelezésüket értékelik. A gördeszkázás a 2021-ben megrendezett Tokió 2020 játékokon mutatkozott be az olimpián."
+      ],
+      "timeline": [
+        [
+          "1950-es évek",
+          "Korai kereskedelmi fejlődés"
+        ],
+        [
+          "2021",
+          "Olimpiai bemutatkozás"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "hu": {
+      "title": "Hegymászás",
+      "date": "1786 (történelmi megmászás)",
+      "place": "Mont Blanc, Alpok",
+      "overview": [
+        "Az emberek gyakorlati és kulturális okokból jóval a szabadidős hegymászás előtt jártak hegyekre. Jacques Balmat és Michel-Gabriel Paccard 1786-ban érték el a Mont Blanc csúcsát, ami az alpesi felfedezés mérföldköve volt. A 19. században klubok alakultak, köztük 1857-ben az Alpine Club, amelyek segítették a hegymászás népszerűsítését."
+      ],
+      "rules": [
+        "A hegymászás a hegyi terepen való haladást, tájékozódást és mászást ötvözi. Nincs egyetlen általános versenyformátuma. Az időjárás, a magasság és a terep súlyos kockázatokat jelentenek, amelyek képzést és szakértői megítélést igényelnek."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "A Mont Blanc első dokumentált megmászása"
+        ],
+        [
+          "1857",
+          "Az Alpine Club megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "hu": {
+      "title": "Sportmászás",
+      "date": "1985 (versenymérföldkő)",
+      "place": "Bardonecchia, Olaszország",
+      "overview": [
+        "A sportmászás a sziklamászásból fejlődött ki, egyre nagyobb hangsúlyt helyezve a sportteljesítményre és az egységesített útvonalakra. Az 1985-ös SportRoccia verseny fordulópontot jelentett a nemzetközi versenyzésben. A mesterséges falak később a természetes tereptől független, egységesebb versenyeket tettek lehetővé."
+      ],
+      "rules": [
+        "A nehézségi mászás az útvonalon elért haladást méri; a gyorsmászás az időeredményeket hasonlítja össze; a boulder rövid mászófeladatok teljesítését értékeli. Minden szakágnak saját pontozása és biztonsági előírásai vannak."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "SportRoccia verseny"
+        ],
+        [
+          "2021",
+          "Olimpiai bemutatkozás a Tokió 2020 játékokon"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "hu": {
+      "title": "Bouldermászás",
+      "date": "1998 (önálló versenyszakág hivatalos elismerése)",
+      "place": "Nemzetközi mászóközösség; régebbi európai és amerikai gyökerek",
+      "overview": [
+        "A bouldermászás rövid sziklamászó feladatok teljesítésével kezdődött, edzésként és önálló tevékenységként egyaránt. Pontos eredete nem köthető egyetlen személyhez. A nemzetközi versenyzés 1998-ban ismerte el önálló szakágként; 1999-ben következtek a világkupaversenyek."
+      ],
+      "rules": [
+        "A sportolók rövid, nehéz útvonalakat, úgynevezett problémákat próbálnak teljesíteni. A pontozás a formátumtól függően figyelembe veszi a teljesített problémákat, köztes fogásokat és kísérleteket. Az esésvédő matracok és a megfelelő felügyelet csökkentik, de nem szüntetik meg a sérülésveszélyt."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "A versenyszakág hivatalos elismerése"
+        ],
+        [
+          "1999",
+          "Az első boulder-világkupaversenyek"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "hu": {
+      "title": "Sportejtőernyőzés",
+      "date": "1797 (dokumentált ejtőernyős mérföldkő)",
+      "place": "Párizs, Franciaország",
+      "overview": [
+        "André-Jacques Garnerin 1797. október 22-én történelmi ejtőernyős ugrást hajtott végre egy léggömbből. Ez az ejtőernyőzés mérföldköve volt, nem a modern versenysport kezdete. A 20. században a repülés és az ejtőernyős technika fejlődése szervezett szabadidős és sportágakat tett lehetővé."
+      ],
+      "rules": [
+        "A versenyszámok közé tartozik a célbaugrás, a csoportos ugrás és a művészi szakágak. A tevékenység súlyos kockázatokkal jár, tanúsított oktatást, megfelelő felszerelést és a légiközlekedési előírások betartását igényli."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Garnerin dokumentált ugrása"
+        ],
+        [
+          "20. század",
+          "A szervezett ejtőernyőssport fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "hu": {
+      "title": "Siklóernyőzés",
+      "date": "1970-es évek (modern fejlődés)",
+      "place": "Európa, különösen Franciaország; nemzetközi technológiai gyökerek",
+      "overview": [
+        "A siklóernyőzés az ejtőernyős technikából és az egyéni szabadrepülési kísérletekből fejlődött ki. Az 1970-es években és az azt követő évtizedekben a továbbfejlesztett felfújódó szárnyak lehetővé tették a hagyományos ejtőernyőzéstől független fejlődést. Klubok és nemzetközi szervezetek támogatták a képzést és a versenyeket."
+      ],
+      "rules": [
+        "A pilóták könnyű, rugalmas, motor nélküli szárnyakkal repülnek. A versenyformák közé tartozik a távrepülés és a pontossági verseny. Nélkülözhetetlen az időjárás értékelése, a szakszerű képzés és a légtérszabályok betartása."
+      ],
+      "timeline": [
+        [
+          "1970-es évek",
+          "A modern szabadrepülés gyors fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "hu": {
+      "title": "Sárkányrepülés",
+      "date": "1960-as és 1970-es évek",
+      "place": "Ausztrália, USA és más fejlesztési központok",
+      "overview": [
+        "A sárkányrepülés a korai repülési kísérletekben gyökerezik. A 20. század közepén a rugalmas szárnyak új konstrukciói praktikusabbá tették a könnyű egyéni vitorlázóeszközöket. John Dickenson a jelentős úttörők közé tartozott. A tevékenység az 1970-es években nemzetközileg elterjedt."
+      ],
+      "rules": [
+        "A sárkányrepülők motor nélküli légijárművek, amelyeket általában a pilóta testsúlyának áthelyezésével irányítanak. A versenyek távolsági és távrepülési feladatokat foglalhatnak magukban. A repülés speciális képzést és megfelelő környezeti feltételeket igényel."
+      ],
+      "timeline": [
+        [
+          "1960-as évek",
+          "A modern sárkányrepülők fejlődése"
+        ],
+        [
+          "1970-es évek",
+          "Nemzetközi elterjedés"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "hu": {
+      "title": "BASE-ugrás",
+      "date": "1978 (modern népszerűsítés)",
+      "place": "Kalifornia, USA",
+      "overview": [
+        "A BASE-ugrás a repülőgépek helyett rögzített objektumokról végzett ejtőernyős ugrásokból fejlődött ki. A modern mozgalomnak régebbi előzményei voltak. Carl Boenish 1978-as kaliforniai ugrásokat dokumentáló filmjei segítettek növelni a tevékenység ismertségét és kialakítani identitását."
+      ],
+      "rules": [
+        "Az elnevezés épületekre, antennákra, hídszerkezetekre és természetes terepalakulatokra utal. A hagyományos sportejtőernyőzéssel ellentétben ez a tevékenység rendkívül súlyos kockázatokkal és jogi korlátozásokkal jár. Ez a történelmi áttekintés nem gyakorlati útmutató."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Boenish dokumentálja a kialakuló szakágat"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "hu": {
+      "title": "Homokdeszkázás",
+      "date": "A 20. század közepe és vége (modern fejlődés)",
+      "place": "USA, Dél-Amerika és más régiók",
+      "overview": [
+        "A homokos lejtőkön való csúszás történelmi eredete bizonytalan. Az ókori homokdeszkázásra vonatkozó állítások nem megbízhatóan dokumentáltak. A modern dűnéken történő deszkázás a 20. században több régióban, köztük az USA délnyugati részén fejlődött, később Dél-Amerikában és másutt is népszerű lett."
+      ],
+      "rules": [
+        "A sportolók speciális deszkákon siklanak le homokos lejtőkön. A szervezett versenyek a helyi szabályok szerint a sebességet vagy a manővereket értékelhetik. Jelentős kockázat a hőség, a terep és az esés."
+      ],
+      "timeline": [
+        [
+          "1960-as és 1970-es évek",
+          "A modern szabadidős tevékenység fellendülése"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
+  },
+  "Slacklining": {
+    "hu": {
+      "title": "Slackline (hevederen egyensúlyozás)",
+      "date": "Az 1980-as évek eleje",
+      "place": "Yosemite, Kalifornia, USA",
+      "overview": [
+        "A slackline a yosemite-i mászóközösségekben alakult ki rugalmas hevederen végzett önálló tevékenységként. A hagyományos kötéltánctól eltérően a rugalmas heveder a sportoló alatt mozog. A szabadidős használat parkokban, oktatási környezetben és speciális versenyformákban terjedt el."
+      ],
+      "rules": [
+        "A szakágak közé tartozik az egyensúlyozás és a trickline; a formátumtól függően a távolságot vagy a kivitelezést értékelik. A highline különálló, nagy kockázatú változat, amely szakmai tapasztalatot és biztonsági rendszereket igényel."
+      ],
+      "timeline": [
+        [
+          "Az 1980-as évek eleje",
+          "A slackline önálló szakágának kialakulása"
+        ]
+      ],
+      "sources": [
+        [
+          "International Slackline Association — What is slacklining?",
+          "https://www.slacklineinternational.org/what-is-slacklining/"
+        ]
+      ]
+    }
+  },
+  "Formula racing": {
+    "hu": {
+      "title": "Formulaautó-versenyzés",
+      "date": "1950",
+      "place": "Silverstone, Egyesült Királyság (az F1-bajnokság első futama)",
+      "overview": [
+        "A formulaautó-versenyzés a korai Grand Prix versenyekből fejlődött ki, és az indulásra jogosult autókat meghatározó műszaki előírásokat alkalmaz. Az FIA 1950-ben indította el a Formula–1 világbajnokságot. A további formulák különböző versenyszinteket és fejlődési lehetőségeket kínáltak a pilótáknak."
+      ],
+      "rules": [
+        "A pilóták speciálisan kialakított együléses autókkal versenyeznek szabályozott pályákon. Az eredmény a célba érkezési sorrendtől függ; minden sorozatot műszaki és sportszabályok irányítanak."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Az első Formula–1-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Sport",
+          "https://www.fia.com/sport"
+        ]
+      ]
+    }
+  },
+  "Rally": {
+    "hu": {
+      "title": "Rali",
+      "date": "1911 (Monte Carlo-i mérföldkő)",
+      "place": "Monaco és Európa",
+      "overview": [
+        "A korai ralik a tájékozódást és az ellenőrzőpontok közötti utazást ötvözték. Az 1911-es első Monte Carlo-rali a szakág mérföldköve volt. A későbbi évtizedekben bevezetett mért gyorsasági szakaszok a lezárt utakon zajló gyorsasági versenyzés felé mozdították el a sportot, és nemzetközi bajnokságok alakultak ki."
+      ],
+      "rules": [
+        "A pilóta és a navigátor együttműködik a mért szakaszokon. Általában a büntetésekkel együtt számított legalacsonyabb összidő nyer. A versenyzés engedélyezett pályákra való."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Az első Monte Carlo-rali"
+        ],
+        [
+          "1953",
+          "Az FIA korai nemzetközi ralibajnoksága"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — History of rallying",
+          "https://www.fia.com/news/blink-eye-40-years-disappeared"
+        ]
+      ]
+    }
+  },
+  "Karting": {
+    "hu": {
+      "title": "Gokartozás",
+      "date": "1950-es évek",
+      "place": "USA",
+      "overview": [
+        "A modern gokartozás az USA-ban az 1950-es években lelkes amatőrök által épített kompakt motoros járművekből fejlődött ki. A speciális pályák és szervezett kategóriák hozzáférhető versenyszerű motorsportot teremtettek. A gokartozás számos autóversenyző fontos képzési környezetévé vált."
+      ],
+      "rules": [
+        "A pilóták könnyű, nyitott járművekben versenyeznek kijelölt pályákon. A kategóriák életkor, motor és műszaki paraméterek szerint különböznek; a versenyek sport- és biztonsági előírásoknak felelnek meg."
+      ],
+      "timeline": [
+        [
+          "1950-es évek",
+          "A modern gokartok fejlődése"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA Karting — Official federation site",
+          "https://www.fiakarting.com/"
+        ]
+      ]
+    }
+  },
+  "Drifting": {
+    "hu": {
+      "title": "Driftelés",
+      "date": "1970-es évek (japán gyökerek); 2017 (FIA-mérföldkő)",
+      "place": "Japán",
+      "overview": [
+        "A driftelés a japán autós kultúrából nőtt ki, és pontozott versennyé fejlődött. A profi versenyek ellenőrzött helyszínekre vitték a tevékenységet, a nemzetközi sorozatok pedig kibővítették közönségét. Az FIA 2017-ben egységes szabályokat vezetett be, és Tokióban megrendezte az első Intercontinental Drifting Cup versenyt."
+      ],
+      "rules": [
+        "A bírók a kontrollált oldalirányú csúszást olyan szempontok alapján értékelik, mint a nyomvonal, a szög és a kivitelezés. Az egyéni és páros versenyek meghatározott szabályok szerint zajlanak; a tevékenység közutakon nem végezhető."
+      ],
+      "timeline": [
+        [
+          "1970-es évek",
+          "Japán gyökerek"
+        ],
+        [
+          "2017",
+          "Az első FIA Intercontinental Drifting Cup"
+        ]
+      ],
+      "sources": [
+        [
+          "FIA — Intercontinental Drifting Cup",
+          "https://www.fia.com/news/worlds-first-fia-intercontinental-drifting-cup-announced"
+        ]
+      ]
+    }
+  },
+  "Motocross": {
+    "hu": {
+      "title": "Motokrossz",
+      "date": "1957 (világbajnokság)",
+      "place": "Európa",
+      "overview": [
+        "A motokrossz a korai terepmotoros versenyekből fejlődött ki. A nemzetközi csapatversenyek a második világháború után segítették a szakág elterjedését. Az 500 cm³-es kategória európai bajnoksága 1957-ben világbajnoki rangot kapott; a 250 cm³-es kategória 1962-ben követte."
+      ],
+      "rules": [
+        "A motorosok egyenetlenségekkel és akadályokkal rendelkező zárt tereppályákon versenyeznek. Az eredmények a célba érkezési sorrendtől és a bajnoki pontoktól függnek. A védőfelszerelés és a szabályozott helyszín nélkülözhetetlen."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Az 500 cm³-es kategória világbajnoksága"
+        ],
+        [
+          "1962",
+          "A 250 cm³-es kategória világbajnoksága"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History 1955–1959",
+          "https://www.fim-moto.com/en/news/news-detail/article/fim-history-flash-back-1955-1959"
+        ]
+      ]
+    }
+  },
+  "Motorcycle road racing": {
+    "hu": {
+      "title": "Gyorsasági motorversenyzés",
+      "date": "1949 (Grand Prix-világbajnokság)",
+      "place": "Európa",
+      "overview": [
+        "A gyorsasági motorversenyek a korai motorkerékpár-technika fejlődésével együtt alakultak ki. A szervezett események nemzetközi Grand Prix versenyekké fejlődtek, és a FIM 1949-ben elindította a világbajnokságot. A műszaki kategóriák és speciális pályák később kialakították a modern motorversenyzést."
+      ],
+      "rules": [
+        "A motorosok meghatározott körszámon vagy versenytávon versenyeznek. A versenyt műszaki kategóriák, kvalifikációs és biztonsági szabályok irányítják. A modern Grand Prix és a sorozatgyártású motorok bajnokságai különböző formátumok."
+      ],
+      "timeline": [
+        [
+          "1949",
+          "A gyorsasági motoros Grand Prix-világbajnokság indulása"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — History and heritage",
+          "https://www.fim-moto.com/en/fim/history-heritage"
+        ]
+      ]
+    }
+  },
+  "Speedway": {
+    "hu": {
+      "title": "Salakmotorozás",
+      "date": "1936 (első világdöntő)",
+      "place": "Wembley, London, Egyesült Királyság; régebbi nemzetközi gyökerek",
+      "overview": [
+        "A salakmotorozás a 20. század elején több országban, burkolatlan pályákon rendezett versenyekből nőtt ki. A szervezett stadionversenyek széles körben elterjedtek, és Wembley 1936-ban otthont adott az első hivatalos világdöntőnek. A nemzetközi bajnokságok speciális motorok és rövid oválpályás futamok köré szerveződtek."
+      ],
+      "rules": [
+        "A motorosok rövid futamokban versenyeznek laza burkolatú oválpályákon. A pontokat a célba érkezési sorrend alapján osztják; a bajnoki formátumok több futamot kombinálnak."
+      ],
+      "timeline": [
+        [
+          "1936",
+          "Az első hivatalos világdöntő Wembleyben"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — 110th anniversary",
+          "https://www.fim-moto.com/en/news/news-detail/article/the-fim-celebrates-its-110th-anniversary"
+        ]
+      ]
+    }
+  },
+  "Drag racing": {
+    "hu": {
+      "title": "Gyorsulási versenyzés",
+      "date": "1951 (az NHRA megalapítása)",
+      "place": "USA",
+      "overview": [
+        "A gyorsulási versenyzés az amerikai gyorsulási vetélkedőkből és a hot rod kultúrából fejlődött ki. Wally Parks 1951-ben megalapította az NHRA-t a szabályozott versenyek szervezése és a biztonsági normák támogatása céljából. A kijelölt pályák és műszaki osztályok segítettek az informális versenyeket elismert sporttá alakítani."
+      ],
+      "rules": [
+        "A járművek meghatározott hosszúságú egyenes pályán versenyeznek gyorsulásban. Az időmérés rögzíti a teljesítményt és az adott kategória szabályai szerint határozza meg az eredményt. A versenyeket jóváhagyott pályákon kell rendezni."
+      ],
+      "timeline": [
+        [
+          "1951",
+          "Az NHRA megalapítása"
+        ]
+      ],
+      "sources": [
+        [
+          "NHRA — History",
+          "https://www.nhra.com/nhra-101/nhra-history"
+        ]
+      ]
+    }
+  },
+  "Endurance racing": {
+    "hu": {
+      "title": "Hosszú távú autóversenyzés",
+      "date": "1923 (Le Mans-i mérföldkő)",
+      "place": "Le Mans, Franciaország",
+      "overview": [
+        "A hosszú távú versenyek a tartós teljesítményt és a műszaki megbízhatóságot teszik próbára, nem csupán a sebességet. Az első Le Mans-i 24 órás versenyt 1923. május 26–27-én rendezték. Idővel ez az esemény és a kapcsolódó bajnokságok elősegítették a járművek tartósságának, hatékonyságának és a csapatstratégiának a fejlődését."
+      ],
+      "rules": [
+        "A csapatok meghatározott idő alatt a lehető legnagyobb távolságot igyekeznek megtenni az osztály szabályai szerint. Az eredményt a pilótacserék, a bokszkiállások, a megbízhatóság és a verseny lebonyolítása befolyásolja."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Az első Le Mans-i 24 órás verseny"
+        ]
+      ],
+      "sources": [
+        [
+          "24 Hours of Le Mans — Race history",
+          "https://www.24h-lemans.com/en/news/everything-you-need-to-know-about-the-24-hours-of-le-mans-54421"
+        ]
+      ]
+    }
+  },
+  "Trials riding": {
+    "hu": {
+      "title": "Motoros triál",
+      "date": "1964 (nemzetközi verseny); 1975 (világbajnokság)",
+      "place": "Európa, különösen Nagy-Britannia",
+      "overview": [
+        "A motoros triál a gépek megbízhatóságát és a nehéz terepen történő motorirányítást vizsgáló korai próbákból fejlődött ki. A nemzetközi verseny 1964-ben jött létre, később Európa-bajnoksággá vált. A világbajnoki státusz 1975-ben következett."
+      ],
+      "rules": [
+        "A motorosok kijelölt akadályszakaszokat teljesítenek, a sebesség helyett az egyensúlyra és az irányításra összpontosítva. A hibákért, például a talaj lábbal történő érintéséért a vonatkozó szabályok szerint büntetőpont jár."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "A nemzetközi verseny létrehozása"
+        ],
+        [
+          "1975",
+          "FIM-világbajnokság"
+        ]
+      ],
+      "sources": [
+        [
+          "FIM — Brief history of the Trial World Championship",
+          "https://www.fim-moto.com/en/news/news-detail/article/a-brief-history-of-the-fim-trial-world-championship"
+        ]
+      ]
+    }
   }
 }
