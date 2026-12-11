@@ -4400,5 +4400,1143 @@
         ]
       ]
     }
+  },
+  "Kayaking": {
+    "da": {
+      "title": "Kajakroning",
+      "date": "Traditionel oprindelse i Arktis; 1866 (klubhistorisk milepæl)",
+      "place": "Arktiske områder; London, Storbritannien (1866)",
+      "overview": [
+        "Kajakker har dybe rødder hos Arktis' oprindelige folk, herunder inuitter. Fritidsroning i Europa i 1800-tallet førte til klubdannelse; Royal Canoe Club blev grundlagt i London i 1866. Moderne kajakroning omfatter tur-, hav- og konkurrenceroning."
+      ],
+      "rules": [
+        "Kajakken drives frem med en dobbeltbladet pagaj. Fritids- og konkurrenceformer varierer betydeligt; træning, flydeudstyr og passende forhold er vigtige."
+      ],
+      "timeline": [
+        [
+          "1866",
+          "Royal Canoe Club grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "FISU",
+          "https://www.fisu.net/2010/08/27/2010-wuc-canoe-sprint-update-first-competitions/"
+        ]
+      ]
+    }
+  },
+  "Sailing": {
+    "da": {
+      "title": "Sejlsport",
+      "date": "1900",
+      "place": "Paris, Frankrig (olympisk debut)",
+      "overview": [
+        "Sejlsport udviklede sig fra praktisk navigation og kapsejlads med lystbåde. Olympiske konkurrencer begyndte i 1900, og et internationalt forbund blev oprettet i Paris i 1907. Bådtyper og konkurrenceklasser har ændret sig betydeligt."
+      ],
+      "rules": [
+        "Besætninger udnytter vindkraft til at sejle en afmærket bane. Flåde- og matchrace bruger forskellige pointsystemer; vejr og taktik er afgørende."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisk debut"
+        ],
+        [
+          "1907",
+          "Internationalt forbund oprettes"
+        ]
+      ],
+      "sources": [
+        [
+          "World Sailing",
+          "https://www.sailing.org/inside-world-sailing/organisation/history/"
+        ]
+      ]
+    }
+  },
+  "Stand-up paddleboarding": {
+    "da": {
+      "title": "Stand up paddle (SUP)",
+      "date": "2012 (milepæl: verdensmesterskab)",
+      "place": "Hawaii og international udvikling",
+      "overview": [
+        "At stå på et bræt og padle har fortilfælde i flere kulturer. Moderne SUP forbindes især med hawaiiansk surfkultur og udviklede sig til kapsejlads og bølgesurfing. ISA afholdt sit første VM i 2012."
+      ],
+      "rules": [
+        "Udøverne står på et bræt og bruger en pagaj. I kapløb tæller hastigheden, mens SUP-surfing bedømmes på bølgeridning. Flydeudstyr og passende forhold er vigtige."
+      ],
+      "timeline": [
+        [
+          "2012",
+          "Første ISA-verdensmesterskab"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA",
+          "https://isasurf.org/standup-paddle/"
+        ]
+      ]
+    }
+  },
+  "Water skiing": {
+    "da": {
+      "title": "Vandski",
+      "date": "1922",
+      "place": "Lake Pepin, Minnesota, USA",
+      "overview": [
+        "Ralph Samuelson var pioner inden for moderne vandski i Minnesota i 1922. Opvisninger gjorde aktiviteten populær i de følgende årtier, og organiserede konkurrencer udviklede sig sideløbende med fritidssejlads i motorbåde."
+      ],
+      "rules": [
+        "En båd trækker en udøver på særlige ski. Traditionelle konkurrencediscipliner omfatter slalom, tricks og hop med forskellige bedømmelsesregler. Egnede farvande og kvalificeret opsyn er afgørende."
+      ],
+      "timeline": [
+        [
+          "1922",
+          "Samuelson demonstrerer vandski"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Wakeboarding": {
+    "da": {
+      "title": "Wakeboard",
+      "date": "1985 (udviklingsmilepæl)",
+      "place": "Californien, USA",
+      "overview": [
+        "Wakeboarding kombinerede inspiration fra surfing og vandski. Tony Finn udviklede Skurfer i 1985, et vigtigt skridt i udviklingen af moderne brætter. Senere udstyrsændringer og konkurrencer etablerede disciplinen."
+      ],
+      "rules": [
+        "Udøverne står på et bræt og trækkes af en båd eller et kabelsystem. Dommerbedømte konkurrencer vurderer kontrollerede tricks og udførelse. Sikkerhedsudstyr og anlæg med opsyn er vigtige."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Skurfer udvikles"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Water Ski & Wake Sports",
+          "https://www.usawaterski.org/about-us"
+        ]
+      ]
+    }
+  },
+  "Finswimming": {
+    "da": {
+      "title": "Finnesvømning",
+      "date": "1967 (milepæl: europamesterskab)",
+      "place": "Angera, Italien",
+      "overview": [
+        "Finnesvømning udviklede sig sammen med undervandssport og forbedringer af svømmefinner. Et europamesterskab i undervandsaktiviteter i 1967 omfattede finnesvømning. Særskilte europamesterskaber i finnesvømning fulgte i 1969."
+      ],
+      "rules": [
+        "Udøverne konkurrerer med finner eller monofinne i bassin og åbent vand. Reglerne varierer efter disciplin. Undervandskonkurrencer kræver kvalificeret sikkerhedsopsyn."
+      ],
+      "timeline": [
+        [
+          "1967",
+          "Europamesterskab i undervandsaktiviteter"
+        ],
+        [
+          "1969",
+          "Særskilt europamesterskab i finnesvømning"
+        ]
+      ],
+      "sources": [
+        [
+          "CMAS-medlemsforbund",
+          "https://www.cmas.by/sport.php?id=4&lang=en"
+        ]
+      ]
+    }
+  },
+  "Dragon boat racing": {
+    "da": {
+      "title": "Dragebådsroning",
+      "date": "Gamle kinesiske traditioner; 1991 (IDBF)",
+      "place": "Kina; Hongkong (internationalt forbund)",
+      "overview": [
+        "Dragebådsroning har gamle kinesiske festivaltraditioner, der forbindes med mindet om Qu Yuan. Moderne internationale konkurrencer udviklede sig i det 20. århundrede. IDBF blev grundlagt i Hongkong i 1991."
+      ],
+      "rules": [
+        "Besætninger padler lange både i koordineret rytme med en trommeslager og en styrmand. Distancer og besætningsstørrelser afhænger af klassen."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "IDBF grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "IDBF",
+          "https://www.dragonboat.sport/about-us/history-culture/"
+        ]
+      ]
+    }
+  },
+  "Rafting": {
+    "da": {
+      "title": "Rafting",
+      "date": "Slutningen af 1980'erne (international konkurrencemilepæl)",
+      "place": "International udvikling",
+      "overview": [
+        "Transport på flåder er ældre end moderne fritidssport på strømfyldt vand. Oppustelige både udvidede mulighederne for fritidssejlads på floder, og internationale raftingkonkurrencer opstod sidst i 1980'erne. IRF's kongres godkendte formelle standarder for guideuddannelse i 1998."
+      ],
+      "rules": [
+        "Besætninger padler oppustelige flåder på floder. Konkurrenceformer omfatter sprint, slalom og nedstrømsløb. Kvalificerede guider, egnet udstyr og sikkerhedsplanlægning er afgørende."
+      ],
+      "timeline": [
+        [
+          "Slutningen af 1980'erne",
+          "Tidlige internationale arrangementer"
+        ],
+        [
+          "1998",
+          "IRF's guideuddannelsessystem godkendes"
+        ]
+      ],
+      "sources": [
+        [
+          "International Rafting Federation",
+          "https://internationalrafting.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Squash": {
+    "da": {
+      "title": "Squash",
+      "date": "Omkring 1830",
+      "place": "Harrow School, England",
+      "overview": [
+        "Squash udviklede sig fra det ældre ketsjerspil rackets på Harrow School. En blødere bold gav anderledes tilbagespring og fremmede en særskilt spillestil. I 1967 blev et internationalt forbund dannet til at organisere sporten."
+      ],
+      "rules": [
+        "Spillerne skiftes til at slå bolden mod frontvæggen inden for banens grænser. Bolden må ramme andre vægge og skal returneres før andet gulvopspring. Moderne regler giver point efter hver duel."
+      ],
+      "timeline": [
+        [
+          "Omkring 1830",
+          "Tidlig udvikling på Harrow"
+        ],
+        [
+          "1967",
+          "Internationalt forbund oprettes"
+        ]
+      ],
+      "sources": [
+        [
+          "England Squash",
+          "https://www.englandsquash.com/about-us/history-of-squash"
+        ]
+      ]
+    }
+  },
+  "Padel": {
+    "da": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexico",
+      "overview": [
+        "Enrique Corcuera byggede i 1969 en lukket bane i Acapulco, hvilket markerede begyndelsen på moderne padel. Spillet bredte sig til Spanien og andre lande. En professionel verdensturné blev etableret i 2005."
+      ],
+      "rules": [
+        "Padel spilles normalt som double med massive ketsjere på en lukket bane. Væggene indgår i spillet efter særlige regler, og pointtællingen bygger på tennis."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera skaber den moderne bane"
+        ],
+        [
+          "2005",
+          "Padel Pro Tour etableres"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "da": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, USA",
+      "overview": [
+        "Joel Pritchard, Bill Bell og Barney McCallum udviklede pickleball i 1965 som et familiespil. Det kombinerer elementer fra flere ketsjersportsgrene og fik senere standardiserede regler og organiserede turneringer."
+      ],
+      "rules": [
+        "Single- eller doublespillere bruger massive bat og en perforeret bold på en lille bane. Reglen om to opspring og en zone ved nettet, hvor flugtning ikke er tilladt, adskiller spillet fra andre sportsgrene."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Spillet skabes på Bainbridge Island"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "da": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, USA",
+      "overview": [
+        "Joe Sobek udviklede i 1950 en kort ketsjer med strenge for at skabe et nyt indendørs banespil. International organisering fulgte i 1979."
+      ],
+      "rules": [
+        "Spillerne skiftes til at slå bolden mod frontvæggen før dens andet gulvopspring."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Ketsjeren udvikles"
+        ],
+        [
+          "1979",
+          "Internationalt forbund grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "da": {
+      "title": "Lawn bowls (plænebowls)",
+      "date": "Middelalderen; moderne organisering i 1800-tallet",
+      "place": "De Britiske Øer",
+      "overview": [
+        "Lawn bowls udviklede sig fra traditionelle europæiske kuglespil. Britiske klubber bidrog til at bevare og standardisere det moderne plænespil i 1800-tallet."
+      ],
+      "rules": [
+        "Spillerne ruller asymmetriske kugler mod en lille målkugle kaldet jack. Der gives point for nærhed til målkuglen."
+      ],
+      "timeline": [
+        [
+          "1800-tallet",
+          "Moderne kluborganisering"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "da": {
+      "title": "Skihop",
+      "date": "1800-tallet; 1924 (OL)",
+      "place": "Norge; Chamonix, Frankrig (1924)",
+      "overview": [
+        "Skihop udviklede sig i Norge fra traditionelle skiløb og organiserede hopkonkurrencer. Disciplinen kom på programmet ved de første olympiske vinterlege i 1924. Udstyr, bakkernes udformning og bedømmelse udviklede sig gennem det 20. århundrede."
+      ],
+      "rules": [
+        "Resultater kombinerer hoplængde og stil med kompensationsregler i relevante konkurrencer. Udøverne konkurrerer på særlige skihopbakker."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympisk debut"
+        ],
+        [
+          "2014",
+          "Kvindernes olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "da": {
+      "title": "Nordisk kombination",
+      "date": "1924 (olympisk debut)",
+      "place": "Norge; Chamonix, Frankrig",
+      "overview": [
+        "Nordisk kombination opstod fra skandinaviske skikonkurrencer, der afprøvede både hop og udholdenhed. Den var med ved de første olympiske vinterlege i 1924. Moderne formater kombinerer resultater fra to forskellige discipliner."
+      ],
+      "rules": [
+        "Udøverne konkurrerer i skihop og langrend. I jagtstartsformater påvirker pointene fra skihop startorden og tidsforskelle."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "da": {
+      "title": "Freestyleski",
+      "date": "1960'erne–1970'erne; 1992 (olympisk medaljedebut)",
+      "place": "Nordamerika; Albertville, Frankrig (1992)",
+      "overview": [
+        "Freestyleski voksede frem af kreativt skiløb og akrobatiske konkurrencer i Nordamerika og Europa. Pukkelpist blev olympisk medaljedisciplin i 1992, og skihop med akrobatik (aerials) fulgte i 1994. Senere formater udvidede sporten."
+      ],
+      "rules": [
+        "Pukkelpist, aerials, skicross og freeski anvender forskellige kombinationer af tidtagning, dommerbedømmelse og placering i løbet."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Pukkelpists olympiske medaljedebut"
+        ],
+        [
+          "1994",
+          "Aerials' olympiske debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "da": {
+      "title": "Shorttrack",
+      "date": "1992 (olympisk medaljedebut)",
+      "place": "Nordamerika; Albertville, Frankrig",
+      "overview": [
+        "Shorttrack udviklede sig gennem indendørs skøjteløb med fællesstart, især i Nordamerika. Internationale konkurrencer voksede i det 20. århundrede. Disciplinen blev olympisk medaljesport i 1992."
+      ],
+      "rules": [
+        "Skøjteløbere konkurrerer sammen på en kort oval isbane. Individuelle løb og stafetter kræver fart, positionering og overholdelse af kontaktregler."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympisk medaljedebut"
+        ],
+        [
+          "2022",
+          "Blandet stafet får olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "da": {
+      "title": "Skeleton",
+      "date": "1928 (olympisk debut)",
+      "place": "St. Moritz, Schweiz",
+      "overview": [
+        "Skeleton udviklede sig fra kælkekonkurrencer i de schweiziske alper. Disciplinen var med ved vinter-OL i St. Moritz i 1928 og 1948 og vendte tilbage til programmet i 2002."
+      ],
+      "rules": [
+        "Udøverne kører ned ad en kølet isbane liggende på maven med hovedet først på en specialkælk. De samlede køretider afgør resultatet."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Olympisk debut"
+        ],
+        [
+          "2002",
+          "Olympisk tilbagevenden"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "da": {
+      "title": "Kælkesport (luge)",
+      "date": "1800-tallet; 1964 (olympisk debut)",
+      "place": "Europas alpeområder; Innsbruck, Østrig",
+      "overview": [
+        "Kælkesport udviklede sig fra traditionel kælkning og organiserede løb i Alperne. Det internationale forbund FIL blev grundlagt i 1957, og sporten kom på vinter-OL-programmet i 1964."
+      ],
+      "rules": [
+        "Udøverne kører ned ad en specialbygget bane på en kælk med fødderne først. Resultatet afhænger af den samlede tid for de foreskrevne gennemløb."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "FIL grundlægges"
+        ],
+        [
+          "1964",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "da": {
+      "title": "Skibjergbestigning",
+      "date": "1900-tallet (organiserede konkurrencer)",
+      "place": "De europæiske alper",
+      "overview": [
+        "Skibjergbestigning udviklede sig fra praktisk vinterfærdsel i bjergene og alpine skiture. Organiserede udholdenhedsløb og international styring bidrog til at etablere konkurrenceformater."
+      ],
+      "rules": [
+        "Udøverne går op og kører ned ad bjergbaner på særlige ski, med enkelte strækninger til fods. Konkurrenceformater varierer; lavine- og bjergsikkerhed er afgørende."
+      ],
+      "timeline": [
+        [
+          "1900-tallet",
+          "Organiserede løb udvikles"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "da": {
+      "title": "Isklatring",
+      "date": "1900-tallet",
+      "place": "Alpeområder; international udvikling",
+      "overview": [
+        "Isklatring udviklede sig fra bjergbestigning på gletsjere og frosne vandfald. Specialudstyr og kunstige konkurrencestativer bidrog til at etablere sportslige formater. UIAA organiserer internationale isklatrekonkurrencer."
+      ],
+      "rules": [
+        "I lead bedømmes fremdriften på en rute, mens speed sammenligner gennemførelsestider. Specialiseret træning og kontrollerede sikringssystemer er afgørende."
+      ],
+      "timeline": [
+        [
+          "1900-tallet",
+          "Konkurrencedisciplinen udvikles"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "da": {
+      "title": "Bandy",
+      "date": "1891 (engelsk kodificering)",
+      "place": "England; Nordeuropa",
+      "overview": [
+        "Bandy udviklede sig fra tidligere spil med stok og bold på is. Engelske regler blev kodificeret i 1891, mens sporten især slog igennem i Norden. Det internationale forbund blev grundlagt i 1955."
+      ],
+      "rules": [
+        "Hold med elleve spillere løber på skøjter på en stor isbane og bruger stokke til at føre bolden i modstanderens mål."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Engelske regler kodificeres"
+        ],
+        [
+          "1955",
+          "Internationalt forbund grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "da": {
+      "title": "Inline-rulleskøjteløb",
+      "date": "1980'erne (moderne popularisering)",
+      "place": "Minnesota, USA; tidligere europæiske modeller",
+      "overview": [
+        "Inline-rulleskøjter fandtes før det 20. århundrede, men moderne modeller blev populære gennem Olson-brødrenes forbedringer i 1980'erne. Fritidsløb udviklede sig sideløbende med hastighedsløb og kunstneriske discipliner."
+      ],
+      "rules": [
+        "Udøverne bruger støvler med hjul placeret på én række. Hastighedsløb, kunstnerisk og aggressivt rulleskøjteløb har forskellige konkurrenceregler."
+      ],
+      "timeline": [
+        [
+          "1980'erne",
+          "Udvikling af moderne inline-rulleskøjter"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO – Inline-rulleskøjteløb",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "da": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, USA",
+      "overview": [
+        "Roller derby begyndte som et kommercielt udholdenhedsshow på rulleskøjter, promoveret af Leo Seltzer i 1935. Det udviklede sig til en kontaktholdsport. En græsrodsbevægelse i begyndelsen af det 21. århundrede gjorde konkurrencer på flade baner populære."
+      ],
+      "rules": [
+        "Hold løber på rulleskøjter på en oval bane. Udpegede pointscorere får point ved lovligt at passere modstandere, mens blokkere hjælper deres holdkammerater inden for kontaktreglerne."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Tidlig begivenhed i Chicago"
+        ],
+        [
+          "2005",
+          "WFTDA antager sit nuværende navn"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne – Historisk kronologi",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "da": {
+      "title": "Canyoning",
+      "date": "1970'erne (organiseret fritidsudvikling)",
+      "place": "Spanien og Frankrig",
+      "overview": [
+        "Udforskning af kløfter har ældre rødder i geografi og bjergbestigning. I 1970'erne begyndte bjergguider og grotteinstruktører at organisere canyoning som fritidsaktivitet i Sierra de Guara og de sydfranske alper."
+      ],
+      "rules": [
+        "Deltagerne bevæger sig gennem naturlige kløfter ved vandring, svømning og kontrollerede rebteknikker. Der findes ikke et universelt konkurrenceformat. Professionel vejledning og vurdering af vand- og vejrfarer er afgørende."
+      ],
+      "timeline": [
+        [
+          "1970'erne",
+          "Organiseret canyoning som fritidsaktivitet udvikles"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG – Canyoningens historie",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "da": {
+      "title": "Dressur",
+      "date": "1912 (olympisk debut)",
+      "place": "Europæiske ridetraditioner; Stockholm, Sverige",
+      "overview": [
+        "Dressur udviklede sig fra klassisk ridekunst og kavaleritræning. Den kom på OL-programmet i 1912. FEI blev oprettet i 1921 for at organisere international ridesport."
+      ],
+      "rules": [
+        "Hest og rytter udfører foreskrevne bevægelser. Dommere vurderer præcision, balance og harmoni; hestens velfærd er grundlæggende."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisk debut"
+        ],
+        [
+          "1921",
+          "FEI oprettes"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI – Olympisk historie",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "da": {
+      "title": "Ridebanespringning",
+      "date": "1900 (tidlige olympiske springkonkurrencer)",
+      "place": "Europa; Paris, Frankrig",
+      "overview": [
+        "Ridebanespringning voksede frem af konkurrencer med forhindringer til hest. Springkonkurrencer fandt sted ved OL i Paris i 1900, og disciplinen blev fast olympisk konkurrence fra 1912. Det første FEI-verdensmesterskab i springning blev afholdt i Paris i 1953."
+      ],
+      "rules": [
+        "Hest og rytter gennemfører en forhindringsbane. Strafpoint og tid afgør resultaterne efter det gældende format."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Tidlige olympiske springkonkurrencer"
+        ],
+        [
+          "1953",
+          "Første FEI-verdensmesterskab i springning"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI – Verdensmesterskaber",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "da": {
+      "title": "Military (feltridning)",
+      "date": "1912",
+      "place": "Stockholm, Sverige",
+      "overview": [
+        "Military opstod fra militære prøver af hestes og rytteres alsidighed og udholdenhed. Den olympiske debut fandt sted i 1912. Den moderne konkurrence udviklede sig til tre komplementære faser."
+      ],
+      "rules": [
+        "Dressur, terrænridning og ridebanespringning afprøver forskellige færdigheder. Strafpoint lægges sammen på tværs af faserne, og dyrlægekontroller og velfærdsregler beskytter hestene."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI – Militarys historie",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "da": {
+      "title": "Polo",
+      "date": "Oldtidsoprindelse; nøjagtig dato usikker",
+      "place": "Asien; senere international udvikling",
+      "overview": [
+        "Polo voksede frem af gamle asiatiske boldspil til hest. Den præcise oprindelse er usikker. Moderne klubpolo bredte sig gennem Indien og Storbritannien i 1800-tallet og udviklede sig derefter internationalt."
+      ],
+      "rules": [
+        "I udendørs polo bruger to hold med fire ryttere køller til at føre en bold i modstanderens mål. Kampene opdeles i perioder kaldet chukkas."
+      ],
+      "timeline": [
+        [
+          "1800-tallet",
+          "Moderne klubpolo udbredes"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo – Historie",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "da": {
+      "title": "Hestevæddeløb",
+      "date": "Oldtidsoprindelse; 1700-tallet (britisk udvikling)",
+      "place": "Gamle traditioner verden over; Storbritannien",
+      "overview": [
+        "Hestevæddeløb har gamle forløbere i mange samfund. Organiserede væddeløb blev en vigtig del af britisk sportskultur i 1700-tallet med stadig mere formaliserede regler og løbsarrangementer."
+      ],
+      "rules": [
+        "Heste konkurrerer over en fastlagt distance, og rækkefølgen ved målstregen afgør resultatet. Fladløb og forhindringsløb har særskilte regler. Dyrlægetilsyn og dyrevelfærd er afgørende."
+      ],
+      "timeline": [
+        [
+          "1700-tallet",
+          "Organiserede britiske væddeløb udbredes"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press – Hestevæddeløbets historie",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "da": {
+      "title": "Voltigering",
+      "date": "1920 (olympisk milepæl); 1983 (FEI-anerkendelse)",
+      "place": "Europa; Antwerpen, Belgien (1920)",
+      "overview": [
+        "Voltigering udviklede sig fra gymnastiske øvelser på hesteryg og ridetraditioner. En beslægtet voltigeringskonkurrence fandt sted ved OL i Antwerpen i 1920. FEI anerkendte moderne voltigering i 1983."
+      ],
+      "rules": [
+        "Enkeltpersoner eller hold udfører gymnastiske øvelser på en hest, der bevæger sig i en cirkel under en longeførers kontrol. Bedømmelsen omfatter udførelse, kunstnerisk præstation og hestens bevægelse."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympisk voltigeringskonkurrence"
+        ],
+        [
+          "1983",
+          "FEI anerkender disciplinen"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press – Ridesportens historie",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "da": {
+      "title": "Distanceridning",
+      "date": "1982 (FEI-anerkendelse)",
+      "place": "International udvikling",
+      "overview": [
+        "Langdistanceridning har rødder i transport og militær færdsel. Moderne distanceridningskonkurrencer udviklede sig som regulerede prøver af udholdenhed. FEI anerkendte disciplinen i 1982."
+      ],
+      "rules": [
+        "Hest og rytter gennemfører en fastlagt langdistancebane. Dyrlægekontroller vurderer, om hesten er i stand til at fortsætte. Sluttiden tæller kun sammen med overholdelse af velfærds- og konkurrenceregler."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "FEI anerkender disciplinen"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press – Ridesportens historie",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "da": {
+      "title": "Skak",
+      "date": "1924 (FIDE grundlægges)",
+      "place": "Indien og Asien (tidlige rødder); Paris, Frankrig (1924)",
+      "overview": [
+        "Skak udviklede sig fra tidligere asiatiske brætspil og fik meget af sin moderne form i Europa i slutningen af 1400-tallet. Det internationale forbund FIDE blev grundlagt i Paris i 1924."
+      ],
+      "rules": [
+        "To spillere flytter brikker efter forskellige regler på et bræt med 64 felter. Målet er skakmat; partier kan også ende remis."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "FIDE grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "da": {
+      "title": "Go",
+      "date": "Oldtidsoprindelse; 1982 (IGF)",
+      "place": "Kina; senere Japan, Korea og resten af verden",
+      "overview": [
+        "Go opstod i det gamle Kina og udviklede særegne traditioner i hele Østasien. Den præcise opfindelsesdato kendes ikke. International Go Federation blev dannet i Tokyo i 1982."
+      ],
+      "rules": [
+        "Spillerne skiftes til at placere sorte og hvide sten på et gitter, normalt 19 gange 19. Målet er at kontrollere territorium og erobre modstanderens sten efter de gældende pointregler."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "IGF dannes i Tokyo"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "da": {
+      "title": "E-sport",
+      "date": "1972 (tidlig dokumenteret turnering)",
+      "place": "Stanford University, Californien, USA",
+      "overview": [
+        "En tidlig dokumenteret videospilsturnering fandt sted på Stanford den 19. oktober 1972 med spillet Spacewar! Arkadekonkurrencer, netværksforbundne computere og online multiplayerspil dannede senere grundlag for professionelle ligaer og internationale konkurrencer."
+      ],
+      "rules": [
+        "Enkeltpersoner eller hold konkurrerer i videospil efter spillets specifikke regler. Fairplay, kontrol mod snyd, turneringsformater og spillernes trivsel er vigtige."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Spacewar-turnering på Stanford"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "da": {
+      "title": "Breaking",
+      "date": "1970'erne",
+      "place": "Bronx, New York, USA",
+      "overview": [
+        "Breaking udviklede sig i Bronx som en del af hiphopkulturen, formet af musik, dansemiljøer og kreative dansebattles. Organiserede internationale konkurrencer fulgte. Disciplinen fik olympisk debut i Paris i 2024."
+      ],
+      "rules": [
+        "Danserne konkurrerer i battles, improviserer til musik og viser teknik, originalitet, musikalitet og udførelse. Bedømmelsessystemerne varierer fra konkurrence til konkurrence."
+      ],
+      "timeline": [
+        [
+          "1970'erne",
+          "Breaking opstår"
+        ],
+        [
+          "2024",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "da": {
+      "title": "Sportsdans",
+      "date": "1900-tallet",
+      "place": "Europa; international udvikling",
+      "overview": [
+        "Konkurrencepræget selskabsdans udviklede sig gennem danseskoler, klubber og internationale arrangementer i det 20. århundrede. Internationale organisationer samlede regler og bedømmelse og udviklede sig efterhånden til World DanceSport Federation."
+      ],
+      "rules": [
+        "Par eller grupper danser til musik. Standard- og latindanse har særlige stilarter; dommerne vurderer timing, teknik, koordination og præsentation."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Tidlig tv-transmitteret konkurrence i Tyskland"
+        ],
+        [
+          "2012",
+          "WDSF-navnet antages"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF – Historie",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "da": {
+      "title": "Kunstflyvning",
+      "date": "1960 (første verdensmesterskab)",
+      "place": "Bratislava, Tjekkoslovakiet (1960)",
+      "overview": [
+        "Kunstflyvning udviklede sig fra tidlige flyveopvisninger og organiseret præcisionsflyvning. FAI afholdt sit første verdensmesterskab i kunstflyvning i Bratislava i 1960. Kunstflyvning med motorfly og svævefly udviklede særskilte konkurrencekategorier."
+      ],
+      "rules": [
+        "Piloter udfører foreskrevne eller frit sammensatte serier af flyvefigurer i reguleret luftrum. Dommerne vurderer præcision og udførelse. Professionel uddannelse og flyvesikkerhedskrav er afgørende."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Første FAI-verdensmesterskab"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI – Kunstflyvning",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "da": {
+      "title": "Flyvæddeløb",
+      "date": "1909 (tidlig international milepæl)",
+      "place": "Reims, Frankrig",
+      "overview": [
+        "Flyvæddeløb opstod kort efter motorflyvningens begyndelse. Det store flyvestævne ved Reims i 1909 omfattede hastighedskonkurrencer. Senere arrangementer fremmede forbedringer af flyenes ydeevne og specialiserede racerfly."
+      ],
+      "rules": [
+        "Fly konkurrerer på afmærkede baner eller mod uret efter arrangementets regler. Flyvecertifikater, kontrolleret luftrum og sikkerhedsopsyn er grundlæggende."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Flyvestævnet i Reims"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "da": {
+      "title": "Discgolf",
+      "date": "1976 (PDGA grundlægges)",
+      "place": "USA",
+      "overview": [
+        "Discgolf udviklede sig fra fritidsspil, hvor flyvende discs kastes mod mål. Organiserede turneringer opstod i 1970'erne sammen med særlige mål og baner. Professional Disc Golf Association blev oprettet i 1976."
+      ],
+      "rules": [
+        "Spillerne kaster discs mod bestemte kurve og forsøger at gennemføre hvert hul med så få kast som muligt. Den laveste samlede score vinder normalt."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "PDGA grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA – Historie",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "da": {
+      "title": "Tovtrækning",
+      "date": "1900 (olympisk debut)",
+      "place": "Gamle traditioner verden over; Paris, Frankrig (1900)",
+      "overview": [
+        "Tovtrækning har gamle traditioner i mange kulturer. Disciplinen var på OL-programmet fra 1900 til og med 1920. Tug of War International Federation blev grundlagt i London i 1960."
+      ],
+      "rules": [
+        "Hold trækker i hver sin ende af et tov for at flytte en markeret del forbi en fastlagt linje. Konkurrencer bruger vægtklasser, fastlagte holdstørrelser og sikkerhedsregler."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympisk debut"
+        ],
+        [
+          "1920",
+          "Sidste olympiske deltagelse"
+        ],
+        [
+          "1960",
+          "TWIF grundlægges"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia – Tovtrækning",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "da": {
+      "title": "Trampolinspring",
+      "date": "1964 (første verdensmesterskaber)",
+      "place": "London, Storbritannien (1964)",
+      "overview": [
+        "Trampolinspring er et andet navn for trampolingymnastik og ikke en selvstændig sport adskilt fra katalogposten Trampoline. De første verdensmesterskaber blev afholdt i London i 1964. Den internationale organisering blev indlemmet i FIG i 1998, efterfulgt af olympiske konkurrencer i 2000."
+      ],
+      "rules": [
+        "Udøverne udfører kontrollerede luftøvelser på en trampolin. Den bredere konkurrencefamilie omfatter individuel og synkron trampolin, dobbelt minitrampolin og tumbling. Specialiseret opsyn er afgørende."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Første verdensmesterskaber"
+        ],
+        [
+          "1998",
+          "Indlemmelse i FIG"
+        ],
+        [
+          "2000",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics – Trampolinsportens historie",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
