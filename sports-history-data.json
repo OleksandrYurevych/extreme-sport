@@ -39117,6 +39117,60 @@
           "https://inside.floorball.sport/our-sport/floorball-history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Floorball",
+      "date": "Anni 1970; 1986 (IFF)",
+      "place": "Svezia",
+      "overview": [
+        "Il floorball moderno si sviluppò in Svezia negli anni Settanta, con bastoni leggeri e una pallina di plastica. Svezia, Finlandia e Svizzera fondarono la federazione internazionale IFF nel 1986. I campionati mondiali seguirono negli anni Novanta."
+      ],
+      "rules": [
+        "Le squadre giocano al coperto con cinque giocatori di movimento e un portiere ciascuna. Si usano bastoni per segnare con una pallina di plastica perforata."
+      ],
+      "timeline": [
+        [
+          "Anni 1970",
+          "Sviluppo del gioco moderno"
+        ],
+        [
+          "1986",
+          "Fondazione della IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Floorball",
+      "date": "Década de 1970; 1986 (IFF)",
+      "place": "Suécia",
+      "overview": [
+        "O floorball moderno desenvolveu-se na Suécia na década de 1970, com tacos leves e uma bola de plástico. Suécia, Finlândia e Suíça fundaram a federação internacional IFF em 1986. Os campeonatos mundiais seguiram-se na década de 1990."
+      ],
+      "rules": [
+        "As equipas jogam em recinto coberto com cinco jogadores de campo e um guarda-redes de cada lado. Utilizam tacos para marcar golos com uma bola de plástico perfurada."
+      ],
+      "timeline": [
+        [
+          "Década de 1970",
+          "Desenvolvimento do jogo moderno"
+        ],
+        [
+          "1986",
+          "Fundação da IFF"
+        ]
+      ],
+      "sources": [
+        [
+          "IFF",
+          "https://inside.floorball.sport/our-sport/floorball-history/"
+        ]
+      ]
     }
   },
   "Sepak takraw": {
@@ -39349,6 +39403,60 @@
         [
           "1965",
           "Juegos SEAP y federación asiática"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Sepak takraw",
+      "date": "1965 (traguardo agonistico regionale)",
+      "place": "Sud-est asiatico",
+      "overview": [
+        "In tutto il Sud-est asiatico si svilupparono giochi tradizionali basati sui calci a palle intrecciate. Le versioni moderne con rete furono organizzate in Thailandia e Malaya negli anni Trenta. Le regole regionali e la federazione asiatica contribuirono all'inclusione del sepak takraw tra le discipline da medaglia dei Giochi SEAP del 1965."
+      ],
+      "rules": [
+        "Le squadre rinviano la palla oltre la rete usando le parti del corpo consentite, escluse mani e braccia. Nel formato regu giocano normalmente tre atleti per squadra."
+      ],
+      "timeline": [
+        [
+          "Anni 1930",
+          "Nascita delle varianti moderne organizzate"
+        ],
+        [
+          "1965",
+          "Giochi SEAP e federazione asiatica"
+        ]
+      ],
+      "sources": [
+        [
+          "STAC",
+          "https://www.sepaktakraw.ca/international-sepak-takraw-history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Sepak takraw",
+      "date": "1965 (marco competitivo regional)",
+      "place": "Sudeste Asiático",
+      "overview": [
+        "Jogos tradicionais de pontapés em bolas entrançadas desenvolveram-se por todo o Sudeste Asiático. As versões modernas com rede foram organizadas na Tailândia e na Malaia na década de 1930. As regras regionais e a federação asiática ajudaram a estabelecer o sepak takraw como modalidade com medalhas nos Jogos SEAP de 1965."
+      ],
+      "rules": [
+        "As equipas devolvem a bola por cima da rede usando as partes permitidas do corpo, excluindo mãos e braços. O formato regu utiliza normalmente três jogadores por equipa."
+      ],
+      "timeline": [
+        [
+          "Década de 1930",
+          "Surgimento das variantes modernas organizadas"
+        ],
+        [
+          "1965",
+          "Jogos SEAP e federação asiática"
         ]
       ],
       "sources": [
@@ -39597,6 +39705,60 @@
           "https://oca.asia/sports/info/14/75/"
         ]
       ]
+    },
+    "it": {
+      "title": "Kabaddi",
+      "date": "XX secolo (organizzazione moderna); 1990 (Giochi asiatici)",
+      "place": "Asia meridionale, soprattutto India",
+      "overview": [
+        "Il kabaddi deriva da competizioni tradizionali a squadre dell'Asia meridionale. Organizzazioni nazionali e regole scritte favorirono lo sviluppo delle gare moderne. Entrò nei Giochi asiatici nel 1990 e l'organizzazione internazionale si ampliò con la prima Coppa del Mondo a Mumbai nel 2004."
+      ],
+      "rules": [
+        "Nel formato standard un attaccante entra nella metà campo avversaria per toccare i difensori e tornare in sicurezza secondo le regole. I difensori cercano di fermarlo. Le squadre alternano le incursioni e accumulano punti."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Disciplina da medaglia ai Giochi asiatici"
+        ],
+        [
+          "2004",
+          "Coppa del Mondo e traguardo della federazione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Kabaddi",
+      "date": "Século XX (organização moderna); 1990 (Jogos Asiáticos)",
+      "place": "Sul da Ásia, sobretudo Índia",
+      "overview": [
+        "O kabaddi surgiu de competições tradicionais de equipas do Sul da Ásia. Organizações nacionais e regras escritas ajudaram a desenvolver a competição moderna. Entrou nos Jogos Asiáticos em 1990 e a organização internacional expandiu-se com a primeira Taça do Mundo em Mumbai, em 2004."
+      ],
+      "rules": [
+        "No formato padrão, um atacante entra na metade adversária para tocar nos defensores e regressar em segurança segundo as regras. Os defensores tentam detê-lo. As equipas alternam as incursões e acumulam pontos."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Modalidade com medalhas nos Jogos Asiáticos"
+        ],
+        [
+          "2004",
+          "Taça do Mundo e marco da federação internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympic Council of Asia",
+          "https://oca.asia/sports/info/14/75/"
+        ]
+      ]
     }
   },
   "Australian rules football": {
@@ -39829,6 +39991,60 @@
         [
           "1859",
           "Primeras reglas oficiales"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Football australiano",
+      "date": "1859 (regole scritte)",
+      "place": "Melbourne, Australia",
+      "overview": [
+        "Le prime partite a Melbourne nel 1858 precedettero le regole ufficiali scritte nel maggio 1859. Il gioco si sviluppò come una disciplina australiana distinta attraverso club e leghe regionali. In seguito la competizione nazionale riunì squadre provenienti da tutto il paese."
+      ],
+      "rules": [
+        "I giocatori muovono una palla ovale con calci o passaggi effettuati col pugno. Una presa pulita dopo un calcio valido può conferire un mark. I goal e i behind valgono punteggi diversi."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Prime partite documentate"
+        ],
+        [
+          "1859",
+          "Prime regole ufficiali"
+        ]
+      ],
+      "sources": [
+        [
+          "AFL",
+          "https://www.afl.com.au/news/133990/when-australian-football-was-born-these-were-the-first-10-rules"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Futebol australiano",
+      "date": "1859 (regras escritas)",
+      "place": "Melbourne, Austrália",
+      "overview": [
+        "Os primeiros jogos em Melbourne, em 1858, antecederam as regras oficiais escritas em maio de 1859. O jogo evoluiu para uma modalidade australiana distinta através de clubes e ligas regionais. Mais tarde, a competição nacional reuniu equipas de todo o país."
+      ],
+      "rules": [
+        "Os jogadores deslocam uma bola oval com pontapés ou passes executados com o punho. Uma receção limpa de um pontapé elegível pode conferir um mark. Os goals e os behinds têm valores diferentes."
+      ],
+      "timeline": [
+        [
+          "1858",
+          "Primeiros jogos registados"
+        ],
+        [
+          "1859",
+          "Primeiras regras oficiais"
         ]
       ],
       "sources": [
@@ -40077,6 +40293,60 @@
           "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
         ]
       ]
+    },
+    "it": {
+      "title": "Calcio gaelico",
+      "date": "1884–1885 (codificazione moderna)",
+      "place": "Irlanda",
+      "overview": [
+        "I giochi tradizionali irlandesi con la palla precedettero la disciplina moderna. La fondazione della Gaelic Athletic Association a Thurles nel 1884 favorì la conservazione e l'organizzazione dei passatempi nazionali. Le regole scritte durante l'inverno seguente contribuirono a stabilire competizioni comuni tra club."
+      ],
+      "rules": [
+        "Le squadre muovono una palla rotonda tramite calci, trasporti e passaggi con la mano consentiti. Si può segnare sopra la traversa o nella porta secondo il regolamento della competizione."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Fondazione della GAA"
+        ],
+        [
+          "1885",
+          "Prima codificazione"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Futebol gaélico",
+      "date": "1884–1885 (codificação moderna)",
+      "place": "Irlanda",
+      "overview": [
+        "Os jogos tradicionais irlandeses de futebol antecederam a modalidade moderna. A fundação da Gaelic Athletic Association em Thurles, em 1884, apoiou a preservação e organização dos passatempos nacionais. As regras escritas no inverno seguinte ajudaram a estabelecer competições comuns entre clubes."
+      ],
+      "rules": [
+        "As equipas deslocam uma bola redonda através de pontapés, transporte e passes manuais permitidos. A pontuação pode ser obtida acima da barra transversal ou dentro da baliza, segundo as regras da competição."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Fundação da GAA"
+        ],
+        [
+          "1885",
+          "Primeira codificação"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/football-history-and-evolution"
+        ]
+      ]
     }
   },
   "Hurling": {
@@ -40309,6 +40579,60 @@
         [
           "1885",
           "Primeras reglas formales"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Hurling",
+      "date": "Antiche radici irlandesi; 1884 (organizzazione moderna)",
+      "place": "Irlanda",
+      "overview": [
+        "L'hurling ha radici profonde nella cultura irlandese, con testimonianze storiche di diverse forme locali. Nel XIX secolo gli sforzi per rilanciare il gioco portarono all'organizzazione dei club. La fondazione della GAA nel 1884 e le successive regole formali contribuirono a trasformare le tradizioni regionali nello sport nazionale moderno."
+      ],
+      "rules": [
+        "I giocatori usano un bastone di legno, detto hurley, per colpire una piccola palla chiamata sliotar. Si segna nella porta o sopra la traversa; nelle gare organizzate sono obbligatori caschi protettivi."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Fondazione della GAA"
+        ],
+        [
+          "1885",
+          "Prime regole formali"
+        ]
+      ],
+      "sources": [
+        [
+          "GAA",
+          "https://www.gaa.ie/my-gaa/getting-involved/hurling-history-and-evolution"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Hurling",
+      "date": "Raízes irlandesas antigas; 1884 (organização moderna)",
+      "place": "Irlanda",
+      "overview": [
+        "O hurling tem raízes profundas na cultura irlandesa, com registos históricos de diferentes formas locais. No século XIX, os esforços para revitalizar o jogo conduziram à organização de clubes. A fundação da GAA em 1884 e as regras formais posteriores ajudaram a transformar as tradições regionais no desporto nacional moderno."
+      ],
+      "rules": [
+        "Os jogadores usam um taco de madeira chamado hurley para bater numa pequena bola denominada sliotar. Marca-se dentro da baliza ou acima da barra transversal; os capacetes de proteção são obrigatórios nas competições organizadas."
+      ],
+      "timeline": [
+        [
+          "1884",
+          "Fundação da GAA"
+        ],
+        [
+          "1885",
+          "Primeiras regras formais"
         ]
       ],
       "sources": [
@@ -40557,6 +40881,60 @@
           "https://wfdf.sport/history/history-of-ultimate/"
         ]
       ]
+    },
+    "it": {
+      "title": "Ultimate",
+      "date": "1968 (prima partita conosciuta)",
+      "place": "Maplewood, New Jersey, Stati Uniti",
+      "overview": [
+        "Gli studenti della Columbia High School svilupparono un gioco di squadra con un disco volante alla fine degli anni Sessanta. La prima partita conosciuta si svolse nel 1968. Le squadre universitarie e poi i campionati internazionali ampliarono la partecipazione, sottolineando la responsabilità dei giocatori e il fair play."
+      ],
+      "rules": [
+        "Le squadre segnano ricevendo il disco nella zona di meta avversaria. Chi possiede il disco non può correre con esso. Lo Spirit of the Game valorizza il fair play e l'autoarbitraggio."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Prima partita conosciuta"
+        ],
+        [
+          "1986",
+          "Mondiali per nazionali patrocinati dalla WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Ultimate",
+      "date": "1968 (primeiro jogo conhecido)",
+      "place": "Maplewood, Nova Jérsia, Estados Unidos",
+      "overview": [
+        "Estudantes da Columbia High School desenvolveram um jogo coletivo com disco voador no final da década de 1960. O primeiro jogo conhecido ocorreu em 1968. As equipas universitárias e, posteriormente, os campeonatos internacionais alargaram a participação, com ênfase na responsabilidade dos jogadores e no jogo limpo."
+      ],
+      "rules": [
+        "As equipas pontuam ao receber o disco na zona de finalização adversária. O jogador que possui o disco não pode correr com ele. O Spirit of the Game valoriza o jogo limpo e a autoarbitragem."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Primeiro jogo conhecido"
+        ],
+        [
+          "1986",
+          "Campeonatos mundiais de seleções patrocinados pela WFDF"
+        ]
+      ],
+      "sources": [
+        [
+          "WFDF",
+          "https://wfdf.sport/history/history-of-ultimate/"
+        ]
+      ]
     }
   },
   "Greco-Roman wrestling": {
@@ -40789,6 +41167,60 @@
         [
           "1908",
           "Regreso permanente al programa olímpico"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Lotta greco-romana",
+      "date": "XIX secolo; 1896 (debutto olimpico)",
+      "place": "Europa continentale; Atene, Grecia (1896)",
+      "overview": [
+        "Nonostante il nome, lo stile greco-romano moderno nacque dalle tradizioni europee di lotta, anziché riprodurre direttamente le gare antiche. Comparve alle prime Olimpiadi moderne nel 1896 e tornò definitivamente nel programma nel 1908."
+      ],
+      "rules": [
+        "I lottatori cercano di vincere per schienamento o ai punti. Sono vietate le prese sotto la cintura e l'uso attivo delle gambe contro l'avversario."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Debutto olimpico moderno"
+        ],
+        [
+          "1908",
+          "Ritorno olimpico definitivo"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/articles/wrestling-101-origins-and-facts-about-greco-roman-wrestling"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Luta greco-romana",
+      "date": "Século XIX; 1896 (estreia olímpica)",
+      "place": "Europa continental; Atenas, Grécia (1896)",
+      "overview": [
+        "Apesar do nome, o estilo greco-romano moderno surgiu de tradições europeias de luta, em vez de reproduzir diretamente as competições antigas. Esteve presente nos primeiros Jogos Olímpicos modernos em 1896 e regressou definitivamente ao programa em 1908."
+      ],
+      "rules": [
+        "Os lutadores procuram vencer por assentamento dos ombros ou por pontos. As técnicas abaixo da cintura e o uso ativo das pernas contra o adversário são proibidos neste estilo."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Estreia olímpica moderna"
+        ],
+        [
+          "1908",
+          "Regresso olímpico definitivo"
         ]
       ],
       "sources": [
@@ -41037,6 +41469,60 @@
           "https://uww.org/about-uww/history-wrestling-uww"
         ]
       ]
+    },
+    "it": {
+      "title": "Lotta libera",
+      "date": "1904 (debutto olimpico)",
+      "place": "Gran Bretagna e Nord America; St. Louis, Stati Uniti (1904)",
+      "overview": [
+        "La lotta libera moderna si sviluppò da varie tradizioni di lotta, soprattutto il catch wrestling in Gran Bretagna e Nord America. Comparve alle Olimpiadi di St. Louis nel 1904. Le regole internazionali distinsero poi la lotta libera da quella greco-romana; la lotta libera femminile entrò alle Olimpiadi nel 2004."
+      ],
+      "rules": [
+        "I lottatori segnano punti mediante proiezioni controllate, esposizione della schiena e altre azioni consentite, oppure vincono per schienamento. A differenza della greco-romana, la lotta libera permette attacchi che coinvolgono le gambe secondo le regole."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Debutto olimpico maschile"
+        ],
+        [
+          "2004",
+          "Debutto olimpico femminile"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Luta livre olímpica",
+      "date": "1904 (estreia olímpica)",
+      "place": "Grã-Bretanha e América do Norte; St. Louis, Estados Unidos (1904)",
+      "overview": [
+        "A luta livre moderna desenvolveu-se a partir de várias tradições de combate agarrado, especialmente o catch wrestling na Grã-Bretanha e na América do Norte. Surgiu nos Jogos Olímpicos de St. Louis em 1904. As regras internacionais distinguiram posteriormente a luta livre da greco-romana; a luta livre feminina entrou nos Jogos em 2004."
+      ],
+      "rules": [
+        "Os lutadores pontuam através de quedas controladas, exposição das costas e outras ações permitidas, ou vencem por assentamento dos ombros. Ao contrário da greco-romana, a luta livre permite ataques que envolvem as pernas segundo as regras."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Estreia olímpica masculina"
+        ],
+        [
+          "2004",
+          "Estreia olímpica feminina"
+        ]
+      ],
+      "sources": [
+        [
+          "UWW",
+          "https://uww.org/about-uww/history-wrestling-uww"
+        ]
+      ]
     }
   },
   "Kendo": {
@@ -41269,6 +41755,60 @@
         [
           "1970",
           "FIK y primeros campeonatos mundiales"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Kendo",
+      "date": "1952 (federazione del dopoguerra); 1970 (federazione internazionale)",
+      "place": "Giappone",
+      "overview": [
+        "Il kendo si evolse dalle scuole giapponesi di scherma. L'allenamento con spade di bambù e armature protettive si sviluppò nel corso dei secoli. La federazione giapponese di kendo fu fondata nel 1952, favorendo la rinascita del dopoguerra; nel 1970 seguirono la federazione internazionale e i primi mondiali."
+      ],
+      "rules": [
+        "I praticanti gareggiano con spade di bambù e armature protettive, cercando colpi validi secondo rigorose regole sportive. Etichetta, disciplina e pratica controllata sono centrali nella tradizione."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Fondazione della federazione giapponese"
+        ],
+        [
+          "1970",
+          "FIK e primi campionati mondiali"
+        ]
+      ],
+      "sources": [
+        [
+          "FIK",
+          "https://www.kendo-fik.org/kendo/kendo-history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Kendo",
+      "date": "1952 (federação do pós-guerra); 1970 (federação internacional)",
+      "place": "Japão",
+      "overview": [
+        "O kendo evoluiu das escolas japonesas de esgrima. O treino com espadas de bambu e armaduras de proteção desenvolveu-se ao longo de séculos. A federação japonesa de kendo foi fundada em 1952, apoiando a revitalização do pós-guerra; em 1970 seguiram-se a federação internacional e os primeiros campeonatos mundiais."
+      ],
+      "rules": [
+        "Os praticantes competem com espadas de bambu e armaduras de proteção, procurando golpes válidos segundo regras desportivas rigorosas. Etiqueta, disciplina e prática controlada são centrais nesta tradição."
+      ],
+      "timeline": [
+        [
+          "1952",
+          "Fundação da federação japonesa"
+        ],
+        [
+          "1970",
+          "FIK e primeiros campeonatos mundiais"
         ]
       ],
       "sources": [
@@ -41517,6 +42057,60 @@
           "https://iwuf.org/en/sport-wushu/"
         ]
       ]
+    },
+    "it": {
+      "title": "Wushu",
+      "date": "Antiche radici cinesi; 1990 (federazione internazionale)",
+      "place": "Cina",
+      "overview": [
+        "Il wushu comprende diverse arti marziali cinesi con una lunga storia di allenamento fisico, pratica culturale ed esibizione. Nel XX secolo si svilupparono forme agonistiche standardizzate. Nel 1985 si tenne a Xi'an un torneo internazionale a inviti e nel 1990 fu fondata la IWUF."
+      ],
+      "rules": [
+        "Il wushu sportivo moderno comprende il taolu, sequenze valutate dai giudici, e il sanda, combattimento regolamentato. Requisiti tecnici, punteggi e norme di sicurezza differiscono tra le discipline."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Torneo internazionale a inviti a Xi'an"
+        ],
+        [
+          "1990",
+          "Fondazione della IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Wushu",
+      "date": "Raízes chinesas antigas; 1990 (federação internacional)",
+      "place": "China",
+      "overview": [
+        "O wushu abrange diversas artes marciais chinesas com uma longa história de treino físico, prática cultural e exibição. Durante o século XX desenvolveram-se formas competitivas padronizadas. Um torneio internacional por convite realizou-se em Xi'an em 1985, e a IWUF foi fundada em 1990."
+      ],
+      "rules": [
+        "O wushu desportivo moderno inclui o taolu, rotinas avaliadas por juízes, e o sanda, combate regulamentado. Os requisitos técnicos, a pontuação e as normas de segurança diferem entre estas disciplinas."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Torneio internacional por convite em Xi'an"
+        ],
+        [
+          "1990",
+          "Fundação da IWUF"
+        ]
+      ],
+      "sources": [
+        [
+          "IWUF",
+          "https://iwuf.org/en/sport-wushu/"
+        ]
+      ]
     }
   },
   "Savate": {
@@ -41713,6 +42307,52 @@
         [
           "1985",
           "Fundación de la federación internacional"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Savate",
+      "date": "XIX secolo",
+      "place": "Francia",
+      "overview": [
+        "La boxe francese si evolse dalle tradizioni popolari francesi di combattimento e dalle scuole di pugilato del XIX secolo. L'organizzazione internazionale seguì con la creazione di una federazione nel 1985."
+      ],
+      "rules": [
+        "Gli incontri sportivi prevedono pugni e calci regolamentati, equipaggiamento protettivo e categorie di peso. L'assaut privilegia il contatto controllato; il combat ammette un contatto più intenso secondo le regole."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Fondazione della federazione internazionale"
+        ]
+      ],
+      "sources": [
+        [
+          "FISav",
+          "https://www.fisav.sport/en/page/our-history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Savate",
+      "date": "Século XIX",
+      "place": "França",
+      "overview": [
+        "O boxe francês evoluiu das tradições populares francesas de combate e das escolas de boxe do século XIX. A organização internacional seguiu-se com a criação de uma federação em 1985."
+      ],
+      "rules": [
+        "Os combates desportivos utilizam socos e pontapés regulamentados, equipamento de proteção e categorias de peso. O assaut privilegia o contacto controlado; o combat permite um contacto mais intenso segundo as regras."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Fundação da federação internacional"
         ]
       ],
       "sources": [
@@ -41925,6 +42565,52 @@
           "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
         ]
       ]
+    },
+    "it": {
+      "title": "Capoeira",
+      "date": "Epoca coloniale; 2014 (riconoscimento UNESCO)",
+      "place": "Brasile",
+      "overview": [
+        "La capoeira si sviluppò tra le comunità afro-brasiliane, combinando espressione marziale, musica, movimento e identità culturale. La data esatta delle origini è incerta. Nel 2014 l'UNESCO iscrisse la roda di capoeira nella propria lista."
+      ],
+      "rules": [
+        "I partecipanti interagiscono in un cerchio chiamato roda, accompagnati da musica e canto. Gli stili e i formati agonistici variano; la pratica culturale non si limita allo sport."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Iscrizione UNESCO della roda di capoeira"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Capoeira",
+      "date": "Época colonial; 2014 (reconhecimento da UNESCO)",
+      "place": "Brasil",
+      "overview": [
+        "A capoeira desenvolveu-se entre as comunidades afro-brasileiras, combinando expressão marcial, música, movimento e identidade cultural. A data exata da sua origem é incerta. Em 2014, a UNESCO inscreveu a roda de capoeira na sua lista."
+      ],
+      "rules": [
+        "Os participantes interagem num círculo denominado roda, acompanhados de música e canto. Os estilos e formatos competitivos variam; a prática cultural não se limita ao desporto."
+      ],
+      "timeline": [
+        [
+          "2014",
+          "Inscrição da roda de capoeira pela UNESCO"
+        ]
+      ],
+      "sources": [
+        [
+          "UNESCO",
+          "https://ich.unesco.org/en/RL/roda-of-capoeira-00892"
+        ]
+      ]
     }
   },
   "Pankration": {
@@ -42121,6 +42807,52 @@
         [
           "648 a. C.",
           "Debut en los Juegos Olímpicos antiguos"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Pancrazio",
+      "date": "648 a.C.",
+      "place": "Olimpia, Grecia antica",
+      "overview": [
+        "Il pancrazio antico univa lotta e pugilato ed entrò nelle celebrazioni olimpiche nel 648 a.C. Le riproposizioni sportive moderne sono distinte dalla gara antica e adottano norme di sicurezza contemporanee."
+      ],
+      "rules": [
+        "I formati moderni combinano colpi e tecniche di lotta regolamentati. Le regole variano secondo l'organizzazione; le pratiche antiche non costituiscono standard di sicurezza moderni."
+      ],
+      "timeline": [
+        [
+          "648 a.C.",
+          "Debutto alle Olimpiadi antiche"
+        ]
+      ],
+      "sources": [
+        [
+          "Greek Ministry of Culture",
+          "https://olympicgames.culture.gov.gr/en/agonismata/pagkratio/index.html"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Pancrácio",
+      "date": "648 a.C.",
+      "place": "Olímpia, Grécia Antiga",
+      "overview": [
+        "O pancrácio antigo combinava luta e pugilismo e entrou nas celebrações olímpicas em 648 a.C. As recriações desportivas modernas distinguem-se da competição antiga e utilizam normas de segurança contemporâneas."
+      ],
+      "rules": [
+        "Os formatos modernos combinam golpes e técnicas de luta regulamentados. As regras variam consoante a organização; as práticas antigas não constituem normas modernas de segurança."
+      ],
+      "timeline": [
+        [
+          "648 a.C.",
+          "Estreia nos Jogos Olímpicos antigos"
         ]
       ],
       "sources": [
@@ -42333,6 +43065,52 @@
           "https://aikikai.or.jp/eng/aikido/history/"
         ]
       ]
+    },
+    "it": {
+      "title": "Aikido",
+      "date": "XX secolo",
+      "place": "Giappone",
+      "overview": [
+        "Morihei Ueshiba sviluppò l'aikido a partire dalle tradizioni marziali giapponesi e dalla propria filosofia dell'armonia. Il dojo Kobukan aprì nel 1931. L'arte si diffuse poi a livello internazionale attraverso scuole e associazioni."
+      ],
+      "rules": [
+        "Molte scuole privilegiano la pratica cooperativa, l'equilibrio, il movimento controllato e l'etichetta rispetto alla competizione. Alcuni stili prevedono formati agonistici."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Fondazione del dojo Kobukan"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Aikido",
+      "date": "Século XX",
+      "place": "Japão",
+      "overview": [
+        "Morihei Ueshiba desenvolveu o aikido a partir das tradições marciais japonesas e da sua filosofia de harmonia. O dojo Kobukan abriu em 1931. A arte difundiu-se posteriormente a nível internacional através de escolas e associações."
+      ],
+      "rules": [
+        "Muitas escolas privilegiam a prática cooperativa, o equilíbrio, o movimento controlado e a etiqueta em vez da competição. Alguns estilos possuem formatos competitivos."
+      ],
+      "timeline": [
+        [
+          "1931",
+          "Fundação do dojo Kobukan"
+        ]
+      ],
+      "sources": [
+        [
+          "Aikikai",
+          "https://aikikai.or.jp/eng/aikido/history/"
+        ]
+      ]
     }
   },
   "Krav maga": {
@@ -42529,6 +43307,52 @@
         [
           "Década de 1960",
           "Expansión a la enseñanza civil"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Krav maga",
+      "date": "Metà del XX secolo",
+      "place": "Europa centrale e Israele",
+      "overview": [
+        "Imi Lichtenfeld ebbe un ruolo centrale nello sviluppo del Krav Maga, attingendo alla propria esperienza nell'allenamento fisico e nell'autodifesa. Il sistema si sviluppò in Israele e si estese successivamente all'insegnamento civile."
+      ],
+      "rules": [
+        "Il Krav Maga è principalmente un sistema di autodifesa piuttosto che uno sport agonistico standardizzato. I programmi variano secondo le scuole; l'allenamento supervisionato privilegia la sicurezza e la prevenzione dei conflitti inutili."
+      ],
+      "timeline": [
+        [
+          "Anni 1960",
+          "Estensione all'insegnamento civile"
+        ]
+      ],
+      "sources": [
+        [
+          "KAMI",
+          "https://kami.org.il/en/history-of-krav-maga/"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Krav maga",
+      "date": "Meados do século XX",
+      "place": "Europa Central e Israel",
+      "overview": [
+        "Imi Lichtenfeld desempenhou um papel central no desenvolvimento do Krav Maga, recorrendo à sua experiência de treino físico e autodefesa. O sistema desenvolveu-se em Israel e expandiu-se posteriormente para o ensino civil."
+      ],
+      "rules": [
+        "O Krav Maga é sobretudo um sistema de autodefesa, não um desporto competitivo padronizado. Os currículos variam entre escolas; o treino supervisionado privilegia a segurança e a prevenção de conflitos desnecessários."
+      ],
+      "timeline": [
+        [
+          "Década de 1960",
+          "Expansão para o ensino civil"
         ]
       ],
       "sources": [
@@ -42777,6 +43601,60 @@
           "https://www.swisscheer.ch/history"
         ]
       ]
+    },
+    "it": {
+      "title": "Cheerleading",
+      "date": "1898 (primo traguardo organizzativo)",
+      "place": "Minnesota, Stati Uniti",
+      "overview": [
+        "Il cheerleading organizzato si sviluppò attorno agli sport universitari statunitensi. L'Università del Minnesota è associata a un importante evento iniziale nel 1898. Le esibizioni agonistiche si svilupparono poi come sport autonomo; la ICU fu fondata nel 2004."
+      ],
+      "rules": [
+        "Le squadre eseguono sequenze coordinate comprendenti salti, danza, acrobazie a terra ed elementi di gruppo regolamentati. I criteri di giudizio e sicurezza variano a seconda della divisione."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Traguardo del Minnesota"
+        ],
+        [
+          "2004",
+          "Fondazione della ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Cheerleading",
+      "date": "1898 (marco organizativo inicial)",
+      "place": "Minnesota, Estados Unidos",
+      "overview": [
+        "O cheerleading organizado desenvolveu-se em torno do desporto universitário norte-americano. A Universidade do Minnesota está associada a um importante acontecimento inicial em 1898. As rotinas competitivas evoluíram depois para um desporto independente; a ICU foi fundada em 2004."
+      ],
+      "rules": [
+        "As equipas executam rotinas coordenadas que incluem saltos, dança, acrobacias de solo e elementos coletivos regulamentados. Os critérios de avaliação e segurança variam conforme a divisão."
+      ],
+      "timeline": [
+        [
+          "1898",
+          "Marco do Minnesota"
+        ],
+        [
+          "2004",
+          "Fundação da ICU"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss Cheer Association",
+          "https://www.swisscheer.ch/history"
+        ]
+      ]
     }
   },
   "Open water swimming": {
@@ -43009,6 +43887,60 @@
         [
           "2008",
           "Debut olímpico del maratón de natación"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Nuoto in acque libere",
+      "date": "1991 (traguardo dei campionati mondiali)",
+      "place": "Sviluppo internazionale",
+      "overview": [
+        "Le gare di nuoto nei fiumi, nei laghi e nei mari hanno una lunga storia. Il nuoto in acque libere entrò nei campionati mondiali delle discipline acquatiche nel 1991. La maratona olimpica di nuoto di 10 km debuttò a Pechino nel 2008."
+      ],
+      "rules": [
+        "I nuotatori completano percorsi segnalati in acque naturali. Orientamento, resistenza e condizioni ambientali influenzano la prestazione; è essenziale un servizio di soccorso organizzato."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Campionati mondiali"
+        ],
+        [
+          "2008",
+          "Debutto olimpico della maratona di nuoto"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Natação em águas abertas",
+      "date": "1991 (marco dos campeonatos mundiais)",
+      "place": "Desenvolvimento internacional",
+      "overview": [
+        "As provas de natação em rios, lagos e mares têm uma longa história. A natação em águas abertas entrou nos campeonatos mundiais de desportos aquáticos em 1991. A maratona olímpica de natação de 10 km estreou-se em Pequim em 2008."
+      ],
+      "rules": [
+        "Os nadadores completam percursos assinalados em águas naturais. A navegação, a resistência e as condições ambientais influenciam o desempenho; o apoio organizado de salvamento é essencial."
+      ],
+      "timeline": [
+        [
+          "1991",
+          "Campeonatos mundiais"
+        ],
+        [
+          "2008",
+          "Estreia olímpica da maratona de natação"
         ]
       ],
       "sources": [
@@ -43285,6 +44217,68 @@
         [
           "1938",
           "Primeros campeonatos mundiales"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Canoa velocità",
+      "date": "1936 (debutto olimpico con medaglie)",
+      "place": "Europa; Berlino, Germania (1936)",
+      "overview": [
+        "La canoa agonistica in acque piatte si sviluppò da tradizioni più antiche di canoa e kayak. L'organizzazione internazionale iniziò nel 1924, le gare olimpiche con medaglie seguirono nel 1936 e i primi campionati mondiali si svolsero in Svezia nel 1938."
+      ],
+      "rules": [
+        "Gli atleti gareggiano in corsie designate su acque piatte. Le pagaie da kayak hanno due pale, quelle da canoa velocità una sola; classi di imbarcazione e distanze variano."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Fondazione della federazione internazionale"
+        ],
+        [
+          "1936",
+          "Debutto olimpico con medaglie"
+        ],
+        [
+          "1938",
+          "Primi campionati mondiali"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/news/international-canoe-federation-celebrates-100th-birthday"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Canoagem de velocidade",
+      "date": "1936 (estreia olímpica com medalhas)",
+      "place": "Europa; Berlim, Alemanha (1936)",
+      "overview": [
+        "A canoagem competitiva em águas calmas desenvolveu-se a partir de tradições mais antigas de canoa e caiaque. A organização internacional começou em 1924, as provas olímpicas com medalhas seguiram-se em 1936 e os primeiros campeonatos mundiais realizaram-se na Suécia em 1938."
+      ],
+      "rules": [
+        "Os atletas competem em pistas designadas em águas calmas. As pagaias de caiaque têm duas pás, enquanto as de canoa de velocidade têm uma; as classes de embarcação e as distâncias variam."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Fundação da federação internacional"
+        ],
+        [
+          "1936",
+          "Estreia olímpica com medalhas"
+        ],
+        [
+          "1938",
+          "Primeiros campeonatos mundiais"
         ]
       ],
       "sources": [
@@ -43597,6 +44591,76 @@
         [
           "1992",
           "Regreso olímpico permanente"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    },
+    "it": {
+      "title": "Canoa slalom",
+      "date": "1933",
+      "place": "Svizzera",
+      "overview": [
+        "La canoa slalom nacque in Svizzera come alternativa estiva allo slalom sciistico e si sviluppò come disciplina in acque mosse. I mondiali iniziarono nel 1949. Comparve alle Olimpiadi del 1972 e tornò definitivamente nel 1992."
+      ],
+      "rules": [
+        "I canoisti attraversano una sequenza di porte su un percorso in acqua corrente. Il tempo e le penalità determinano i risultati. Sono importanti strutture dedicate e personale di sicurezza addestrato."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Prime competizioni"
+        ],
+        [
+          "1949",
+          "Campionati mondiali"
+        ],
+        [
+          "1972",
+          "Debutto olimpico"
+        ],
+        [
+          "1992",
+          "Ritorno olimpico definitivo"
+        ]
+      ],
+      "sources": [
+        [
+          "ICF",
+          "https://www.canoeicf.com/olympic-canoe-slalom-history"
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Canoagem slalom",
+      "date": "1933",
+      "place": "Suíça",
+      "overview": [
+        "A canoagem slalom surgiu na Suíça como alternativa de verão ao slalom de esqui e desenvolveu-se como disciplina de águas bravas. Os campeonatos mundiais começaram em 1949. Esteve nos Jogos Olímpicos de 1972 e regressou definitivamente em 1992."
+      ],
+      "rules": [
+        "Os canoístas atravessam uma sequência de portas num percurso de água corrente. O tempo e as penalizações determinam os resultados. Instalações dedicadas e pessoal de segurança treinado são importantes."
+      ],
+      "timeline": [
+        [
+          "1933",
+          "Primeiras competições"
+        ],
+        [
+          "1949",
+          "Campeonatos mundiais"
+        ],
+        [
+          "1972",
+          "Estreia olímpica"
+        ],
+        [
+          "1992",
+          "Regresso olímpico definitivo"
         ]
       ],
       "sources": [
