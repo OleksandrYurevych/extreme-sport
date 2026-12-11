@@ -2710,5 +2710,949 @@
         ]
       ]
     }
+  },
+  "High jump": {
+    "az": {
+      "title": "Hündürlüyə tullanma",
+      "date": "XIX əsrin əvvəlləri; 1896 (Olimpiada)",
+      "place": "Şotlandiya; Afina, Yunanıstan (1896)",
+      "overview": [
+        "Hündürlüyə tullanma yarışları XIX əsrin əvvəllərində Şotlandiyada populyar idi. Kişilərin yarışı 1896-cı ildə, qadınlarınkı 1928-ci ildə müasir Olimpiya oyunlarına daxil edildi. Fosberi-flop texnikası 1968-ci il Olimpiadasında dünya şöhrəti qazanaraq idmanın texnikasını dəyişdi."
+      ],
+      "rules": [
+        "İdmançılar üfüqi plankadan keçmək üçün bir ayaqla təkan alırlar. Ardıcıl üç uğursuz cəhd yarışçını mübarizədən kənarlaşdırır; ən böyük etibarlı hündürlük əsas nəticədir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Kişilərin Olimpiya debütü"
+        ],
+        [
+          "1928",
+          "Qadınların Olimpiya debütü"
+        ],
+        [
+          "1968",
+          "Fosberi-flop beynəlxalq miqyasda populyarlaşır"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — High jump",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "az": {
+      "title": "Üçtəkanla tullanma",
+      "date": "1896 (Olimpiya debütü)",
+      "place": "Afina, Yunanıstan; Avropanın qədim tullanma ənənələri",
+      "overview": [
+        "Üçtəkanla tullanmanın kökləri ənənəvi tullanma yarışlarına gedib çıxır. 1896-cı il Olimpiadasında hərəkət ardıcıllığı müasir növdən fərqlənirdi. Sıçrayış, addım və tullanma ardıcıllığı 1908-ci ildə standartlaşdırıldı. Qadınların üçtəkanla tullanması 1996-cı ildə Olimpiya növünə çevrildi."
+      ],
+      "rules": [
+        "İdmançılar quma enməzdən əvvəl ardıcıl sıçrayış, addım və tullanma yerinə yetirirlər. Ən yaxşı etibarlı məsafə nəticəni müəyyən edir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olimpiya debütü"
+        ],
+        [
+          "1908",
+          "Müasir ardıcıllıq standartlaşdırılır"
+        ],
+        [
+          "1996",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Triple jump",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "az": {
+      "title": "Şüvüllə tullanma",
+      "date": "1896 (müasir Olimpiya mərhələsi)",
+      "place": "Avropa və Şimali Amerika; Afina, Yunanıstan (1896)",
+      "overview": [
+        "Tarixən şüvüllər təbii maneələri keçmək üçün istifadə olunurdu. Şüvüllə hündürlüyə tullanma müasir atletika növünə çevrilərək 1896-cı il Olimpiadasında yer aldı. Sərt şüvüllərdən elastik kompozit şüvüllərə keçid idmanı dəyişdirdi. Qadınların yarışı 2000-ci ildə Olimpiadaya daxil edildi."
+      ],
+      "rules": [
+        "İdmançılar üfüqi plankadan keçmək və qoruyucu döşəyə enmək üçün xüsusi şüvüldən istifadə edirlər. Ən böyük etibarlı hündürlük əsas nəticədir. Xüsusi təlim və avadanlıq vacibdir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Kişilərin Olimpiya debütü"
+        ],
+        [
+          "2000",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Pole vault",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "az": {
+      "title": "Nüvəitələmə",
+      "date": "XIX əsr (müasir inkişaf); 1896 (Olimpiada)",
+      "place": "Şotlandiya; Afina, Yunanıstan (1896)",
+      "overview": [
+        "Daş itələmə yarışlarının qədim sələfləri var. Müasir nüvəitələmə qismən Şotlandiyanın Highland Games yarışlarından inkişaf etdi; iştirakçılar xəttin arxasından ağır əşyaları itələyirdilər. Kişilərin növü 1896-cı, qadınlarınkı 1948-ci il Olimpiadasında yer aldı."
+      ],
+      "rules": [
+        "İdmançılar işarələnmiş dairə daxilində ağır kürəni çiyin səviyyəsindən itələyirlər. Ən uzaq etibarlı nəticə qalib gəlir. Avadanlıq və dairə qaydaları hər dərəcə üçün standartlaşdırılıb."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Kişilərin Olimpiya debütü"
+        ],
+        [
+          "1948",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Shot put",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
+  },
+  "Discus throw": {
+    "az": {
+      "title": "Diskatma",
+      "date": "Qədim Yunanıstan; 1896 (müasir Olimpiya mərhələsi)",
+      "place": "Qədim Yunanıstan; Afina, Yunanıstan (1896)",
+      "overview": [
+        "Diskatma qədim Yunanıstan pentatlonunun bir hissəsi idi. Növ 1896-cı ildə ilk müasir Olimpiya oyunlarında bərpa edildi, hərçənd bugünkü avadanlıq və texnika qədim variantlardan fərqlənir. Qadınların diskatması 1928-ci ildə qadınlar üçün ilk Olimpiya atletika növlərindən biri oldu."
+      ],
+      "rules": [
+        "İdmançılar dairəvi aləti işarələnmiş dairədən müəyyən sektora atırlar. Ən uzaq etibarlı atış nəticəni müəyyən edir. Yarış qorunan atış sahəsində keçirilir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Kişilərin müasir Olimpiya debütü"
+        ],
+        [
+          "1928",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Discus throw",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "az": {
+      "title": "Nizəatma",
+      "date": "1908 (müasir Olimpiya debütü)",
+      "place": "Qədim Yunanıstan (tarixi köklər); London, İngiltərə (1908)",
+      "overview": [
+        "Nizəatmanın kökləri ovçuluğa və yunan pentatlonu daxil olmaqla qədim atletika yarışlarına gedib çıxır. Müasir kişi növü 1908-ci ildə Olimpiadaya daxil edildi; qadınlar 1932-ci ildə qoşuldular. Avadanlığın konstruksiyasındakı sonrakı dəyişikliklər uçuş xüsusiyyətlərinə və yarış rekordlarına təsir etdi."
+      ],
+      "rules": [
+        "İdmançılar qaçış zolağından işarələnmiş sektora standart idman nizəsini atırlar. Ən uzaq etibarlı atış qalib gəlir. Yarış sahəsində ciddi təhlükəsizlik prosedurları tətbiq olunur."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Kişilərin Olimpiya debütü"
+        ],
+        [
+          "1932",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Javelin throw",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "az": {
+      "title": "Çəkicatma",
+      "date": "1900 (Olimpiya debütü)",
+      "place": "Britaniya adaları (ənənəvi köklər); Paris, Fransa (1900)",
+      "overview": [
+        "Çəkicatma Britaniya adalarındakı ənənəvi güc yarışlarından inkişaf etdi. Daha qədim atma yarışları haqqında rəvayətlər təsdiqlənmiş yaranma tarixi kimi qəbul edilməməlidir. Müasir kişi növü 1900-cü ildə, qadın növü isə 2000-ci ildə Olimpiadaya daxil edildi."
+      ],
+      "rules": [
+        "İdman aləti metal kürə, məftil və tutacaqdan ibarətdir. İdmançılar təhlükəsizlik qəfəsi ilə qorunan atma dairəsində məsafə üzrə yarışırlar."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Kişilərin Olimpiya debütü"
+        ],
+        [
+          "2000",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Hammer throw",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "az": {
+      "title": "Onnövçülük",
+      "date": "1911 (müasir format); 1912 (Olimpiya debütü)",
+      "place": "Avropa; Stokholm, İsveç (1912)",
+      "overview": [
+        "Atletika çoxnövçülüyünün qədim sələfləri, xüsusən yunan pentatlonu var. Müasir on növdən ibarət format 1911-ci ildə yarışlarda tətbiq olundu və 1912-ci ildə Stokholm Olimpiadasına daxil edildi; Cim Torp qalib gəldi. Xal cədvəlləri müxtəlif növlərin nəticələrini müqayisə etmək üçün inkişaf etdirildi."
+      ],
+      "rules": [
+        "Açıq stadion onnövçülüyü iki gün ərzində keçirilən on qaçış, tullanma və atma növündən ibarətdir. Nəticələr xala çevrilir və ən yüksək cəmi toplayan qalib gəlir."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Müasir format üzrə yarış keçirilir"
+        ],
+        [
+          "1912",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Decathlon",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
+  },
+  "Heptathlon": {
+    "az": {
+      "title": "Yeddinövçülük",
+      "date": "1981 (qadınların ilk təsdiqlənmiş dünya rekordu); 1984 (Olimpiada)",
+      "place": "Beynəlxalq atletika; Los-Anceles, ABŞ (1984)",
+      "overview": [
+        "Qadınların açıq stadion yeddinövçülüyü əvvəlki beşnövçülükdən inkişaf etdi. IAAF tərəfindən təsdiqlənən ilk qadın dünya rekordu 1981-ci ildə qeydə alındı. Növ 1984-cü il Los-Anceles Olimpiadasında qadın beşnövçülüyünü əvəz etdi. Kişilərin qapalı məkan yeddinövçülüyü yeddi növdən ibarət ayrıca formatdır."
+      ],
+      "rules": [
+        "Qadınların açıq stadion yeddinövçülüyü iki gün ərzində sədlərlə qaçışı, hündürlüyə tullanmanı, nüvəitələməni, 200 metr qaçışı, uzunluğa tullanmanı, nizəatmanı və 800 metr qaçışı birləşdirir. Nəticələr xala çevrilərək toplanır."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Qadınların ilk təsdiqlənmiş dünya rekordu"
+        ],
+        [
+          "1984",
+          "Qadınların Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Heptathlon",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
+  },
+  "Triathlon": {
+    "az": {
+      "title": "Triatlon",
+      "date": "1974 (müasir yarış mərhələsi)",
+      "place": "San-Dieqo, Kaliforniya, ABŞ",
+      "overview": [
+        "Bir neçə ölkədə erkən çoxidmanlı dözümlülük yarışları mövcud idi. 1974-cü ildə San-Dieqoda keçirilən tədbir müasir triatlonun mühüm mərhələsi oldu. 1989-cu ildə beynəlxalq əlaqələndirmə başladı və triatlon 2000-ci ildə Sidney Olimpiadasının proqramına daxil edildi."
+      ],
+      "rules": [
+        "İdmançılar ardıcıl üzgüçülük, velosiped sürmə və qaçışı tamamlayırlar. Növlər arasındakı keçidlər yarış vaxtına daxildir. Sprint, standart və uzun məsafələrin fərqli qaydaları var."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "San-Dieqo yarışı"
+        ],
+        [
+          "1989",
+          "Beynəlxalq federasiya yaradılır"
+        ],
+        [
+          "2000",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — History",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "az": {
+      "title": "Duatlon",
+      "date": "1990 (ilk dünya çempionatı)",
+      "place": "Katedral-Siti, Kaliforniya, ABŞ",
+      "overview": [
+        "Duatlon üzgüçülük olmadan qaçış və velosiped sürməni birləşdirən çoxidmanlı format kimi inkişaf etdi. 1990-cı ildə ilk dünya çempionatı mühüm institusional mərhələ idi, 1994-cü ildə isə standart çempionat məsafəsi müəyyənləşdirildi."
+      ],
+      "rules": [
+        "İdmançılar qaçır, velosiped sürür və yenidən qaçırlar. Standart format 10 km qaçış, 40 km velosiped və 5 km qaçışdır; daha qısa və yolsuzluq formatları da var."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "İlk dünya çempionatı"
+        ],
+        [
+          "1994",
+          "Standart çempionat məsafəsi müəyyənləşdirilir"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon — Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "az": {
+      "title": "Müasir beşnövçülük",
+      "date": "1912",
+      "place": "Stokholm, İsveç",
+      "overview": [
+        "Pyer de Kuberten idmançını müxtəlif növlərdə sınaqdan keçirmək barədə qədim anlayışın müasir variantını təşviq etdi. 1912-ci il Olimpiya yarışı qılıncoynatma, atıcılıq, üzgüçülük, atçılıq və qaçışdan ibarət idi. Paris 2024 oyunlarından sonra maneəli yarış atçılığı əvəz etdi; yenilənmiş format 2025-ci ildə UIPM-in böyüklər yarışlarına daxil edildi."
+      ],
+      "rules": [
+        "Mövcud format qılıncoynatma, maneəli yarış, üzgüçülük, qaçış və lazerlə atıcılığı birləşdirir; son iki növ Laser Run-da birləşdirilib. Bütün növlərin nəticələri ümumi nəticəni müəyyən edir."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olimpiya debütü"
+        ],
+        [
+          "2024",
+          "Atçılığın daxil olduğu son Olimpiada"
+        ],
+        [
+          "2025",
+          "Böyüklər yarışlarında maneəli yarış tətbiq olunur"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM — History",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM — 2025 format",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "az": {
+      "title": "Treyl qaçışı",
+      "date": "2007 (ilk dünya çempionatı); əvvəlki ənənələr",
+      "place": "Beynəlxalq inkişaf",
+      "overview": [
+        "Təbii cığırlarda qaçış müasir idmandan əvvəl mövcud idi. Növ dağ və dözümlülük qaçışları vasitəsilə inkişaf etdi; IAU 2007-ci ildə ilk treyl dünya çempionatını təşkil etdi. ITRA 2013-cü ildə yaradıldı və idman 2015-ci ildə IAAF çərçivəsində rəsmi tanındı."
+      ],
+      "rules": [
+        "İdmançılar əsasən təbii ərazidə, çox vaxt əhəmiyyətli yüksəklik fərqləri ilə qaçırlar. Məsafə, relyef, dəstək və məcburi avadanlıq yarış qaydalarına görə fərqlənir."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "İlk treyl dünya çempionatı"
+        ],
+        [
+          "2013",
+          "ITRA yaradılır"
+        ],
+        [
+          "2015",
+          "IAAF tərəfindən tanınma"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics — Trail running",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "az": {
+      "title": "Maneəli zolaq yarışları",
+      "date": "1980–1990-cı illər (müasir yarış formatları)",
+      "place": "Beynəlxalq inkişaf; vahid mənşə yeri yoxdur",
+      "overview": [
+        "Maneəli yarışlar hərbi məşqlərdən, açıq hava oyunlarından və dözümlülük qaçışlarından qaynaqlanır. 1980–1990-cı illərin qısa macəra yarışları qurulmuş maneələri olan marşrutların yaranmasına kömək etdi. Sonralar kommersiya seriyaları iştirakı genişləndirdi və beynəlxalq təşkilatlar yarış formatlarını inkişaf etdirdilər."
+      ],
+      "rules": [
+        "Yarışçılar qaçır və tarazlığı, tutuşu, koordinasiyanı və dözümlülüyü sınaqdan keçirən maneələri aşırlar. Məsafə, cəzalar və xal sistemi yarışa görə dəyişir. Nəzarət olunan ərazilər və uyğun hazırlıq təhlükəsizlik üçün vacibdir."
+      ],
+      "timeline": [
+        [
+          "1980–1990-cı illər",
+          "Müasir maneəli yarış formatlarının inkişafı"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Sports",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "az": {
+      "title": "İdman səmti müəyyənləşdirməsi",
+      "date": "1893–1897 (sənədləşdirilmiş erkən ictimai yarışlar)",
+      "place": "Avstriya və Norveç",
+      "overview": [
+        "Xəritə ilə istiqamət müəyyənləşdirmənin qədim praktiki və hərbi kökləri var. IOF-in dərc etdiyi araşdırma Vyanada 1893-cü ildə keçirilən ictimai velosiped səmti yarışını, Osloda 1897-ci ildə keçirilən tanınmış piyada səmti yarışından əvvəlki tədbir kimi göstərir. IOF 1961-ci ildə Kopenhagendə yaradıldı."
+      ],
+      "rules": [
+        "İdmançılar xəritə və icazə verildiyi halda kompasla nəzarət məntəqələri arasında hərəkət edirlər. Bir çox formatda sürət və marşrut seçimi vacibdir; digərlərində istiqamətin dəqiqliyi önə çıxır."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Vyanada sənədləşdirilmiş velosiped səmti yarışı"
+        ],
+        [
+          "1897",
+          "Osloda ictimai piyada səmti yarışı"
+        ],
+        [
+          "1961",
+          "IOF yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF — Historical research",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF — History and archives",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  },
+  "Adventure racing": {
+    "az": {
+      "title": "Macəra yarışları",
+      "date": "1989 (müasir uzun ekspedisiya yarışları mərhələsi)",
+      "place": "Yeni Zelandiya; geniş beynəlxalq köklər",
+      "overview": [
+        "Macəra yarışları dözümlülük ekspedisiyalarından, səmti müəyyənləşdirmə və çoxidmanlı tədbirlərdən yarandı. Erkən təbiət yarışları mövcud idi, lakin 1989-cu ildə Yeni Zelandiyada başladılan Raid Gauloises müasir uzun ekspedisiya yarışlarının formatını formalaşdırmağa kömək etdi. Sonralar beynəlxalq seriyalar inkişaf etdi."
+      ],
+      "rules": [
+        "Komandalar və ya fərdlər səmti müəyyənləşdirməni müxtəlif fəaliyyətlərlə, çox vaxt dağ yürüşü, dağ velosipedi və avarçəkmə ilə birləşdirən marşrutları keçirlər. Əməkdaşlıq, dözümlülük və təhlükəsiz qərarlar vacibdir; hər tədbirin öz qaydaları var."
+      ],
+      "timeline": [
+        [
+          "1989",
+          "Raid Gauloises başlayır"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle — Adventure racing",
+          "https://worldobstacle.org/adventure-racing"
+        ]
+      ]
+    }
+  },
+  "Rhythmic gymnastics": {
+    "az": {
+      "title": "Bədii gimnastika",
+      "date": "1963 (ilk dünya çempionatı)",
+      "place": "Avropa; Budapeşt, Macarıstan (1963)",
+      "overview": [
+        "Bədii gimnastika Avropanın hərəkət təhsili, rəqs və ifadəli gimnastika ənənələrindən inkişaf etdi. Növ FIG-in tərkibində olduğu zaman ilk dünya çempionatı 1963-cü ildə Budapeştdə keçirildi. Fərdi yarışlar 1984-cü ildə, qrup yarışları 1996-cı ildə Olimpiadaya daxil edildi."
+      ],
+      "rules": [
+        "İdmançılar planlaşdırılmış hərəkətləri halqa, top, gürz və lent kimi alətlərlə birləşdirirlər. Hakimlər müvafiq qaydalara əsasən çətinliyi, artistizmi və icranı qiymətləndirirlər."
+      ],
+      "timeline": [
+        [
+          "1963",
+          "İlk dünya çempionatı"
+        ],
+        [
+          "1984",
+          "Fərdi yarışların Olimpiya debütü"
+        ],
+        [
+          "1996",
+          "Qrup yarışlarının Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/rg-history.php"
+        ]
+      ]
+    }
+  },
+  "Trampoline": {
+    "az": {
+      "title": "Batut gimnastikası",
+      "date": "XX əsr; 2000 (Olimpiya debütü)",
+      "place": "ABŞ (müasir avadanlığın inkişafı); Sidney, Avstraliya (2000)",
+      "overview": [
+        "Müasir batut gimnastikası XX əsrdə tullanma avadanlığının təkmilləşdirilməsi və mütəşəkkil akrobatika məşqləri vasitəsilə inkişaf etdi. Beynəlxalq yarışlar onu ayrıca gimnastika növünə çevirdi. Fərdi yarış 2000-ci ildə Sidney Olimpiadasına daxil edildi."
+      ],
+      "rules": [
+        "İdmançılar batutda nəzarətli hava hərəkətləri silsiləsini yerinə yetirirlər. Xal çətinliyi, icranı və növün digər göstəricilərini nəzərə alır. Sinxron batut ayrıca yarış formatıdır."
+      ],
+      "timeline": [
+        [
+          "XX əsr",
+          "Yarış batutunun inkişafı"
+        ],
+        [
+          "2000",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Olympic trampoline",
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=3187264"
+        ]
+      ]
+    }
+  },
+  "Aerobic gymnastics": {
+    "az": {
+      "title": "Aerobika gimnastikası",
+      "date": "1995 (FIG-in ilk dünya çempionatı)",
+      "place": "Beynəlxalq inkişaf; Paris, Fransa (1995)",
+      "overview": [
+        "Aerobika gimnastikası musiqi ilə məşqlərdən və yarış aerobikasından inkişaf etdi. FIG 1995-ci ildə ilk dünya çempionatını təşkil etdi və növü 1996-cı ildə rəsmi tanıdı. Bu inkişaf hakimlik və yarışlar üçün mütəşəkkil beynəlxalq sistem yaratdı."
+      ],
+      "rules": [
+        "İdmançılar musiqi ilə yüksək templi ardıcıl hərəkətlər yerinə yetirərək çətinlik, koordinasiya və bədii təqdimat elementlərini birləşdirirlər. Fərdi və qrup formatları müvafiq qaydalara əsasən qiymətləndirilir."
+      ],
+      "timeline": [
+        [
+          "1995",
+          "FIG-in ilk dünya çempionatı"
+        ],
+        [
+          "1996",
+          "FIG tərəfindən növün rəsmi tanınması"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — History",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/aer-history.php"
+        ]
+      ]
+    }
+  },
+  "Archery": {
+    "az": {
+      "title": "Oxatma",
+      "date": "1900 (Olimpiya debütü); 1931 (federasiya)",
+      "place": "Dünyanın qədim kökləri; Paris, Fransa (1900)",
+      "overview": [
+        "Oxatmanın kökləri bir çox bölgənin qədim ovçuluq və mədəni ənənələrinə gedib çıxır. Mütəşəkkil hədəf yarışları müasir idmana çevrildi. Oxatma 1900-cü ildə Paris Olimpiadasında yer aldı; beynəlxalq federasiya 1931-ci ildə yaradıldı və idman 1972-ci ildə Olimpiya proqramına daimi qayıtdı."
+      ],
+      "rules": [
+        "İdman oxatması nəzarət olunan şəraitdə hədəfi vurma dəqiqliyini ölçür. Hədəf, sahə və digər formatların fərqli xal sistemləri var. İxtisaslı nəzarət və xüsusi idman sahələri vacibdir."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olimpiya debütü"
+        ],
+        [
+          "1931",
+          "Beynəlxalq federasiya yaradılır"
+        ],
+        [
+          "1972",
+          "Olimpiya proqramına daimi qayıdış"
+        ]
+      ],
+      "sources": [
+        [
+          "World Archery — History",
+          "https://www.worldarchery.sport/sport/history"
+        ]
+      ]
+    }
+  },
+  "Sport shooting": {
+    "az": {
+      "title": "İdman atıcılığı",
+      "date": "1896 (Olimpiya mərhələsi); 1907 (federasiya)",
+      "place": "Avropa; Sürix, İsveçrə (1907)",
+      "overview": [
+        "Mütəşəkkil atıcılıq müasir Olimpiadadan əvvəl klublar və milli yarışlar vasitəsilə inkişaf etdi. İdman 1896-cı ildə Afina oyunlarına daxil edildi. 1907-ci ildə Sürixdə toplaşan nümayəndələr hazırda ISSF kimi tanınan beynəlxalq federasiyanı yaradaraq ortaq qaydaları və beynəlxalq çempionatları dəstəklədilər."
+      ],
+      "rules": [
+        "Atıcılıq icazəli sahələrdə nəzarət və ciddi təhlükəsizlik qaydaları altında keçirilən dəqiqlik yarışıdır. Olimpiya növlərinə fərqli xal sistemləri olan tüfəng, tapança və hamar lüləli silahla atıcılıq daxildir."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Müasir Olimpiya debütü"
+        ],
+        [
+          "1907",
+          "Beynəlxalq federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "ISSF — History",
+          "https://www.issf-sports.org/issf/history"
+        ]
+      ]
+    }
+  },
+  "Darts": {
+    "az": {
+      "title": "Darts",
+      "date": "1925 (National Darts Association)",
+      "place": "İngiltərə",
+      "overview": [
+        "Müasir darts İngiltərənin əyləncə məqsədli hədəf oyunlarından inkişaf etdi. XX əsrin əvvəllərində pab və pivə istehsalçılarının liqaları genişləndi, bu isə vahid qaydalara ehtiyac yaratdı. 1925-ci ildə National Darts Association yaradıldı; sonrakı milli yarışlar oyunun mütəşəkkil tamaşaçı idmanına çevrilməsinə kömək etdi."
+      ],
+      "rules": [
+        "Oyunçular nömrələnmiş lövhəyə kiçik oxlar atırlar. Standart 501 formatında oyunçular başlanğıc xallarını tam sıfıra endirirlər və adətən ikiqat sektorla bitirirlər. Digər formatların öz qaydaları var."
+      ],
+      "timeline": [
+        [
+          "1925",
+          "National Darts Association yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "PDPA — History of darts",
+          "https://pdpa.co.uk/history-split"
+        ]
+      ]
+    }
+  },
+  "Billiards": {
+    "az": {
+      "title": "Bilyard",
+      "date": "1923 (beynəlxalq federasiya mərhələsi)",
+      "place": "Avropa; erkən mənşə mübahisəlidir",
+      "overview": [
+        "Bilyard Avropada əsrlər boyu inkişaf etmiş kiy oyunları ailəsidir. Müasir karambol bilyardı və lüzalı oyunlar fərqli masalar və xal sistemləri yaratdılar. Beynəlxalq həvəskar bilyard federasiyası UIFAB 1923-cü ildə, karambol bilyardı üzrə onun varisi UMB isə 1959-cu ildə yaradıldı."
+      ],
+      "rules": [
+        "Karambol növlərində oyunçular lüzasız masada şarlar arasında müəyyən toxunmalar vasitəsilə xal qazanırlar. Üçbortlu bilyard əsas formatlardan biridir. Pul və snukerin fərqli qaydaları var."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "UIFAB yaradılır"
+        ],
+        [
+          "1959",
+          "UMB yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "UMB — History",
+          "https://www.umb-carom.org/org/history"
+        ]
+      ]
+    }
+  },
+  "Snooker": {
+    "az": {
+      "title": "Snuker",
+      "date": "1875 (ənənəvi mənşə tarixi)",
+      "place": "Cabalpur, Hindistan",
+      "overview": [
+        "Snuker ənənəvi olaraq təxminən 1875-ci ildə Hindistanın Cabalpur şəhərində mövcud kiy oyunlarına əlavə rəngli şarlar daxil etməklə təcrübə aparan Britaniya hərbi zabitləri ilə əlaqələndirilir. Oyun İngiltərədə yayıldı və peşəkar yarışa çevrildi. Co Devis ilk peşəkar çempionatların əsas simalarından biri oldu."
+      ],
+      "rules": [
+        "Oyunçular ağ şarla qırmızı və rəngli şarları müəyyən ardıcıllıqla lüzalara salırlar. Hər şarın xal dəyəri var. Daha yüksək xal freymi qazandırır; matçlar müəyyən sayda freymdən ibarətdir."
+      ],
+      "timeline": [
+        [
+          "1875",
+          "Ənənəvi tarixə görə Hindistanda yaranma"
+        ],
+        [
+          "1927",
+          "Co Devis erkən peşəkar çempionatı qazanır"
+        ]
+      ],
+      "sources": [
+        [
+          "WPBSA — Full history",
+          "https://www.wpbsa.com/about-us/history/full-history/"
+        ]
+      ]
+    }
+  },
+  "Pool": {
+    "az": {
+      "title": "Pul bilyardı",
+      "date": "XIX əsr (ABŞ-da müasir inkişaf)",
+      "place": "ABŞ; Avropa kiy oyunlarının kökləri",
+      "overview": [
+        "Amerika lüzalı bilyardı XIX əsrdə 15 şarlı pul daxil olmaqla bir neçə oyun vasitəsilə inkişaf etdi. Avadanlığın və yarış standartlarının təkmilləşdirilməsi onun yayılmasını dəstəklədi. Müasir səkkiz və doqquz şarlı oyunlar XX əsrin əvvəllərində ayrı formatlar kimi yarandı; doqquz şarlı oyun adətən təxminən 1920-ci ilə aid edilir."
+      ],
+      "rules": [
+        "Oyunçular kiylə ağ şarı digər şarlara yönəldərək onları lüzalara salırlar. Səkkiz və doqquz şarlı oyunlarda hədəf ardıcıllığı və qələbə şərtləri fərqlənir."
+      ],
+      "timeline": [
+        [
+          "XIX əsr",
+          "Amerika lüzalı bilyardının inkişafı"
+        ],
+        [
+          "Təxminən 1920",
+          "Doqquz şarlı oyunun yaranması"
+        ]
+      ],
+      "sources": [
+        [
+          "Billiard Congress of America — History",
+          "https://bca-pool.com/page/37"
+        ]
+      ]
+    }
+  },
+  "Bowling": {
+    "az": {
+      "title": "Boulinq",
+      "date": "1895 (onkeqlli boulinqin təşkili mərhələsi)",
+      "place": "Nyu-York, ABŞ; Avropanın qədim boulinq ənənələri",
+      "overview": [
+        "Şarları keqllərə və ya hədəflərə doğru yuvarlama oyunları müasir boulinqdən əvvəl mövcud idi. Onkeqlli boulinq ABŞ-da əvvəlki ənənələrdən inkişaf etdi. 1895-ci ildə Nyu-Yorkda American Bowling Congress yaradılaraq standart qaydalar və avadanlıq inkişaf etdirildi."
+      ],
+      "rules": [
+        "Onkeqlli boulinqdə oyunçu on keqli aşırmaq üçün şarı zolaq boyunca yuvarlayır. Oyun on freymdən ibarətdir; strayk və sper əlavə xal gətirir. Digər boulinq növləri fərqli avadanlıq və hesabdan istifadə edir."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "American Bowling Congress yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "USBC — History of bowling",
+          "https://bowl.com/about-us/history-of-bowling"
+        ]
+      ]
+    }
+  },
+  "Bocce": {
+    "az": {
+      "title": "Boççe",
+      "date": "1947 (İtaliya liqası mərhələsi)",
+      "place": "İtaliya; qədim top oyunu ənənələri",
+      "overview": [
+        "Boççe Aralıq dənizi ətrafında və başqa bölgələrdə inkişaf edən ənənəvi top oyunlarının geniş ailəsinə daxildir. Müasir İtaliya oyunu icmalar və miqrasiya vasitəsilə beynəlxalq miqyasda yayıldı. 1947-ci ildə Turin yaxınlığındakı Rivoli ətrafının komandaları İtaliya liqasını yaratdılar; bu, rəsmi təşkilatlanmanın mühüm mərhələsi idi."
+      ],
+      "rules": [
+        "Oyunçular topları pallino adlanan kiçik hədəf topuna doğru yuvarlayır və ya atırlar. Xallar raundun sonunda hədəfə yaxınlıqdan asılıdır. Boççenin müxtəlif növlərində meydança və atış üçün xüsusi qaydalar var."
+      ],
+      "timeline": [
+        [
+          "1947",
+          "Rivoli yaxınlığında ilk İtaliya liqası yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "Bocce — History",
+          "https://bocce.org/history-of-bocce/"
+        ]
+      ]
+    }
+  },
+  "Pétanque": {
+    "az": {
+      "title": "Petank",
+      "date": "1907–1910 (ənənəvi mənşə və ilk yarış)",
+      "place": "La-Syota, Provans, Fransa",
+      "overview": [
+        "Petank XX əsrin əvvəllərində Provansın top oyunlarından inkişaf etdi. Ənənəvi rəvayət 1907-ci ili başlanğıc kimi göstərir; Fransanın mədəni irs siyahısı La-Syotada 1910-cu ildə keçirilən ilk yarışı qeyd edir. Milli federasiya 1945-ci ildə yaradıldı."
+      ],
+      "rules": [
+        "Oyunçular işarələnmiş dairədən kiçik taxta hədəf topuna doğru metal toplar atırlar. Komandalar rəqibin ən yaxın topundan hədəfə daha yaxın toplar üçün xal qazanırlar. Dəqiqlik və taktiki yerləşdirmə vacibdir."
+      ],
+      "timeline": [
+        [
+          "1907",
+          "Ənənəvi mənşə tarixi"
+        ],
+        [
+          "1910",
+          "Mədəni irs siyahısında qeyd olunan ilk yarış"
+        ],
+        [
+          "1945",
+          "Milli federasiya yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "French intangible cultural heritage inventory",
+          "https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/177"
+        ]
+      ]
+    }
+  },
+  "Croquet": {
+    "az": {
+      "title": "Kroket",
+      "date": "1856 (qeydiyyata alınmış qaydalar)",
+      "place": "İrlandiya və İngiltərə",
+      "overview": [
+        "Müasir kroketin dəqiq mənşəyi mübahisəli olaraq qalır. XIX əsrdə İrlandiyadan İngiltərəyə yayıldı və Ayzek Spratt 1856-cı ildə Londonda oyunun yazılı təsvirini qeydiyyatdan keçirdi. All England Croquet Club 1868-ci ildə Uimbldonda yaradıldı."
+      ],
+      "rules": [
+        "Oyunçular topları ot meydançasındakı halqalardan keçirmək üçün xüsusi çəkiclə vururlar. Assosiasiya kroketi və qolf-kroket fərqli növbə formatlarından və taktiki qaydalardan istifadə edir. Xal müəyyən məqsədlərin tamamlanmasından asılıdır."
+      ],
+      "timeline": [
+        [
+          "1856",
+          "Spratt yazılı qaydaları qeydiyyatdan keçirir"
+        ],
+        [
+          "1868",
+          "All England Croquet Club yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "World Croquet Federation — Association Croquet",
+          "https://worldcroquet.org/croquet-information/association-croquet/"
+        ]
+      ]
+    }
+  },
+  "Rugby league": {
+    "az": {
+      "title": "Reqbi-liqa",
+      "date": "1895",
+      "place": "Haddersfild, İngiltərə",
+      "overview": [
+        "Şimali İngiltərənin reqbi klubları işdən qalan oyunçulara kompensasiya barədə fikir ayrılığından sonra 29 avqust 1895-ci ildə Northern Rugby Football Union-u yaratdılar. Bu yeni reqbi növü tədricən fərqli qaydalar inkişaf etdirdi və beynəlxalq miqyasda yayıldı."
+      ],
+      "rules": [
+        "13 nəfərlik komandalar tray və qol vasitəsilə xal qazanmağa çalışırlar. Topa sahiblik tutmaların sayı ilə məhdudlaşdırılır."
+      ],
+      "timeline": [
+        [
+          "1895",
+          "Northern Union yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "RFL",
+          "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+        ]
+      ]
+    }
+  },
+  "Canadian football": {
+    "az": {
+      "title": "Kanada futbolu",
+      "date": "XIX əsr; 1958 (CFL)",
+      "place": "Kanada",
+      "overview": [
+        "Kanada futbolu Kanada məktəblərində və klublarında reqbi tipli oyunlardan inkişaf etdi. Regional yarışlar fərqli ənənələr formalaşdırdı. 1958-ci ildə əsas şərq və qərb liqaları birləşərək Canadian Football League-i yaratdılar."
+      ],
+      "rules": [
+        "Standart Kanada oyununda hər tərəfdə 12 oyunçu və on yard irəliləmək üçün üç cəhd var. Xal növlərinə taçdaun və fild-qol daxildir."
+      ],
+      "timeline": [
+        [
+          "1958",
+          "CFL yaradılır"
+        ]
+      ],
+      "sources": [
+        [
+          "CFL",
+          "https://press.cfl.ca/cfl-negotiation-lists-fully-unveiled"
+        ]
+      ]
+    }
+  },
+  "Softball": {
+    "az": {
+      "title": "Softbol",
+      "date": "1887 (ənənəvi mənşə)",
+      "place": "Çikaqo, ABŞ",
+      "overview": [
+        "Softbol ənənəvi olaraq Corc Henkokun 1887-ci ildə Çikaqoda təşkil etdiyi qapalı məkan beysbol oyunu ilə əlaqələndirilir. Açıq hava variantları və standart avadanlıq sonralar inkişaf etdi. Sürətli atışlı softbol 1996-cı ildə Olimpiya idman növünə çevrildi."
+      ],
+      "rules": [
+        "Komandalar növbə ilə topa vurur və meydançada müdafiə olunurlar. Topun aşağıdan əllə atılması softbolu beysboldan fərqləndirir; sürətli və yavaş atış növlərinin fərqli qaydaları var."
+      ],
+      "timeline": [
+        [
+          "1887",
+          "Çikaqoda ənənəvi mənşə"
+        ],
+        [
+          "1996",
+          "Olimpiya debütü"
+        ]
+      ],
+      "sources": [
+        [
+          "WBSC",
+          "https://www.wbsc.org/"
+        ]
+      ]
+    }
   }
 }
