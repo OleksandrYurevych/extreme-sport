@@ -1,0 +1,926 @@
+{
+  "Road cycling": {
+    "sv": {
+      "date": "1896 (olympisk milstolpe)",
+      "place": "Europa; Aten, Grekland (OS)",
+      "overview": [
+        "Landsvägscykling växte fram ur 1800-talets cykeltävlingar. När cyklarnas konstruktion och vägarna förbättrades blev långdistanstävlingar allt populärare. Grenen ingick i de första moderna olympiska spelen 1896, och internationella mästerskap utvecklades efter UCI:s grundande 1900."
+      ],
+      "rules": [
+        "Landsvägslopp premierar uthållighet, taktik och positionering i klungan. I tempolopp jämförs individuella tider eller lagtider på en bestämd bana. Etapplopp sammanför resultaten från flera dagar."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisk debut"
+        ],
+        [
+          "1900",
+          "UCI grundas"
+        ],
+        [
+          "1921",
+          "Första UCI-VM i landsvägscykling för amatörer"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Historia",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Track cycling": {
+    "sv": {
+      "date": "1893 (milstolpe för världsmästerskap)",
+      "place": "Chicago, USA; tidigare europeiska och amerikanska rötter",
+      "overview": [
+        "Bancykling växte fram ur cykeltävlingar på specialbyggda ovala banor. VM i Chicago 1893 var en viktig internationell milstolpe. Bancykling kom med på OS-programmet 1896 och utvecklade både sprint- och uthållighetsgrenar."
+      ],
+      "rules": [
+        "Cyklisterna tävlar på en doserad velodrom med specialcyklar. Sprint, förföljelselopp, poänglopp och andra grenar prövar olika kombinationer av snabbhet, uthållighet och taktik."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "VM i bancykling i Chicago"
+        ],
+        [
+          "1896",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Historia",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Mountain biking": {
+    "sv": {
+      "date": "1970-talet (modern utveckling); 1990 (UCI-VM)",
+      "place": "Kalifornien, USA; bredare terrängcyklingstraditioner",
+      "overview": [
+        "Terrängcykling är äldre än den moderna mountainbiken. På 1970-talet bidrog cykelgemenskaper i Kalifornien till utvecklingen av specialcyklar för ojämn terräng. Internationella tävlingar växte fram, med första UCI-VM i Durango 1990 och olympisk debut 1996."
+      ],
+      "rules": [
+        "Crosscountry kombinerar uppförs- och utförscykling i varierad terräng. Downhill handlar främst om tidtagna utförslopp, medan exempelvis enduro kombinerar flera sträckor enligt särskilda regler."
+      ],
+      "timeline": [
+        [
+          "1970-talet",
+          "Utveckling av moderna mountainbikes"
+        ],
+        [
+          "1990",
+          "UCI-VM i Durango"
+        ],
+        [
+          "1996",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Mountainbikens utveckling",
+          "https://www.uci.org/article/the-evolution-of-mountain-bike-and-its-many-formats/34K7lrRAJQ59zzpesagkdX"
+        ]
+      ]
+    }
+  },
+  "BMX racing": {
+    "sv": {
+      "date": "1970-talet; 2008 (olympisk debut)",
+      "place": "Kalifornien, USA",
+      "overview": [
+        "Bicycle motocross uppstod när unga cyklister efterliknade motorcykeltävlingar på jordbanor. Organiserade klubbar och särskilda kompakta cyklar bidrog till att etablera BMX som en självständig tävlingsgren. Den kom med på OS-programmet i Peking 2008."
+      ],
+      "rules": [
+        "Cyklisterna tävlar tillsammans på korta banor med doserade kurvor och hopp. Acceleration, balans och cykelhantering påverkar placeringen. Tävlingsreglerna kräver skyddsutrustning."
+      ],
+      "timeline": [
+        [
+          "1970-talet",
+          "Organiserad BMX-racing utvecklas"
+        ],
+        [
+          "2008",
+          "Olympisk debut i Peking"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Vad är BMX-racing?",
+          "https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l"
+        ]
+      ]
+    }
+  },
+  "BMX freestyle": {
+    "sv": {
+      "date": "Slutet av 1970-talet–1980-talet; 2017 (UCI-VM)",
+      "place": "USA",
+      "overview": [
+        "BMX freestyle utvecklades när cyklister utforskade trick utanför BMX-racing. Gatucykling, ramper och specialbyggda parker uppmuntrade nya stilar. UCI införde internationella mästerskap 2017; parkgrenen debuterade vid Tokyo 2020, som hölls 2021."
+      ],
+      "rules": [
+        "I freestyle bedöms åken enligt kriterier som svårighetsgrad, utförande och originalitet. Park använder ramper och hinder, medan andra former omfattar bland annat flatland."
+      ],
+      "timeline": [
+        [
+          "2017",
+          "Milstolpe för UCI:s världsmästerskap"
+        ],
+        [
+          "2021",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Historia",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Cyclocross": {
+    "sv": {
+      "date": "Början av 1900-talet; 1950 (UCI-VM)",
+      "place": "Frankrike och Västeuropa",
+      "overview": [
+        "Cykelcross utvecklades i Europa ur cykeltävlingar utanför landsvägssäsongen på fält och i blandad terräng. Cyklisterna behövde anpassa sig till lera, gräs och hinder i stället för asfalterade vägar. Internationell organisering ledde till det första UCI-VM i Paris 1950."
+      ],
+      "rules": [
+        "Cyklisterna kör flera varv på en bana med varierande underlag och kan kliva av cykeln för att passera hinder. Placeringen avgör resultatet; cykelhantering och upprepade kraftansträngningar är viktiga."
+      ],
+      "timeline": [
+        [
+          "Början av 1900-talet",
+          "Cykelcross utvecklas"
+        ],
+        [
+          "1950",
+          "Första UCI-VM"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Historia",
+          "https://www.uci.org/uci-history/4E4a552SyXOUBCtsZkEN8v"
+        ]
+      ]
+    }
+  },
+  "Gravel cycling": {
+    "sv": {
+      "date": "2000-talet (modern tävlingsform); 2022 (UCI-VM)",
+      "place": "USA och internationell utveckling; Veneto, Italien (2022)",
+      "overview": [
+        "Cykling på grusvägar är lika gammal som landsvägscyklingen. Moderna graveltävlingar växte fram som en egen gren genom uthållighetslopp på blandade vägar och utvecklingen av specialcyklar. Det första UCI-VM i gravel hölls i Italien 2022."
+      ],
+      "rules": [
+        "Gravellopp kombinerar grusvägar, jämnare underlag och olika distanser. Utrustningsvalet balanserar effektivitet, komfort och kontroll. Regler för assistans och tävling kan variera."
+      ],
+      "timeline": [
+        [
+          "2000-talet",
+          "Moderna graveltävlingar expanderar"
+        ],
+        [
+          "2022",
+          "Första UCI-VM i gravel"
+        ]
+      ],
+      "sources": [
+        [
+          "UCI – Gravelns historia",
+          "https://www.uci.org/article/gravel-a-recent-discipline-with-roots-as-old-as-cycling-itself/5qgH8tz84j5vWW2gGupnV5"
+        ]
+      ]
+    }
+  },
+  "Cycle speedway": {
+    "sv": {
+      "date": "1940–1950-talen (modern organiserad utveckling)",
+      "place": "Storbritannien",
+      "overview": [
+        "Cykelspeedway utvecklades ur cykeltävlingar inspirerade av motorcykelspeedway. Grenen förknippades särskilt med brittiska lokala klubbar under och efter andra världskriget. Specialbyggda banor och organiserade ligor gjorde informella lopp till en reglerad sport."
+      ],
+      "rules": [
+        "Cyklisterna tävlar i korta heat på små ovala banor med löst underlag. Specialcyklarna har normalt en växel och inga bromsar. Placeringarna ger poäng enligt gällande tävlingsregler."
+      ],
+      "timeline": [
+        [
+          "1940–1950-talen",
+          "Brittiska klubbar och organiserade tävlingar utvecklas"
+        ]
+      ],
+      "sources": [
+        [
+          "British Cycling – Om cykelspeedway",
+          "https://www.britishcycling.org.uk/scotland/article/scst-scottish-cycling-cycle-speedway-About"
+        ]
+      ]
+    }
+  },
+  "Sprinting": {
+    "sv": {
+      "date": "1896 (modern olympisk milstolpe)",
+      "place": "Aten, Grekland; gamla rötter över hela världen",
+      "overview": [
+        "Korta löptävlingar har funnits sedan antiken. 100 och 400 meter ingick i de första moderna olympiska spelen 1896. Standardiserade banor, startförfaranden och elektronisk tidtagning gjorde senare resultaten mer jämförbara."
+      ],
+      "rules": [
+        "Idrottarna tävlar på korta distanser, vanligtvis 100, 200 eller 400 meter utomhus. Sluttiden avgör resultatet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "100 och 400 meter vid moderna OS"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Middle-distance running": {
+    "sv": {
+      "date": "1896 (olympisk milstolpe)",
+      "place": "Aten, Grekland; moderna löptraditioner i Storbritannien och på andra håll",
+      "overview": [
+        "Medeldistanslöpning utvecklades genom organiserade löptävlingar, bland annat brittiska lopp med brittiska längdmått. 800 och 1 500 meter ingick i OS-programmet 1896. Damernas 800 meter infördes 1928 och återkom 1960."
+      ],
+      "rules": [
+        "Lopp på exempelvis 800 och 1 500 meter kombinerar snabbhet, uthållighet och taktisk positionering. Den som först går i mål enligt reglerna vinner."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrarnas 800 och 1 500 meter vid OS"
+        ],
+        [
+          "1928",
+          "Damernas olympiska debut på 800 meter"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/middlelong/800-metres"
+        ]
+      ]
+    }
+  },
+  "Long-distance running": {
+    "sv": {
+      "date": "1912 (olympisk milstolpe för 5 000 och 10 000 meter)",
+      "place": "Stockholm, Sverige; äldre rötter världen över",
+      "overview": [
+        "Långdistanslöpning växte fram ur många traditioner av uthållighetstävlingar. 5 000 och 10 000 meter blev olympiska bangrenar i Stockholm 1912. Internationella mästerskap och standardiserade banor bidrog till den moderna distanslöpningens utveckling."
+      ],
+      "rules": [
+        "Löparna håller ett tempo över långa sträckor och balanserar uthållighet med taktiska fartväxlingar. Banlöpning och landsvägslöpning är skilda tävlingsmiljöer."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisk debut för 5 000 och 10 000 meter"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Marathon": {
+    "sv": {
+      "date": "1896 (modernt maraton)",
+      "place": "Aten, Grekland",
+      "overview": [
+        "Det moderna maratonloppet inspirerades av en legend förknippad med antikens Marathon, inte av en antik olympisk löpgren. Det första moderna olympiska maratonloppet hölls 1896. Distansen i London 1908 blev 1921 grunden för den standardiserade sträckan 42,195 kilometer."
+      ],
+      "rules": [
+        "Maraton är uthållighetslopp över 42,195 kilometer på uppmätta banor. Tempoval, förberedelser och lämpligt vätskeintag är viktiga. Damernas olympiska maraton debuterade 1984."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Första olympiska maratonloppet"
+        ],
+        [
+          "1921",
+          "Distansen standardiseras"
+        ],
+        [
+          "1984",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/heritage/history/the-21st-century"
+        ]
+      ]
+    }
+  },
+  "Race walking": {
+    "sv": {
+      "date": "1800-talet (organiserade gångtävlingar)",
+      "place": "Storbritannien; senare internationell utveckling",
+      "overview": [
+        "Tävlingsgång utvecklades ur gångtävlingar som var populära i 1800-talets Storbritannien och på andra håll. Gång kom med som separata grenar i det moderna OS-programmet 1908. Internationella regler skilde senare gång från löpning."
+      ],
+      "rules": [
+        "Domarna bedömer om de tävlande håller markkontakt så att ingen förlust av kontakt syns för det mänskliga ögat och sträcker det främre benet enligt reglerna. Regelbrott medför påföljder."
+      ],
+      "timeline": [
+        [
+          "1800-talet",
+          "Gångtävlingar blir allt vanligare"
+        ],
+        [
+          "1908",
+          "Separata olympiska gånggrenar"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/news/news/history"
+        ]
+      ]
+    }
+  },
+  "Hurdles": {
+    "sv": {
+      "date": "1896 (olympisk milstolpe för 110 meter)",
+      "place": "Storbritannien (moderna rötter); Aten, Grekland (OS)",
+      "overview": [
+        "Häcklöpning utvecklades inom brittisk friidrott på 1800-talet. Herrarnas 110 meter häck ingick i de första moderna olympiska spelen 1896. Standardiserade häckhöjder, avstånd och banregler främjade senare internationella tävlingar."
+      ],
+      "rules": [
+        "Löparna passerar en serie häckar medan de tävlar mot varandra. Distanserna omfattar 100, 110 och 400 meter, med olika specifikationer för respektive gren."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrarnas olympiska debut på 110 meter häck"
+        ],
+        [
+          "1900",
+          "Herrarnas olympiska debut på 400 meter häck"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/sprints/400-metres-hurdles"
+        ]
+      ]
+    }
+  },
+  "Steeplechase": {
+    "sv": {
+      "date": "1920 (olympisk milstolpe för 3 000 meter)",
+      "place": "Storbritannien (rötter); Antwerpen, Belgien (OS)",
+      "overview": [
+        "Steeplechase har fått sitt namn från tävlingar genom landsbygden mellan kyrktorn. Den moderna bangrenen utvecklades ur hinderlopp, och herrarnas 3 000 meter hinder infördes vid OS 1920. Damernas olympiska gren debuterade 2008."
+      ],
+      "rules": [
+        "Loppet över 3 000 meter kombinerar uthållighetslöpning med fasta hinder och vattengravar. Till skillnad från vanlig häcklöpning är hindren fasta."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympiskt format över 3 000 meter"
+        ],
+        [
+          "2008",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/disciplines/running-event/3000-metres-steeplechase"
+        ]
+      ]
+    }
+  },
+  "Cross-country running": {
+    "sv": {
+      "date": "1800-talet (organiserad modern tävling)",
+      "place": "Storbritannien",
+      "overview": [
+        "Terränglöpning utvecklades ur utomhuslekar med jaktmoment och klubbtävlingar i Storbritannien. Internationella tävlingar växte under 1900-talet; det första IAAF-VM i terränglöpning hölls 1973. Naturlig terräng är fortfarande en central del av banorna."
+      ],
+      "rules": [
+        "Löparna tävlar på varierande naturliga underlag, ofta med både individuell klassificering och lagtävling. Distanser och banförhållanden varierar mellan tävlingarna."
+      ],
+      "timeline": [
+        [
+          "1800-talet",
+          "Klubbtävlingar växer fram"
+        ],
+        [
+          "1973",
+          "Första IAAF-VM i terränglöpning"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics",
+          "https://worldathletics.org/our-sport"
+        ]
+      ]
+    }
+  },
+  "Long jump": {
+    "sv": {
+      "date": "1896 (modern olympisk milstolpe)",
+      "place": "Antikens Grekland; Aten, Grekland (1896)",
+      "overview": [
+        "Längdhopp ingick i den antika grekiska femkampen, där idrottarna använde handhållna vikter. Modernt längdhopp utvecklade andra tekniker och infördes på herrarnas OS-program 1896. Damernas olympiska tävling inleddes 1948."
+      ],
+      "rules": [
+        "Idrottarna tar avstamp före övertrampslinjen och landar i en sandgrop. Avståndet från avstampslinjen till närmaste landningsmärke avgör resultatet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrarnas olympiska debut"
+        ],
+        [
+          "1948",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Längdhopp",
+          "https://worldathletics.org/disciplines/long-jumping-event/long-jump"
+        ]
+      ]
+    }
+  },
+  "High jump": {
+    "sv": {
+      "date": "Början av 1800-talet; 1896 (OS)",
+      "place": "Skottland; Aten, Grekland (1896)",
+      "overview": [
+        "Höjdhoppstävlingar var populära i Skottland i början av 1800-talet. Herrarnas gren infördes vid moderna OS 1896 och damernas 1928. Fosburyfloppen fick internationell uppmärksamhet vid OS 1968 och förändrade tekniken."
+      ],
+      "rules": [
+        "Idrottarna gör avstamp med en fot för att passera en horisontell ribba. Tre misslyckade försök i följd innebär utslagning; den högsta godkända höjden är det primära resultatet."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrarnas olympiska debut"
+        ],
+        [
+          "1928",
+          "Damernas olympiska debut"
+        ],
+        [
+          "1968",
+          "Fosburyfloppen får internationellt genomslag"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Höjdhopp",
+          "https://worldathletics.org/disciplines/high-jumping-event/high-jump"
+        ]
+      ]
+    }
+  },
+  "Triple jump": {
+    "sv": {
+      "date": "1896 (olympisk debut)",
+      "place": "Aten, Grekland; äldre europeiska hopptraditioner",
+      "overview": [
+        "Tresteg har rötter i traditionella hopptävlingar. Vid OS 1896 skilde sig hoppföljden från dagens gren. Följden hopp, steg och hopp standardiserades 1908. Damernas tresteg blev olympisk gren 1996."
+      ],
+      "rules": [
+        "Idrottarna genomför ett enbenshopp, ett steg och ett avslutande hopp i följd innan de landar i sand. Det längsta godkända resultatet avgör."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Olympisk debut"
+        ],
+        [
+          "1908",
+          "Modern hoppföljd standardiseras"
+        ],
+        [
+          "1996",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Tresteg",
+          "https://worldathletics.org/disciplines/long-jumping-event/triple-jump"
+        ]
+      ]
+    }
+  },
+  "Pole vault": {
+    "sv": {
+      "date": "1896 (modern olympisk milstolpe)",
+      "place": "Europa och Nordamerika; Aten, Grekland (1896)",
+      "overview": [
+        "Stavar användes historiskt för att ta sig över naturliga hinder. Stavhopp på höjd utvecklades till en modern friidrottsgren och ingick i OS 1896. Övergången från styva till böjliga kompositstavar förändrade sporten. Damernas olympiska stavhopp inleddes 2000."
+      ],
+      "rules": [
+        "Idrottarna använder en specialstav för att passera en horisontell ribba och landa på en skyddsmatta. Den högsta godkända höjden avgör i första hand resultatet. Specialiserad tränarledning och lämpliga anläggningar är nödvändiga."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrarnas olympiska debut"
+        ],
+        [
+          "2000",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Stavhopp",
+          "https://worldathletics.org/disciplines/throws/pole-vault"
+        ]
+      ]
+    }
+  },
+  "Shot put": {
+    "sv": {
+      "date": "1800-talet (modern utveckling); 1896 (OS)",
+      "place": "Skottland; Aten, Grekland (1896)",
+      "overview": [
+        "Tävlingar i stenstötning har gamla föregångare. Modern kulstötning utvecklades delvis ur skotska Highland Games, där tävlande stötte tunga föremål bakom en linje. Herrarnas kulstötning ingick i OS 1896 och damernas 1948."
+      ],
+      "rules": [
+        "Idrottarna stöter ett tungt klot från axeln inom en markerad ring. Det längsta godkända resultatet vinner. Redskap och ringregler är standardiserade efter kategori."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Herrarnas olympiska debut"
+        ],
+        [
+          "1948",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Kulstötning",
+          "https://worldathletics.org/disciplines/throwing/shot-put"
+        ]
+      ]
+    }
+  },
+  "Discus throw": {
+    "sv": {
+      "date": "Antikens Grekland; 1896 (modern olympisk milstolpe)",
+      "place": "Antikens Grekland; Aten, Grekland (1896)",
+      "overview": [
+        "Diskuskastning ingick i den antika grekiska femkampen. Grenen återupplivades vid de första moderna olympiska spelen 1896, även om moderna redskap och tekniker skiljer sig från antikens. Damernas diskus var en av de första olympiska friidrottsgrenarna för kvinnor 1928."
+      ],
+      "rules": [
+        "Idrottarna kastar ett runt redskap från en markerad ring in i en bestämd sektor. Det längsta godkända kastet avgör resultatet. Tävlingen sker inom ett skyddat kastområde."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Modern olympisk debut för herrar"
+        ],
+        [
+          "1928",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Diskuskastning",
+          "https://worldathletics.org/disciplines/throws/discus-throw"
+        ]
+      ]
+    }
+  },
+  "Javelin throw": {
+    "sv": {
+      "date": "1908 (modern olympisk debut)",
+      "place": "Antikens Grekland (historiska rötter); London, Storbritannien (1908)",
+      "overview": [
+        "Spjutkastning har rötter i jakt och antika idrottstävlingar, bland annat den grekiska femkampen. Herrarnas moderna olympiska gren infördes 1908 och damernas 1932. Senare ändringar av redskapets konstruktion förändrade flygegenskaper och tävlingsrekord."
+      ],
+      "rules": [
+        "Idrottarna kastar ett standardiserat tävlingsspjut från en ansatsbana in i en markerad sektor. Det längsta godkända kastet vinner. Strikta säkerhetsrutiner gäller inom tävlingsområdet."
+      ],
+      "timeline": [
+        [
+          "1908",
+          "Herrarnas olympiska debut"
+        ],
+        [
+          "1932",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Spjutkastning",
+          "https://worldathletics.org/disciplines/throws/javelin-throw"
+        ]
+      ]
+    }
+  },
+  "Hammer throw": {
+    "sv": {
+      "date": "1900 (olympisk debut)",
+      "place": "Brittiska öarna (traditionella rötter); Paris, Frankrike (1900)",
+      "overview": [
+        "Släggkastning utvecklades ur traditionella styrketävlingar på de brittiska öarna. Legendariska berättelser om mycket äldre kasttävlingar bör inte betraktas som bekräftade grundläggningsdatum. Herrarnas moderna gren infördes vid OS 1900 och damernas 2000."
+      ],
+      "rules": [
+        "Tävlingsredskapet består av ett metallklot, en stålvajer och ett handtag. Idrottarna tävlar i kastlängd från en reglerad kastring med skyddsbur."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Herrarnas olympiska debut"
+        ],
+        [
+          "2000",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Släggkastning",
+          "https://worldathletics.org/disciplines/throwing/hammer-throw"
+        ]
+      ]
+    }
+  },
+  "Decathlon": {
+    "sv": {
+      "date": "1911 (modernt format); 1912 (olympisk debut)",
+      "place": "Europa; Stockholm, Sverige (1912)",
+      "overview": [
+        "Mångkamp har antika föregångare, framför allt den grekiska femkampen. Tävlingar i det moderna tiokampsformatet hölls 1911, och grenen infördes vid OS i Stockholm 1912, där Jim Thorpe vann. Poängtabeller utvecklades för att jämföra prestationer i olika grenar."
+      ],
+      "rules": [
+        "Tiokamp utomhus består av tio löp-, hopp- och kastgrenar under två dagar. Prestationerna omvandlas till poäng, och högsta sammanlagda poäng vinner."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Tävling i modernt format"
+        ],
+        [
+          "1912",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Tiokamp",
+          "https://worldathletics.org/disciplines/combined/decathlon"
+        ]
+      ]
+    }
+  },
+  "Heptathlon": {
+    "sv": {
+      "date": "1981 (första godkända världsrekordet för damer); 1984 (OS)",
+      "place": "Internationell friidrott; Los Angeles, USA (1984)",
+      "overview": [
+        "Damernas sjukamp utomhus utvecklades ur den tidigare femkampen. Det första av IAAF godkända världsrekordet i damernas sjukamp sattes 1981. Grenen ersatte damernas olympiska femkamp i Los Angeles 1984. Herrarnas sjukamp inomhus är ett separat sjugrensformat."
+      ],
+      "rules": [
+        "Damernas sjukamp utomhus kombinerar häcklöpning, höjdhopp, kulstötning, 200 meter, längdhopp, spjutkastning och 800 meter under två dagar. Resultaten omvandlas till poäng och summeras."
+      ],
+      "timeline": [
+        [
+          "1981",
+          "Första godkända världsrekordet för damer"
+        ],
+        [
+          "1984",
+          "Damernas olympiska debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Sjukamp",
+          "https://worldathletics.org/disciplines/combined-event/heptathlon"
+        ]
+      ]
+    }
+  },
+  "Triathlon": {
+    "sv": {
+      "date": "1974 (modern tävlingsmilstolpe)",
+      "place": "San Diego, Kalifornien, USA",
+      "overview": [
+        "Tidigare uthållighetstävlingar med flera idrotter förekom i flera länder. Tävlingen i San Diego 1974 blev en viktig milstolpe för modern triathlon. Internationell organisering följde 1989, och triathlon infördes på OS-programmet i Sydney 2000."
+      ],
+      "rules": [
+        "Idrottarna genomför simning, cykling och löpning i följd. Växlingarna ingår i tävlingstiden. Sprint-, standard- och längre distanser har olika regler."
+      ],
+      "timeline": [
+        [
+          "1974",
+          "Tävling i San Diego"
+        ],
+        [
+          "1989",
+          "Internationella förbundet grundas"
+        ],
+        [
+          "2000",
+          "Olympisk debut"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon – Historia",
+          "https://triathlon.org/about"
+        ]
+      ]
+    }
+  },
+  "Duathlon": {
+    "sv": {
+      "date": "1990 (första världsmästerskapet)",
+      "place": "Cathedral City, Kalifornien, USA",
+      "overview": [
+        "Duathlon utvecklades som en multisportform som kombinerar löpning och cykling utan simmoment. Det första världsmästerskapet 1990 var en viktig organisatorisk milstolpe, och standarddistansen för mästerskap fastställdes 1994."
+      ],
+      "rules": [
+        "Idrottarna springer, cyklar och springer igen. Standardformatet är 10 kilometer löpning, 40 kilometer cykling och 5 kilometer löpning; även kortare format och terrängformat förekommer."
+      ],
+      "timeline": [
+        [
+          "1990",
+          "Första världsmästerskapet"
+        ],
+        [
+          "1994",
+          "Standarddistansen för mästerskap fastställs"
+        ]
+      ],
+      "sources": [
+        [
+          "World Triathlon – Duathlon",
+          "https://triathlon.org/multisports/duathlon"
+        ]
+      ]
+    }
+  },
+  "Modern pentathlon": {
+    "sv": {
+      "date": "1912",
+      "place": "Stockholm, Sverige",
+      "overview": [
+        "Pierre de Coubertin förespråkade en modern version av antikens idé om att pröva en idrottare i flera grenar. Den olympiska tävlingen 1912 bestod av fäktning, skytte, simning, ridning och löpning. Efter OS i Paris 2024 ersattes ridning av hinderlopp; det reviderade formatet infördes i UIPM:s seniortävlingar 2025."
+      ],
+      "rules": [
+        "Det nuvarande formatet kombinerar fäktning, hinderlopp, simning, löpning och laserskytte, där de två sistnämnda förenas i Laser Run. Resultaten från grenarna avgör totalresultatet."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympisk debut"
+        ],
+        [
+          "2024",
+          "Sista olympiska upplagan med ridning"
+        ],
+        [
+          "2025",
+          "Hinderlopp införs i seniortävlingar"
+        ]
+      ],
+      "sources": [
+        [
+          "UIPM – Historia",
+          "https://www.uipmworld.org/history"
+        ],
+        [
+          "UIPM – Formatet 2025",
+          "https://www.uipmworld.org/node/197440"
+        ]
+      ]
+    }
+  },
+  "Trail running": {
+    "sv": {
+      "date": "2007 (första världsmästerskapet); äldre traditioner",
+      "place": "Internationell utveckling",
+      "overview": [
+        "Löpning på naturstigar är mycket äldre än modern idrott. Grenen utvecklades genom bergslopp och uthållighetslopp; IAU organiserade sitt första VM i trailrunning 2007. ITRA grundades 2013, och trailrunning erkändes formellt inom IAAF 2015."
+      ],
+      "rules": [
+        "Idrottarna springer huvudsakligen i naturlig terräng, ofta med stora höjdskillnader. Distanser, terräng, assistans och obligatorisk utrustning varierar enligt tävlingsreglerna."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Första VM i trailrunning"
+        ],
+        [
+          "2013",
+          "ITRA grundas"
+        ],
+        [
+          "2015",
+          "Erkännande av IAAF"
+        ]
+      ],
+      "sources": [
+        [
+          "World Athletics – Trailrunning",
+          "https://worldathletics.org/disciplines/trail-running/trail-running"
+        ]
+      ]
+    }
+  },
+  "Obstacle course racing": {
+    "sv": {
+      "date": "1980–1990-talen (moderna tävlingsformat)",
+      "place": "Internationell utveckling; ingen enskild ursprungsplats",
+      "overview": [
+        "Hinderbanetävlingar har rötter i militär fysisk träning, utomhuslekar och uthållighetslopp. Kortare äventyrslopp under 1980- och 1990-talen bidrog till att etablera banor med byggda hinder. Kommersiella tävlingsserier breddade senare deltagandet, och internationella organisationer utvecklade tävlingsformat."
+      ],
+      "rules": [
+        "De tävlande springer och passerar hinder som prövar balans, greppstyrka, koordination och uthållighet. Distanser, påföljder och poängsättning varierar. Övervakade anläggningar och lämpliga förberedelser är viktiga för säkerheten."
+      ],
+      "timeline": [
+        [
+          "1980–1990-talen",
+          "Moderna hinderloppsformat utvecklas"
+        ]
+      ],
+      "sources": [
+        [
+          "World Obstacle – Sporter",
+          "https://worldobstacle.org/sports"
+        ]
+      ]
+    }
+  },
+  "Orienteering": {
+    "sv": {
+      "date": "1893–1897 (tidiga dokumenterade offentliga tävlingar)",
+      "place": "Österrike och Norge",
+      "overview": [
+        "Navigering med kartor har äldre praktiska och militära rötter. Forskning publicerad av IOF identifierar en dokumenterad offentlig cykelorienteringstävling i Wien 1893, före en känd offentlig orienteringstävling till fots i Oslo 1897. IOF grundades i Köpenhamn 1961."
+      ],
+      "rules": [
+        "Idrottarna navigerar mellan kontrollpunkter med hjälp av karta och, där det är tillåtet, kompass. Snabbhet och vägval är viktiga i de flesta tävlingsformer; andra format betonar navigeringsprecision."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Dokumenterad cykelorienteringstävling i Wien"
+        ],
+        [
+          "1897",
+          "Offentlig orienteringstävling till fots i Oslo"
+        ],
+        [
+          "1961",
+          "IOF grundas"
+        ]
+      ],
+      "sources": [
+        [
+          "IOF – Historisk forskning",
+          "https://orienteering.sport/new-find-rewrites-orienteering-history-bike-orienteering-started-first/"
+        ],
+        [
+          "IOF – Historia och arkiv",
+          "https://orienteering.sport/iof/history-and-archives/"
+        ]
+      ]
+    }
+  }
+}
