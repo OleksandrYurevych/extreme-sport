@@ -4641,5 +4641,902 @@
         ]
       ]
     }
+  },
+  "Padel": {
+    "cs": {
+      "title": "Padel",
+      "date": "1969",
+      "place": "Acapulco, Mexiko",
+      "overview": [
+        "Enrique Corcuera vybudoval roku 1969 uzavřený kurt v Acapulcu, čímž položil základy moderního padelu. Hra se rozšířila do Španělska a dalších zemí. Roku 2005 vznikla profesionální světová série."
+      ],
+      "rules": [
+        "Padel se obvykle hraje ve čtyřhře s plnými raketami na uzavřeném kurtu. Stěny jsou podle zvláštních pravidel součástí hry a bodování vychází z tenisu."
+      ],
+      "timeline": [
+        [
+          "1969",
+          "Corcuera vytváří moderní kurt"
+        ],
+        [
+          "2005",
+          "Založení Padel Pro Tour"
+        ]
+      ],
+      "sources": [
+        [
+          "LTA",
+          "https://www.ltapadel.org.uk/what-we-do/what-is-the-history-of-padel"
+        ]
+      ]
+    }
+  },
+  "Pickleball": {
+    "cs": {
+      "title": "Pickleball",
+      "date": "1965",
+      "place": "Bainbridge Island, Washington, USA",
+      "overview": [
+        "Joel Pritchard, Bill Bell a Barney McCallum vytvořili pickleball roku 1965 jako rodinnou rekreační hru. Spojuje prvky několika raketových sportů a později získal standardizovaná pravidla a organizované turnaje."
+      ],
+      "rules": [
+        "Jednotlivci nebo dvojice používají plné pálky a děrovaný míček na malém kurtu. Hru odlišuje pravidlo dvou odskoků a zóna u sítě, v níž není povolena hra z voleje."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Vznik hry na ostrově Bainbridge"
+        ]
+      ],
+      "sources": [
+        [
+          "USA Pickleball",
+          "https://usapickleball.org/what-is-pickleball/"
+        ]
+      ]
+    }
+  },
+  "Racquetball": {
+    "cs": {
+      "title": "Racquetball",
+      "date": "1950",
+      "place": "Greenwich, USA",
+      "overview": [
+        "Joe Sobek vyvinul roku 1950 krátkou raketu s výpletem, aby vytvořil novou halovou hru na kurtu. Mezinárodní organizace následovala roku 1979."
+      ],
+      "rules": [
+        "Hráči se střídají v úderech míčkem proti přední stěně před jeho druhým odrazem od podlahy."
+      ],
+      "timeline": [
+        [
+          "1950",
+          "Vývoj rakety"
+        ],
+        [
+          "1979",
+          "Založení mezinárodní federace"
+        ]
+      ],
+      "sources": [
+        [
+          "European Racquetball Federation",
+          "https://racquetball.eu/the-game/history-of-racquetball/"
+        ]
+      ]
+    }
+  },
+  "Lawn bowls": {
+    "cs": {
+      "title": "Lawn bowls (koulení na trávníku)",
+      "date": "Středověk; moderní organizace v 19. století",
+      "place": "Britské ostrovy",
+      "overview": [
+        "Lawn bowls se vyvinulo z tradičních evropských her s koulemi. Britské kluby pomohly v 19. století zachovat a standardizovat moderní hru na trávníku."
+      ],
+      "rules": [
+        "Hráči posílají asymetrické koule po zakřivené dráze směrem k malé cílové kouli zvané jack. Body se udělují za blízkost k cílové kouli."
+      ],
+      "timeline": [
+        [
+          "19. století",
+          "Moderní klubová organizace"
+        ]
+      ],
+      "sources": [
+        [
+          "World Bowls",
+          "https://www.worldbowls.com/"
+        ]
+      ]
+    }
+  },
+  "Ski jumping": {
+    "cs": {
+      "title": "Skoky na lyžích",
+      "date": "19. století; 1924 (olympijské hry)",
+      "place": "Norsko; Chamonix, Francie (1924)",
+      "overview": [
+        "Skoky na lyžích se v Norsku vyvinuly z tradičního lyžování a organizovaných skokanských soutěží. Do programu prvních zimních olympijských her vstoupily roku 1924. Vybavení, konstrukce můstků a hodnocení se vyvíjely během celého 20. století."
+      ],
+      "rules": [
+        "Výsledky kombinují délku skoku a styl, v příslušných soutěžích také kompenzační pravidla. Sportovci soutěží na specializovaných můstcích."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympijská premiéra"
+        ],
+        [
+          "2014",
+          "Olympijská premiéra žen"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping"
+        ]
+      ]
+    }
+  },
+  "Nordic combined": {
+    "cs": {
+      "title": "Severská kombinace",
+      "date": "1924 (olympijská premiéra)",
+      "place": "Norsko; Chamonix, Francie",
+      "overview": [
+        "Severská kombinace vznikla ze skandinávských lyžařských soutěží prověřujících skokanské schopnosti i vytrvalost. Byla zařazena na první zimní olympijské hry roku 1924. Moderní formáty kombinují výsledky dvou odlišných disciplín."
+      ],
+      "rules": [
+        "Sportovci soutěží ve skocích na lyžích a běhu na lyžích. Ve stíhacích formátech ovlivňuje bodový výsledek skoků pořadí na startu a časové rozestupy."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/nordic-combined/news/2024-25/nordic-combined-101-how-nordic-combined-works"
+        ]
+      ]
+    }
+  },
+  "Freestyle skiing": {
+    "cs": {
+      "title": "Akrobatické lyžování",
+      "date": "60.–70. léta 20. století; 1992 (olympijská medailová premiéra)",
+      "place": "Severní Amerika; Albertville, Francie (1992)",
+      "overview": [
+        "Akrobatické lyžování vyrostlo z výrazového lyžování a akrobatických soutěží v Severní Americe a Evropě. Jízda v boulích se stala olympijskou medailovou disciplínou roku 1992 a akrobatické skoky následovaly roku 1994. Pozdější formáty sport rozšířily."
+      ],
+      "rules": [
+        "Jízda v boulích, akrobatické skoky, skikros a freeski disciplíny využívají různé kombinace měření času, hodnocení výkonu a pořadí v cíli."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympijská medailová premiéra jízdy v boulích"
+        ],
+        [
+          "1994",
+          "Olympijská premiéra akrobatických skoků"
+        ]
+      ],
+      "sources": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/freestyle-freeski"
+        ]
+      ]
+    }
+  },
+  "Short track speed skating": {
+    "cs": {
+      "title": "Rychlobruslení na krátké dráze (short track)",
+      "date": "1992 (olympijská medailová premiéra)",
+      "place": "Severní Amerika; Albertville, Francie",
+      "overview": [
+        "Short track se vyvíjel prostřednictvím halových bruslařských závodů s hromadným startem, zejména v Severní Americe. Mezinárodní soutěže se rozvíjely během 20. století. Olympijským medailovým sportem se stal roku 1992."
+      ],
+      "rules": [
+        "Bruslaři závodí společně na malém ledovém oválu. Individuální závody a štafety vyžadují rychlost, vhodnou pozici a dodržování pravidel kontaktu."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Olympijská medailová premiéra"
+        ],
+        [
+          "2022",
+          "Olympijská premiéra smíšené štafety"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Skeleton": {
+    "cs": {
+      "title": "Skeleton",
+      "date": "1928 (olympijská premiéra)",
+      "place": "Svatý Mořic, Švýcarsko",
+      "overview": [
+        "Skeleton se vyvinul z rekreačních závodů na saních ve švýcarských Alpách. Objevil se na zimních olympijských hrách ve Svatém Mořici v letech 1928 a 1948 a do programu se vrátil roku 2002."
+      ],
+      "rules": [
+        "Sportovci sjíždějí chlazenou dráhu na speciálních saních vleže na břiše hlavou napřed. Výsledky určuje součet časů jízd."
+      ],
+      "timeline": [
+        [
+          "1928",
+          "Olympijská premiéra"
+        ],
+        [
+          "2002",
+          "Návrat na olympijské hry"
+        ]
+      ],
+      "sources": [
+        [
+          "IBSF",
+          "https://www.ibsf.org/"
+        ]
+      ]
+    }
+  },
+  "Luge": {
+    "cs": {
+      "title": "Jízda na saních",
+      "date": "19. století; 1964 (olympijská premiéra)",
+      "place": "Alpská Evropa; Innsbruck, Rakousko",
+      "overview": [
+        "Sportovní sáňkování se vyvinulo z tradičního sáňkování a organizovaných alpských závodů. Mezinárodní federace FIL byla založena roku 1957 a sáňkování vstoupilo na zimní olympijské hry roku 1964."
+      ],
+      "rules": [
+        "Sportovci sjíždějí speciálně navrženou dráhu na saních nohama napřed. Výsledky závisejí na dosaženém čase v předepsaných jízdách."
+      ],
+      "timeline": [
+        [
+          "1957",
+          "Založení FIL"
+        ],
+        [
+          "1964",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "FIL",
+          "https://www.fil-luge.org/en/about-fil/history"
+        ]
+      ]
+    }
+  },
+  "Ski mountaineering": {
+    "cs": {
+      "title": "Skialpinismus",
+      "date": "20. století (organizované závody)",
+      "place": "Evropské Alpy",
+      "overview": [
+        "Skialpinismus se vyvinul z praktického zimního pohybu v horách a alpské turistiky. Organizované vytrvalostní závody a mezinárodní správa pomohly etablovat soutěžní formáty."
+      ],
+      "rules": [
+        "Sportovci stoupají a sjíždějí horské tratě na speciálních lyžích, některé úseky překonávají pěšky. Závodní formáty se liší; zásadní je lavinová a horská bezpečnost."
+      ],
+      "timeline": [
+        [
+          "20. století",
+          "Rozvoj organizovaných závodů"
+        ]
+      ],
+      "sources": [
+        [
+          "ISMF",
+          "https://www.ismf-ski.org/"
+        ]
+      ]
+    }
+  },
+  "Ice climbing": {
+    "cs": {
+      "title": "Lezení v ledu",
+      "date": "20. století",
+      "place": "Alpské oblasti; mezinárodní vývoj",
+      "overview": [
+        "Lezení v ledu se vyvinulo z horolezectví na ledovcích a zamrzlých vodopádech. Specializované vybavení a umělé soutěžní konstrukce pomohly vytvořit sportovní formáty. UIAA pořádá mezinárodní soutěže v lezení v ledu."
+      ],
+      "rules": [
+        "Disciplíny na obtížnost hodnotí postup na cestě, zatímco rychlostní disciplíny porovnávají časy dokončení. Nezbytné jsou odborný výcvik a kontrolované bezpečnostní systémy."
+      ],
+      "timeline": [
+        [
+          "20. století",
+          "Vývoj soutěžní disciplíny"
+        ]
+      ],
+      "sources": [
+        [
+          "UIAA",
+          "https://www.theuiaa.org/inside-the-uiaa/history/"
+        ]
+      ]
+    }
+  },
+  "Bandy": {
+    "cs": {
+      "title": "Bandy (hokej s míčem)",
+      "date": "1891 (anglická kodifikace)",
+      "place": "Anglie; severní Evropa",
+      "overview": [
+        "Bandy se vyvinulo ze starších her s holí a míčem na ledě. Anglická pravidla byla kodifikována roku 1891, zatímco sport se výrazně etabloval v severských zemích. Mezinárodní federace vznikla roku 1955."
+      ],
+      "rules": [
+        "Jedenáctičlenné týmy bruslí na velkém ledovém hřišti a pomocí holí posílají míč do soupeřovy branky."
+      ],
+      "timeline": [
+        [
+          "1891",
+          "Kodifikace anglických pravidel"
+        ],
+        [
+          "1955",
+          "Založení mezinárodní federace"
+        ]
+      ],
+      "sources": [
+        [
+          "Federation of International Bandy",
+          "https://worldbandy.com/"
+        ]
+      ]
+    }
+  },
+  "Inline skating": {
+    "cs": {
+      "title": "Inline bruslení",
+      "date": "80. léta 20. století (moderní popularizace)",
+      "place": "Minnesota, USA; starší evropské konstrukce",
+      "overview": [
+        "Inline brusle existovaly již před 20. stoletím, ale moderní konstrukce získaly oblibu díky zdokonalením bratrů Olsonových v 80. letech. Rekreační bruslení se rozvíjelo společně se závodními a uměleckými disciplínami."
+      ],
+      "rules": [
+        "Bruslaři používají boty s kolečky uspořádanými v jedné řadě. Rychlostní, umělecké a agresivní bruslení mají odlišná soutěžní pravidla."
+      ],
+      "timeline": [
+        [
+          "80. léta 20. století",
+          "Vývoj moderních inline bruslí"
+        ]
+      ],
+      "sources": [
+        [
+          "EBSCO — Inline skating",
+          "https://www.ebsco.com/research-starters/sports-and-leisure/inline-skating"
+        ]
+      ]
+    }
+  },
+  "Roller derby": {
+    "cs": {
+      "title": "Roller derby",
+      "date": "1935",
+      "place": "Chicago, USA",
+      "overview": [
+        "Roller derby začalo roku 1935 jako komerční vytrvalostní bruslařská podívaná propagovaná Leo Seltzerem. Vyvinulo se v kontaktní týmový sport. Oživení zdola na počátku 21. století zpopularizovalo soutěže na ploché dráze."
+      ],
+      "rules": [
+        "Týmy bruslí po oválné dráze. Určení bodující bruslaři získávají body platným předjížděním soupeřů, zatímco blokující hráči podporují spoluhráče v mezích pravidel kontaktu."
+      ],
+      "timeline": [
+        [
+          "1935",
+          "Raná akce v Chicagu"
+        ],
+        [
+          "2005",
+          "WFTDA přijímá současný název"
+        ]
+      ],
+      "sources": [
+        [
+          "Rollerenligne — Historical chronology",
+          "https://en.rollerenligne.com/dossier/the-key-dates-of-roller-skating-and-inline-skating/"
+        ]
+      ]
+    }
+  },
+  "Canyoning": {
+    "cs": {
+      "title": "Canyoning",
+      "date": "70. léta 20. století (organizovaný rekreační vývoj)",
+      "place": "Španělsko a Francie",
+      "overview": [
+        "Průzkum kaňonů má starší kořeny v geografii a horolezectví. V 70. letech začali horští průvodci a instruktoři speleologie organizovat rekreační canyoning v pohoří Sierra de Guara a jižních francouzských Alpách."
+      ],
+      "rules": [
+        "Účastníci procházejí přírodními soutěskami pomocí pěšího pohybu, plavání a kontrolovaných lanových technik. Univerzální soutěžní formát neexistuje. Nezbytné je odborné vedení a posouzení rizik spojených s vodou a počasím."
+      ],
+      "timeline": [
+        [
+          "70. léta 20. století",
+          "Rozvoj organizovaného rekreačního canyoningu"
+        ]
+      ],
+      "sources": [
+        [
+          "ACASERG — Canyoning history",
+          "https://acaserg.com/en/canyoning-en/"
+        ]
+      ]
+    }
+  },
+  "Dressage": {
+    "cs": {
+      "title": "Drezura",
+      "date": "1912 (olympijská premiéra)",
+      "place": "Evropské jezdecké tradice; Stockholm, Švédsko",
+      "overview": [
+        "Drezura se vyvinula z klasického jezdeckého umění a výcviku jezdectva. Do olympijského programu vstoupila roku 1912. FEI byla založena roku 1921 s cílem organizovat mezinárodní jezdecký sport."
+      ],
+      "rules": [
+        "Kůň a jezdec provádějí předepsané cviky. Rozhodčí hodnotí přesnost, rovnováhu a soulad; dobré životní podmínky koní jsou zásadní."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympijská premiéra"
+        ],
+        [
+          "1921",
+          "Založení FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — Olympic history",
+          "https://www.fei.org/stories/100-years/fei-100-years-century-olympic-glory"
+        ]
+      ]
+    }
+  },
+  "Show jumping": {
+    "cs": {
+      "title": "Parkurové skákání",
+      "date": "1900 (rané olympijské skokanské soutěže)",
+      "place": "Evropa; Paříž, Francie",
+      "overview": [
+        "Parkurové skákání vyrostlo z jezdeckých překážkových soutěží. Skokanské disciplíny se objevily na olympijských hrách v Paříži roku 1900 a od roku 1912 se disciplína stala pravidelnou součástí olympijských her. První mistrovství světa FEI v parkurovém skákání se konalo v Paříži roku 1953."
+      ],
+      "rules": [
+        "Kůň a jezdec překonávají trať s překážkami. Výsledky určují penalizace a čas podle příslušného formátu."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Rané olympijské skokanské soutěže"
+        ],
+        [
+          "1953",
+          "První mistrovství světa FEI v parkurovém skákání"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — World championships",
+          "https://www.fei.org/history/fei-world-championships/"
+        ]
+      ]
+    }
+  },
+  "Eventing": {
+    "cs": {
+      "title": "Jezdecká všestrannost",
+      "date": "1912",
+      "place": "Stockholm, Švédsko",
+      "overview": [
+        "Jezdecká všestrannost vznikla z vojenských zkoušek univerzálnosti a vytrvalosti koní a jezdců. Olympijská premiéra proběhla roku 1912. Moderní soutěž se vyvinula do tří vzájemně se doplňujících fází."
+      ],
+      "rules": [
+        "Drezura, terénní zkouška a parkurové skákání prověřují různé schopnosti. Penalizace se sčítají napříč fázemi; koně chrání veterinární kontroly a pravidla jejich welfare."
+      ],
+      "timeline": [
+        [
+          "1912",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "FEI — History of eventing",
+          "https://www.fei.org/stories/sport/eventing/history-eventing"
+        ]
+      ]
+    }
+  },
+  "Polo": {
+    "cs": {
+      "title": "Pólo",
+      "date": "Starověké kořeny; přesné datum nejisté",
+      "place": "Asie; pozdější mezinárodní vývoj",
+      "overview": [
+        "Pólo vyrostlo ze starověkých míčových her na koních v Asii. Jeho přesný původ je nejistý. Moderní klubové pólo se během 19. století rozšířilo v Indii a Británii a následně se rozvíjelo mezinárodně."
+      ],
+      "rules": [
+        "Ve venkovním pólu používají dva týmy po čtyřech jezdcích palice k dopravení míče do soupeřovy branky. Zápasy se dělí na úseky zvané chukka."
+      ],
+      "timeline": [
+        [
+          "19. století",
+          "Rozšíření moderního klubového póla"
+        ]
+      ],
+      "sources": [
+        [
+          "Museum of Polo — History",
+          "https://polomuseum.org/history-of-polo/"
+        ]
+      ]
+    }
+  },
+  "Horse racing": {
+    "cs": {
+      "title": "Dostihy",
+      "date": "Starověké kořeny; 18. století (britský vývoj)",
+      "place": "Starověké tradice po celém světě; Velká Británie",
+      "overview": [
+        "Koňské dostihy mají starověké předchůdce v mnoha společnostech. Organizované dostihy se v 18. století staly významnou součástí britské sportovní kultury se stále formálnějšími pravidly a dostihovými mítinky."
+      ],
+      "rules": [
+        "Koně soutěží na stanovenou vzdálenost a výsledek určuje pořadí v cíli. Rovinové a překážkové dostihy mají samostatné předpisy. Veterinární dohled a dobré životní podmínky zvířat jsou nezbytné."
+      ],
+      "timeline": [
+        [
+          "18. století",
+          "Rozmach organizovaných britských dostihů"
+        ]
+      ],
+      "sources": [
+        [
+          "Cambridge University Press — Horse racing history",
+          "https://www.cambridge.org/core/books/abs/horse-racing-and-british-society-in-the-long-eighteenth-century/introduction-setting-the-scene/A6FC50158632443E2B58C1796B67F418"
+        ]
+      ]
+    }
+  },
+  "Vaulting": {
+    "cs": {
+      "title": "Jezdecká voltiž",
+      "date": "1920 (olympijský mezník); 1983 (uznání FEI)",
+      "place": "Evropa; Antverpy, Belgie (1920)",
+      "overview": [
+        "Jezdecká voltiž se vyvinula z gymnastických cvičení na koni a jezdeckých tradic. Příbuzná voltižní soutěž se objevila na olympijských hrách v Antverpách roku 1920. FEI uznala moderní voltiž roku 1983."
+      ],
+      "rules": [
+        "Jednotlivci nebo týmy předvádějí gymnastické sestavy na koni pohybujícím se po kruhu pod vedením lonžéra. Hodnocení zohledňuje provedení, umělecký výkon a pohyb koně."
+      ],
+      "timeline": [
+        [
+          "1920",
+          "Olympijská voltižní soutěž"
+        ],
+        [
+          "1983",
+          "Uznání disciplíny FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Endurance riding": {
+    "cs": {
+      "title": "Vytrvalostní jezdectví",
+      "date": "1982 (uznání FEI)",
+      "place": "Mezinárodní vývoj",
+      "overview": [
+        "Jízda na koni na dlouhé vzdálenosti má kořeny v dopravě a vojenských přesunech. Moderní vytrvalostní soutěže se vyvinuly jako regulované zkoušky výdrže. FEI uznala vytrvalostní jezdectví roku 1982."
+      ],
+      "rules": [
+        "Kůň a jezdec absolvují stanovenou dlouhou trať. Veterinární kontroly posuzují způsobilost koně k pokračování. Čas v cíli má význam pouze při dodržení pravidel soutěže a welfare koně."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Uznání disciplíny FEI"
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford University Press — Equestrian sport history",
+          "https://academic.oup.com/edited-volume/63510/chapter/580711980"
+        ]
+      ]
+    }
+  },
+  "Chess": {
+    "cs": {
+      "title": "Šachy",
+      "date": "1924 (založení FIDE)",
+      "place": "Indie a Asie (rané kořeny); Paříž, Francie (1924)",
+      "overview": [
+        "Šachy se vyvinuly ze starších asijských deskových her a většinu své moderní podoby získaly v Evropě do konce 15. století. Mezinárodní federace FIDE byla založena v Paříži roku 1924."
+      ],
+      "rules": [
+        "Dva hráči přesouvají figurky podle odlišných pravidel na šachovnici o 64 polích. Cílem je mat; partie může skončit také remízou."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Založení FIDE"
+        ]
+      ],
+      "sources": [
+        [
+          "FIDE",
+          "https://www.fide.com/about-fide/"
+        ]
+      ]
+    }
+  },
+  "Go": {
+    "cs": {
+      "title": "Go",
+      "date": "Starověké kořeny; 1982 (IGF)",
+      "place": "Čína; později Japonsko, Korea a celý svět",
+      "overview": [
+        "Go vzniklo ve starověké Číně a vytvořilo svébytné tradice v celé východní Asii. Přesné datum vzniku není známo. Mezinárodní federace go byla založena v Tokiu roku 1982."
+      ],
+      "rules": [
+        "Hráči střídavě pokládají černé a bílé kameny na mřížku, obvykle o rozměrech 19 × 19. Cílem je ovládat území a zajímat soupeřovy kameny podle příslušných pravidel bodování."
+      ],
+      "timeline": [
+        [
+          "1982",
+          "Založení IGF v Tokiu"
+        ]
+      ],
+      "sources": [
+        [
+          "International Go Federation",
+          "https://intergofed.org/history/"
+        ]
+      ]
+    }
+  },
+  "Esports": {
+    "cs": {
+      "title": "Elektronické sporty (esport)",
+      "date": "1972 (raný doložený turnaj)",
+      "place": "Stanford University, Kalifornie, USA",
+      "overview": [
+        "Raný doložený turnaj ve videohře se konal na Stanfordově univerzitě 19. října 1972 a jeho předmětem byla hra Spacewar! Arkádové soutěže, počítače propojené sítí a online hry pro více hráčů později podpořily vznik profesionálních lig a mezinárodních soutěží."
+      ],
+      "rules": [
+        "Jednotlivci nebo týmy soutěží ve videohrách podle pravidel konkrétního titulu. Důležité jsou fair play, ochrana proti podvádění, turnajové formáty a zdraví hráčů."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Turnaj Spacewar na Stanfordově univerzitě"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records",
+          "https://www.guinnessworldrecords.com/world-records/422812-first-videogame-tournament"
+        ]
+      ]
+    }
+  },
+  "Breaking": {
+    "cs": {
+      "title": "Breaking (breakdance)",
+      "date": "70. léta 20. století",
+      "place": "Bronx, New York, USA",
+      "overview": [
+        "Breaking se vyvinul v Bronxu jako součást hiphopové kultury, formované hudbou, tanečními komunitami a kreativními souboji. Následovaly organizované mezinárodní soutěže. Olympijskou premiéru měl v Paříži roku 2024."
+      ],
+      "rules": [
+        "Tanečníci soutěží v soubojích, improvizují na hudbu a předvádějí techniku, originalitu, muzikálnost a provedení. Systémy hodnocení se liší podle soutěže."
+      ],
+      "timeline": [
+        [
+          "70. léta 20. století",
+          "Vznik breakingu"
+        ],
+        [
+          "2024",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "World DanceSport Federation",
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+        ]
+      ]
+    }
+  },
+  "DanceSport": {
+    "cs": {
+      "title": "Taneční sport",
+      "date": "20. století",
+      "place": "Evropa; mezinárodní vývoj",
+      "overview": [
+        "Soutěžní společenský tanec se rozvíjel prostřednictvím tanečních škol, klubů a mezinárodních akcí během 20. století. Mezinárodní organizace sjednotily pravidla a hodnocení a postupně se vyvinuly ve Světovou federaci tanečního sportu."
+      ],
+      "rules": [
+        "Páry nebo skupiny předvádějí tance na hudbu. Standardní a latinskoamerické disciplíny mají svébytné styly; rozhodčí hodnotí načasování, techniku, koordinaci a prezentaci."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "Raná televizní soutěž v Německu"
+        ],
+        [
+          "2012",
+          "Přijetí názvu WDSF"
+        ]
+      ],
+      "sources": [
+        [
+          "WDSF — History",
+          "https://www.worlddancesport.org/WDSF/History/History"
+        ]
+      ]
+    }
+  },
+  "Sport aerobatics": {
+    "cs": {
+      "title": "Letecká akrobacie",
+      "date": "1960 (první mistrovství světa)",
+      "place": "Bratislava, Československo (1960)",
+      "overview": [
+        "Letecká akrobacie se vyvinula z raných leteckých ukázek a organizovaného přesného létání. FAI uspořádala první mistrovství světa v letecké akrobacii v Bratislavě roku 1960. Motorová a bezmotorová akrobacie vytvořily samostatné soutěžní kategorie."
+      ],
+      "rules": [
+        "Piloti předvádějí předepsané nebo volně sestavené série akrobatických figur v regulovaném vzdušném prostoru. Rozhodčí hodnotí přesnost a provedení. Nezbytné jsou odborný výcvik a dodržování leteckých bezpečnostních požadavků."
+      ],
+      "timeline": [
+        [
+          "1960",
+          "První mistrovství světa FAI"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Aerobatics",
+          "https://www.fai.org/sport/aerobatics"
+        ]
+      ]
+    }
+  },
+  "Air racing": {
+    "cs": {
+      "title": "Letecké závody",
+      "date": "1909 (raný mezinárodní mezník)",
+      "place": "Remeš, Francie",
+      "overview": [
+        "Letecké závody vznikly krátce po počátcích motorového letectví. Velké letecké setkání poblíž Remeše roku 1909 zahrnovalo rychlostní soutěže. Pozdější akce podpořily zlepšování výkonnosti letadel a vývoj speciálních závodních konstrukcí."
+      ],
+      "rules": [
+        "Letadla soutěží na stanovených tratích nebo proti času podle pravidel jednotlivých akcí. Zásadní jsou letecká oprávnění, kontrolovaný vzdušný prostor a bezpečnostní dohled."
+      ],
+      "timeline": [
+        [
+          "1909",
+          "Letecké setkání v Remeši"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian National Air and Space Museum",
+          "https://airandspace.si.edu/explore/stories/air-racing"
+        ]
+      ]
+    }
+  },
+  "Disc golf": {
+    "cs": {
+      "title": "Discgolf",
+      "date": "1976 (založení PDGA)",
+      "place": "USA",
+      "overview": [
+        "Discgolf se vyvinul z rekreačních her s létajícím diskem na cíl. Organizované turnaje vznikly v 70. letech spolu se specializovanými cíli a hřišti. Professional Disc Golf Association byla založena roku 1976."
+      ],
+      "rules": [
+        "Hráči házejí disky směrem k určeným košům a snaží se dokončit každou jamku s co nejmenším počtem hodů. Obvykle vítězí nejnižší celkový počet hodů."
+      ],
+      "timeline": [
+        [
+          "1976",
+          "Založení PDGA"
+        ]
+      ],
+      "sources": [
+        [
+          "PDGA — History",
+          "https://www.pdga.com/history"
+        ]
+      ]
+    }
+  },
+  "Tug of war": {
+    "cs": {
+      "title": "Přetahování lanem",
+      "date": "1900 (olympijská premiéra)",
+      "place": "Tradiční kořeny po celém světě; Paříž, Francie (1900)",
+      "overview": [
+        "Přetahování lanem má dlouholeté tradice v mnoha kulturách. Bylo součástí olympijského programu od roku 1900 do roku 1920. Mezinárodní federace přetahování lanem byla založena v Londýně roku 1960."
+      ],
+      "rules": [
+        "Týmy tahají za opačné konce lana s cílem přesunout označený úsek za stanovenou čáru. Soutěže používají hmotnostní kategorie, stanovené velikosti týmů a bezpečnostní pravidla."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Olympijská premiéra"
+        ],
+        [
+          "1920",
+          "Poslední olympijská účast"
+        ],
+        [
+          "1960",
+          "Založení TWIF"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Tug-of-war",
+          "https://www.olympedia.org/sports/TOW"
+        ]
+      ]
+    }
+  },
+  "Trampolining": {
+    "cs": {
+      "title": "Trampolínová gymnastika",
+      "date": "1964 (první mistrovství světa)",
+      "place": "Londýn, Spojené království (1964)",
+      "overview": [
+        "Trampolínová gymnastika je jiné označení pro skoky na trampolíně, nikoli samostatný sport odlišný od katalogové položky Trampoline. První mistrovství světa se konalo v Londýně roku 1964. Mezinárodní správa byla roku 1998 začleněna do FIG a olympijská soutěž následovala roku 2000."
+      ],
+      "rules": [
+        "Sportovci předvádějí kontrolované akrobatické sestavy ve vzduchu na trampolíně. Širší skupina soutěží zahrnuje individuální a synchronizované skoky, dvojitou minitrampolínu a tumbling. Nezbytný je odborný dohled."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "První mistrovství světa"
+        ],
+        [
+          "1998",
+          "Začlenění do FIG"
+        ],
+        [
+          "2000",
+          "Olympijská premiéra"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Trampoline history",
+          "https://www.gymnastics.sport/site/pages/disciplines/tra-history.php"
+        ]
+      ]
+    }
   }
 }
