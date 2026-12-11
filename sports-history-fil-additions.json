@@ -1026,5 +1026,905 @@
         ]
       ]
     }
+  },
+  "Powerlifting": {
+    "fil": {
+      "title": "Powerlifting",
+      "date": "1971–1973 (mahahalagang pandaigdigang yugto)",
+      "place": "Estados Unidos",
+      "overview": [
+        "Umunlad ang powerlifting mula sa mga paligsahan ng lakas na gumagamit ng mga lift na naiiba sa Olympic weightlifting. Ginanap ang pandaigdigang kampeonato sa York, Pennsylvania, noong 1971. Itinatag ang IPF noong 1972; ginanap ang unang opisyal nitong kampeonato sa mundo sa Harrisburg noong 1973."
+      ],
+      "rules": [
+        "Ang tatlong lift sa paligsahan ay squat, bench press at deadlift. Ang kabuuan ng pinakamahusay na matagumpay na pagtatangka sa bawat lift ang nagtatakda ng resulta sa naaangkop na kategorya."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Itinatag ang International Powerlifting Federation"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "fil": {
+      "title": "Strongman",
+      "date": "1977 (unang World's Strongest Man)",
+      "place": "Estados Unidos; mas lumang tradisyon ng lakas sa buong mundo",
+      "overview": [
+        "Matagal nang umiiral ang tradisyonal na pagpapakita ng lakas bago ang organisadong strongman. Nagsimula ang World's Strongest Man noong 1977, na napanalunan ni Bruce Wilhelm. Pinagsama ng format ang iba't ibang pagsubok sa lakas sa isang paligsahang ipinalabas sa telebisyon at nakatulong sa pagpapasikat ng makabagong isport."
+      ],
+      "rules": [
+        "Maaaring kabilang sa mga event ang pagbuhat, paghila, pagtulak o pagkarga ng mabibigat na kagamitan. Nakabatay ang resulta sa oras, distansiya, bilang ng pag-uulit o timbang, at pinagsasama ang puntos mula sa iba't ibang event."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Unang paligsahan ng World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "fil": {
+      "title": "Bunong-braso",
+      "date": "Dekada 1970 (dokumentadong pandaigdigang kampeonato)",
+      "place": "Iba't ibang bansa; organisadong makabagong paligsahan sa Hilagang Amerika at ibang lugar",
+      "overview": [
+        "Ang bunong-braso ay laganap na tradisyonal na paligsahan ng lakas na walang tiyak na iisang imbentor. Itinatala ng mga rekord mula sa dekada 1970 ang paglawak ng organisadong pandaigdigang kampeonato. Kalaunan ay bumuo ang mga espesyal na pederasyon ng pamantayan para sa mesa, referee at kategorya."
+      ],
+      "rules": [
+        "Magkahawak ang mga kamay ng magkalaban sa mesa at sinisikap nilang maibaba ang kamay ng kalaban ayon sa tuntunin. Magkahiwalay ang kanan at kaliwang braso at may mga kategorya ayon sa timbang o edad."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Mga dokumentadong pandaigdigang torneo ng WAWF"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "fil": {
+      "title": "Isport ng kettlebell",
+      "date": "1948 (mahalagang yugto ng organisadong paligsahan)",
+      "place": "Moscow, Unyong Sobyet",
+      "overview": [
+        "Umunlad ang pagbubuhat ng kettlebell mula sa mas lumang tradisyon ng lakas at kulturang pisikal. Isang dokumentadong paligsahang Sobyet sa Moscow noong 1948 ang nagmarka ng mahalagang yugto ng organisadong pag-unlad nito. Kalaunan ay ipinakilala ang mga set na may takdang oras at kategorya ng timbang, at umunlad ang mga pandaigdigang paligsahan."
+      ],
+      "rules": [
+        "Kabilang sa mga klasikong disiplina ang jerk, snatch at long cycle. Paulit-ulit na nagbubuhat ang mga atleta sa takdang oras; nag-iiba ang tuntunin ayon sa pederasyon at event."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Organisadong paligsahan ng kettlebell sa Moscow"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "fil": {
+      "title": "Street workout",
+      "date": "2011 (unang kampeonato sa mundo)",
+      "place": "Riga, Latvia; pandaigdigang pag-unlad ng kilusan",
+      "overview": [
+        "Umunlad ang street workout sa mga komunidad na nagsasanay sa labas gamit ang timbang ng katawan, pampublikong bar at iba pang kagamitan. Walang pandaigdigang pinagkasunduang petsa ng pagkakatatag. Noong 2011, ang pandaigdigang kampeonato at kasunduan ng mga kalahok mula sa siyam na bansa ang nagmarka ng pagbuo ng organisadong pandaigdigang kilusan."
+      ],
+      "rules": [
+        "Kabilang sa format ng paligsahan ang freestyle routines at mga event na nakabatay sa lakas. Maaaring suriin ng hurado ang teknikal na hirap, pagpapatupad, kombinasyon at pag-uulit ayon sa tuntunin."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Unang kampeonato sa mundo ng WSWCF at pandaigdigang kasunduan"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "fil": {
+      "title": "Functional fitness",
+      "date": "2007 (mahalagang yugto ng CrossFit Games)",
+      "place": "California, Estados Unidos; mas malawak na ugat ng pagsasanay",
+      "overview": [
+        "Ang functional training ay malawak na paraan ng pagsasanay sa halip na isport na may iisang imbentor. Naging mas kilala ang kompetitibong functional fitness noong dekada 2000, lalo na sa unang CrossFit Games noong 2007. Pinagsama ng format ang iba't ibang pagsubok sa pisikal na kakayahan sa halip na magpakadalubhasa sa iisang galaw."
+      ],
+      "rules": [
+        "Maaaring pagsamahin sa event ang pagbubuhat, himnastika at mga pagsubok sa tibay. Niraranggo ang atleta ayon sa oras, pag-uulit, bigat o iba pang takdang sukat; magkakaiba ang tuntunin ng mga organizer."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "Unang CrossFit Games"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "fil": {
+      "title": "Parkour",
+      "date": "Dekada 1990",
+      "place": "Lisses at Évry, France",
+      "overview": [
+        "Umunlad ang makabagong parkour sa mga karatig-lugar ng Paris noong dekada 1990 sa pamamagitan ng mga grupong nagsisiyasat ng mahusay na paggalaw sa mga hadlang. Nag-ambag si David Belle at ang mga miyembro ng Yamakasi sa mga kaugnay na tradisyon ng galaw. Kalaunan ay ipinakilala ito ng pelikula at media sa pandaigdigang madla."
+      ],
+      "rules": [
+        "Kabilang sa parkour ang pagtakbo, pagtalon, paglundag at pag-akyat sa mga hadlang. Maaaring suriin sa paligsahan ang bilis o freestyle performance, habang maraming practitioner ang nagsasanay nang hindi nakikipagpaligsahan."
+      ],
+      "timeline": [
+        [
+          "dekada 1990",
+          "Pag-unlad sa Lisses at Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "fil": {
+      "title": "Figure skating",
+      "date": "1882",
+      "place": "Vienna, Austria",
+      "overview": [
+        "Umunlad ang ice skating mula sa paglalakbay at paglilibang tungo sa artistikong pagtatanghal. Nakatulong ang pandaigdigang paligsahan sa Vienna noong 1882 at pagtatatag ng ISU noong 1892 sa pagbuo ng magkakatulad na pamantayan. Lumitaw ang figure skating sa Olimpiyada sa Tag-init noong 1908 bago ang unang Olimpiyada sa Taglamig noong 1924."
+      ],
+      "rules": [
+        "May magkakaibang teknikal na elemento at pamantayan ng paghusga ang singles, pairs at ice dance. Pinagsasama ng mga skater ang kontrol sa gilid ng blade, mga hakbang at koreograpiyang galaw."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "Itinatag ang ISU"
+        ],
+        [
+          "1908",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "fil": {
+      "title": "Speed skating",
+      "date": "1893 (opisyal na kampeonato sa mundo)",
+      "place": "Amsterdam, Netherlands; mas lumang tradisyon sa Hilagang Europa",
+      "overview": [
+        "Sa loob ng maraming siglo, nagsilbi sa praktikal na pangangailangan ang pag-skate sa nagyelong daluyan ng tubig. Ipinapakita ng tradisyon ng Netherlands sa malayuang skating ang paglipat tungo sa organisadong karera. Matapos magsimula ang pandaigdigang pamamahala noong 1892, ginanap sa Amsterdam ang opisyal na kampeonato sa mundo ng ISU noong 1893."
+      ],
+      "rules": [
+        "Nakikipagkarera laban sa oras ang mga atleta sa mahabang oval track na karaniwang 400 metro. Sinusubok ng mga event ang pacing, teknik at tibay; iba ang format ng mass start."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Opisyal na kampeonato sa mundo ng ISU"
+        ],
+        [
+          "1924",
+          "Unang paglahok sa Olimpiyada sa Taglamig"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "fil": {
+      "title": "Biathlon",
+      "date": "1960 (unang makabagong Olimpiyada)",
+      "place": "Scandinavia (pinagmulan); Squaw Valley, Estados Unidos (unang Olimpiyada)",
+      "overview": [
+        "Umunlad ang biathlon mula sa tradisyon ng skiing na kaugnay ng pangangaso at paglalakbay militar sa Hilagang Europa. Ang military patrol sa Olimpiyada sa Taglamig noong 1924 ay nauna sa makabagong paligsahan. Unang itinanghal ang makabagong indibidwal na event noong 1960; sumunod ang mga event ng kababaihan noong 1992."
+      ],
+      "rules": [
+        "Pinagsasama ng atleta ang cross-country skiing at target shooting. May penalty sa oras o distansiya kapag sumablay, depende sa event. Kabilang sa format ang individual, sprint, pursuit, mass start at relay."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Military patrol sa Chamonix"
+        ],
+        [
+          "1960",
+          "Unang makabagong Olimpiyada"
+        ],
+        [
+          "1992",
+          "Unang Olimpiyada ng kababaihan"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "fil": {
+      "title": "Cross-country skiing",
+      "date": "Unang bahagi ng ika-19 na siglo (organisadong karera)",
+      "place": "Scandinavia",
+      "overview": [
+        "Ginagamit ang ski sa transportasyon sa loob ng libu-libong taon. Naging organisadong paligsahan ang mga tradisyon ng karera sa Scandinavia noong unang bahagi ng ika-19 na siglo. Sinuportahan ng pagtatatag ng FIS sa Chamonix noong 1924 ang pandaigdigang pamantayan, at itinanghal ang cross-country skiing sa unang Olimpiyada sa Taglamig."
+      ],
+      "rules": [
+        "Binabagtas ng mga atleta ang iba't ibang lupain na may niyebe gamit ang classic o freestyle na teknik. Kabilang sa mga karera ang sprint, distance at relay na may magkakaibang format ng pagsisimula."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Unang Olimpiyada sa Taglamig at pagtatatag ng FIS"
+        ],
+        [
+          "1952",
+          "Mga event ng kababaihan sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "fil": {
+      "title": "Alpine skiing",
+      "date": "1911 (maagang dokumentadong downhill race)",
+      "place": "Montana, Switzerland",
+      "overview": [
+        "Umunlad ang alpine racing mula sa recreational skiing sa mga bulubunduking rehiyon. Ginanap ang dokumentadong downhill race sa Montana noong 1911 at sinundan ng slalom sa Mürren noong 1922. Isinama ang alpine skiing sa Olimpiyada noong 1936 bilang combined event."
+      ],
+      "rules": [
+        "Bumababa ang mga skier sa minarkahang ruta laban sa oras. Binibigyang-diin ng downhill at super-G ang bilis; binibigyang-diin ng slalom at giant slalom ang kontroladong pagliko sa mga gate."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Downhill race sa Montana"
+        ],
+        [
+          "1922",
+          "Slalom sa Mürren"
+        ],
+        [
+          "1936",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "fil": {
+      "title": "Snowboarding",
+      "date": "1965 (prototype ng Snurfer)",
+      "place": "Michigan, Estados Unidos",
+      "overview": [
+        "Umunlad ang snowboarding mula sa eksperimento sa patagilid na pagsakay sa niyebe. Mahalagang yugto ang prototype na Snurfer ni Sherman Poppen noong 1965, ngunit hindi ito ang tanging nauna sa makabagong snowboard. Pinalawak ng kagamitan at organisadong paligsahan ang disiplina, na sumali sa Olimpiyada sa Taglamig sa Nagano noong 1998."
+      ],
+      "rules": [
+        "Gumagamit ang mga rider ng isang board sa pagbaba sa lupang natatakpan ng niyebe. Kabilang sa format ang karerang may oras, snowboard cross at freestyle event na hinuhusgahan tulad ng halfpipe at slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Prototype ng Snurfer"
+        ],
+        [
+          "1998",
+          "Unang Olimpiyada sa Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "fil": {
+      "title": "Bobsleigh",
+      "date": "1897 (unang club)",
+      "place": "St. Moritz, Switzerland",
+      "overview": [
+        "Umunlad ang bobsleigh mula sa recreational sledding sa Swiss Alps. Nakatulong ang mga bisita tuwing taglamig sa pagtatatag ng organisadong karera at espesyal na sled na maaaring imaniobra. Itinatag ang St. Moritz Bobsleigh Club noong 1897 at itinanghal ang isport sa unang Olimpiyada sa Taglamig noong 1924."
+      ],
+      "rules": [
+        "Bumababa ang mga crew sa espesyal na ice track gamit ang sled na maaaring imaniobra. Nakaaapekto sa oras ang paunang acceleration, pagmamaniobra at maayos na linya. Kabilang sa format ang dalawa o apat na tao at monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Itinatag ang club sa St. Moritz"
+        ],
+        [
+          "1924",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "fil": {
+      "title": "Curling",
+      "date": "1838 (pormal na pagpapatibay ng tuntunin)",
+      "place": "Edinburgh, Scotland; mas lumang tradisyon sa Scotland",
+      "overview": [
+        "Umunlad ang curling sa mga nagyelong daluyan ng tubig sa Scotland bago pa nagkaroon ng artipisyal na yelo. Inorganisa ng mga club sa Scotland ang laro at dinala ito ng mga nanirahan sa ibang bansa. Pormal na pinagtibay ng Grand Caledonian Curling Club, na itinatag sa Edinburgh noong 1838, ang mga tuntunin para sa pare-parehong paligsahan."
+      ],
+      "rules": [
+        "Pinadudulas ng mga koponan ang bato patungo sa bilog na target na tinatawag na house. Maaaring maimpluwensiyahan ng sweeping ang paggalaw ng bato. Nakakakuha ng puntos ayon sa posisyon ng mga bato kumpara sa pinakamalapit na bato ng kalaban sa pagtatapos ng bawat end."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Itinatag ang Grand Caledonian Curling Club"
+        ],
+        [
+          "1924",
+          "Paligsahan sa Olimpiyada"
+        ],
+        [
+          "1998",
+          "Pagbabalik bilang medal sport"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "fil": {
+      "title": "Diving (paglundag sa tubig)",
+      "date": "1904 (unang Olimpiyada)",
+      "place": "Europa; St. Louis, Estados Unidos (unang Olimpiyada)",
+      "overview": [
+        "Umunlad ang makabagong kompetitibong diving mula sa paglangoy at tradisyon ng himnastika sa Europa. Ang unang paglahok sa Olimpiyada noong 1904 ang nagmarka ng paglipat sa pandaigdigang kinikilalang paligsahan. Kalaunan ay bumuo ang isport ng pamantayan sa kagamitan, antas ng hirap at paghuhusga."
+      ],
+      "rules": [
+        "Gumagawa ang mga diver ng akrobatikong galaw mula sa springboard o platform. Sinusuri ng mga hurado ang pagpapatupad at hirap; sinusuri rin ang koordinasyon sa synchronized events."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Unang paglahok sa Olimpiyada"
+        ],
+        [
+          "2000",
+          "Isinama ang synchronized diving sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "fil": {
+      "title": "Artistikong paglangoy",
+      "date": "1923 (water ballet club)",
+      "place": "Chicago, Estados Unidos; mas malawak na pandaigdigang ugat",
+      "overview": [
+        "Umunlad ang artistikong paglangoy mula sa water ballet at mga pagtatanghal sa tubig. Nagtatag si Katherine Curtis ng club sa University of Chicago noong 1923 at nagtanghal ang grupo niya sa Chicago World's Fair noong 1934. Binago ng pandaigdigang kampeonato at pagkilala ng Olimpiyada ang tradisyon ng pagtatanghal bilang isport na hinuhusgahan."
+      ],
+      "rules": [
+        "Nagtatanghal ang mga atleta ng koreograpiyang galaw sa tubig kasabay ng musika. Sinusuri ang hirap, pagpapatupad at artistikong presentasyon ayon sa tuntunin."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Water ballet club sa Chicago"
+        ],
+        [
+          "1973",
+          "Kampeonato sa mundo"
+        ],
+        [
+          "1984",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "fil": {
+      "title": "Water polo",
+      "date": "1900 (mahalagang yugto sa Olimpiyada)",
+      "place": "Great Britain (makabagong pinagmulan); Paris, France (Olimpiyada)",
+      "overview": [
+        "Umunlad ang water polo mula sa mga larong bola sa tubig sa Britain noong ika-19 na siglo. Naiiba ang mga unang bersiyon sa kontroladong isport sa pool ngayon. Hinikayat ng pandaigdigang paligsahan ang magkakatulad na tuntunin at lumitaw ang event ng kalalakihan sa Olimpiyada sa Paris noong 1900. Sumunod ang kababaihan makalipas ang isang siglo."
+      ],
+      "rules": [
+        "Sinisikap ng dalawang koponan na makapuntos sa paghagis ng bola sa goal ng kalaban. Mahalaga ang paglangoy, pagpasa at posisyon sa depensa; may tuntunin sa foul at limitasyon ng possession."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Unang Olimpiyada ng kalalakihan"
+        ],
+        [
+          "2000",
+          "Unang Olimpiyada ng kababaihan"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Rowing": {
+    "fil": {
+      "title": "Paggaod",
+      "date": "1829 (karera ng Oxford at Cambridge)",
+      "place": "England; mas lumang tradisyon ng paggaod sa buong mundo",
+      "overview": [
+        "Ginagamit ang paggaod para sa transportasyon at kalakalan sa loob ng libu-libong taon. Umunlad ang makabagong kompetitibong rowing sa England, kung saan ginanap ang unang karera ng Oxford at Cambridge noong 1829. Nagsimula ang pandaigdigang pamamahala sa Turin noong 1892 upang suportahan ang pamantayang karera at pandaigdigang regatta."
+      ],
+      "rules": [
+        "Pinauusad ng crew ang bangka gamit ang mga sagwan habang nakaharap sa kabaligtaran ng direksiyon ng paglalakbay. Isang sagwan bawat atleta sa sweep rowing, dalawa naman sa sculling. May mga klase ng bangka para sa indibidwal at crew."
+      ],
+      "timeline": [
+        [
+          "1829",
+          "Unang karera ng Oxford at Cambridge"
+        ],
+        [
+          "1892",
+          "Itinatag ang pandaigdigang pederasyon"
+        ]
+      ],
+      "sources": [
+        [
+          "World Rowing — History",
+          "https://www.worldrowing.com/about/history/"
+        ]
+      ]
+    }
+  },
+  "Surfing": {
+    "fil": {
+      "title": "Surfing",
+      "date": "Sinaunang tradisyon; 1964 (kampeonato sa mundo)",
+      "place": "Polynesia, lalo na ang Hawaii; Manly, Australia (1964)",
+      "overview": [
+        "Malalim ang ugat ng pagsakay sa alon sa kultura ng Polynesia, partikular sa Hawaii, at walang matutukoy na iisang taon ng pag-imbento. Pinalawak ng makabagong board, pandaigdigang paglalakbay at organisadong paligsahan ang surfing noong ika-20 siglo. Mahalagang yugto sa pandaigdigang paligsahan ang kampeonato sa Manly noong 1964."
+      ],
+      "rules": [
+        "Sumasakay ang mga surfer sa bumabagsak na alon at sinusuri sa paligsahan ang kalidad, hirap at pagpapatupad ng mga galaw. Nag-iiba ang klase ng board at pamantayan ng paghuhusga ayon sa disiplina."
+      ],
+      "timeline": [
+        [
+          "1964",
+          "Kampeonato sa mundo sa Manly"
+        ],
+        [
+          "2021",
+          "Unang Olimpiyada sa Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "ISA — World Championship Series",
+          "https://isasurf.org/event-calendar/isa-world-championship-series/"
+        ]
+      ]
+    }
+  },
+  "Windsurfing": {
+    "fil": {
+      "title": "Windsurfing",
+      "date": "Dekada 1960 (pag-unlad ng makabagong sailboard)",
+      "place": "Estados Unidos at ibang maagang sentro ng pag-unlad",
+      "overview": [
+        "Lumitaw ang windsurfing mula sa mga eksperimentong pinagsasama ang paglalayag at pagsakay sa board. Maraming imbentor ang nag-ambag ng mga unang disenyo kaya pinagtatalunan ang pagtukoy sa iisang imbentor. Naghain sina Jim Drake at Hoyle Schweitzer ng aplikasyon sa patent sa Estados Unidos noong 1968; nakatulong ang komersiyal na produksyon sa pandaigdigang paglaganap."
+      ],
+      "rules": [
+        "Minamaniobra ng atleta ang board gamit ang naigagalaw na layag. Kabilang sa kompetitibong disiplina ang course racing, slalom, wave riding at freestyle. Magkakaiba ang klase ng kagamitan at tuntunin."
+      ],
+      "timeline": [
+        [
+          "1968",
+          "Aplikasyon sa patent nina Drake at Schweitzer"
+        ],
+        [
+          "1984",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "National Maritime Museum Cornwall — Ten Cate Windsurfer",
+          "https://nmmc.co.uk/object/boats/ten-cate-windsurfer-bae0111/"
+        ]
+      ]
+    }
+  },
+  "Kitesurfing": {
+    "fil": {
+      "title": "Kitesurfing",
+      "date": "1984 (paghahain ng patent para sa inflatable kite)",
+      "place": "France; kalaunang pandaigdigang pag-unlad",
+      "overview": [
+        "Maraming naunang anyo ang paglalakbay sa tubig gamit ang saranggola. Noong 1984 naghain ang magkapatid na Pranses na sina Bruno at Dominique Legaignoux ng patent para sa inflatable kite na nakatulong sa paglutas ng problema sa muling paglulunsad mula sa tubig. Lumitaw ang komersiyal na kagamitan noong dekada 1990 at lumawak ang format ng paligsahan sa buong mundo."
+      ],
+      "rules": [
+        "Gumagamit ang rider ng traction kite upang gumalaw sa tubig sakay ng board. May natatanging format ang racing, freestyle at wave riding. Mahalaga sa kaligtasan ang propesyonal na pagtuturo at angkop na kondisyon."
+      ],
+      "timeline": [
+        [
+          "1984",
+          "Paghahain ng patent para sa inflatable kite"
+        ],
+        [
+          "1997",
+          "Komersiyal na kagamitan ng Wipika"
+        ]
+      ],
+      "sources": [
+        [
+          "Windlines — History of kitesurfing",
+          "https://windlines.org/kite/"
+        ]
+      ]
+    }
+  },
+  "Freediving": {
+    "fil": {
+      "title": "Freediving",
+      "date": "Sinaunang pinagmulan; 1992 (pagtatatag ng AIDA)",
+      "place": "Mediterranean, Silangang Asya, Pasipiko at ibang rehiyon",
+      "overview": [
+        "Matagal nang ginagamit ang pagsisid habang pinipigil ang paghinga para sa pangangalap ng yamang-dagat, pangingisda at iba pang praktikal na layunin sa maraming kultura. Binago ng mga pagtatangkang magtakda ng rekord at organisadong paligsahan noong ika-20 siglo ang bahagi ng tradisyong ito bilang kompetitibong freediving. Itinatag ang AIDA noong 1992 para bumuo ng tuntunin at pangangasiwa."
+      ],
+      "rules": [
+        "Sinusukat sa pool ang tagal o distansiya; sinusukat sa depth events ang lalim ayon sa tuntunin. May panganib ng pagkawala ng malay at pagkalunod sa pagsisid nang pigil ang paghinga; hindi ito dapat gawin nang mag-isa at mahalaga ang sanay na tagapangasiwa ng kaligtasan."
+      ],
+      "timeline": [
+        [
+          "1992",
+          "Itinatag ang AIDA"
+        ]
+      ],
+      "sources": [
+        [
+          "Royal Society — Skill building in freediving",
+          "https://doi.org/10.1098/rstb.2023.0150"
+        ]
+      ]
+    }
+  },
+  "Skateboarding": {
+    "fil": {
+      "title": "Skateboarding",
+      "date": "Dekada 1950",
+      "place": "California, Estados Unidos",
+      "overview": [
+        "Umunlad ang skateboarding mula sa eksperimento sa mga board na may gulong at kulturang surfing sa California. Nais ng mga surfer na tularan ang pakiramdam ng pagsakay sa alon sa lupa. Walang matibay na natukoy na iisang imbentor. Nakatulong ang komersiyal na board, pinahusay na gulong at espesyal na park upang maging pandaigdigang isport ito."
+      ],
+      "rules": [
+        "Pinahahalagahan sa street at park competitions ang kontroladong trick, hirap at pagpapatupad. Unang lumahok ang skateboarding sa Olimpiyada sa Tokyo 2020, na ginanap noong 2021."
+      ],
+      "timeline": [
+        [
+          "dekada 1950",
+          "Maagang komersiyal na pag-unlad"
+        ],
+        [
+          "2021",
+          "Unang paglahok sa Olimpiyada"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Skateboards and Invention",
+          "https://www.si.edu/spotlight/skateboards"
+        ]
+      ]
+    }
+  },
+  "Mountaineering": {
+    "fil": {
+      "title": "Pamumundok",
+      "date": "1786 (makasaysayang pag-akyat)",
+      "place": "Mont Blanc, Alps",
+      "overview": [
+        "Umakyat ang mga tao sa bundok para sa praktikal at kultural na layunin bago pa ang recreational mountaineering. Naabot nina Jacques Balmat at Michel-Gabriel Paccard ang tuktok ng Mont Blanc noong 1786, mahalagang yugto ng pagsisiyasat sa Alps. Itinatag noong ika-19 na siglo ang mga club, kabilang ang Alpine Club noong 1857, na tumulong sa pagpapasikat ng aktibidad."
+      ],
+      "rules": [
+        "Pinagsasama ng pamumundok ang paglalakbay sa bulubunduking lupain, navigasyon at pag-akyat. Walang iisang pandaigdigang format ng paligsahan. Nagdudulot ng malubhang panganib ang panahon, altitude at lupain na nangangailangan ng pagsasanay at propesyonal na pagpapasiya."
+      ],
+      "timeline": [
+        [
+          "1786",
+          "Unang naitalang pag-akyat sa Mont Blanc"
+        ],
+        [
+          "1857",
+          "Itinatag ang Alpine Club"
+        ]
+      ],
+      "sources": [
+        [
+          "American Alpine Club — The First Ascent of Mont Blanc",
+          "https://publications.americanalpineclub.org/articles/12195814100/The-First-Ascent-of-Mont-Blanc"
+        ]
+      ]
+    }
+  },
+  "Sport climbing": {
+    "fil": {
+      "title": "Sport climbing",
+      "date": "1985 (mahalagang yugto ng paligsahan)",
+      "place": "Bardonecchia, Italy",
+      "overview": [
+        "Umunlad ang sport climbing mula sa rock climbing na may lumalaking diin sa atletikong pagganap at pamantayang ruta. Naging mahalagang pagbabago sa pandaigdigang paligsahan ang SportRoccia noong 1985. Pinahintulutan ng artipisyal na pader ang mas pare-parehong paligsahan na hindi nakadepende sa likas na lupain."
+      ],
+      "rules": [
+        "Sinusukat ng lead climbing ang progreso sa ruta; inihahambing ng speed climbing ang oras; sinusuri ng bouldering ang pagkumpleto ng maiikling ruta. May sariling pamantayan sa puntos at kaligtasan ang bawat disiplina."
+      ],
+      "timeline": [
+        [
+          "1985",
+          "Paligsahan ng SportRoccia"
+        ],
+        [
+          "2021",
+          "Unang Olimpiyada sa Tokyo 2020"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — History of climbing championships",
+          "https://www.olympics.com/ioc/news/how-ifsc-sport-climbing-world-championships-developed-history"
+        ]
+      ]
+    }
+  },
+  "Bouldering": {
+    "fil": {
+      "title": "Bouldering",
+      "date": "1998 (pormal na pagkilala sa paligsahan)",
+      "place": "Pandaigdigang komunidad ng climbing; mas naunang ugat sa Europa at Estados Unidos",
+      "overview": [
+        "Nagsimula ang bouldering sa pag-akyat sa maiikling rutang bato bilang pagsasanay at natatanging aktibidad. Hindi matutukoy ang iisang tao na pinagmulan nito. Kinilala ito bilang hiwalay na disiplina sa pandaigdigang paligsahan noong 1998, na sinundan ng World Cup noong 1999."
+      ],
+      "rules": [
+        "Sinusubukan ng atleta ang maiikli at mahihirap na rutang tinatawag na problems. Isinasaalang-alang sa puntos ang mga natapos na ruta, intermediate hold at pagtatangka ayon sa format. Nababawasan ngunit hindi nawawala ang panganib ng pinsala sa paggamit ng mat at angkop na pangangasiwa."
+      ],
+      "timeline": [
+        [
+          "1998",
+          "Pormal na pagkilala sa paligsahan"
+        ],
+        [
+          "1999",
+          "Unang World Cup events ng bouldering"
+        ]
+      ],
+      "sources": [
+        [
+          "British Mountaineering Council — Competition climbing history",
+          "https://thebmc.co.uk/en/a-brief-history-of-competition-climbing"
+        ]
+      ]
+    }
+  },
+  "Skydiving": {
+    "fil": {
+      "title": "Skydiving",
+      "date": "1797 (dokumentadong mahalagang yugto ng parachute)",
+      "place": "Paris, France",
+      "overview": [
+        "Nagsagawa si André-Jacques Garnerin ng makasaysayang pagbaba gamit ang parachute mula sa balloon noong 22 Oktubre 1797. Mahalagang yugto ito ng parachuting, hindi ang simula ng makabagong kompetitibong skydiving. Noong ika-20 siglo, pinahintulutan ng teknolohiya ng aviation at parachute ang organisadong rekreasyonal at pampalakasan na disiplina."
+      ],
+      "rules": [
+        "Kabilang sa paligsahan ang accuracy landing, formation skydiving at artistic events. May malubhang panganib ang aktibidad at nangangailangan ng sertipikadong pagtuturo, angkop na kagamitan at pagsunod sa regulasyon ng aviation."
+      ],
+      "timeline": [
+        [
+          "1797",
+          "Dokumentadong pagbaba ni Garnerin"
+        ],
+        [
+          "ika-20 siglo",
+          "Pag-unlad ng organisadong parachute sport"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — 1797: first modern parachute jump",
+          "https://www.fai.org/news/garnerin-1797"
+        ]
+      ]
+    }
+  },
+  "Paragliding": {
+    "fil": {
+      "title": "Paragliding",
+      "date": "Dekada 1970 (makabagong pag-unlad)",
+      "place": "Europa, lalo na ang France; pandaigdigang ugat ng teknolohiya",
+      "overview": [
+        "Umunlad ang paragliding mula sa teknolohiya ng parachute at eksperimento sa personal na malayang paglipad. Noong dekada 1970 at mga sumunod na dekada, pinahintulutan ng pinahusay na inflatable wings ang hiwalay na pag-unlad mula sa karaniwang parachuting. Hinikayat ng mga club at pandaigdigang organisasyon ang pagsasanay at paligsahan."
+      ],
+      "rules": [
+        "Nagpapalipad ang mga piloto ng magaan at flexible na wing na walang makina. Kabilang sa kompetitibong format ang cross-country flight at accuracy events. Mahalaga ang pagsusuri sa panahon, kwalipikadong pagsasanay at kontroladong paggamit ng airspace."
+      ],
+      "timeline": [
+        [
+          "dekada 1970",
+          "Mabilis na pag-unlad ng makabagong malayang paglipad"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Tracing our free flying history",
+          "https://www.fai.org/news/tracing-our-free-flying-history"
+        ]
+      ]
+    }
+  },
+  "Hang gliding": {
+    "fil": {
+      "title": "Hang gliding",
+      "date": "Dekada 1960–1970",
+      "place": "Australia, Estados Unidos at ibang sentro ng pag-unlad",
+      "overview": [
+        "Nagmula ang hang gliding sa mga maagang eksperimento sa aviation. Sa kalagitnaan ng ika-20 siglo, ginawang mas praktikal ng bagong disenyo ng flexible wing ang magaan na personal na glider. Kabilang si John Dickenson sa mahahalagang tagapanguna. Lumaganap ang aktibidad sa buong mundo noong dekada 1970."
+      ],
+      "rules": [
+        "Ang hang glider ay sasakyang panghimpapawid na walang makina at karaniwang kinokontrol sa paglipat ng bigat ng piloto. Maaaring kabilang sa paligsahan ang distance at cross-country tasks. Nangangailangan ang paglipad ng espesyal na pagsasanay at angkop na kondisyon."
+      ],
+      "timeline": [
+        [
+          "dekada 1960",
+          "Pag-unlad ng makabagong hang glider"
+        ],
+        [
+          "dekada 1970",
+          "Pandaigdigang paglawak"
+        ]
+      ],
+      "sources": [
+        [
+          "FAI — Our Sport",
+          "https://old.fai.org/civl-our-sport2"
+        ]
+      ]
+    }
+  },
+  "BASE jumping": {
+    "fil": {
+      "title": "BASE jumping",
+      "date": "1978 (makabagong pagpapasikat)",
+      "place": "California, Estados Unidos",
+      "overview": [
+        "Umunlad ang BASE jumping mula sa pagbaba gamit ang parachute mula sa nakapirming bagay sa halip na sasakyang panghimpapawid. May mga halimbawa bago ang makabagong kilusan. Ang mga pelikula ni Carl Boenish na nagdokumento ng pagtalon sa California noong 1978 ay nagpalawak ng pagkakakilala sa aktibidad at tumulong sa pagbuo ng identidad nito."
+      ],
+      "rules": [
+        "Tumutukoy ang pangalan sa buildings, antennas, spans at earth formations. Hindi tulad ng karaniwang parachute sport, may napakalubhang panganib at legal na paghihigpit ang aktibidad. Hindi praktikal na gabay ang makasaysayang paglalahad na ito."
+      ],
+      "timeline": [
+        [
+          "1978",
+          "Dinokumento ni Boenish ang umuusbong na disiplina"
+        ]
+      ],
+      "sources": [
+        [
+          "International Skydiving Museum — Carl Boenish",
+          "https://skydivingmuseum.org/member/carl-boenish/"
+        ]
+      ]
+    }
+  },
+  "Sandboarding": {
+    "fil": {
+      "title": "Sandboarding",
+      "date": "Kalagitnaan hanggang huling bahagi ng ika-20 siglo (makabagong pag-unlad)",
+      "place": "Estados Unidos, Timog Amerika at ibang rehiyon",
+      "overview": [
+        "Hindi tiyak ang makasaysayang pinagmulan ng pagdausdos sa mabuhanging dalisdis. Walang matibay na patunay sa mga pahayag tungkol sa sinaunang sandboarding. Umunlad ang makabagong pagsakay sa board sa mga dune sa ilang rehiyon noong ika-20 siglo, kabilang ang timog-kanlurang Estados Unidos, at kalaunan ay sumikat sa Timog Amerika at ibang lugar."
+      ],
+      "rules": [
+        "Bumababa ang mga rider sa mabuhanging dalisdis gamit ang espesyal na board. Maaaring suriin ng organisadong event ang bilis o mga galaw ayon sa lokal na tuntunin. Mahalagang panganib ang init, lupain at pagkahulog."
+      ],
+      "timeline": [
+        [
+          "dekada 1960–dekada 1970",
+          "Paglawak ng makabagong recreational practice"
+        ]
+      ],
+      "sources": [
+        [
+          "REI — History and development of sandboarding",
+          "https://www.rei.com/blog/?p=48913"
+        ]
+      ]
+    }
   }
 }
