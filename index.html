@@ -152,6 +152,6 @@ b.addEventListener('click',async()=>{if(b.disabled)return;b.disabled=true;try{if
 @media(prefers-reduced-motion:reduce){.hero.adrenaline-ready .adrenaline-strip{display:none;animation:none}}
 </style>
 <script id="sport-adrenaline-marquee-init">(()=>{const img=document.querySelector('.hero img[data-home-cover]'),hero=img?.closest('.hero');if(!img||!hero)return;const strips=[['adrenaline-top',12,0,260,52],['adrenaline-bottom',14,974,263,50]];function setup(){if(hero.classList.contains('adrenaline-ready')||!img.complete||!img.naturalWidth||!img.currentSrc.endsWith('/banner-home-adrenaline.webp'))return;try{const sx=img.naturalWidth/2048,sy=img.naturalHeight/1024;const nodes=strips.map(([name,x,y,w,h])=>{const canvas=document.createElement('canvas');canvas.width=Math.round(w*sx);canvas.height=Math.round(h*sy);const ctx=canvas.getContext('2d');ctx.drawImage(img,x*sx,y*sy,w*sx,h*sy,0,0,canvas.width,canvas.height);const el=document.createElement('div');el.className='adrenaline-strip '+name;el.setAttribute('aria-hidden','true');el.style.backgroundImage='url("'+canvas.toDataURL('image/png')+'")';return el});hero.append(...nodes);hero.classList.add('adrenaline-ready')}catch(e){console.warn('Adrenaline marquee unavailable',e)}}img.addEventListener('load',setup);setup()})();</script>
-<script src="./sport-adrenaline-ecg.js?v=1"></script>
+<script src="./sport-adrenaline-ecg.js?v=2"></script>
 </body>
 </html>
