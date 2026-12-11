@@ -643,5 +643,898 @@
         ]
       ]
     }
+  },
+  "American football": {
+    "sw": {
+      "title": "Mpira wa miguu wa Marekani",
+      "date": "Miaka ya 1880 (kanuni za kisasa)",
+      "place": "Marekani",
+      "overview": [
+        "Mpira wa miguu wa Marekani ulitokana na mapokeo ya soka na raga katika vyuo vya Marekani. Mechi ya Rutgers na Princeton ya 1869 ilikuwa karibu zaidi na soka kuliko mchezo wa leo.",
+        "Walter Camp alisaidia kubadili mchezo wa aina ya raga katika miaka ya 1880, akianzisha mfumo tofauti wa umiliki wa mpira na majaribio ya kusonga mbele. Mashindano ya kitaaluma baadaye yalikua kutoka vilabu vya michezo."
+      ],
+      "rules": [
+        "Timu husogeza mpira kwa kukimbia na kupasiana, zikilenga touchdown au field goal. Mfululizo wa majaribio (downs) huweka kikomo cha nafasi za kusonga mbele."
+      ],
+      "timeline": [
+        [
+          "1869",
+          "Mechi ya vyuo vya Rutgers na Princeton"
+        ],
+        [
+          "1880s",
+          "Marekebisho ya kanuni ya Camp"
+        ],
+        [
+          "1892",
+          "Malipo ya awali ya kitaaluma yaliyorekodiwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Pro Football Hall of Fame — Birth of Pro Football",
+          "https://www.profootballhof.com/football-history/birth-of-pro-football"
+        ]
+      ]
+    }
+  },
+  "Table tennis": {
+    "sw": {
+      "title": "Tenisi ya mezani",
+      "date": "Mwishoni mwa karne ya 19; 1926 (shirikisho)",
+      "place": "Uingereza; Berlin na London (1926)",
+      "overview": [
+        "Tenisi ya mezani ilikua kama toleo la ndani la michezo ya raketi baada ya tenisi ya nyasi kupata umaarufu mwishoni mwa karne ya 19. Vifaa vya awali vilitofautiana sana.",
+        "Uratibu wa kimataifa mwaka 1926 uliweka miundo ya pamoja ya mashindano na ubingwa wa kwanza wa dunia London. Tenisi ya mezani iliingia Olimpiki mwaka 1988."
+      ],
+      "rules": [
+        "Wachezaji mmoja mmoja au wawili hupiga mpira mwepesi juu ya wavu kwenye meza. Mzunguko wa mpira, uwekaji na kasi ya mwitikio huunda mbinu."
+      ],
+      "timeline": [
+        [
+          "1880s",
+          "Umaarufu wa tenisi ya nyasi wahimiza michezo ya ndani"
+        ],
+        [
+          "1926",
+          "ITTF na ubingwa wa kwanza wa dunia"
+        ],
+        [
+          "1988",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "ITTF — History of Table Tennis",
+          "https://www.ittf.com/history/documents/historyoftabletennis/"
+        ]
+      ]
+    }
+  },
+  "Badminton": {
+    "sw": {
+      "title": "Badmintoni",
+      "date": "Karne ya 19; 1934 (shirikisho)",
+      "place": "India ya Uingereza na Uingereza",
+      "overview": [
+        "Michezo ya awali ya shuttlecock ilikuwepo katika tamaduni kadhaa. Badmintoni ya kisasa ilikua kupitia mchezo wa karne ya 19 nchini India ya Uingereza na Uingereza, si tarehe moja ya uvumbuzi iliyothibitishwa.",
+        "Shirikisho la kimataifa lilianzishwa London tarehe 5 Julai 1934. Badmintoni ikawa mchezo wa medali katika Olimpiki za 1992, na shirikisho likapitisha jina BWF mwaka 2006."
+      ],
+      "rules": [
+        "Wachezaji hutumia raketi kupiga shuttlecock juu ya wavu. Mchezo wa mmoja au wawili unahitaji wepesi, uwekaji sahihi na kubadili mwelekeo haraka."
+      ],
+      "timeline": [
+        [
+          "19th century",
+          "Mchezo wa kisasa wakua"
+        ],
+        [
+          "1934",
+          "Shirikisho la kimataifa laanzishwa"
+        ],
+        [
+          "1992",
+          "Mwanzo wa medali za Olimpiki"
+        ],
+        [
+          "2006",
+          "Jina BWF lapitishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "BWF — Brief history of badminton",
+          "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_164/2.%20BWF%20Major%20Events%20-%20Bid%20Document.pdf"
+        ]
+      ]
+    }
+  },
+  "Golf": {
+    "sw": {
+      "title": "Gofu",
+      "date": "1457 (ushahidi wa maandishi); 1744 (kanuni zilizoandikwa)",
+      "place": "Scotland",
+      "overview": [
+        "Uvumbuzi halisi wa gofu hauna uhakika. Sheria ya bunge la Scotland ya 1457 iliyopiga marufuku gofu na soka inaonyesha kwamba gofu ilikuwa tayari inajulikana.",
+        "Kanuni zilizoandikwa za mashindano zilionekana Edinburgh mwaka 1744. Vilabu na viwanja baadaye vilikuza desturi za pamoja, ikiwemo mzunguko wa mashimo 18."
+      ],
+      "rules": [
+        "Wachezaji hulenga kumaliza uwanja kwa mapigo machache iwezekanavyo. Stroke play na match play ni miundo tofauti ya alama."
+      ],
+      "timeline": [
+        [
+          "1457",
+          "Rekodi ya bunge la Scotland"
+        ],
+        [
+          "1744",
+          "Kanuni za mashindano zilizoandikwa"
+        ]
+      ],
+      "sources": [
+        [
+          "National Library of Scotland — Early moments in Scottish golf",
+          "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/"
+        ]
+      ]
+    }
+  },
+  "Fencing": {
+    "sw": {
+      "title": "Mchezo wa upanga",
+      "date": "1896 (hatua ya Olimpiki za kisasa)",
+      "place": "Ulaya; Athens, Ugiriki (Olimpiki)",
+      "overview": [
+        "Mchezo wa kisasa wa upanga ulitokana na sanaa ya kihistoria ya upanga na mapokeo ya kufundisha Ulaya. Mpito kutoka mapambano ya vitendo hadi mashindano yaliyodhibitiwa ulihusisha mabadiliko ya vifaa na alama.",
+        "Mchezo ulijumuishwa katika Olimpiki za kwanza za kisasa za 1896. Kuanzishwa kwa shirikisho la kimataifa mwaka 1913 kulisaidia kuratibu kanuni na mashindano ya kimataifa."
+      ],
+      "rules": [
+        "Mashindano yana aina tatu za upanga: foil, épée na sabre. Maeneo halali ya kugusa na kanuni za alama hutofautiana; vifaa vya kujikinga ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1896",
+          "Mwanzo katika Olimpiki za kisasa"
+        ],
+        [
+          "1913",
+          "FIE yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "FIE — History",
+          "https://fie.org/about/history"
+        ]
+      ]
+    }
+  },
+  "Taekwondo": {
+    "sw": {
+      "title": "Taekwondo",
+      "date": "Katikati ya karne ya 20",
+      "place": "Korea",
+      "overview": [
+        "Taekwondo ya kisasa ilikua katika shule za sanaa za mapambano za Korea baada ya Vita vya Pili vya Dunia. Shule tofauti zilichangia maendeleo ya kiufundi na kitaasisi; mapokeo ya zamani ya mapambano ya Korea ni sehemu ya historia yake ya kitamaduni.",
+        "Shirikisho la kimataifa lilianzishwa mwaka 1973. Baada ya maonyesho Seoul na Barcelona, taekwondo ikawa mchezo wa medali katika Olimpiki za Sydney mwaka 2000."
+      ],
+      "rules": [
+        "Mapambano ya mashindano yanasisitiza mateke na ngumi zilizodhibitiwa chini ya kanuni za alama. Mifumo ya mienendo inayoitwa poomsae ni taaluma nyingine."
+      ],
+      "timeline": [
+        [
+          "1973",
+          "Shirikisho la kimataifa laanzishwa"
+        ],
+        [
+          "1988",
+          "Onyesho katika Olimpiki"
+        ],
+        [
+          "2000",
+          "Mwanzo wa medali za Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "IOC — Olympic history of taekwondo",
+          "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Taekwondo-History-at-the-OG.pdf"
+        ]
+      ]
+    }
+  },
+  "Sambo": {
+    "sw": {
+      "title": "Sambo",
+      "date": "16 Novemba 1938 (utambuzi rasmi)",
+      "place": "Umoja wa Kisovieti",
+      "overview": [
+        "Sambo iliibuka kutokana na maendeleo ya mifumo ya kujilinda bila silaha na mieleka ya mashindano katika Umoja wa Kisovieti. Mbinu zake zilitokana na judo na mapokeo mbalimbali ya mieleka. Shirikisho la kimataifa linatambua 16 Novemba 1938 kama hatua rasmi ya kuanzishwa.",
+        "Ubingwa wa kwanza wa dunia ulifanyika Tehran mwaka 1973. Shirikisho huru la kimataifa lilianzishwa mwaka 1984 na kusaidia maendeleo ya taaluma duniani."
+      ],
+      "rules": [
+        "Sambo ya michezo hutumia kurusha, kushikilia na mbinu zinazoruhusiwa za kufunga viungo. Combat sambo ina kanuni tofauti zinazojumuisha mapigo; vifaa vya kujikinga na uamuzi ni muhimu."
+      ],
+      "timeline": [
+        [
+          "1938",
+          "Utambuzi rasmi"
+        ],
+        [
+          "1973",
+          "Ubingwa wa kwanza wa dunia"
+        ],
+        [
+          "1984",
+          "FIAS yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "FIAS — History of sambo",
+          "https://www.sambo.sport/en/fias/history/"
+        ]
+      ]
+    }
+  },
+  "Kickboxing": {
+    "sw": {
+      "title": "Kickboxing",
+      "date": "Miaka ya 1960–1970",
+      "place": "Japani na Marekani",
+      "overview": [
+        "Kickboxing ya kisasa iliibuka kupitia mapokeo kadhaa ya mashindano ya mapigo yaliyodhibitiwa. Maendeleo ya Japani yalitokana na karate na Muay Thai, huku karate ya Marekani ya mgusano kamili ikikuza miundo yake ya mashindano. Hakuna tarehe moja ya kuanzishwa inayokubalika kote.",
+        "Mashirika ya kimataifa yalisaidia kuweka madaraja, viwango vya mashindano na taaluma tofauti za ulingoni na tatami. Mashirika tofauti ya kitaaluma na ya ridhaa yana kanuni tofauti."
+      ],
+      "rules": [
+        "Kickboxing huchanganya ngumi za ndondi na mateke. Mbinu zinazoruhusiwa, kiwango cha mgusano na alama hutegemea taaluma."
+      ],
+      "timeline": [
+        [
+          "1960s",
+          "Maendeleo ya kickboxing ya Japani"
+        ],
+        [
+          "1970s",
+          "Kuenea kwa mashindano ya mgusano kamili Marekani na uratibu wa kimataifa"
+        ]
+      ],
+      "sources": [
+        [
+          "WAKO — About the federation",
+          "https://www.wako.sport/about-wako"
+        ]
+      ]
+    }
+  },
+  "Muay Thai": {
+    "sw": {
+      "title": "Muay Thai",
+      "date": "Mapokeo ya kihistoria ya Thailand; 1993 (IFMA)",
+      "place": "Thailand",
+      "overview": [
+        "Muay Thai ilikua kutokana na mapokeo ya mapambano ya Thailand yenye uhusiano wa kihistoria na mafunzo ya kijeshi, sherehe na mashindano ya mahali. Mwaka kamili wa uvumbuzi haujulikani. Mashindano ya kisasa yalikua kupitia matumizi ya ulingo, raundi za muda na viwango vya vifaa.",
+        "Mashindano ya viwanjani yakawa sehemu muhimu ya utamaduni wa michezo wa Thailand katika karne ya 20. IFMA ilianzishwa mwaka 1993 kuratibu mashindano na maendeleo ya kimataifa."
+      ],
+      "rules": [
+        "Muay Thai inaruhusu ngumi, mateke, magoti, viwiko na clinch iliyodhibitiwa kulingana na daraja la mashindano. Desturi kama Wai Kru huonyesha urithi wake wa kitamaduni."
+      ],
+      "timeline": [
+        [
+          "20th century",
+          "Maendeleo ya mashindano yaliyodhibitiwa viwanjani"
+        ],
+        [
+          "1993",
+          "IFMA yaanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "IFMA — History of Muaythai",
+          "https://muaythai.sport/about-muaythai/history-of-muaythai/"
+        ]
+      ]
+    }
+  },
+  "Brazilian jiu-jitsu": {
+    "sw": {
+      "title": "Jiu-jitsu ya Brazil",
+      "date": "Mwanzoni mwa karne ya 20",
+      "place": "Brazil; mizizi ya sanaa za mapambano za Japani",
+      "overview": [
+        "Jiu-jitsu ya Brazil iliibuka kupitia marekebisho ya mapokeo ya mieleka ya Japani nchini Brazil. Wakufunzi wa Japani akiwemo Mitsuyo Maeda walichangia maendeleo yake, pamoja na walimu wengine na washiriki wa Brazil. Utafiti wa kihistoria unaonyesha shughuli kabla ya kuwasili kwa Maeda, hivyo mchezo haupaswi kuhusishwa na mwanzilishi mmoja.",
+        "Familia ya Gracie ilichangia sana kuufanya mchezo ujulikane. Katika karne ya 20 shule na mashindano vilikuza utamaduni tofauti wa ushindani, ulioenea duniani."
+      ],
+      "rules": [
+        "Mashindano yanasisitiza udhibiti wa mkao na kujisalimisha. Miundo ya gi na no-gi hutofautiana kwa mavazi na mishiko inayoruhusiwa. Kanuni hutegemea umri, daraja na shirika."
+      ],
+      "timeline": [
+        [
+          "Early 1900s",
+          "Sanaa za mapambano za Japani zafundishwa Brazil"
+        ],
+        [
+          "1910s–1920s",
+          "Maendeleo ya shule na mapokeo ya Brazil"
+        ]
+      ],
+      "sources": [
+        [
+          "Brazilian Journal of Sport Sciences — Early jiu-jitsu in Brazil",
+          "https://www.scielo.br/j/rbce/a/hsWF8YZRffJBdgPhf8DtQ8B/"
+        ]
+      ]
+    }
+  },
+  "Sumo": {
+    "sw": {
+      "title": "Sumo",
+      "date": "Mizizi ya kale; 712 na 720 (rekodi zilizoandikwa)",
+      "place": "Japani",
+      "overview": [
+        "Sumo ina mizizi katika utamaduni wa kidini, sherehe na mazoezi ya mwili wa Japani. Maandishi ya awali kama Kojiki na Nihon Shoki yana hadithi za mashindano ya nguvu. Simulizi hizi zinaonyesha umuhimu wa kitamaduni, si tarehe halisi ya uvumbuzi.",
+        "Sumo ilihusishwa na ibada za kilimo na sherehe za ikulu. Katika kipindi cha Edo, vikundi vya kitaaluma vilivyopangwa vilikua na kuweka misingi ya mchezo wa kitaaluma wa baadaye."
+      ],
+      "rules": [
+        "Mshindani hushinda kwa kumtoa mpinzani nje ya duara au kumfanya aguse ardhi kwa sehemu yoyote ya mwili isipokuwa nyayo, kwa mujibu wa kanuni. Sumo ya kitaaluma ina sherehe na mfumo wa madaraja."
+      ],
+      "timeline": [
+        [
+          "712",
+          "Kojiki yakusanywa"
+        ],
+        [
+          "720",
+          "Nihon Shoki yakusanywa"
+        ],
+        [
+          "1603–1868",
+          "Maendeleo ya kitaaluma katika kipindi cha Edo"
+        ]
+      ],
+      "sources": [
+        [
+          "Japan Sumo Association — History",
+          "https://sumo.or.jp/IrohaKnowledge/sumo_history/"
+        ]
+      ]
+    }
+  },
+  "Bodybuilding": {
+    "sw": {
+      "title": "Ujenzi wa mwili",
+      "date": "1901 (shindano la kisasa)",
+      "place": "London, Uingereza",
+      "overview": [
+        "Utamaduni wa mazoezi ya mwili wa karne ya 19 ulisaidia kuanzisha ujenzi wa mwili kama taaluma inayolenga ukuaji na uwasilishaji wa misuli. Eugen Sandow aliandaa shindano kubwa la kisasa la maumbile ya mwili Royal Albert Hall tarehe 14 Septemba 1901. Mashindano na mashirika maalumu baadaye yaliupanua mchezo kimataifa."
+      ],
+      "rules": [
+        "Tofauti na unyanyuaji uzito, mashindano ya maumbile ya mwili hutathmini ukuaji wa misuli, uwiano, ulinganifu na uwasilishaji badala ya uzito ulioinuliwa. Vigezo vya uamuzi hutofautiana kwa kitengo."
+      ],
+      "timeline": [
+        [
+          "1901",
+          "The Great Competition mjini London"
+        ]
+      ],
+      "sources": [
+        [
+          "Guinness World Records — First bodybuilding contest",
+          "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest"
+        ]
+      ]
+    }
+  },
+  "Powerlifting": {
+    "sw": {
+      "title": "Powerlifting (unyanyuaji wa nguvu)",
+      "date": "1971–1973 (hatua za kimataifa)",
+      "place": "Marekani",
+      "overview": [
+        "Powerlifting ilikua kutokana na mashindano ya nguvu yaliyohusisha minyanyuo tofauti na ya Olimpiki. Ubingwa wa kimataifa ulifanyika York, Pennsylvania mwaka 1971. IPF ilianzishwa mwaka 1972; ubingwa wake rasmi wa kwanza wa dunia ulifanyika Harrisburg mwaka 1973."
+      ],
+      "rules": [
+        "Minyanyuo mitatu ya mashindano ni squat, bench press na deadlift. Jumla ya jaribio bora lililofanikiwa katika kila mnyanyuo huamua matokeo ndani ya daraja husika."
+      ],
+      "timeline": [
+        [
+          "1972",
+          "Shirikisho la Kimataifa la Powerlifting laanzishwa"
+        ]
+      ],
+      "sources": [
+        [
+          "IPF — History",
+          "https://www.powerlifting.sport/federation/history/"
+        ]
+      ]
+    }
+  },
+  "Strongman": {
+    "sw": {
+      "title": "Mashindano ya nguvu (Strongman)",
+      "date": "1977 (mwanzo wa World's Strongest Man)",
+      "place": "Marekani; mapokeo ya zamani ya nguvu duniani",
+      "overview": [
+        "Maonyesho ya jadi ya nguvu yalikuwepo muda mrefu kabla ya mashindano ya strongman yaliyopangwa. World's Strongest Man ilianza mwaka 1977, Bruce Wilhelm akishinda toleo la kwanza. Muundo huo uliunganisha kazi mbalimbali za nguvu katika shindano la televisheni na kusaidia kuufanya mchezo wa kisasa ujulikane."
+      ],
+      "rules": [
+        "Matukio yanaweza kuhusisha kubeba, kuvuta, kusukuma juu au kupakia vifaa vizito. Matokeo hutegemea muda, umbali, marudio au uzito; pointi hujumlishwa katika matukio yote."
+      ],
+      "timeline": [
+        [
+          "1977",
+          "Shindano la kwanza la World's Strongest Man"
+        ]
+      ],
+      "sources": [
+        [
+          "World's Strongest Man — Timeline",
+          "https://www.theworldsstrongestman.com/timeline/"
+        ]
+      ]
+    }
+  },
+  "Arm wrestling": {
+    "sw": {
+      "title": "Mieleka ya mikono",
+      "date": "Miaka ya 1970 (ubingwa wa kimataifa uliorekodiwa)",
+      "place": "Nchi mbalimbali; mashindano ya kisasa Amerika Kaskazini na kwingineko",
+      "overview": [
+        "Mieleka ya mikono ni shindano la jadi la nguvu lililoenea lisilo na mvumbuzi mmoja aliyethibitishwa. Rekodi za mashindano za miaka ya 1970 zinaonyesha ukuaji wa ubingwa wa kimataifa uliopangwa. Mashirikisho maalumu baadaye yaliweka meza sanifu, uamuzi na madaraja."
+      ],
+      "rules": [
+        "Wapinzani hushikana mikono juu ya meza na kujaribu kushusha mkono wa mwenzake kulingana na kanuni. Mashindano hutenganisha mikono ya kulia na kushoto na kutumia madaraja ya uzito au umri."
+      ],
+      "timeline": [
+        [
+          "1971–1979",
+          "Mashindano ya dunia ya WAWF yaliyorekodiwa"
+        ]
+      ],
+      "sources": [
+        [
+          "Armwrestling Archives — Historical competition records",
+          "https://www.thearmwrestlingarchives.com/golden-age-results.html"
+        ]
+      ]
+    }
+  },
+  "Kettlebell sport": {
+    "sw": {
+      "title": "Mchezo wa kettlebell",
+      "date": "1948 (hatua ya mashindano yaliyopangwa)",
+      "place": "Moscow, Umoja wa Kisovieti",
+      "overview": [
+        "Kunyanyua kettlebell kulikua kutoka mapokeo ya zamani ya nguvu na utamaduni wa mwili. Shindano la Kisovieti lililorekodiwa Moscow mwaka 1948 lilikuwa hatua muhimu katika maendeleo yaliyopangwa. Usanifishaji wa baadaye ulianzisha seti za muda na madaraja ya uzito, na mashindano ya kimataifa yakakua."
+      ],
+      "rules": [
+        "Taaluma za kawaida ni jerk, snatch na long cycle. Wanariadha hufanya minyanyuo ya kurudiwa ndani ya muda maalumu; kanuni hutofautiana kwa shirikisho na tukio."
+      ],
+      "timeline": [
+        [
+          "1948",
+          "Shindano la kettlebell lililopangwa Moscow"
+        ]
+      ],
+      "sources": [
+        [
+          "Kettlebell Marathon — History",
+          "https://kettlebellmarathon.com/about-3/history/"
+        ]
+      ]
+    }
+  },
+  "Street workout": {
+    "sw": {
+      "title": "Mazoezi ya mitaani",
+      "date": "2011 (hatua ya ubingwa wa kwanza wa dunia)",
+      "place": "Riga, Latvia; harakati za kimataifa",
+      "overview": [
+        "Mazoezi ya mitaani yalikua kupitia jamii zinazofanya mazoezi ya uzito wa mwili nje kwa kutumia pau za umma na vifaa vingine. Hakuna tarehe ya kuanzishwa inayokubaliwa kote. Mwaka 2011 ubingwa wa kimataifa na makubaliano kati ya washiriki wa nchi tisa viliashiria kuundwa kwa harakati ya kimataifa iliyopangwa."
+      ],
+      "rules": [
+        "Miundo ya mashindano ina maonyesho ya mtindo huru na matukio ya nguvu. Waamuzi wanaweza kutathmini ugumu wa kiufundi, utekelezaji, mchanganyiko na marudio kwa mujibu wa kanuni."
+      ],
+      "timeline": [
+        [
+          "2011",
+          "Ubingwa wa kwanza wa dunia wa WSWCF na makubaliano ya kimataifa"
+        ]
+      ],
+      "sources": [
+        [
+          "WSWCF — About the federation",
+          "https://wswcf.org/wswcf/about/"
+        ]
+      ]
+    }
+  },
+  "Functional fitness": {
+    "sw": {
+      "title": "Utayari wa mwili wa kiutendaji",
+      "date": "2007 (hatua ya CrossFit Games)",
+      "place": "California, Marekani; mizizi mipana ya mazoezi",
+      "overview": [
+        "Mazoezi ya kiutendaji ni mbinu pana badala ya mchezo wenye mvumbuzi mmoja. Mashindano ya utayari wa mwili wa kiutendaji yalipata umaarufu miaka ya 2000, hasa kupitia CrossFit Games za kwanza mwaka 2007. Muundo huu uliunganisha vipimo mbalimbali vya uwezo wa mwili badala ya kubobea katika mwendo mmoja."
+      ],
+      "rules": [
+        "Matukio yanaweza kuchanganya unyanyuaji, gymnastiki na mazoezi ya ustahimilivu. Wanariadha hupangwa kwa muda, marudio, mzigo au vipimo vingine vilivyowekwa; kanuni hutofautiana kwa waandaaji."
+      ],
+      "timeline": [
+        [
+          "2007",
+          "CrossFit Games za kwanza"
+        ]
+      ],
+      "sources": [
+        [
+          "CrossFit Games — Original Mix",
+          "https://games.crossfit.com/article/original-mix"
+        ]
+      ]
+    }
+  },
+  "Parkour": {
+    "sw": {
+      "title": "Parkour",
+      "date": "Miaka ya 1990",
+      "place": "Lisses na Évry, Ufaransa",
+      "overview": [
+        "Parkour ya kisasa ilikua katika vitongoji vya Paris miaka ya 1990 kupitia vikundi vilivyochunguza mwendo wenye ufanisi kuvuka vikwazo. David Belle na wanachama wa Yamakasi walichangia mapokeo yanayohusiana ya mwendo. Filamu na vyombo vya habari baadaye vilileta mazoezi hayo kwa hadhira ya kimataifa."
+      ],
+      "rules": [
+        "Parkour inahusisha kukimbia, kuruka na kupanda juu ya vikwazo. Miundo ya mashindano inaweza kutathmini kasi au maonyesho ya mtindo huru, huku wengi wakifanya mazoezi yasiyo ya mashindano."
+      ],
+      "timeline": [
+        [
+          "1990s",
+          "Maendeleo Lisses na Évry"
+        ]
+      ],
+      "sources": [
+        [
+          "World Gymnastics — Parkour history",
+          "https://www.worldgymnastics.sport/site/pages/disciplines/pk-history.php"
+        ]
+      ]
+    }
+  },
+  "Figure skating": {
+    "sw": {
+      "title": "Kuteleza kwa sanaa kwenye barafu",
+      "date": "1882",
+      "place": "Vienna, Austria",
+      "overview": [
+        "Kuteleza kwenye barafu kulikua kutoka usafiri na burudani hadi maonyesho ya kisanaa. Mashindano ya kimataifa Vienna mwaka 1882 na kuanzishwa kwa ISU mwaka 1892 vilisaidia kuweka viwango vya pamoja. Mchezo uliingia Olimpiki za Majira ya Joto mwaka 1908 kabla ya Michezo ya kwanza ya Majira ya Baridi mwaka 1924."
+      ],
+      "rules": [
+        "Mchezo wa mmoja, jozi na dansi ya barafu una vipengele tofauti vya kiufundi na vigezo vya uamuzi. Wachezaji huchanganya udhibiti wa kingo za skate, hatua na mienendo iliyopangwa."
+      ],
+      "timeline": [
+        [
+          "1892",
+          "ISU yaanzishwa"
+        ],
+        [
+          "1908",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — History",
+          "https://www.isu.org/history?lang=en"
+        ]
+      ]
+    }
+  },
+  "Speed skating": {
+    "sw": {
+      "title": "Kuteleza kwa kasi kwenye barafu",
+      "date": "1893 (ubingwa rasmi wa dunia)",
+      "place": "Amsterdam, Uholanzi; mapokeo ya zamani ya Ulaya ya kaskazini",
+      "overview": [
+        "Kuteleza kwenye njia za maji zilizoganda kulitumikia mahitaji ya vitendo kwa karne nyingi. Mapokeo ya Uholanzi ya kuteleza umbali mrefu yanaonyesha mpito kuelekea mbio zilizopangwa. Baada ya utawala wa kimataifa kuanza mwaka 1892, Amsterdam iliandaa ubingwa rasmi wa dunia wa ISU mwaka 1893."
+      ],
+      "rules": [
+        "Wanariadha wa njia ndefu hushindana dhidi ya saa kwenye njia ya mviringo, kwa kawaida mita 400. Mbio za umbali hujaribu upangaji wa kasi, ufundi na ustahimilivu; mass start ina muundo tofauti."
+      ],
+      "timeline": [
+        [
+          "1893",
+          "Ubingwa rasmi wa dunia wa ISU"
+        ],
+        [
+          "1924",
+          "Mwanzo katika Olimpiki za Majira ya Baridi"
+        ]
+      ],
+      "sources": [
+        [
+          "ISU — Origins of speed skating",
+          "https://www.isu-skating.com/en/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+        ]
+      ]
+    }
+  },
+  "Biathlon": {
+    "sw": {
+      "title": "Biathlon",
+      "date": "1960 (mwanzo katika Olimpiki za kisasa)",
+      "place": "Skandinavia (mizizi); Squaw Valley, Marekani (Olimpiki)",
+      "overview": [
+        "Biathlon ilitokana na mapokeo ya kuteleza kwa ski yanayohusishwa na uwindaji na safari za kijeshi kaskazini mwa Ulaya. Military patrol katika Olimpiki za Baridi za 1924 ilikuwa mtangulizi wa mashindano ya kisasa. Tukio la kisasa la mtu mmoja lilianza Olimpiki mwaka 1960; matukio ya wanawake yalifuata mwaka 1992."
+      ],
+      "rules": [
+        "Wanariadha huchanganya mbio za ski za masafa na kulenga shabaha kwa risasi. Kukosa shabaha huleta adhabu ya muda au umbali kulingana na tukio. Miundo ina individual, sprint, pursuit, mass start na relay."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Military patrol mjini Chamonix"
+        ],
+        [
+          "1960",
+          "Mwanzo katika Olimpiki za kisasa"
+        ],
+        [
+          "1992",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "IBU — Olympic history",
+          "https://www.biathlonworld.com/news/tracing-the-olympic-tracks-biathlons-legendary-journey/5zAZK9gIuxPpvK04NvJRRL"
+        ]
+      ]
+    }
+  },
+  "Cross-country skiing": {
+    "sw": {
+      "title": "Mbio za ski za masafa",
+      "date": "Mwanzoni mwa karne ya 19 (mbio zilizopangwa)",
+      "place": "Skandinavia",
+      "overview": [
+        "Ski zimetumiwa kwa usafiri kwa maelfu ya miaka. Mapokeo ya mbio ya Skandinavia yalikua kuwa mashindano yaliyopangwa kufikia mwanzoni mwa karne ya 19. Kuanzishwa kwa FIS Chamonix mwaka 1924 kulisaidia usanifishaji wa kimataifa, na mbio za ski za masafa zilijumuishwa katika Olimpiki hizo za kwanza za Baridi."
+      ],
+      "rules": [
+        "Wanariadha husafiri kwenye ardhi tofauti yenye theluji kwa mbinu ya classical au freestyle. Mbio zinajumuisha sprint, masafa na relay zenye miundo tofauti ya kuanza."
+      ],
+      "timeline": [
+        [
+          "1924",
+          "Olimpiki za kwanza za Baridi na kuanzishwa kwa FIS"
+        ],
+        [
+          "1952",
+          "Matukio ya wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Cross-country skiing",
+          "https://www.olympedia.org/sports/CCS"
+        ]
+      ]
+    }
+  },
+  "Alpine skiing": {
+    "sw": {
+      "title": "Ski za kuteremka milimani",
+      "date": "1911 (mbio za awali za kuteremka zilizorekodiwa)",
+      "place": "Montana, Uswisi",
+      "overview": [
+        "Mbio za Alpine zilitokana na kuteleza kwa burudani katika maeneo ya milima. Mbio za kuteremka zilizorekodiwa zilifanyika Montana mwaka 1911, na mashindano ya slalom yakafuata Mürren mwaka 1922. Alpine skiing iliingia Olimpiki mwaka 1936 kama tukio la pamoja."
+      ],
+      "rules": [
+        "Wanariadha huteremka njia zilizowekwa alama dhidi ya saa. Downhill na super-G husisitiza kasi; slalom na giant slalom husisitiza zamu zilizodhibitiwa kupitia malango."
+      ],
+      "timeline": [
+        [
+          "1911",
+          "Mbio za kuteremka Montana"
+        ],
+        [
+          "1922",
+          "Slalom mjini Mürren"
+        ],
+        [
+          "1936",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "Olympedia — Alpine skiing",
+          "https://www.olympedia.org/sports/ALP"
+        ]
+      ]
+    }
+  },
+  "Snowboarding": {
+    "sw": {
+      "title": "Snowboarding",
+      "date": "1965 (mfano wa Snurfer)",
+      "place": "Michigan, Marekani",
+      "overview": [
+        "Snowboarding ilikua kutokana na majaribio ya kuteleza kwa upande juu ya theluji. Mfano wa Snurfer wa Sherman Poppen wa 1965 ulikuwa hatua muhimu, si mtangulizi pekee wa snowboard ya kisasa. Vifaa na mashindano yaliyopangwa baadaye yaliipanua taaluma, iliyoingia Olimpiki za Baridi mwaka 1998 Nagano."
+      ],
+      "rules": [
+        "Washiriki hutumia ubao mmoja kuteremka kwenye ardhi yenye theluji. Miundo ya mashindano inajumuisha mbio za muda, snowboard cross na maonyesho ya freestyle yanayopimwa kama halfpipe na slopestyle."
+      ],
+      "timeline": [
+        [
+          "1965",
+          "Mfano wa Snurfer"
+        ],
+        [
+          "1998",
+          "Mwanzo katika Olimpiki za Nagano"
+        ]
+      ],
+      "sources": [
+        [
+          "Smithsonian — Snowboarding",
+          "https://americanhistory.si.edu/explore/exhibitions/snowboarding"
+        ]
+      ]
+    }
+  },
+  "Bobsleigh": {
+    "sw": {
+      "title": "Bobsleigh",
+      "date": "1897 (klabu ya kwanza)",
+      "place": "St. Moritz, Uswisi",
+      "overview": [
+        "Bobsleigh ilikua kutoka kuteleza kwa sled kwa burudani katika Alps za Uswisi. Wageni wa majira ya baridi walisaidia kuanzisha mbio zilizopangwa na sled maalumu zinazoweza kuongozwa. Klabu ya St. Moritz Bobsleigh ilianzishwa mwaka 1897 na mchezo ukaingia Olimpiki za kwanza za Baridi mwaka 1924."
+      ],
+      "rules": [
+        "Timu huteremka njia maalumu ya barafu kwa sled inayoweza kuongozwa. Kasi ya kuanza, uongozaji na njia laini huathiri muda. Miundo ya mashindano ina sled za watu wawili, wanne na monobob."
+      ],
+      "timeline": [
+        [
+          "1897",
+          "Klabu ya St. Moritz yaanzishwa"
+        ],
+        [
+          "1924",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "Swiss National Museum — Birth of bobsleighing",
+          "https://blog.nationalmuseum.ch/en/2021/02/bobsleighing/"
+        ]
+      ]
+    }
+  },
+  "Curling": {
+    "sw": {
+      "title": "Curling",
+      "date": "1838 (kupitishwa rasmi kwa kanuni)",
+      "place": "Edinburgh, Scotland; mapokeo ya zamani ya Scotland",
+      "overview": [
+        "Curling ilikua kwenye njia za maji zilizoganda Scotland kabla ya barafu bandia kupatikana. Vilabu vya Scotland viliupanga mchezo na wahamiaji wakaupeleka nchi nyingine. Grand Caledonian Curling Club iliyoanzishwa Edinburgh mwaka 1838 ilipitisha rasmi kanuni zilizosaidia mashindano kuwa na utaratibu sawa."
+      ],
+      "rules": [
+        "Timu husukuma mawe kwenye barafu kuelekea shabaha ya duara iitwayo house. Kufagia kunaweza kuathiri mwendo wa jiwe. Timu hupata alama kwa nafasi za mawe yao ikilinganishwa na jiwe la mpinzani lililo karibu zaidi mwishoni mwa kila kipindi."
+      ],
+      "timeline": [
+        [
+          "1838",
+          "Grand Caledonian Curling Club yaanzishwa"
+        ],
+        [
+          "1924",
+          "Mashindano ya Olimpiki"
+        ],
+        [
+          "1998",
+          "Kurejea kama mchezo wa medali"
+        ]
+      ],
+      "sources": [
+        [
+          "World Curling — History",
+          "https://worldcurling.org/about/history/"
+        ]
+      ]
+    }
+  },
+  "Diving": {
+    "sw": {
+      "title": "Kuruka majini",
+      "date": "1904 (mwanzo katika Olimpiki)",
+      "place": "Ulaya; St. Louis, Marekani (Olimpiki)",
+      "overview": [
+        "Kuruka majini kwa mashindano ya kisasa kulikua kutoka kuogelea na mapokeo ya gymnastiki ya Ulaya. Kuonekana kwake kwa kwanza katika Olimpiki mwaka 1904 kuliashiria mpito hadi mashindano yanayotambuliwa kimataifa. Baadaye mchezo ulikuza vifaa sanifu, viwango vya ugumu na uamuzi."
+      ],
+      "rules": [
+        "Wanariadha hufanya mienendo ya saraksi kutoka ubao wa kurukia au jukwaa. Waamuzi hutathmini utekelezaji na ugumu; matukio ya pamoja pia hupima uratibu."
+      ],
+      "timeline": [
+        [
+          "1904",
+          "Mwanzo katika Olimpiki"
+        ],
+        [
+          "2000",
+          "Kuruka majini kwa pamoja kwaingia mpango wa Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
+  },
+  "Artistic swimming": {
+    "sw": {
+      "title": "Kuogelea kwa kisanaa",
+      "date": "1923 (klabu ya baleti ya maji)",
+      "place": "Chicago, Marekani; mizizi mipana ya kimataifa",
+      "overview": [
+        "Kuogelea kwa kisanaa kulikua kutoka baleti ya maji na maonyesho ya majini. Katherine Curtis alianzisha klabu katika University of Chicago mwaka 1923, na kikundi chake kikafanya maonyesho katika maonyesho ya dunia ya Chicago ya 1934. Ubingwa wa kimataifa na utambuzi wa Olimpiki viligeuza mapokeo ya maonyesho kuwa mchezo unaohukumiwa."
+      ],
+      "rules": [
+        "Wanariadha hufanya mienendo ya majini iliyopangwa kwa muziki. Ugumu, utekelezaji na uwasilishaji wa kisanaa hutathminiwa kwa mujibu wa kanuni."
+      ],
+      "timeline": [
+        [
+          "1923",
+          "Klabu ya baleti ya maji ya Chicago"
+        ],
+        [
+          "1973",
+          "Ubingwa wa dunia"
+        ],
+        [
+          "1984",
+          "Mwanzo katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "Aquatics GB — History of artistic swimming",
+          "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+        ]
+      ]
+    }
+  },
+  "Water polo": {
+    "sw": {
+      "title": "Polo ya maji",
+      "date": "1900 (hatua ya Olimpiki)",
+      "place": "Uingereza (mizizi ya kisasa); Paris, Ufaransa (Olimpiki)",
+      "overview": [
+        "Polo ya maji ilikua kutoka michezo ya mpira majini ya karne ya 19 nchini Uingereza. Matoleo ya awali yalitofautiana na mchezo wa leo unaodhibitiwa bwawani. Mashindano ya kimataifa yalihimiza kanuni za pamoja, na tukio la wanaume lilionekana Olimpiki za Paris mwaka 1900. Mashindano ya wanawake yalifuata karne moja baadaye."
+      ],
+      "rules": [
+        "Timu mbili hujaribu kufunga kwa kutupa mpira langoni mwa mpinzani. Kuogelea, kupasiana na nafasi za ulinzi ni muhimu; makosa na muda wa umiliki hudhibitiwa."
+      ],
+      "timeline": [
+        [
+          "1900",
+          "Mwanzo wa wanaume katika Olimpiki"
+        ],
+        [
+          "2000",
+          "Mwanzo wa wanawake katika Olimpiki"
+        ]
+      ],
+      "sources": [
+        [
+          "World Aquatics — History",
+          "https://www.worldaquatics.com/about/Overview%20and%20History"
+        ]
+      ]
+    }
   }
 }
