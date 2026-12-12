@@ -73,7 +73,7 @@ main{width:100%;padding:0 10px max(18px,env(safe-area-inset-bottom))}
 @media(max-width:340px){.mobile-sections a{min-height:64px}}
 @media(prefers-reduced-motion:reduce){.hero-hotspot,.hero-hotspot::after{transition:none}}
 </style>
-<script defer src="https://oleksandryurevych.github.io/sunlight-points/panel-glow.js?v=1" data-panels=".account-bar"></script><style id="sl-universal-mobile-fit">@media screen and (max-width:820px),screen and (max-width:1100px) and (pointer:coarse){
+<script defer src="https://oleksandryurevych.github.io/sunlight-points/panel-glow.js?v=20261212-ecg800" data-panels=".account-bar"></script><style id="sl-universal-mobile-fit">@media screen and (max-width:820px),screen and (max-width:1100px) and (pointer:coarse){
 :is(.header-actions,.account-controls,.account-bar,.gem-toolbar,#lp-shared-notice,.portal-roles){box-sizing:border-box;min-width:0!important;max-width:100%!important;flex-wrap:wrap!important}
 :is(.header-actions,.account-controls,.account-bar,.gem-toolbar,#lp-shared-notice,.portal-roles)>:not([hidden]){box-sizing:border-box;min-width:0;max-width:100%;flex-shrink:1}
 :is(.header-actions,.account-controls,.account-bar,.gem-toolbar,.topnav,.topbar,header .top,main>header) span[style*="inline-flex"][style*="margin-inline"]{min-width:0!important;max-width:100%!important;flex-wrap:wrap!important;justify-content:center!important;margin-inline:0!important}
@@ -162,7 +162,7 @@ b.addEventListener('click',async()=>{if(b.disabled)return;b.disabled=true;try{if
 @media(prefers-reduced-motion:reduce){.hero.adrenaline-ready .adrenaline-strip{display:none;animation:none}}
 </style>
 <script id="sport-adrenaline-marquee-init">(()=>{const img=document.querySelector('.hero img[data-home-cover]'),hero=img?.closest('.hero');if(!img||!hero)return;const strips=[['adrenaline-top',12,0,260,52],['adrenaline-bottom',14,974,263,50]];function setup(){if(hero.classList.contains('adrenaline-ready')||!img.complete||!img.naturalWidth||!img.currentSrc.endsWith('/banner-home-adrenaline.webp'))return;try{const sx=img.naturalWidth/2048,sy=img.naturalHeight/1024;const nodes=strips.map(([name,x,y,w,h])=>{const canvas=document.createElement('canvas');canvas.width=Math.round(w*sx);canvas.height=Math.round(h*sy);const ctx=canvas.getContext('2d');ctx.drawImage(img,x*sx,y*sy,w*sx,h*sy,0,0,canvas.width,canvas.height);const el=document.createElement('div');el.className='adrenaline-strip '+name;el.setAttribute('aria-hidden','true');el.style.backgroundImage='url("'+canvas.toDataURL('image/png')+'")';return el});hero.append(...nodes);hero.classList.add('adrenaline-ready')}catch(e){console.warn('Adrenaline marquee unavailable',e)}}img.addEventListener('load',setup);setup()})();</script>
-<script src="./sport-adrenaline-ecg.js?v=2"></script>
+<script src="./sport-adrenaline-ecg.js?v=20261212-ecg800"></script>
 <style id="sport-panel-rounded-top">.account-bar{margin-top:8px;top:8px;overflow:visible}.account-bar>.sport-adrenaline-ecg{border-radius:inherit}</style>
 <style id="sport-left-vertical-navigation">
 @media(min-width:761px){
