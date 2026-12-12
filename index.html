@@ -92,6 +92,10 @@ html body .account-bar>span[style*="margin-inline"]>button[title]{box-sizing:bor
 html body .account-bar>span[style*="margin-inline"]>button[title]::after{content:"VIP";display:block;font:800 12px/1 system-ui,sans-serif;letter-spacing:.035em;color:#e7c7ff;pointer-events:none}
 html body .account-bar>span[style*="margin-inline"]>button[title]:hover{background:#392050!important}
 @media(max-width:480px){html body .account-bar>span[style*="margin-inline"]>button[title]{width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;max-width:40px!important;flex-basis:40px!important}}
+</style><style id="sport-admin-first">
+/* Keep the shared role wrapper intact for auth refresh/logout; only change its layout. */
+html body .account-bar>span[style*="margin-inline"]:has(>span[aria-label="Administrator"]){display:contents!important}
+html body .account-bar>span[style*="margin-inline"]>span[aria-label="Administrator"]{order:-10;flex:0 0 auto;white-space:nowrap;align-self:center}
 </style></head>
 <body>
 <main>
