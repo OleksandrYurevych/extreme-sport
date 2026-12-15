@@ -1,7 +1,7 @@
 /* Extreme Sport: shared image flag picker, retaining native change events. */
 (()=>{'use strict';
 const flags={en:'gb',uk:'ua',ru:'ru',pl:'pl',de:'de',fr:'fr',es:'es',it:'it',pt:'pt',ro:'ro',ar:'sa',hy:'am',ka:'ge',tr:'tr',el:'gr',nl:'nl',sv:'se',no:'no',nb:'no',da:'dk',fi:'fi',cs:'cz',sk:'sk',hu:'hu',bg:'bg',sr:'rs',hr:'hr',he:'il',fa:'ir',hi:'in',bn:'bd',zh:'cn','zh-Hans':'cn',ja:'jp',ko:'kr',vi:'vn',th:'th',id:'id',ms:'my',fil:'ph',sw:'tz',az:'az',ur:'pk'};
-const selector='select#home-language,select#language,select#lang';
+const selector='select#home-language,select#language,select#lang,select#workout-language';
 const style=document.createElement('style');style.id='sport-shared-flag-style';style.textContent=`
 select.sl-flag-native{display:none!important}
 html body .sl-flag-picker{display:block;position:relative;flex:0 1 145px;width:145px;min-width:86px;max-width:145px;box-sizing:border-box;margin:0}
@@ -9,6 +9,8 @@ html body .account-bar>.sl-flag-picker{flex:0 1 160px;width:160px;max-width:160p
 html body .language>.sl-flag-picker{width:165px;max-width:165px;flex:0 1 165px}
 html body .sl-flag-toggle,html body .sl-flag-list .sl-flag-option{display:flex!important;align-items:center;justify-content:flex-start;gap:7px;width:100%;min-width:0;box-sizing:border-box;min-height:40px;margin:0!important;padding:6px 9px!important;border:1px solid #d8ac55!important;border-radius:999px!important;background:#101e30;color:#ffdf88;font:600 13px/1.3 system-ui,sans-serif;text-align:start;white-space:nowrap;cursor:pointer;box-shadow:none}
 html body .sl-flag-toggle{height:44px}
+html body #es-workout-page nav>.sl-flag-picker{flex:0 1 220px;width:220px;max-width:65%;min-width:105px}
+html body #es-workout-page nav>.sl-flag-picker .sl-flag-toggle{padding:7px 12px!important;font-size:14px}
 html body .sl-flag-toggle:disabled{opacity:.55;cursor:default}
 html body .sl-flag-toggle:focus-visible,html body .sl-flag-list .sl-flag-option:focus-visible{outline:2px solid #ffe19a;outline-offset:-2px}
 html body .sl-flag-image{display:block!important;width:24px!important;height:16px!important;min-width:24px;object-fit:cover;flex:0 0 24px;border-radius:2px;box-shadow:0 0 0 1px #ffffff30;margin:0!important}
