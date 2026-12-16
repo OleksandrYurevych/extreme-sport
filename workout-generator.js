@@ -1,7 +1,7 @@
 (()=>{'use strict';const hero=document.querySelector('.hero'),mobile=document.querySelector('.mobile-sections'),lang=document.getElementById('home-language');if(!hero||!mobile||hero.querySelector('.workout-hotspot'))return;
 const labels={...{pl:'GENERUJ TRENING',ro:'GENEREAZĂ ANTRENAMENT',de:'TRAINING GENERIEREN',fr:'GÉNÉRER UNE SÉANCE',es:'GENERAR ENTRENAMIENTO',it:'GENERA ALLENAMENTO',pt:'GERAR TREINO',ar:'إنشاء تمرين',hy:'ՍՏԵՂԾԵԼ ՄԱՐԶՈՒՄ',ka:'ვარჯიშის შექმნა',tr:'ANTRENMAN OLUŞTUR',zh:'生成训练',ja:'トレーニング作成',ko:'운동 생성'},en:'GENERATE WORKOUT',uk:'ЗГЕНЕРУВАТИ ТРЕНУВАННЯ',ru:'СГЕНЕРИРОВАТЬ ТРЕНИРОВКУ'};
 const icon='<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M11 16h10M5 10v12M9 8v16M23 8v16M27 10v12M2 13v6M30 13v6"/></svg>';
-const a=document.createElement('a');a.className='hero-hotspot workout-hotspot';a.href='./sports-training.html';a.innerHTML=icon+'<span class="titanium-label"></span>';hero.append(a);
+const a=document.createElement('a');a.className='hero-hotspot workout-hotspot';a.href='./sports-training.html?v=7-both-forms';a.innerHTML=icon+'<span class="titanium-label"></span>';hero.append(a);
 const m=document.createElement('a');m.href=a.href;m.className='workout-mobile';m.innerHTML=icon+'<span class="section-label"></span>';mobile.append(m);
 function render(){const l=lang?.value||document.documentElement.lang||'en',label=labels[l]||labels.en;for(const el of [a,m]){el.setAttribute('aria-label',label);el.title=label;el.querySelector('span').textContent=label}}lang?.addEventListener('change',render);render();
 })();
