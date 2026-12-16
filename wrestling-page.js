@@ -3,14 +3,19 @@ const words=Object.fromEntries(Object.entries(window.ESWrestlingWords).map(([l,w
 const photos={"push":["Personal training push-ups preparation.jpg","PTPioneer","by/2.0","https://www.ptpioneer.com/"],"squat":["Squatting.jpg","Tokorozawa Namiki, Kozo Nakamura","by/4.0"],"plank":["Fitness enthusiast performs plank exercise at home on yoga mat.jpg","Shixart1985","by/2.0"],"rope":["Skipping of Ropes.jpg","James Moore200","by-sa/4.0"],"mat":["Wrestlers Training (54276383271).jpg","Rod Waddington","by-sa/2.0"],"shadoww":["Wrestlers Warming Up 8196 (48503652697).jpg","Chris Hunkeler","by-sa/2.0"]};
 const templates={"home":[["stance",["stance","change","shadoww","plank"]],["shadoww",["stance","shadoww","change","shadoww"]],["push",["push","squat","plank"]],["full",["stance","shadoww","squat","push","plank"]]],"rope":[["rope",["rope","stance","rope","shadoww"]],["stance",["rope","stance","change","plank"]],["push",["rope","squat","push","plank"]],["full",["rope","stance","shadoww","push","squat","plank"]]],"freestyle":[["mat",["stance","change","mat","plank"]],["stance",["stance","change","shadoww","mat"]],["shadoww",["stance","shadoww","mat","squat"]],["full",["stance","change","mat","push","squat","plank"]]],"greco":[["mat",["stance","mat","plank"]],["stance",["stance","shadoww","mat"]],["push",["push","squat","plank","mat"]],["full",["stance","mat","push","squat","plank"]]]};
 const videos={stance:'yPqVw66hzwA',change:'JGIm4g8t1-c'};
+const dailyPools={freestyle:['single','double','arm','hip','body'],greco:['arm','hip','body']};
+const dailySources={single:'https://content.themat.com/usawrestling/free_level2.php',double:'https://content.themat.com/usawrestling/free_level2.php',arm:'https://www.youtube.com/watch?v=xSpQ08KAX3U',hip:'https://content.themat.com/usawrestling/greco_level2.php',body:'https://content.themat.com/usawrestling/greco_level2.php'};
+const dailyKey=(style,date=new Date())=>{const day=Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000),pool=dailyPools[style];return pool[((day%pool.length)+pool.length)%pool.length]};
 const unit=(n,u,l)=>{try{return new Intl.NumberFormat(l,{style:'unit',unit:u,unitDisplay:'short'}).format(n)}catch{return n+(u==='minute'?' min':' s')}};
 function mount(root,lang,onGenerate){
  const $=id=>root.querySelector('[data-workout-id="'+id+'"]'),mode=$('es-w-mode'),scheme=$('es-w-scheme'),level=$('es-w-level'),result=$('es-w-result'),go=$('es-w-go'),again=$('es-w-again'),explain=$('es-w-explain');
  const l=()=>words[lang.value]?lang.value:'en',w=()=>words[l()];
  const node=(tag,t,cls)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;if(cls)n.className=cls;return n};
  function opts(el,items,old){el.replaceChildren(...items.map(([v,t])=>{const n=node('option',t);n.value=v;return n}));if(items.some(x=>x[0]===old))el.value=old}
+ const daily=node('section',undefined,'es-equipment-advice wrestling-daily');daily.style.cssText='margin:10px 0;padding:10px;overflow-wrap:anywhere';explain.after(daily);
+ function drawDaily(){const a=w(),loc=l(),date=new Date(),supervised=mode.value==='freestyle'||mode.value==='greco',styles=supervised?[mode.value]:['freestyle','greco'];daily.replaceChildren(node('strong','🤼 '+a.daily),node('p',new Intl.DateTimeFormat(loc,{dateStyle:'medium'}).format(date)));for(const style of styles){const k=dailyKey(style,date),p=node('p'),link=node('a',a[k]);link.href=dailySources[k];link.target='_blank';link.rel='noopener noreferrer';p.append(node('strong',a[style]+': '),link);daily.append(p)}daily.append(node('p',!supervised||level.value==='begin'?a.study+' · '+a.mat:a.mat,'cal-tip'))}
  function reset(){result.hidden=true;again.hidden=true}
- function schemes(){const a=w(),old=scheme.value;opts(scheme,[['random',a.random],...templates[mode.value].map(([id])=>[id,a[id]])],old);opts(level,['begin','mid','advanced'].map(id=>[id,a[id]]),level.value);reset()}
+ function schemes(){const a=w(),old=scheme.value;opts(scheme,[['random',a.random],...templates[mode.value].map(([id])=>[id,a[id]])],old);opts(level,['begin','mid','advanced'].map(id=>[id,a[id]]),level.value);drawDaily();reset()}
  function render(){const a=w();root.querySelector('.controls h2').textContent='🤼 '+a.wrestling;for(const [id,key] of [['title','wrestling'],['gym','wrestling'],['mode-label','equipment'],['scheme-label','scheme'],['level-label','level'],['go','go'],['again','again']])$('es-w-'+id).textContent=a[key];
  opts(mode,[['home',a.home],['rope',a.rope],['freestyle',a.freestyle+' · '+a.coach],['greco',a.greco+' · '+a.coach]],mode.value);explain.textContent=a.safety;schemes()}
  function photo(id,a){if(videos[id]){const fig=node('figure',undefined,'cal-diagram'),link=node('a'),img=node('img');link.href='https://www.youtube.com/watch?v='+videos[id];link.target='_blank';link.rel='noopener noreferrer';img.alt=a[id];img.loading='lazy';img.className='cal-photo';img.src='https://i.ytimg.com/vi/'+videos[id]+'/hqdefault.jpg';img.addEventListener('error',()=>img.remove(),{once:true});link.append(img,node('span','▶ YouTube'));fig.append(link);return fig}const [file,author,lic,site]=photos[id],slug=encodeURIComponent(file.replace(/ /g,'_')),fig=node('figure',undefined,'cal-diagram'),img=node('img');img.alt=a[id];img.className='cal-photo';img.loading='lazy';img.decoding='async';img.style.cssText='width:100%;height:auto;max-height:240px;object-fit:contain;border:1px solid #947745;border-radius:10px;background:#101e23';
@@ -18,7 +23,7 @@ function mount(root,lang,onGenerate){
  let last='';
  const pick=a=>a[Math.floor(Math.random()*a.length)];
  function generate(){
- const a=w(),loc=l(),lv=level.value,idx=['begin','mid','advanced'].indexOf(lv);if(idx<0||!templates[mode.value])return;
+ drawDaily();const a=w(),loc=l(),lv=level.value,idx=['begin','mid','advanced'].indexOf(lv);if(idx<0||!templates[mode.value])return;
  let chosen,rows,key;
  for(let attempt=0;attempt<10;attempt++){chosen=scheme.value==='random'?pick(templates[mode.value]):templates[mode.value].find(p=>p[0]===scheme.value);if(!chosen)return;
  rows=chosen[1].map(id=>{const strength=['push','squat','plank'].includes(id),sets=strength?[2,3,3][idx]:[1,2,2][idx];let amount,rest;if(id==='plank')amount=unit([15,25,35][idx],'second',loc);else if(strength)amount=String([6,8,10][idx]+Math.floor(Math.random()*3));else amount=unit(id==='rope'?[30,60,90][idx]:[60,90,120][idx],'second',loc);
@@ -30,7 +35,7 @@ function mount(root,lang,onGenerate){
  wrap.append(table);result.append(wrap,node('h3',a.cool+' · '+unit(5,'minute',loc)));
  const sources=node('p',undefined,'es-nutrition-source'),source=node('a','USA Wrestling');source.href='https://www.themat.com/news/2018/january/18/the-benefits-of-wrestling-practice-plans';source.target='_blank';source.rel='noopener noreferrer';sources.append(source);result.append(sources);result.hidden=false;again.hidden=false;if(onGenerate)onGenerate(result)
  }
- mode.onchange=schemes;scheme.onchange=reset;level.onchange=reset;go.onclick=generate;again.onclick=generate;lang.addEventListener('change',render);render();return{generate,render}
+ mode.onchange=schemes;scheme.onchange=reset;level.onchange=()=>{drawDaily();reset()};go.onclick=generate;again.onclick=generate;lang.addEventListener('change',render);window.addEventListener('focus',drawDaily);document.addEventListener('visibilitychange',()=>{if(!document.hidden)drawDaily()});setInterval(()=>{if(!document.hidden)drawDaily()},60000);render();return{generate,render}
 }
 window.ESWrestlingMount=mount;
 })();
