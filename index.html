@@ -73,7 +73,7 @@ main{width:100%;padding:0 10px max(18px,env(safe-area-inset-bottom))}
 @media(max-width:340px){.mobile-sections a{min-height:64px}}
 @media(prefers-reduced-motion:reduce){.hero-hotspot,.hero-hotspot::after{transition:none}}
 </style>
-<script defer src="https://oleksandryurevych.github.io/sunlight-points/panel-glow.js?v=20261212-ecg800" data-panels=".account-bar"></script><style id="sl-universal-mobile-fit">@media screen and (max-width:820px),screen and (max-width:1100px) and (pointer:coarse){
+<script defer src="https://oleksandryurevych.github.io/sunlight-points/panel-glow.js?v=20261217-sun-coin" data-panels=".account-bar"></script><style id="sl-universal-mobile-fit">@media screen and (max-width:820px),screen and (max-width:1100px) and (pointer:coarse){
 :is(.header-actions,.account-controls,.account-bar,.gem-toolbar,#lp-shared-notice,.portal-roles){box-sizing:border-box;min-width:0!important;max-width:100%!important;flex-wrap:wrap!important}
 :is(.header-actions,.account-controls,.account-bar,.gem-toolbar,#lp-shared-notice,.portal-roles)>:not([hidden]){box-sizing:border-box;min-width:0;max-width:100%;flex-shrink:1}
 :is(.header-actions,.account-controls,.account-bar,.gem-toolbar,.topnav,.topbar,header .top,main>header) span[style*="inline-flex"][style*="margin-inline"]{min-width:0!important;max-width:100%!important;flex-wrap:wrap!important;justify-content:center!important;margin-inline:0!important}
@@ -166,7 +166,7 @@ function playWelcome(){if(callback)return;const t=Number(sessionStorage.getItem(
 function render(s){session=s;if(s)playWelcome();else clearWelcomeRetry();const request=++balanceRequest;balanceBox.hidden=!s;balanceValue.textContent='— ES';if(s)setTimeout(()=>loadBalance(s.user.id,request),0);b.classList.toggle('is-signed-in',!!s);b.textContent=s?'Log out':'Log in';b.setAttribute('aria-label',b.textContent);notice.textContent=s?'Signed in to LightPoint.':'Sign in with LightPoint or visit our community without an account.';if(s&&callback){sessionStorage.removeItem('lightpoint.oauth.popup');setTimeout(()=>window.close(),350);}}
 try{client=window.supabase.createClient('https://dodueoapkduhgwtuanrq.supabase.co','sb_publishable_lzA5o1eHgEETOHnxuTFAsw_zymDAsip',{auth:{flowType:'pkce',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});client.auth.onAuthStateChange((_event,s)=>render(s));
 window.lpCoins?.attach(client);
-{const badgeClient=client,badgeButtons=[b];const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons,{minutesOnly:true});if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=compact-vip-20261217';script.onload=attachBadges;document.head.append(script);}}
+{const badgeClient=client,badgeButtons=[b];const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons,{minutesOnly:true});if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=20261217-sun-coin';script.onload=attachBadges;document.head.append(script);}}
 
 const chatEntry=document.getElementById('lp-chat-entry');client.auth.onAuthStateChange((_event,s)=>{chatEntry.hidden=!s;});client.auth.getSession().then(({data})=>{chatEntry.hidden=!data.session;}).catch(()=>{});
 
