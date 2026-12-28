@@ -129,3 +129,34 @@ html body>main>.sport-bottom-controls>#install-sport{flex:0 1 auto;min-width:0}
 html body>main>.sport-bottom-controls>#install-sport button{max-width:100%;white-space:normal}
 html body>main>.sport-bottom-controls:has(#install-sport-help:not([hidden])){flex-wrap:wrap}
 }
+
+/* Lightweight translucent navigation with multilingual, naturally wrapping labels. */
+html body>main{--es-menu-font:"Segoe UI Variable","Segoe UI",system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans",Arial,sans-serif}
+html:lang(zh) body>main{--es-menu-font:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+html:lang(ja) body>main{--es-menu-font:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",Meiryo,system-ui,sans-serif}
+html:lang(ko) body>main{--es-menu-font:"Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+html:lang(ar) body>main,html:lang(fa) body>main{--es-menu-font:"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
+html:lang(he) body>main{--es-menu-font:"Noto Sans Hebrew","Arial Hebrew","Segoe UI",system-ui,sans-serif}
+html:lang(hy) body>main{--es-menu-font:"Noto Sans Armenian","Segoe UI",Arial,system-ui,sans-serif}
+html:lang(ka) body>main{--es-menu-font:"Noto Sans Georgian","Sylfaen","Segoe UI",Arial,system-ui,sans-serif}
+html:lang(hi) body>main{--es-menu-font:"Noto Sans Devanagari","Kohinoor Devanagari","Mangal",system-ui,sans-serif}
+html:lang(bn) body>main{--es-menu-font:"Noto Sans Bengali","Nirmala UI","Bangla Sangam MN",system-ui,sans-serif}
+html:lang(th) body>main{--es-menu-font:"Noto Sans Thai","Leelawadee UI","Thonburi",system-ui,sans-serif}
+html body>main .hero>.hero-hotspot{background:linear-gradient(145deg,rgba(12,28,44,.57),rgba(4,13,22,.52))!important;border:1px solid rgba(255,219,136,.72)!important;border-radius:9px!important;box-shadow:0 2px 8px #0004!important;color:#fff0c5!important;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+html body>main .hero>.hero-hotspot::before{height:1px!important;bottom:3px!important;width:24%!important;left:38%!important;background:#e8bf69aa!important;box-shadow:none!important}
+html body>main .hero>.hero-hotspot>.titanium-label{font-family:var(--es-menu-font)!important;font-weight:650!important;font-size:clamp(10px,.84vw,13px)!important;letter-spacing:.015em!important;line-height:1.15!important;display:block!important;overflow:visible!important;-webkit-line-clamp:unset!important;white-space:normal!important;overflow-wrap:anywhere;text-wrap:balance;text-shadow:0 1px 2px #000,0 0 4px #000}
+html body>main .hero>.hero-hotspot>svg{filter:drop-shadow(0 1px 2px #0009);flex:0 0 auto}
+html body>main .hero>.hero-hotspot:hover,html body>main .hero>.hero-hotspot:focus-visible,html body>main .hero>.hero-hotspot:active{background:linear-gradient(145deg,rgba(26,46,64,.8),rgba(5,15,25,.78))!important;border-color:#ffe5ae!important;box-shadow:0 2px 8px #0005!important}
+html body>main .hero>.hero-hotspot:focus-visible{outline:2px solid #ffe7a4!important;outline-offset:3px}
+html body>main .mobile-sections a{font-family:var(--es-menu-font)!important}
+html body>main .mobile-sections a .section-label{font-weight:650;letter-spacing:0;overflow-wrap:anywhere}
+html body.es-live-scenes>main .mobile-sections a{background:linear-gradient(145deg,rgba(12,28,44,.69),rgba(4,13,22,.65))!important;border-color:#f2cb81aa!important;box-shadow:0 2px 8px #0004!important}
+html:lang(zh) body>main .hero>.hero-hotspot>.titanium-label,html:lang(ja) body>main .hero>.hero-hotspot>.titanium-label,html:lang(ko) body>main .hero>.hero-hotspot>.titanium-label,html:lang(ar) body>main .hero>.hero-hotspot>.titanium-label,html:lang(fa) body>main .hero>.hero-hotspot>.titanium-label{letter-spacing:0!important;font-size:clamp(11px,.94vw,14px)!important}
+@media(min-width:761px) and (min-height:520px){
+html body>main .hero>.hero-hotspot{width:clamp(120px,9.7vw,174px)!important;height:clamp(34px,7.15%,56px)!important;gap:clamp(4px,.5vw,8px)!important;padding:4px 5px 5px!important}
+html body>main .hero>.hero-hotspot>svg{width:clamp(16px,1.35vw,23px)!important}
+}
+@media(min-width:761px) and (max-width:1050px) and (min-height:520px){
+html body>main .hero>.hero-hotspot{width:clamp(116px,13vw,150px)!important}
+}
+@media(max-height:640px) and (min-width:761px){html body>main .hero>.hero-hotspot>.titanium-label{font-size:clamp(9px,.74vw,11px)!important;line-height:1.05!important}}
