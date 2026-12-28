@@ -160,3 +160,31 @@ html body>main .hero>.hero-hotspot>svg{width:clamp(16px,1.35vw,23px)!important}
 html body>main .hero>.hero-hotspot{width:clamp(116px,13vw,150px)!important}
 }
 @media(max-height:640px) and (min-width:761px){html body>main .hero>.hero-hotspot>.titanium-label{font-size:clamp(9px,.74vw,11px)!important;line-height:1.05!important}}
+
+/* Consistent circular icon controls. Language and balance keep their readable pills. */
+html body>main>.account-bar{--es-toolbar-icon-size:42px}
+html body>main>.account-bar .es-toolbar-language-pair{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 1 auto!important;flex-wrap:nowrap!important;gap:6px!important;min-width:0!important;max-width:100%!important}
+html body>main>.account-bar .es-toolbar-language-pair>.sl-flag-picker{flex:0 1 auto!important;min-width:0;max-width:100%}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon:not([hidden]){box-sizing:border-box!important;display:inline-grid!important;place-items:center!important;border-radius:50%!important;padding:0!important;position:relative!important;overflow:visible;align-self:center;vertical-align:middle}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon[hidden]{display:none!important}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon:not([data-lp-status]):not([data-lp-vip-wallet]):not([data-lp-vip-minutes]){background:#101e30!important;color:#ffdf88!important;border:1px solid #d8ac55!important;box-shadow:0 2px 8px #0003!important}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon:focus-visible{outline:2px solid #ffedb0!important;outline-offset:2px!important}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon:hover{filter:brightness(1.15)}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon[data-lp-status]{font-size:0!important;line-height:0!important;gap:1px!important;grid-auto-rows:min-content;place-content:center!important;border-radius:50%!important}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon[data-lp-status]:not([data-lp-status=admin])::before{font:600 15px/1 system-ui,sans-serif!important;pointer-events:none}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon[data-lp-status]::after{font:800 8px/1 system-ui,sans-serif!important;letter-spacing:.02em;pointer-events:none}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=member]::before{content:"☀"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=member]::after{content:""}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=moderator]::before{content:"🛡"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=moderator]::after{content:"MOD"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=vip]::before{content:"💎"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=vip]::after{content:"VIP"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=volunteer]::before{content:"🤝"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=volunteer]::after{content:"VOL"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=teacher]::before{content:"🎓"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=teacher]::after{content:"TEACH"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=course_manager]::before{content:"📋"}
+html body>main>.account-bar .es-toolbar-icon[data-lp-status=course_manager]::after{content:"MGR"}
+html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon:is([data-lp-vip-wallet],[data-lp-vip-minutes]){font:800 11px/1 system-ui,sans-serif!important;letter-spacing:.035em;white-space:nowrap!important}
+html body>main>.account-bar>#signin.is-signed-in:not([hidden]){width:var(--es-toolbar-icon-size)!important;max-width:var(--es-toolbar-icon-size)!important;min-width:var(--es-toolbar-icon-size)!important;height:var(--es-toolbar-icon-size)!important;min-height:var(--es-toolbar-icon-size)!important;padding:0!important;border-radius:8px!important;flex:0 0 var(--es-toolbar-icon-size)!important}
+@media(max-width:480px){html body>main>.account-bar{--es-toolbar-icon-size:40px}}
