@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -833,6 +833,50 @@
       "mobile": "assets/sport-scenes/extra-ropejump-mobile.webp",
       "position": {
         "desktop": "70% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original generic sporting illustration, not a documentary depiction of a real record, event or athlete; WebP conversion and native-resolution landscape/mobile crops."
+    },
+    {
+      "id": "extra-vasyl-virastyuk",
+      "title": "Vasyl Virastyuk — World's Strongest Man 2004 (editorial tribute)",
+      "desktop": "assets/sport-scenes/extra-vasyl-virastyuk.webp",
+      "mobile": "assets/sport-scenes/extra-vasyl-virastyuk-mobile.webp",
+      "position": {
+        "desktop": "65% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "https://www.theworldsstrongestman.com/results/",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original AI-generated editorial tribute: Atlas stone lift, not an archival photograph or depiction of an actual event. 2004 title verified by official results."
+    },
+    {
+      "id": "extra-aerobatics",
+      "title": "Civilian airshow aerobatic formation — editorial illustration",
+      "desktop": "assets/sport-scenes/extra-aerobatics.webp",
+      "mobile": "assets/sport-scenes/extra-aerobatics-mobile.webp",
+      "position": {
+        "desktop": "75% 50%",
         "mobile": "50% 50%"
       },
       "author": "Light of the Sun · AI-generated editorial illustration",
