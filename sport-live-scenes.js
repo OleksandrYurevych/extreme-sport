@@ -1,10 +1,11 @@
-/* Silent, responsive, time-synchronised sports background carousel. */
+/* Silent, responsive sports carousel with the founder's opening scene. */
 (()=>{'use strict';if(window.ESSportScenes)return;const hero=document.querySelector('.sport-cover-frame>.hero');if(!hero)return;
 const CYCLE=54000,CROSSFADE=2500;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'),portrait=matchMedia('(max-width:760px), (orientation:portrait) and (max-width:1100px)'),desktopFit=matchMedia('(min-width:761px) and (min-height:520px)');
 const deck=document.createElement('div');deck.id='es-live-scenery';deck.setAttribute('aria-hidden','true');deck.setAttribute('inert','');document.body.insertBefore(deck,document.body.firstChild);
 const brand=document.createElement('div');brand.className='es-live-brand';brand.setAttribute('aria-hidden','true');brand.innerHTML='<span class="es-live-brand__title">EXTREME SPORT</span><span class="es-live-brand__name"><span class="es-live-brand__sun">☀</span>LIGHT OF THE SUN</span><span class="es-live-brand__tag">One world. Many sports. One community.</span>';hero.append(brand);
 let scenes=[],current=null,prepared=null,advanceTimer=0,preloadTimer=0,fadeTimer=0,request=0,rotationDisabled=false;
+const firstSceneId='alek-rope-jump';let ownerEpoch=0,ownerStarting=false,ownerAttempts=0,ownerUnavailable=false,hiddenAt=0;
 const conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
 const narrow=()=>portrait.matches;
 const frugal=()=>!!(conn?.saveData||/^(slow-2g|2g)$/.test(conn?.effectiveType||''));
@@ -15,27 +16,38 @@ const positionValue=(s,m)=>{let p=s.position;if(p&&typeof p==='object')p=m?p.mob
 function clean(raw){if(!raw||typeof raw.id!=='string'||!/^[a-z0-9-]{1,80}$/i.test(raw.id)||typeof raw.title!=='string')return null;const d=absoluteAsset(raw.desktop),m=absoluteAsset(raw.mobile);if(!d||/^phelps(?:-|$)/i.test(raw.id)||['cycling','boxing-match'].includes(raw.id))return null;return {id:raw.id,title:raw.title.slice(0,160),desktop:d,mobile:m,position:raw.position,author:String(raw.author||'').slice(0,200),license:String(raw.license||'').slice(0,100),source:external(raw.source),licenseUrl:external(raw.licenseUrl),kind:String(raw.kind||'').slice(0,50)}}
 const selected=()=>new URLSearchParams(location.search).get('scene')||'';
 const single=()=>reduce.matches||frugal()||!!scenes.some(s=>s.id===selected());
-function indexAt(now=Date.now()){const pin=scenes.findIndex(s=>s.id===selected());return pin>=0?pin:Math.floor(now/CYCLE)%scenes.length}
+function ownerIndex(){return ownerUnavailable?-1:scenes.findIndex(s=>s.id===firstSceneId)}
+function indexAt(now=Date.now()){const pin=scenes.findIndex(s=>s.id===selected());if(pin>=0)return pin;const owner=ownerIndex();if(owner>=0)return (owner+(ownerEpoch?Math.floor(Math.max(0,performance.now()-ownerEpoch)/CYCLE):0))%scenes.length;return Math.floor(now/CYCLE)%scenes.length}
+function remainingTime(now=Date.now()){return CYCLE-(ownerEpoch&&ownerIndex()>=0?Math.max(0,performance.now()-ownerEpoch)%CYCLE:now%CYCLE)}
 function descriptor(s){const mobile=narrow()&&!!s.mobile;return {id:s.id,src:mobile?s.mobile:s.desktop,position:positionValue(s,mobile),scene:s}}
 function load(d,preload=false){const img=new Image();img.alt='';img.className='es-scene-img';img.setAttribute('aria-hidden','true');img.draggable=false;img.decoding='async';img.fetchPriority=preload?'low':'high';img.style.objectPosition=d.position;return new Promise((res,rej)=>{let done=false;const timer=setTimeout(()=>finish(false),18000);const finish=ok=>{if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;if(ok&&img.naturalWidth>0)res({...d,el:img});else rej(Error('Sports image unavailable'))};img.onload=()=>{if(typeof img.decode==='function')img.decode().then(()=>finish(true),()=>finish(img.naturalWidth>0));else finish(true)};img.onerror=()=>finish(false);img.src=d.src;if(img.complete&&img.naturalWidth>0)img.onload()})}
 function preload(index){if(document.hidden||!scenes.length||single())return;const d=descriptor(scenes[index]);if(current?.src===d.src||prepared?.src===d.src)return;const promise=load(d,true);prepared={src:d.src,promise};promise.catch(()=>{if(prepared?.promise===promise)prepared=null})}
 function clearTimers(){clearTimeout(advanceTimer);clearTimeout(preloadTimer);advanceTimer=preloadTimer=0}
 function removeOld(except){for(const child of Array.from(deck.children))if(child!==except)child.remove()}
-async function show(index){if(!scenes.length||document.hidden)return;const d=descriptor(scenes[index]);if(current?.src===d.src){current.el.style.objectPosition=d.position;return}
+async function show(index){if(!scenes.length||document.hidden)return;const d=descriptor(scenes[index]);if(current?.src===d.src){current.el.style.objectPosition=d.position;return true}
 const token=++request;let item;try{const p=prepared?.src===d.src?prepared.promise:null;if(p)prepared=null;item=await(p||load(d,false));}catch{return}
 if(token!==request||document.hidden)return;
 const old=current?.el;clearTimeout(fadeTimer);if(old)removeOld(old);else removeOld(null);
 current=item;item.el.style.zIndex='2';if(old)old.style.zIndex='1';
 if(!old||!canMove()){item.el.classList.add('es-instant','es-visible');deck.append(item.el);document.body.classList.add('es-live-scenes');removeOld(item.el);requestAnimationFrame(()=>item.el.classList.remove('es-instant'))}
 else{deck.append(item.el);requestAnimationFrame(()=>requestAnimationFrame(()=>{if(current?.el===item.el)item.el.classList.add('es-visible')}));fadeTimer=setTimeout(()=>{if(current?.el===item.el)removeOld(item.el)},CROSSFADE+120)}
-deck.dataset.scene=item.id;deck.dataset.count=String(scenes.length);
+deck.dataset.scene=item.id;deck.dataset.count=String(scenes.length);return true;
 }
 function plan(){clearTimers();if(document.hidden||!scenes.length)return;
-rotationDisabled=single();document.body.classList.toggle('es-scenes-static',!canMove());const i=indexAt();if(!rotationDisabled||!current)void show(i);
+rotationDisabled=single();document.body.classList.toggle('es-scenes-static',!canMove());const i=indexAt(),owner=ownerIndex(),pinned=scenes.some(s=>s.id===selected());
+// Each fresh document starts with the founder's actual photo. Start the full
+// 54-second cycle only once that image has decoded and become visible.
+if(!pinned&&owner>=0&&!ownerEpoch){
+  if(ownerStarting)return;ownerStarting=true;
+  void show(owner).then(ok=>{ownerStarting=false;if(document.hidden)return;if(ok&&current?.id===firstSceneId){ownerEpoch=performance.now()||.001;ownerAttempts=0;plan();return}
+  if(++ownerAttempts<2){advanceTimer=setTimeout(plan,2500);return}ownerUnavailable=true;plan()});
+  return;
+}
+if(!rotationDisabled||!current)void show(i);
 else if(current){const keep=scenes.findIndex(s=>s.id===current.id);if(keep>=0)void show(keep)}
-if(rotationDisabled)return;const now=Date.now(),remaining=CYCLE-(now%CYCLE),next=(i+1)%scenes.length;preloadTimer=setTimeout(()=>preload(next),Math.max(0,remaining-10000));advanceTimer=setTimeout(plan,remaining+80)}
+if(rotationDisabled)return;const remaining=remainingTime(),next=(i+1)%scenes.length;preloadTimer=setTimeout(()=>preload(next),Math.max(0,remaining-10000));advanceTimer=setTimeout(plan,remaining+80)}
 function refreshDevice(){prepared=null;clearTimers();if(current&&!scenes.length)return;plan()}
-document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimers();request++;prepared=null;if(current){current.el.classList.add('es-instant','es-visible');removeOld(current.el)}}else plan()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){hiddenAt=performance.now();clearTimers();request++;prepared=null;if(current){current.el.classList.add('es-instant','es-visible');removeOld(current.el)}}else{if(ownerEpoch&&hiddenAt)ownerEpoch+=Math.max(0,performance.now()-hiddenAt);hiddenAt=0;plan()}});
 portrait.addEventListener?.('change',refreshDevice);reduce.addEventListener?.('change',refreshDevice);conn?.addEventListener?.('change',refreshDevice);
 const creditsLabels={en:'Photo credits',ru:'Авторы фотографий',uk:'Автори фотографій',pl:'Autorzy zdjęć',ro:'Credite foto',de:'Bildnachweise',fr:'Crédits photo',es:'Créditos fotográficos',it:'Crediti fotografici',pt:'Créditos das fotos',nl:'Fotocredits',sv:'Fotokrediter',no:'Fotokrediter',da:'Fotokrediter',fi:'Kuvatiedot',el:'Φωτογραφικές πιστώσεις',cs:'Autoři fotografií',sk:'Autori fotografií',hu:'Fotók forrásai',bg:'Автори на снимките',sr:'Аутори фотографија',hr:'Autori fotografija',tr:'Fotoğraf kaynakları',ar:'اعتمادات الصور',he:'קרדיטים לתמונות',fa:'اعتبار تصاویر',hy:'Լուսանկարների հեղինակներ',ka:'ფოტოების ავტორები',az:'Foto müəllifləri',zh:'照片来源',ja:'写真クレジット',ko:'사진 출처',hi:'फ़ोटो श्रेय',bn:'ছবির স্বীকৃতি',vi:'Nguồn ảnh',th:'เครดิตภาพ',id:'Kredit foto',ms:'Kredit foto',fil:'Mga kredito sa larawan',sw:'Chanzo cha picha'};
 const closeLabels={en:'Close',ru:'Закрыть',uk:'Закрити',pl:'Zamknij',ro:'Închide',de:'Schließen',fr:'Fermer',es:'Cerrar',it:'Chiudi',pt:'Fechar',nl:'Sluiten',sv:'Stäng',no:'Lukk',da:'Luk',fi:'Sulje',el:'Κλείσιμο',cs:'Zavřít',sk:'Zavrieť',hu:'Bezárás',bg:'Затвори',sr:'Затвори',hr:'Zatvori',tr:'Kapat',ar:'إغلاق',he:'סגור',fa:'بستن',hy:'Փակել',ka:'დახურვა',az:'Bağla',zh:'关闭',ja:'閉じる',ko:'닫기',hi:'बंद करें',bn:'বন্ধ করুন',vi:'Đóng',th:'ปิด',id:'Tutup',ms:'Tutup',fil:'Isara',sw:'Funga'};
@@ -46,6 +58,6 @@ let observedTicker=null,tickerResize=null;
 function reserveTicker(){if(!desktopFit.matches)return;const t=document.getElementById('sl-project-knowledge-ticker');if(!t)return;const h=Math.ceil(t.getBoundingClientRect().height);if(h>0)document.documentElement.style.setProperty('--es-ticker-height',h+'px');if(t!==observedTicker&&typeof ResizeObserver!=='undefined'){tickerResize?.disconnect();tickerResize=new ResizeObserver(reserveTicker);tickerResize.observe(t);observedTicker=t}}
 reserveTicker();if(typeof MutationObserver!=='undefined'){new MutationObserver(()=>{if(!observedTicker||!observedTicker.isConnected)reserveTicker()}).observe(document.body,{childList:true})}
 desktopFit.addEventListener?.('change',reserveTicker);window.addEventListener('resize',reserveTicker,{passive:true});
-window.ESSportScenes={version:1,getState:()=>({count:scenes.length,scene:current?.id||null,src:current?.src||null,rotationDisabled,cycleMs:CYCLE})};
+window.ESSportScenes={version:2,getState:()=>({count:scenes.length,scene:current?.id||null,src:current?.src||null,rotationDisabled,cycleMs:CYCLE,ownerFirst:ownerIndex()>=0,remainingMs:ownerEpoch?Math.round(remainingTime()):null})};
 (async()=>{try{const r=await fetch('./sport-scenes.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;const data=await r.json();const seen=new Set();scenes=(Array.isArray(data.scenes)?data.scenes:[]).map(clean).filter(s=>{if(!s||seen.has(s.id))return false;seen.add(s.id);return true}).slice(0,100);if(!scenes.length)return;credits();plan()}catch{ /* Original banner stays available on network or offline failure. */ }})();
 })();
