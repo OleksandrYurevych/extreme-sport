@@ -85,3 +85,27 @@ html body>main .hero>.adrenaline-bottom{display:none!important}
 /* The legacy banner artwork itself contains a 4.88%-high bottom ribbon.
    Oversize it vertically and crop specifically from the bottom, never stretch it. */
 html body:not(.es-live-scenes)>main .hero>img[data-home-cover],html body:not(.es-live-scenes)>main .hero>.sport-title-layer{height:105.5%!important;object-fit:cover!important;object-position:50% 0%!important}
+
+/* Compact bottom controls: one desktop/tablet row, separate legal metadata. */
+html body>main .sport-cover-frame>.hero{border:0!important}
+html body>main .sport-cover-frame>.sport-cover-glints{display:none!important}
+html body>main>.sport-bottom-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 12px;margin:8px auto;max-width:100%;min-width:0;padding:0 8px}
+html body>main>.sport-bottom-controls>.notice{margin:0!important}
+html body>main>.sport-bottom-controls>.links.sport-footer-links{margin:0!important;padding:0!important;gap:6px!important}
+html body>main>.sport-bottom-controls>#install-sport{margin:0!important}
+html body>main>.sport-bottom-controls>#install-sport[hidden]{display:none!important}
+html body>main>.sport-bottom-controls>#install-sport:has(#install-sport-help:not([hidden])){flex:1 1 100%}
+html body>main>.sport-bottom-controls>#install-sport-help{margin:3px 0}
+html body>main>footer{font-size:10px!important;line-height:1.2!important;gap:9px!important;opacity:.8;margin:2px auto!important}
+@media(min-width:761px) and (min-height:520px){
+html body>main>.sport-bottom-controls{flex:0 0 auto;margin:5px auto 2px!important;gap:5px 9px}
+html body>main>.sport-bottom-controls>.notice{font-size:clamp(10px,.9vw,12px)!important;line-height:1.2;flex:0 1 auto}
+html body>main>.sport-bottom-controls>.links.sport-footer-links>a.sport-social-round{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;max-width:32px!important;flex-basis:32px!important}
+html body>main>.sport-bottom-controls>.links.sport-footer-links>a.sport-social-round svg{width:17px!important;height:17px!important}
+html body>main>.sport-bottom-controls>.links.sport-footer-links>a.sport-main-project{min-height:30px!important;padding:4px 12px!important;font-size:12px!important}
+html body>main>.sport-bottom-controls>#install-sport button{padding:4px 12px!important;min-height:30px;font-size:12px!important}
+html body>main .hero #es-interactive-compass{bottom:clamp(6px,1.0vh,12px)!important;right:clamp(6px,0.75vw,14px)!important;width:clamp(90px,12.8vw,218px)!important}
+}
+@media(max-width:760px),(max-height:519px){
+html body>main>.sport-bottom-controls>.notice{flex:1 1 100%}
+}
