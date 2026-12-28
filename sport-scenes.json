@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -658,6 +658,25 @@
       "mobileWidth": 528,
       "mobileHeight": 940,
       "changes": "Original painted editorial illustration based on documented sporting appearance; not an archival photograph of the event. WebP conversion, native-size desktop and mobile crops; visible AI ILLUSTRATION label."
+    },
+    {
+      "id": "boxing-undisputed",
+      "title": "Undisputed boxing — WBC, WBA, IBF, WBO and additional The Ring, IBO and historical-style belts — original editorial illustration",
+      "desktop": "assets/sport-scenes/boxing-undisputed.webp",
+      "mobile": "assets/sport-scenes/boxing-undisputed-mobile.webp",
+      "position": "center",
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 941,
+      "mobileHeight": 1672,
+      "changes": "Original stylized artistic belt display; four major championship belts grouped centrally, additional distinctions separate; native wide and portrait illustrations, optimized WebP (no upscaling). Not official belt designs."
     }
   ]
 }
