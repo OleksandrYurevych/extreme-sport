@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -715,6 +715,72 @@
       "mobileWidth": 528,
       "mobileHeight": 940,
       "changes": "Original AI-generated sports illustration; fictional athletes and competition. WebP conversion and mobile crop without upscaling."
+    },
+    {
+      "id": "extra-ukraine-hockey",
+      "title": "Ukrainian ice hockey — illustrated tribute",
+      "desktop": "assets/sport-scenes/extra-ukraine-hockey.png",
+      "mobile": "assets/sport-scenes/extra-ukraine-hockey-mobile.png",
+      "position": {
+        "desktop": "65% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun / original AI-assisted illustration",
+      "license": "Original generated editorial illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 941,
+      "mobileHeight": 1672,
+      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images."
+    },
+    {
+      "id": "extra-sailing-regatta",
+      "title": "Coastal sailing regatta — illustration",
+      "desktop": "assets/sport-scenes/extra-sailing-regatta.png",
+      "mobile": "assets/sport-scenes/extra-sailing-regatta-mobile.png",
+      "position": {
+        "desktop": "65% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun / original AI-assisted illustration",
+      "license": "Original generated editorial illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 941,
+      "mobileHeight": 1672,
+      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images."
+    },
+    {
+      "id": "extra-whitewater-kayak",
+      "title": "Whitewater kayaking — illustrated rolling action",
+      "desktop": "assets/sport-scenes/extra-whitewater-kayak.png",
+      "mobile": "assets/sport-scenes/extra-whitewater-kayak-mobile.png",
+      "position": {
+        "desktop": "65% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun / original AI-assisted illustration",
+      "license": "Original generated editorial illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 941,
+      "mobileHeight": 1672,
+      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images."
     }
   ]
 }
