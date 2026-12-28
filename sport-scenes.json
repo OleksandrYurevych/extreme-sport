@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -46,6 +46,28 @@
       "changes": "Resized and cropped for background display; no other alteration."
     },
     {
+      "id": "cycling-neutral",
+      "title": "Track cycling — original sports illustration",
+      "desktop": "assets/sport-scenes/cycling-neutral.webp",
+      "mobile": "assets/sport-scenes/cycling-neutral-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
+    },
+    {
       "id": "bolt",
       "title": "Usain Bolt — Rio 2016 100 m final",
       "desktop": "assets/sport-scenes/bolt.webp",
@@ -66,6 +88,72 @@
       "mobileWidth": 1080,
       "mobileHeight": 1920,
       "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "women-aquatics",
+      "title": "Women’s competitive swimming — original sports illustration",
+      "desktop": "assets/sport-scenes/women-aquatics.webp",
+      "mobile": "assets/sport-scenes/women-aquatics-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
+    },
+    {
+      "id": "mountain-climbing",
+      "title": "Outdoor rock climbing — original sports illustration",
+      "desktop": "assets/sport-scenes/mountain-climbing.webp",
+      "mobile": "assets/sport-scenes/mountain-climbing-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
+    },
+    {
+      "id": "basketball-cinematic",
+      "title": "Basketball arena — jump shot — original sports illustration",
+      "desktop": "assets/sport-scenes/basketball-cinematic.webp",
+      "mobile": "assets/sport-scenes/basketball-cinematic-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
     },
     {
       "id": "surfalt",
@@ -90,10 +178,10 @@
       "changes": "Resized and cropped for background display; no other alteration."
     },
     {
-      "id": "mountain-climbing",
-      "title": "Outdoor rock climbing — original sports illustration",
-      "desktop": "assets/sport-scenes/mountain-climbing.webp",
-      "mobile": "assets/sport-scenes/mountain-climbing-portrait.webp",
+      "id": "alpine-gold",
+      "title": "Alpine skiing — original sports illustration",
+      "desktop": "assets/sport-scenes/alpine-gold.webp",
+      "mobile": "assets/sport-scenes/alpine-gold-portrait.webp",
       "position": {
         "desktop": "50% 50%",
         "mobile": "50% 50%"
@@ -134,26 +222,70 @@
       "changes": "Resized and cropped for background display; no other alteration."
     },
     {
-      "id": "boxing-match",
-      "title": "Olympic boxing — Rio 2016",
-      "desktop": "assets/sport-scenes/boxing-match.webp",
-      "mobile": "assets/sport-scenes/boxing-match-portrait.webp",
+      "id": "weightlifting-cinematic",
+      "title": "Olympic-style weightlifting arena — original sports illustration",
+      "desktop": "assets/sport-scenes/weightlifting-cinematic.webp",
+      "mobile": "assets/sport-scenes/weightlifting-cinematic-portrait.webp",
       "position": {
         "desktop": "50% 50%",
         "mobile": "50% 50%"
       },
-      "author": "Jonas de Carvalho from Rio de Janeiro, Brasil",
-      "license": "CC BY-SA 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Boxing_at_Riocentro._OG_Rio_2016.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "kind": "photo",
-      "sourceWidth": 3688,
-      "sourceHeight": 2380,
-      "width": 2560,
-      "height": 1440,
-      "mobileWidth": 1080,
-      "mobileHeight": 1920,
-      "changes": "Resized and cropped for background display; no other alteration."
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
+    },
+    {
+      "id": "snowboard-cinematic",
+      "title": "Snowboard freestyle — original sports illustration",
+      "desktop": "assets/sport-scenes/snowboard-cinematic.webp",
+      "mobile": "assets/sport-scenes/snowboard-cinematic-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
+    },
+    {
+      "id": "stadium-night-cinematic",
+      "title": "Football stadium under floodlights — original sports illustration",
+      "desktop": "assets/sport-scenes/stadium-night-cinematic.webp",
+      "mobile": "assets/sport-scenes/stadium-night-cinematic-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
     },
     {
       "id": "bolt-alt",
