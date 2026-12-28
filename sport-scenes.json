@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -891,6 +891,47 @@
       "mobileWidth": 528,
       "mobileHeight": 940,
       "changes": "Original generic sporting illustration, not a documentary depiction of a real record, event or athlete; WebP conversion and native-resolution landscape/mobile crops."
+    },
+    {
+      "id": "extra-jetdisplay",
+      "title": "Civilian turbine jet airshow — editorial illustration",
+      "desktop": "assets/sport-scenes/extra-jetdisplay.webp",
+      "mobile": "assets/sport-scenes/extra-jetdisplay-mobile.webp",
+      "position": {
+        "desktop": "70% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original generic sporting illustration, not a documentary depiction of a real record, event or athlete; WebP conversion and native-resolution landscape/mobile crops."
+    },
+    {
+      "id": "boxing-history",
+      "title": "Boxing through the eras — John L. Sullivan, Jack Johnson, Jack Dempsey, Joe Louis, Rocky Marciano, Sugar Ray Robinson, Muhammad Ali, Joe Frazier, George Foreman, Mike Tyson, Evander Holyfield, Lennox Lewis, Vitali and Wladimir Klitschko, Oleksandr Usyk — original AI editorial illustration",
+      "desktop": "assets/sport-scenes/boxing-history.webp",
+      "mobile": "assets/sport-scenes/boxing-history-mobile.webp",
+      "position": "center",
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 941,
+      "mobileHeight": 1672,
+      "changes": "Original respectful editorial montage of 15 boxers from early eras to modern day, not a documentary photograph, monochrome-to-color timeline, separate native mobile chronology with names, optimized WebP without upscaling."
     }
   ]
 }
