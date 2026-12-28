@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -396,25 +396,6 @@
       "mobileWidth": 528,
       "mobileHeight": 940,
       "changes": "WebP conversion; landscape and mobile crops without upscaling."
-    },
-    {
-      "id": "extra-dikec",
-      "title": "Yusuf Dikeç — Paris 2024 silver medallist (portrait, Yerevan 2026)",
-      "desktop": "assets/sport-scenes/extra-dikec.webp",
-      "mobile": "assets/sport-scenes/extra-dikec-mobile.webp",
-      "position": "center",
-      "author": "07 / Wikimedia Commons; wallpaper composition by Light of the Sun",
-      "license": "CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Yusuf_Dike%C3%A7_in_Yerevan_Airport.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "kind": "photo",
-      "sourceWidth": 2016,
-      "sourceHeight": 3024,
-      "width": 2560,
-      "height": 1440,
-      "mobileWidth": 1080,
-      "mobileHeight": 1920,
-      "changes": "Desktop: portrait resized without upscaling, framed over softened source-derived backdrop with factual caption. Mobile: source portrait cropped, resized and captioned. Original image dates to 2026, not Paris 2024."
     },
     {
       "id": "mma-legends",
