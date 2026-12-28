@@ -1,6 +1,25 @@
 {
-  "version": 20,
+  "version": 21,
   "scenes": [
+    {
+      "id": "alek-rope-jump",
+      "title": "Oleksandr Yurevych — Rope jumping",
+      "desktop": "assets/sport-scenes/alek-rope-jump.webp",
+      "mobile": "assets/sport-scenes/alek-rope-jump-mobile.webp",
+      "position": "center",
+      "author": "Light of the Sun / Oleksandr Yurevych personal video",
+      "license": "User-provided footage, used with the owner's permission",
+      "source": "https://oleksandryurevych.github.io/extreme-sport/sports-bloggers.html",
+      "licenseUrl": "",
+      "kind": "User-provided video stills",
+      "sourceWidth": 360,
+      "sourceHeight": 640,
+      "width": 1920,
+      "height": 1080,
+      "mobileWidth": 360,
+      "mobileHeight": 640,
+      "changes": "Actual frames from the owner's publicly hosted personal video (3.0s before jump, 6.1s backflip). Desktop 1920 × 1080 composite made from low-resolution 360 × 640 original source frames; no assertion of HD camera source. Mobile native-resolution still. No generated likeness."
+    },
     {
       "id": "podium-cinematic",
       "title": "Medal podium — original sports illustration",
