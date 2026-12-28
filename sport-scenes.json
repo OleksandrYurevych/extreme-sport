@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -932,6 +932,25 @@
       "mobileWidth": 941,
       "mobileHeight": 1672,
       "changes": "Original respectful editorial montage of 15 boxers from early eras to modern day, not a documentary photograph, monochrome-to-color timeline, separate native mobile chronology with names, optimized WebP without upscaling."
+    },
+    {
+      "id": "extra-ufc-belt-history",
+      "title": "UFC championship belt history — original editorial illustration",
+      "desktop": "assets/sport-scenes/extra-ufc-belt-history.webp",
+      "mobile": "assets/sport-scenes/extra-ufc-belt-history-mobile.webp",
+      "position": "center",
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "https://www.ufc.com/news/history-ufc-belt",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 836,
+      "mobileHeight": 1486,
+      "changes": "Original AI-generated historical display, stylized belt designs rather than genuine products: 1995 Tournament/SuperFight, 1997 divisional, 2001–2018 Classic, 2019 Legacy, 2019 BMF. Additional sources: https://www.ufc.com/news/introducing-ufc-legacy-championship-belt ; https://www.ufc.com/news/bmf-title-lineage."
     }
   ]
 }
