@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -639,6 +639,25 @@
       "mobileWidth": 941,
       "mobileHeight": 1672,
       "changes": "Original AI-generated tribute, not an actual group photo; inspired by Faith Kipyegon, Sydney McLaughlin-Levrone, Yaroslava Mahuchikh, Femke Bol, Julien Alfred, Sifan Hassan and Keely Hodgkinson; likenesses artistic. Native separate widescreen and portrait images. WebP conversion at native resolution."
+    },
+    {
+      "id": "extra-dikec-illustration",
+      "title": "Yusuf Dikeç — editorial illustration inspired by Paris 2024",
+      "desktop": "assets/sport-scenes/extra-dikec-illustration.webp",
+      "mobile": "assets/sport-scenes/extra-dikec-illustration-mobile.webp",
+      "position": "70% 50%",
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "https://www.olympics.com/ioc/news/paris-2024-turkiye-shooting-yusuf-dikec-medal-pose",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original painted editorial illustration based on documented sporting appearance; not an archival photograph of the event. WebP conversion, native-size desktop and mobile crops; visible AI ILLUSTRATION label."
     }
   ]
 }
