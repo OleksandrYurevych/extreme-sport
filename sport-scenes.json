@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -781,6 +781,72 @@
       "mobileWidth": 941,
       "mobileHeight": 1672,
       "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images. WebP conversion at native resolution."
+    },
+    {
+      "id": "extra-skiflight",
+      "title": "Ski flying above the Alps — editorial illustration",
+      "desktop": "assets/sport-scenes/extra-skiflight.webp",
+      "mobile": "assets/sport-scenes/extra-skiflight-mobile.webp",
+      "position": {
+        "desktop": "70% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original generic sporting illustration, not a documentary depiction of a real record, event or athlete; WebP conversion and native-resolution landscape/mobile crops."
+    },
+    {
+      "id": "extra-motocross",
+      "title": "Freestyle motocross aerial flip — editorial illustration",
+      "desktop": "assets/sport-scenes/extra-motocross.webp",
+      "mobile": "assets/sport-scenes/extra-motocross-mobile.webp",
+      "position": {
+        "desktop": "70% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original generic sporting illustration, not a documentary depiction of a real record, event or athlete; WebP conversion and native-resolution landscape/mobile crops."
+    },
+    {
+      "id": "extra-ropejump",
+      "title": "Rope jumping above a canyon — editorial illustration",
+      "desktop": "assets/sport-scenes/extra-ropejump.webp",
+      "mobile": "assets/sport-scenes/extra-ropejump-mobile.webp",
+      "position": {
+        "desktop": "70% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original generic sporting illustration, not a documentary depiction of a real record, event or athlete; WebP conversion and native-resolution landscape/mobile crops."
     }
   ]
 }
