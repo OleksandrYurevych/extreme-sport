@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -719,8 +719,8 @@
     {
       "id": "extra-ukraine-hockey",
       "title": "Ukrainian ice hockey — illustrated tribute",
-      "desktop": "assets/sport-scenes/extra-ukraine-hockey.png",
-      "mobile": "assets/sport-scenes/extra-ukraine-hockey-mobile.png",
+      "desktop": "assets/sport-scenes/extra-ukraine-hockey.webp",
+      "mobile": "assets/sport-scenes/extra-ukraine-hockey-mobile.webp",
       "position": {
         "desktop": "65% 50%",
         "mobile": "50% 50%"
@@ -736,13 +736,13 @@
       "height": 941,
       "mobileWidth": 941,
       "mobileHeight": 1672,
-      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images."
+      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images. WebP conversion at native resolution."
     },
     {
       "id": "extra-sailing-regatta",
       "title": "Coastal sailing regatta — illustration",
-      "desktop": "assets/sport-scenes/extra-sailing-regatta.png",
-      "mobile": "assets/sport-scenes/extra-sailing-regatta-mobile.png",
+      "desktop": "assets/sport-scenes/extra-sailing-regatta.webp",
+      "mobile": "assets/sport-scenes/extra-sailing-regatta-mobile.webp",
       "position": {
         "desktop": "65% 50%",
         "mobile": "50% 50%"
@@ -758,13 +758,13 @@
       "height": 941,
       "mobileWidth": 941,
       "mobileHeight": 1672,
-      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images."
+      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images. WebP conversion at native resolution."
     },
     {
       "id": "extra-whitewater-kayak",
       "title": "Whitewater kayaking — illustrated rolling action",
-      "desktop": "assets/sport-scenes/extra-whitewater-kayak.png",
-      "mobile": "assets/sport-scenes/extra-whitewater-kayak-mobile.png",
+      "desktop": "assets/sport-scenes/extra-whitewater-kayak.webp",
+      "mobile": "assets/sport-scenes/extra-whitewater-kayak-mobile.webp",
       "position": {
         "desktop": "65% 50%",
         "mobile": "50% 50%"
@@ -780,7 +780,7 @@
       "height": 941,
       "mobileWidth": 941,
       "mobileHeight": 1672,
-      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images."
+      "changes": "Original AI-generated scene, fictional athletes, not a real event photograph. Native separate widescreen and portrait images. WebP conversion at native resolution."
     }
   ]
 }
