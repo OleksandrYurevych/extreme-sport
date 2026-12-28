@@ -191,3 +191,11 @@ html body>main>.account-bar>#signin.is-signed-in:not([hidden]){width:var(--es-to
 
 /* The Undisputed belt artwork carries its own large gold title; don't cover it. */
 html body.es-live-scenes:has(#es-live-scenery[data-scene="boxing-undisputed"])>main .es-live-brand{display:none!important}
+
+/* On narrower desktop/tablet landscape, preserve the entire belt collection.
+   The artwork spans the viewport width; matching blurred wallpaper fills only
+   the upper and lower space behind the existing toolbars (no side margins). */
+@media(min-width:761px) and (orientation:landscape) and (max-aspect-ratio:5/3){
+#es-live-scenery[data-scene="boxing-undisputed"]::before{content:"";position:absolute;inset:-3%;background:linear-gradient(#06101c66,#06101c77),url("assets/sport-scenes/boxing-undisputed.webp") center/cover no-repeat;filter:blur(20px);pointer-events:none}
+#es-live-scenery>.es-scene-img[src$="/boxing-undisputed.webp"]{inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;animation:none!important}
+}
