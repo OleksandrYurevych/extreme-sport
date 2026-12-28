@@ -188,3 +188,6 @@ html body>main>.account-bar .es-toolbar-icon[data-lp-status=course_manager]::aft
 html body>main>.account-bar .es-toolbar-icon.es-toolbar-icon:is([data-lp-vip-wallet],[data-lp-vip-minutes]){font:800 11px/1 system-ui,sans-serif!important;letter-spacing:.035em;white-space:nowrap!important}
 html body>main>.account-bar>#signin.is-signed-in:not([hidden]){width:var(--es-toolbar-icon-size)!important;max-width:var(--es-toolbar-icon-size)!important;min-width:var(--es-toolbar-icon-size)!important;height:var(--es-toolbar-icon-size)!important;min-height:var(--es-toolbar-icon-size)!important;padding:0!important;border-radius:8px!important;flex:0 0 var(--es-toolbar-icon-size)!important}
 @media(max-width:480px){html body>main>.account-bar{--es-toolbar-icon-size:40px}}
+
+/* The Undisputed belt artwork carries its own large gold title; don't cover it. */
+html body.es-live-scenes:has(#es-live-scenery[data-scene="boxing-undisputed"])>main .es-live-brand{display:none!important}
