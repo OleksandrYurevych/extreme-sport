@@ -129,7 +129,7 @@ html body .sport-footer-links .sport-social-round:hover,html body .sport-footer-
 <script defer src="https://oleksandryurevych.github.io/sunlight-points/site-analytics.js?v=3809740"></script>
 
 <link rel="stylesheet" href="./sl-mobile-ui-v1.css" media="(max-width: 760px)">
-<script defer src="https://oleksandryurevych.github.io/sunlight-points/sun-presence.js?v=compact-refresh-20261228"></script>
+<script defer src="https://oleksandryurevych.github.io/sunlight-points/sun-presence.js?v=20261228-neutral-ru"></script>
 <link rel="stylesheet" href="./sport-live-scenes.css?v=2"></head>
 <body>
 <main>
@@ -169,7 +169,7 @@ function playWelcome(){if(callback)return;const t=Number(sessionStorage.getItem(
 function render(s){session=s;if(s)playWelcome();else clearWelcomeRetry();const request=++balanceRequest;balanceBox.hidden=!s;balanceValue.textContent='— ES';if(s)setTimeout(()=>loadBalance(s.user.id,request),0);b.classList.toggle('is-signed-in',!!s);b.textContent=s?'Log out':'Log in';b.setAttribute('aria-label',b.textContent);notice.textContent=s?'Signed in to LightPoint.':'Sign in with LightPoint or visit our community without an account.';if(s&&callback){sessionStorage.removeItem('lightpoint.oauth.popup');setTimeout(()=>window.close(),350);}}
 try{client=window.supabase.createClient('https://dodueoapkduhgwtuanrq.supabase.co','sb_publishable_lzA5o1eHgEETOHnxuTFAsw_zymDAsip',{auth:{flowType:'pkce',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});client.auth.onAuthStateChange((_event,s)=>render(s));
 window.lpCoins?.attach(client);
-{const badgeClient=client,badgeButtons=[b];const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons,{minutesOnly:true});if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=20261217-sun-coin';script.onload=attachBadges;document.head.append(script);}}
+{const badgeClient=client,badgeButtons=[b];const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons,{minutesOnly:true});if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=20261228-neutral-ru';script.onload=attachBadges;document.head.append(script);}}
 
 const chatEntry=document.getElementById('lp-chat-entry');client.auth.onAuthStateChange((_event,s)=>{chatEntry.hidden=!s;});client.auth.getSession().then(({data})=>{chatEntry.hidden=!data.session;}).catch(()=>{});
 
@@ -250,7 +250,7 @@ b.addEventListener('click',async()=>{if(b.disabled)return;b.disabled=true;try{if
 }
 @media(max-width:760px){.mobile-sections{gap:12px!important}.mobile-sections a{min-height:66px!important;border:1px solid #ffdd80!important;border-radius:10px!important;box-shadow:0 0 5px #ffc94e77,0 0 10px #ffb92e33,inset 0 0 6px #ffce5522!important}.mobile-sections a:hover,.mobile-sections a:focus-visible,.mobile-sections a:active{border-color:#fff1b6!important;box-shadow:0 0 7px #ffea9b,0 0 15px #ffbd4999!important}.mobile-sections .workout-mobile{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){.hero>.hero-hotspot{transition:none!important}}
-</style><script src="./sport-language-flags.js?v=1"></script><style id="es-interactive-compass-style">
+</style><script src="./sport-language-flags.js?v=2-neutral-ru"></script><style id="es-interactive-compass-style">
 #es-interactive-compass{position:absolute;right:1.6%;bottom:6%;width:12.8%;max-width:230px;aspect-ratio:1;z-index:4;pointer-events:none;filter:drop-shadow(0 5px 8px #000b) drop-shadow(0 0 5px #489cff30)}
 #es-interactive-compass svg{display:block;width:100%;height:auto;overflow:visible}
 #es-interactive-compass .esc-luminous{animation:esc-night-glow 3.8s ease-in-out infinite}
