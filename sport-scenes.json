@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -606,7 +606,7 @@
       "id": "extra-rio-women-athletics",
       "title": "Rio 2016 women’s athletics medallists — illustrated tribute",
       "desktop": "assets/sport-scenes/extra-rio-women-athletics.webp",
-      "mobile": "assets/sport-scenes/extra-rio-women-athletics-mobile.webp",
+      "mobile": "assets/sport-scenes/extra-rio-women-athletics-mobile-v2.webp",
       "position": "center",
       "author": "Light of the Sun / original AI-assisted illustration",
       "license": "Original generated editorial illustration",
