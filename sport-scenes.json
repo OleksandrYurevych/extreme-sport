@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -601,6 +601,44 @@
       "mobileWidth": 528,
       "mobileHeight": 940,
       "changes": "WebP conversion; landscape and mobile crops without upscaling."
+    },
+    {
+      "id": "extra-rio-women-athletics",
+      "title": "Rio 2016 women’s athletics medallists — illustrated tribute",
+      "desktop": "assets/sport-scenes/extra-rio-women-athletics.png",
+      "mobile": "assets/sport-scenes/extra-rio-women-athletics-mobile.png",
+      "position": "center",
+      "author": "Light of the Sun / original AI-assisted illustration",
+      "license": "Original generated editorial illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 940,
+      "mobileHeight": 1672,
+      "changes": "Original AI-generated tribute, not an actual group photo; inspired by Elaine Thompson-Herah, Shaunae Miller-Uibo, Allyson Felix, Shelly-Ann Fraser-Pryce, Faith Kipyegon and Vivian Cheruiyot; likenesses artistic. Native separate widescreen and portrait images."
+    },
+    {
+      "id": "extra-modern-women-athletics",
+      "title": "Modern women’s athletics champions — illustrated tribute",
+      "desktop": "assets/sport-scenes/extra-modern-women-athletics.png",
+      "mobile": "assets/sport-scenes/extra-modern-women-athletics-mobile.png",
+      "position": "center",
+      "author": "Light of the Sun / original AI-assisted illustration",
+      "license": "Original generated editorial illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 940,
+      "mobileHeight": 1672,
+      "changes": "Original AI-generated tribute, not an actual group photo; inspired by Faith Kipyegon, Sydney McLaughlin-Levrone, Yaroslava Mahuchikh, Femke Bol, Julien Alfred, Sifan Hassan and Keely Hodgkinson; likenesses artistic. Native separate widescreen and portrait images."
     }
   ]
 }
