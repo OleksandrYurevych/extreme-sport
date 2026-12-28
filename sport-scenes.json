@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "boxing-ring",
+      "title": "Olympic boxing ring — London 2012",
+      "desktop": "assets/sport-scenes/boxing-ring.webp",
+      "mobile": "assets/sport-scenes/boxing-ring-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "sachab",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Boxing_ring_at_the_2012_Summer_Olympics.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "kind": "photo",
+      "sourceWidth": 4320,
+      "sourceHeight": 2432,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "bolt",
+      "title": "Usain Bolt — Rio 2016 100 m final",
+      "desktop": "assets/sport-scenes/bolt.webp",
+      "mobile": "assets/sport-scenes/bolt-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Fernando Frazão/Agência Brasil",
+      "license": "CC BY 3.0 br",
+      "source": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_Rio_100m_final_2016j.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "kind": "photo",
+      "sourceWidth": 3238,
+      "sourceHeight": 2161,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "surfalt",
+      "title": "Big wave surfing — Eddie Aikau Invitational, Hawaiʻi",
+      "desktop": "assets/sport-scenes/surfalt.webp",
+      "mobile": "assets/sport-scenes/surfalt-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Anthony Quintano from Honolulu, HI, United States",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eddie_Aikau_Big_Wave_Invitational_Surf_Contest_Waimea_Bay_Hawaii_Febrary_2016_(25278506825).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "kind": "photo",
+      "sourceWidth": 4938,
+      "sourceHeight": 2795,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "biles-alt",
+      "title": "Simone Biles — Rio 2016 gymnastics final",
+      "desktop": "assets/sport-scenes/biles-alt.webp",
+      "mobile": "assets/sport-scenes/biles-alt-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Agência Brasil Fotografias",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:EUA_levam_ouro_na_gin%C3%A1stica_art%C3%ADstica_feminina;_Brasil_fica_em_8%C2%BA_lugar_(28264942923).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "kind": "photo",
+      "sourceWidth": 4816,
+      "sourceHeight": 3211,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "boxing-match",
+      "title": "Olympic boxing — Rio 2016",
+      "desktop": "assets/sport-scenes/boxing-match.webp",
+      "mobile": "assets/sport-scenes/boxing-match-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Jonas de Carvalho from Rio de Janeiro, Brasil",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Boxing_at_Riocentro._OG_Rio_2016.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "kind": "photo",
+      "sourceWidth": 3688,
+      "sourceHeight": 2380,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "phelps-dive",
+      "title": "Michael Phelps dives — Rio 2016",
+      "desktop": "assets/sport-scenes/phelps-dive.webp",
+      "mobile": "assets/sport-scenes/phelps-dive-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Jorge mello ej",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nata%C3%A7%C3%A3o_swimming_(3).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "kind": "photo",
+      "sourceWidth": 3456,
+      "sourceHeight": 2304,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "bolt-alt",
+      "title": "Usain Bolt — Rio 2016 100 m final",
+      "desktop": "assets/sport-scenes/bolt-alt.webp",
+      "mobile": "assets/sport-scenes/bolt-alt-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Fernando Frazão/Agência Brasil",
+      "license": "CC BY 3.0 br",
+      "source": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_Rio_100m_final_2016.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "kind": "photo",
+      "sourceWidth": 3240,
+      "sourceHeight": 2160,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "cycling",
+      "title": "Olympic track cycling — Rio 2016",
+      "desktop": "assets/sport-scenes/cycling.webp",
+      "mobile": "assets/sport-scenes/cycling-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Fernando Frazão/Agência Brasil",
+      "license": "CC BY 3.0 br",
+      "source": "https://commons.wikimedia.org/wiki/File:Track_cycling_at_the_2016_Summer_Olympics_17.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "kind": "photo",
+      "sourceWidth": 3464,
+      "sourceHeight": 2309,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "phelps",
+      "title": "Michael Phelps and Nathan Adrian — Rio 2016 swimming relay",
+      "desktop": "assets/sport-scenes/phelps.webp",
+      "mobile": "assets/sport-scenes/phelps-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Fernando Frazão/Agência Brasil",
+      "license": "CC BY 3.0 br",
+      "source": "https://commons.wikimedia.org/wiki/File:Nathan_Adrian_and_Michael_Phelps_Rio_2016.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "kind": "photo",
+      "sourceWidth": 3463,
+      "sourceHeight": 2309,
+      "width": 2560,
+      "height": 1440,
+      "mobileWidth": 1080,
+      "mobileHeight": 1920,
+      "changes": "Resized and cropped for background display; no other alteration."
+    }
+  ]
+}
