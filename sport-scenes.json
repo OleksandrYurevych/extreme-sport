@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -476,8 +476,8 @@
     {
       "id": "extra-ukrainian-boxing-legends",
       "title": "Ukrainian boxing legends — illustrated group tribute",
-      "desktop": "assets/sport-scenes/extra-ukrainian-boxing-legends.png",
-      "mobile": "assets/sport-scenes/extra-ukrainian-boxing-legends-mobile.png",
+      "desktop": "assets/sport-scenes/extra-ukrainian-boxing-legends.webp",
+      "mobile": "assets/sport-scenes/extra-ukrainian-boxing-legends-mobile.webp",
       "position": "center",
       "author": "Light of the Sun / original AI-assisted illustration",
       "license": "Original generated editorial illustration",
@@ -490,7 +490,7 @@
       "height": 941,
       "mobileWidth": 940,
       "mobileHeight": 1672,
-      "changes": "Original AI-generated tribute, not a photograph or actual group event; inspired by Vitali and Wladimir Klitschko, Oleksandr Usyk, Vasyl Lomachenko, Denys Berinchyk, Oleksandr Gvozdyk, Daniel Lapin, Viktor Postol, Serhiy Derevyanchenko and Artem Dalakian; likenesses artistic. Native separate widescreen and portrait images."
+      "changes": "Original AI-generated tribute, not a photograph or actual group event; inspired by Vitali and Wladimir Klitschko, Oleksandr Usyk, Vasyl Lomachenko, Denys Berinchyk, Oleksandr Gvozdyk, Daniel Lapin, Viktor Postol, Serhiy Derevyanchenko and Artem Dalakian; likenesses artistic. Native separate widescreen and portrait images. WebP conversion at native resolution."
     },
     {
       "id": "rhythmic-gymnastics-women",
@@ -557,6 +557,69 @@
       "mobileWidth": 529,
       "mobileHeight": 941,
       "changes": "Generated as an original background; WebP encoding and portrait crop."
+    },
+    {
+      "id": "extra-ballroom",
+      "title": "International ballroom dance — original sports illustration",
+      "desktop": "assets/sport-scenes/extra-ballroom.webp",
+      "mobile": "assets/sport-scenes/extra-ballroom-mobile.webp",
+      "position": {
+        "desktop": "65% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "WebP conversion; landscape and mobile crops without upscaling."
+    },
+    {
+      "id": "extra-bodybuilding-legends",
+      "title": "Ms. Olympia legends — artistic tribute to Cory Everson, Lenda Murray, Iris Kyle and Andrea Shaw (not an actual group photo)",
+      "desktop": "assets/sport-scenes/extra-bodybuilding-legends.webp",
+      "mobile": "assets/sport-scenes/extra-bodybuilding-legends-mobile.webp",
+      "position": "center",
+      "author": "Light of the Sun · AI-generated editorial illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 836,
+      "mobileHeight": 1486,
+      "changes": "Landscape WebP; mobile two-row editorial composition preserving all four illustrated athletes, without upscaling."
+    },
+    {
+      "id": "extra-fitness-podium",
+      "title": "Women's bodybuilding and fitness champions on the podium — original sports illustration",
+      "desktop": "assets/sport-scenes/extra-fitness-podium.webp",
+      "mobile": "assets/sport-scenes/extra-fitness-podium-mobile.webp",
+      "position": {
+        "desktop": "70% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "WebP conversion; landscape and mobile crops without upscaling."
     }
   ]
 }
