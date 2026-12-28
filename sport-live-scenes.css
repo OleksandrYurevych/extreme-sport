@@ -116,3 +116,16 @@ html body>main>.sport-bottom-controls>.notice{flex:1 1 100%}
 @keyframes es-compass-orbit{to{transform:rotate(360deg)}}
 @keyframes es-compass-glint-pulse{0%,100%{opacity:.74;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}
 @media(prefers-reduced-motion:reduce){#es-interactive-compass .es-compass-glint-orbit,#es-interactive-compass .es-compass-glint-star{animation:none;transform:none}}
+
+/* Anchor the compass to the actual viewport, just above the separate ticker. */
+@media(min-width:761px) and (min-height:520px){
+html body>main .hero #es-interactive-compass{position:fixed!important;bottom:calc(var(--es-ticker-height) + 8px)!important;right:8px!important}
+}
+@media(min-width:761px) and (max-width:1150px) and (min-height:520px){
+html body>main>.sport-bottom-controls{max-width:calc(100% - clamp(100px,12.8vw,160px) - 24px);margin-inline-start:auto!important;margin-inline-end:calc(clamp(100px,12.8vw,160px) + 20px)!important;flex-wrap:nowrap}
+html body>main>.sport-bottom-controls>.notice{min-width:0;overflow-wrap:anywhere}
+html body>main>.sport-bottom-controls>.links.sport-footer-links{flex:0 0 auto}
+html body>main>.sport-bottom-controls>#install-sport{flex:0 1 auto;min-width:0}
+html body>main>.sport-bottom-controls>#install-sport button{max-width:100%;white-space:normal}
+html body>main>.sport-bottom-controls:has(#install-sport-help:not([hidden])){flex-wrap:wrap}
+}
