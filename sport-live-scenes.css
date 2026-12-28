@@ -109,3 +109,10 @@ html body>main .hero #es-interactive-compass{bottom:clamp(6px,1.0vh,12px)!import
 @media(max-width:760px),(max-height:519px){
 html body>main>.sport-bottom-controls>.notice{flex:1 1 100%}
 }
+
+/* Original radiant star, now following the compass's 112-unit gold rim. */
+#es-interactive-compass .es-compass-glint-orbit{transform-origin:120px 120px;transform-box:view-box;animation:es-compass-orbit 10s linear infinite;pointer-events:none}
+#es-interactive-compass .es-compass-glint-star{transform-box:fill-box;transform-origin:center;animation:es-compass-glint-pulse 1.1s ease-in-out infinite}
+@keyframes es-compass-orbit{to{transform:rotate(360deg)}}
+@keyframes es-compass-glint-pulse{0%,100%{opacity:.74;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){#es-interactive-compass .es-compass-glint-orbit,#es-interactive-compass .es-compass-glint-star{animation:none;transform:none}}
