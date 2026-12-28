@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -677,6 +677,44 @@
       "mobileWidth": 941,
       "mobileHeight": 1672,
       "changes": "Original stylized artistic belt display; four major championship belts grouped centrally, additional distinctions separate; native wide and portrait illustrations, optimized WebP (no upscaling). Not official belt designs."
+    },
+    {
+      "id": "extra-womens-volleyball",
+      "title": "Women’s indoor volleyball — original sports illustration",
+      "desktop": "assets/sport-scenes/extra-womens-volleyball.webp",
+      "mobile": "assets/sport-scenes/extra-womens-volleyball-mobile.webp",
+      "position": "center",
+      "author": "Light of the Sun · AI-generated illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original AI-generated sports illustration; fictional athletes and competition. WebP conversion and mobile crop without upscaling."
+    },
+    {
+      "id": "extra-womens-handball",
+      "title": "Women’s indoor handball — original sports illustration",
+      "desktop": "assets/sport-scenes/extra-womens-handball.webp",
+      "mobile": "assets/sport-scenes/extra-womens-handball-mobile.webp",
+      "position": "center",
+      "author": "Light of the Sun · AI-generated illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original AI-generated sports illustration; fictional athletes and competition. WebP conversion and mobile crop without upscaling."
     }
   ]
 }
