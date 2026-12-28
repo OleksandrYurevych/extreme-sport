@@ -1,6 +1,28 @@
 {
-  "version": 1,
+  "version": 2,
   "scenes": [
+    {
+      "id": "podium-cinematic",
+      "title": "Medal podium — original sports illustration",
+      "desktop": "assets/sport-scenes/podium-cinematic.webp",
+      "mobile": "assets/sport-scenes/podium-cinematic-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
+    },
     {
       "id": "boxing-ring",
       "title": "Olympic boxing ring — London 2012",
@@ -68,6 +90,28 @@
       "changes": "Resized and cropped for background display; no other alteration."
     },
     {
+      "id": "mountain-climbing",
+      "title": "Outdoor rock climbing — original sports illustration",
+      "desktop": "assets/sport-scenes/mountain-climbing.webp",
+      "mobile": "assets/sport-scenes/mountain-climbing-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
+    },
+    {
       "id": "biles-alt",
       "title": "Simone Biles — Rio 2016 gymnastics final",
       "desktop": "assets/sport-scenes/biles-alt.webp",
@@ -112,28 +156,6 @@
       "changes": "Resized and cropped for background display; no other alteration."
     },
     {
-      "id": "phelps-dive",
-      "title": "Michael Phelps dives — Rio 2016",
-      "desktop": "assets/sport-scenes/phelps-dive.webp",
-      "mobile": "assets/sport-scenes/phelps-dive-portrait.webp",
-      "position": {
-        "desktop": "50% 50%",
-        "mobile": "50% 50%"
-      },
-      "author": "Jorge mello ej",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Nata%C3%A7%C3%A3o_swimming_(3).jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "kind": "photo",
-      "sourceWidth": 3456,
-      "sourceHeight": 2304,
-      "width": 2560,
-      "height": 1440,
-      "mobileWidth": 1080,
-      "mobileHeight": 1920,
-      "changes": "Resized and cropped for background display; no other alteration."
-    },
-    {
       "id": "bolt-alt",
       "title": "Usain Bolt — Rio 2016 100 m final",
       "desktop": "assets/sport-scenes/bolt-alt.webp",
@@ -149,50 +171,6 @@
       "kind": "photo",
       "sourceWidth": 3240,
       "sourceHeight": 2160,
-      "width": 2560,
-      "height": 1440,
-      "mobileWidth": 1080,
-      "mobileHeight": 1920,
-      "changes": "Resized and cropped for background display; no other alteration."
-    },
-    {
-      "id": "cycling",
-      "title": "Olympic track cycling — Rio 2016",
-      "desktop": "assets/sport-scenes/cycling.webp",
-      "mobile": "assets/sport-scenes/cycling-portrait.webp",
-      "position": {
-        "desktop": "50% 50%",
-        "mobile": "50% 50%"
-      },
-      "author": "Fernando Frazão/Agência Brasil",
-      "license": "CC BY 3.0 br",
-      "source": "https://commons.wikimedia.org/wiki/File:Track_cycling_at_the_2016_Summer_Olympics_17.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
-      "kind": "photo",
-      "sourceWidth": 3464,
-      "sourceHeight": 2309,
-      "width": 2560,
-      "height": 1440,
-      "mobileWidth": 1080,
-      "mobileHeight": 1920,
-      "changes": "Resized and cropped for background display; no other alteration."
-    },
-    {
-      "id": "phelps",
-      "title": "Michael Phelps and Nathan Adrian — Rio 2016 swimming relay",
-      "desktop": "assets/sport-scenes/phelps.webp",
-      "mobile": "assets/sport-scenes/phelps-portrait.webp",
-      "position": {
-        "desktop": "50% 50%",
-        "mobile": "50% 50%"
-      },
-      "author": "Fernando Frazão/Agência Brasil",
-      "license": "CC BY 3.0 br",
-      "source": "https://commons.wikimedia.org/wiki/File:Nathan_Adrian_and_Michael_Phelps_Rio_2016.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
-      "kind": "photo",
-      "sourceWidth": 3463,
-      "sourceHeight": 2309,
       "width": 2560,
       "height": 1440,
       "mobileWidth": 1080,
