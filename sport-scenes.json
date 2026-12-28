@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "scenes": [
     {
       "id": "podium-cinematic",
@@ -44,6 +44,28 @@
       "mobileWidth": 1080,
       "mobileHeight": 1920,
       "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "boxing-neutral",
+      "title": "Amateur boxing match — original sports illustration",
+      "desktop": "assets/sport-scenes/boxing-neutral.webp",
+      "mobile": "assets/sport-scenes/boxing-neutral-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun — AI-generated original illustration",
+      "license": "Original generated image (no third-party photo license)",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Generated as an original background; WebP encoding and portrait crop."
     },
     {
       "id": "cycling-neutral",
@@ -308,6 +330,72 @@
       "mobileWidth": 1080,
       "mobileHeight": 1920,
       "changes": "Resized and cropped for background display; no other alteration."
+    },
+    {
+      "id": "extra-skydiving",
+      "title": "Formation skydiving — original sports illustration",
+      "desktop": "assets/sport-scenes/extra-skydiving.webp",
+      "mobile": "assets/sport-scenes/extra-skydiving-mobile.webp",
+      "position": {
+        "desktop": "70% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "WebP conversion; landscape and mobile crops without upscaling."
+    },
+    {
+      "id": "extra-football",
+      "title": "International football — stadium with Ukraine colours — original sports illustration",
+      "desktop": "assets/sport-scenes/extra-football.webp",
+      "mobile": "assets/sport-scenes/extra-football-mobile.webp",
+      "position": {
+        "desktop": "65% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "WebP conversion; landscape and mobile crops without upscaling."
+    },
+    {
+      "id": "extra-target-sport",
+      "title": "Precision target-sport competition — original sports illustration",
+      "desktop": "assets/sport-scenes/extra-target-sport.webp",
+      "mobile": "assets/sport-scenes/extra-target-sport-mobile.webp",
+      "position": {
+        "desktop": "70% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "WebP conversion; landscape and mobile crops without upscaling."
     }
   ]
 }
