@@ -1,6 +1,6 @@
 /* Silent, responsive sports carousel with the founder's opening scene. */
 (()=>{'use strict';if(window.ESSportScenes)return;const hero=document.querySelector('.sport-cover-frame>.hero');if(!hero)return;
-const CYCLE=54000,CROSSFADE=2500;
+const FIRST_CYCLE=15000,CYCLE=54000,CROSSFADE=2500;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'),portrait=matchMedia('(max-width:760px), (orientation:portrait) and (max-width:1100px)'),desktopFit=matchMedia('(min-width:761px) and (min-height:520px)');
 const deck=document.createElement('div');deck.id='es-live-scenery';deck.setAttribute('aria-hidden','true');deck.setAttribute('inert','');document.body.insertBefore(deck,document.body.firstChild);
 const brand=document.createElement('div');brand.className='es-live-brand';brand.setAttribute('aria-hidden','true');brand.innerHTML='<span class="es-live-brand__title">EXTREME SPORT</span><span class="es-live-brand__name"><span class="es-live-brand__sun">☀</span>LIGHT OF THE SUN</span><span class="es-live-brand__tag">One world. Many sports. One community.</span>';hero.append(brand);
@@ -17,8 +17,9 @@ function clean(raw){if(!raw||typeof raw.id!=='string'||!/^[a-z0-9-]{1,80}$/i.tes
 const selected=()=>new URLSearchParams(location.search).get('scene')||'';
 const single=()=>reduce.matches||frugal()||!!scenes.some(s=>s.id===selected());
 function ownerIndex(){return ownerUnavailable?-1:scenes.findIndex(s=>s.id===firstSceneId)}
-function indexAt(now=Date.now()){const pin=scenes.findIndex(s=>s.id===selected());if(pin>=0)return pin;const owner=ownerIndex();if(owner>=0)return (owner+(ownerEpoch?Math.floor(Math.max(0,performance.now()-ownerEpoch)/CYCLE):0))%scenes.length;return Math.floor(now/CYCLE)%scenes.length}
-function remainingTime(now=Date.now()){return CYCLE-(ownerEpoch&&ownerIndex()>=0?Math.max(0,performance.now()-ownerEpoch)%CYCLE:now%CYCLE)}
+function ownerElapsed(){return ownerEpoch?Math.max(0,performance.now()-ownerEpoch):0}
+function indexAt(now=Date.now()){const pin=scenes.findIndex(s=>s.id===selected());if(pin>=0)return pin;const owner=ownerIndex();if(owner>=0){const elapsed=ownerElapsed(),offset=elapsed<FIRST_CYCLE?0:1+Math.floor((elapsed-FIRST_CYCLE)/CYCLE);return (owner+offset)%scenes.length}return Math.floor(now/CYCLE)%scenes.length}
+function remainingTime(now=Date.now()){if(ownerEpoch&&ownerIndex()>=0){const elapsed=ownerElapsed();return elapsed<FIRST_CYCLE?FIRST_CYCLE-elapsed:CYCLE-(elapsed-FIRST_CYCLE)%CYCLE}return CYCLE-now%CYCLE}
 function descriptor(s){const mobile=narrow()&&!!s.mobile;return {id:s.id,src:mobile?s.mobile:s.desktop,position:positionValue(s,mobile),scene:s}}
 function load(d,preload=false){const img=new Image();img.alt='';img.className='es-scene-img';img.setAttribute('aria-hidden','true');img.draggable=false;img.decoding='async';img.fetchPriority=preload?'low':'high';img.style.objectPosition=d.position;return new Promise((res,rej)=>{let done=false;const timer=setTimeout(()=>finish(false),18000);const finish=ok=>{if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;if(ok&&img.naturalWidth>0)res({...d,el:img});else rej(Error('Sports image unavailable'))};img.onload=()=>{if(typeof img.decode==='function')img.decode().then(()=>finish(true),()=>finish(img.naturalWidth>0));else finish(true)};img.onerror=()=>finish(false);img.src=d.src;if(img.complete&&img.naturalWidth>0)img.onload()})}
 function preload(index){if(document.hidden||!scenes.length||single())return;const d=descriptor(scenes[index]);if(current?.src===d.src||prepared?.src===d.src)return;const promise=load(d,true);prepared={src:d.src,promise};promise.catch(()=>{if(prepared?.promise===promise)prepared=null})}
@@ -36,7 +37,8 @@ deck.dataset.scene=item.id;deck.dataset.count=String(scenes.length);return true;
 function plan(){clearTimers();if(document.hidden||!scenes.length)return;
 rotationDisabled=single();document.body.classList.toggle('es-scenes-static',!canMove());const i=indexAt(),owner=ownerIndex(),pinned=scenes.some(s=>s.id===selected());
 // Each fresh document starts with the founder's actual photo. Start the full
-// 54-second cycle only once that image has decoded and become visible.
+// 15-second opening cycle only once that image has decoded and become visible;
+// each subsequent scene keeps the established 54-second cadence.
 if(!pinned&&owner>=0&&!ownerEpoch){
   if(ownerStarting)return;ownerStarting=true;
   void show(owner).then(ok=>{ownerStarting=false;if(document.hidden)return;if(ok&&current?.id===firstSceneId){ownerEpoch=performance.now()||.001;ownerAttempts=0;plan();return}
@@ -58,6 +60,6 @@ let observedTicker=null,tickerResize=null;
 function reserveTicker(){if(!desktopFit.matches)return;const t=document.getElementById('sl-project-knowledge-ticker');if(!t)return;const h=Math.ceil(t.getBoundingClientRect().height);if(h>0)document.documentElement.style.setProperty('--es-ticker-height',h+'px');if(t!==observedTicker&&typeof ResizeObserver!=='undefined'){tickerResize?.disconnect();tickerResize=new ResizeObserver(reserveTicker);tickerResize.observe(t);observedTicker=t}}
 reserveTicker();if(typeof MutationObserver!=='undefined'){new MutationObserver(()=>{if(!observedTicker||!observedTicker.isConnected)reserveTicker()}).observe(document.body,{childList:true})}
 desktopFit.addEventListener?.('change',reserveTicker);window.addEventListener('resize',reserveTicker,{passive:true});
-window.ESSportScenes={version:2,getState:()=>({count:scenes.length,scene:current?.id||null,src:current?.src||null,rotationDisabled,cycleMs:CYCLE,ownerFirst:ownerIndex()>=0,remainingMs:ownerEpoch?Math.round(remainingTime()):null})};
+window.ESSportScenes={version:3,getState:()=>({count:scenes.length,scene:current?.id||null,src:current?.src||null,rotationDisabled,cycleMs:CYCLE,firstCycleMs:FIRST_CYCLE,ownerFirst:ownerIndex()>=0,remainingMs:ownerEpoch?Math.round(remainingTime()):null})};
 (async()=>{try{const r=await fetch('./sport-scenes.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;const data=await r.json();const seen=new Set();scenes=(Array.isArray(data.scenes)?data.scenes:[]).map(clean).filter(s=>{if(!s||seen.has(s.id))return false;seen.add(s.id);return true}).slice(0,100);if(!scenes.length)return;credits();plan()}catch{ /* Original banner stays available on network or offline failure. */ }})();
 })();
