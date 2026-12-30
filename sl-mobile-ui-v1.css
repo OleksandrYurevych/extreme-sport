@@ -108,3 +108,13 @@
   html body .filters {position:static}
   html body dialog[open] {max-block-size:calc(100dvh - 20px);overflow-y:auto}
 }
+
+/* Browser QA: blogger social rows must wrap in narrow cards instead of clipping links. */
+@media screen and (max-width:1100px) {
+  html body #bloggers .blogger-card .socials {flex-wrap:wrap;overflow:visible;max-inline-size:100%;min-inline-size:0}
+  html body #bloggers .blogger-card .socials .social {flex:0 1 auto;max-inline-size:100%;min-inline-size:0;min-block-size:44px;white-space:normal;overflow-wrap:anywhere;font-size:11px;padding:5px 7px}
+  html body #bloggers .blogger-card .creator-share {width:44px;height:44px}
+  html body #bloggers .blogger-card .creator-info h3,html body #bloggers .blogger-card .creator-info small {padding-inline-end:44px}
+  html body #es-community-toolbar {flex-wrap:wrap;min-inline-size:0;max-inline-size:100%}
+  html body #es-community-toolbar #es-add-card {min-inline-size:0;max-inline-size:100%;min-block-size:44px;white-space:normal;overflow-wrap:anywhere}
+}
