@@ -4,7 +4,7 @@ const h=document.createElement('a');h.className='hero-hotspot nutrition-hotspot'
 const m=document.createElement('a');m.className='nutrition-mobile';m.innerHTML=icon+'<span class="section-label"></span>';mobile.append(m);
 const css=document.createElement('style');css.id='es-eight-menu';css.textContent=`
 @media(min-width:761px) and (min-height:520px){
-.hero>.history-hotspot{--es-seven-y:11%}.hero>.directory-hotspot{--es-seven-y:22.2%}.hero>.tourism-hotspot{--es-seven-y:33.4%}.hero>.bloggers-hotspot{--es-seven-y:44.6%}.hero>.awards-hotspot{--es-seven-y:55.8%}.hero>.stars-hotspot{--es-seven-y:67%}.hero>.workout-hotspot{--es-seven-y:78.2%}.hero>.nutrition-hotspot{--es-seven-y:89.4%}
+html body>main .hero>.history-hotspot{--es-seven-y:11%!important}html body>main .hero>.directory-hotspot{--es-seven-y:22.2%!important}html body>main .hero>.tourism-hotspot{--es-seven-y:33.4%!important}html body>main .hero>.bloggers-hotspot{--es-seven-y:44.6%!important}html body>main .hero>.awards-hotspot{--es-seven-y:55.8%!important}html body>main .hero>.stars-hotspot{--es-seven-y:67%!important}html body>main .hero>.workout-hotspot{--es-seven-y:78.2%!important}html body>main .hero>.nutrition-hotspot{--es-seven-y:89.4%!important}
 }
 html body>main .mobile-sections{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;grid-auto-rows:1fr}
 html body>main .mobile-sections a{grid-column:auto!important;min-width:0}
