@@ -1,6 +1,6 @@
 /* Silent, responsive sports carousel with the founder's opening scene. */
 (()=>{'use strict';if(window.ESSportScenes)return;const hero=document.querySelector('.sport-cover-frame>.hero');if(!hero)return;
-const FIRST_CYCLE=15000,CYCLE=54000,CROSSFADE=2500;
+const FIRST_CYCLE=5000,CYCLE=54000,CROSSFADE=2500;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'),portrait=matchMedia('(max-width:760px), (orientation:portrait) and (max-width:1100px)'),desktopFit=matchMedia('(min-width:761px) and (min-height:520px)');
 const deck=document.createElement('div');deck.id='es-live-scenery';deck.setAttribute('aria-hidden','true');deck.setAttribute('inert','');document.body.insertBefore(deck,document.body.firstChild);
 const brand=document.createElement('div');brand.className='es-live-brand';brand.setAttribute('aria-hidden','true');brand.innerHTML='<span class="es-live-brand__title">EXTREME SPORT</span><span class="es-live-brand__name"><span class="es-live-brand__sun">☀</span>LIGHT OF THE SUN</span><span class="es-live-brand__tag">One world. Many sports. One community.</span>';hero.append(brand);
@@ -28,16 +28,16 @@ function removeOld(except){for(const child of Array.from(deck.children))if(child
 async function show(index){if(!scenes.length||document.hidden)return;const d=descriptor(scenes[index]);if(current?.src===d.src){current.el.style.objectPosition=d.position;return true}
 const token=++request;let item;try{const p=prepared?.src===d.src?prepared.promise:null;if(p)prepared=null;item=await(p||load(d,false));}catch{return}
 if(token!==request||document.hidden)return;
-const old=current?.el;clearTimeout(fadeTimer);if(old)removeOld(old);else removeOld(null);
+const old=current?.el,leavingOpening=current?.id===firstSceneId&&ownerEpoch&&ownerElapsed()>=FIRST_CYCLE&&ownerElapsed()<FIRST_CYCLE+CYCLE;clearTimeout(fadeTimer);if(old)removeOld(old);else removeOld(null);
 current=item;item.el.style.zIndex='2';if(old)old.style.zIndex='1';
-if(!old||!canMove()){item.el.classList.add('es-instant','es-visible');deck.append(item.el);document.body.classList.add('es-live-scenes');removeOld(item.el);requestAnimationFrame(()=>item.el.classList.remove('es-instant'))}
+if(!old||!canMove()||leavingOpening){item.el.classList.add('es-instant','es-visible');deck.append(item.el);document.body.classList.add('es-live-scenes');removeOld(item.el);requestAnimationFrame(()=>item.el.classList.remove('es-instant'))}
 else{deck.append(item.el);requestAnimationFrame(()=>requestAnimationFrame(()=>{if(current?.el===item.el)item.el.classList.add('es-visible')}));fadeTimer=setTimeout(()=>{if(current?.el===item.el)removeOld(item.el)},CROSSFADE+120)}
 deck.dataset.scene=item.id;deck.dataset.count=String(scenes.length);return true;
 }
 function plan(){clearTimers();if(document.hidden||!scenes.length)return;
 rotationDisabled=single();document.body.classList.toggle('es-scenes-static',!canMove());const i=indexAt(),owner=ownerIndex(),pinned=scenes.some(s=>s.id===selected());
 // Each fresh document starts with the founder's actual photo. Start the full
-// 15-second opening cycle only once that image has decoded and become visible;
+// 5-second opening cycle only once that image has decoded and become visible;
 // each subsequent scene keeps the established 54-second cadence.
 if(!pinned&&owner>=0&&!ownerEpoch){
   if(ownerStarting)return;ownerStarting=true;
@@ -47,7 +47,7 @@ if(!pinned&&owner>=0&&!ownerEpoch){
 }
 if(!rotationDisabled||!current)void show(i);
 else if(current){const keep=scenes.findIndex(s=>s.id===current.id);if(keep>=0)void show(keep)}
-if(rotationDisabled)return;const remaining=remainingTime(),next=(i+1)%scenes.length;preloadTimer=setTimeout(()=>preload(next),Math.max(0,remaining-10000));advanceTimer=setTimeout(plan,remaining+80)}
+if(rotationDisabled)return;const remaining=remainingTime(),next=(i+1)%scenes.length;preloadTimer=setTimeout(()=>preload(next),Math.max(0,remaining-10000));advanceTimer=setTimeout(plan,remaining+(ownerEpoch&&ownerElapsed()<FIRST_CYCLE?0:80))}
 function refreshDevice(){prepared=null;clearTimers();if(current&&!scenes.length)return;plan()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden){hiddenAt=performance.now();clearTimers();request++;prepared=null;if(current){current.el.classList.add('es-instant','es-visible');removeOld(current.el)}}else{if(ownerEpoch&&hiddenAt)ownerEpoch+=Math.max(0,performance.now()-hiddenAt);hiddenAt=0;plan()}});
 portrait.addEventListener?.('change',refreshDevice);reduce.addEventListener?.('change',refreshDevice);conn?.addEventListener?.('change',refreshDevice);
