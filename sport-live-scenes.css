@@ -454,8 +454,8 @@ html body.es-live-scenes:has(#es-live-scenery[data-scene="alek-rope-jump"])>main
  }
  /* Move the clip and its own caption below the project brand without
     extending the lower edge; preserve the original portrait aspect ratio. */
- .es-founder-desktop-stage{top:calc(58.5% + 14px);height:calc(68vh - 28px)}
+ .es-founder-desktop-stage{top:max(calc(24.5vh + 28px),225px);bottom:7.5vh;height:auto;transform:translateX(-50%)}
 }
 @media screen and (min-width:1101px) and (min-height:520px) and (max-height:670px) and (pointer:fine) and (hover:hover){
- .es-founder-desktop-stage{top:calc(59% + 14px);height:calc(62vh - 28px)}
+ .es-founder-desktop-stage{top:max(calc(28vh + 28px),215px);bottom:10vh;height:auto}
 }
