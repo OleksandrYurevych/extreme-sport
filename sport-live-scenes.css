@@ -361,6 +361,7 @@ html body>main>.account-bar :is(button,a[href],select):focus-visible{outline-off
     --es-founder-art-clearance:clamp(0px,min(calc((var(--es-menu-art-right) - 14.1vw) / .859),calc(var(--es-menu-art-right) * 2 - 100vw + 127.6vh)),160px);
     --es-founder-art-inset:max(var(--es-founder-left,0px),var(--es-founder-art-clearance));
     left:var(--es-founder-art-inset)!important;
+    right:auto!important;
     width:calc(100% - var(--es-founder-art-inset))!important;
   }
 }
