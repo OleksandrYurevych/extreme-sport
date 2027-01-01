@@ -351,3 +351,16 @@ html body>main>.account-bar :is(button,a[href],select):focus-visible{outline-off
   html body>main .sport-cover-frame>.hero>.hero-hotspot>.titanium-label{font-size:clamp(11.5px,1vw,13px)!important;line-height:1.03!important}
   html body>main .sport-cover-frame>.hero>.hero-hotspot>svg{width:18px!important;height:18px!important}
 }
+
+/* Room for the founder's name panel when the larger desktop menu would cover it.
+   Keep the original complete photo composition; only reserve the necessary space
+   on the left. The surrounding blurred scene remains edge-to-edge. */
+@media screen and (min-width:1101px) and (min-height:520px) and (pointer:fine) and (hover:hover){
+  #es-live-scenery>.es-scene-img[src$="/alek-rope-jump.webp"]{
+    --es-menu-art-right:calc(clamp(230px,16vw,270px) + clamp(12px,1.35vw,26px) + 14px);
+    --es-founder-art-clearance:clamp(0px,min(calc((var(--es-menu-art-right) - 14.1vw) / .859),calc(var(--es-menu-art-right) * 2 - 100vw + 127.6vh)),160px);
+    --es-founder-art-inset:max(var(--es-founder-left,0px),var(--es-founder-art-clearance));
+    left:var(--es-founder-art-inset)!important;
+    width:calc(100% - var(--es-founder-art-inset))!important;
+  }
+}
