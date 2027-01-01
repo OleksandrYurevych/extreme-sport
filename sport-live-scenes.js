@@ -6,7 +6,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)'),portrait=matchMedia(
 const deck=document.createElement('div');deck.id='es-live-scenery';deck.setAttribute('aria-hidden','true');deck.setAttribute('inert','');document.body.insertBefore(deck,document.body.firstChild);
 const brand=document.createElement('div');brand.className='es-live-brand';brand.setAttribute('aria-hidden','true');brand.innerHTML='<span class="es-live-brand__title">EXTREME SPORT</span><span class="es-live-brand__name"><span class="es-live-brand__sun">☀</span>LIGHT OF THE SUN</span><span class="es-live-brand__tag">One world. Many sports. One community.</span>';hero.append(brand);
 let scenes=[],current=null,prepared=null,advanceTimer=0,preloadTimer=0,fadeTimer=0,request=0,rotationDisabled=false;
-const firstSceneId='alek-rope-jump';let ownerEpoch=0,ownerStarting=false,ownerAttempts=0,ownerUnavailable=false,hiddenAt=0;
+const firstSceneId='alek-rope-jump';let ownerEpoch=0,ownerStarting=false,ownerAttempts=0,ownerUnavailable=false,hiddenAt=0,ownerDuration=0,fallbackEpoch=0,staticAt=0;
 const conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
 const narrow=()=>portrait.matches;
 const frugal=()=>!!(conn?.saveData||/^(slow-2g|2g)$/.test(conn?.effectiveType||''));
@@ -20,8 +20,30 @@ const selected=()=>new URLSearchParams(location.search).get('scene')||'';
 const single=()=>reduce.matches||frugal()||!!scenes.some(s=>s.id===selected());
 function ownerIndex(){return ownerUnavailable?-1:scenes.findIndex(s=>s.id===firstSceneId)}
 function ownerElapsed(){return ownerEpoch?Math.max(0,performance.now()-ownerEpoch):0}
-function indexAt(now=Date.now()){const pin=scenes.findIndex(s=>s.id===selected());if(pin>=0)return pin;const owner=ownerIndex();if(owner>=0){const elapsed=ownerElapsed(),offset=elapsed<firstCycle()?0:1+Math.floor((elapsed-firstCycle())/CYCLE);return (owner+offset)%scenes.length}return Math.floor(now/CYCLE)%scenes.length}
-function remainingTime(now=Date.now()){if(ownerEpoch&&ownerIndex()>=0){const elapsed=ownerElapsed();return elapsed<firstCycle()?firstCycle()-elapsed:CYCLE-(elapsed-firstCycle())%CYCLE}return CYCLE-now%CYCLE}
+// A fresh shuffle bag per document. The founder is reserved for slot zero;
+// every other eligible scene appears once before any scene can repeat.
+let bags=[],bagSize=0;
+function shuffle(indices){for(let i=indices.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[indices[i],indices[j]]=[indices[j],indices[i]]}return indices}
+function resetBags(){bags=[];bagSize=0}
+function eligibleIndices(){return scenes.map((_,i)=>i).filter(i=>!ownerUnavailable||scenes[i].id!==firstSceneId)}
+function sequenceIndex(slot){
+ const eligible=eligibleIndices();if(!eligible.length)return 0;
+ const n=eligible.length;if(bagSize!==n){resetBags();bagSize=n}
+ const cycle=Math.floor(Math.max(0,slot)/n),offset=Math.max(0,slot)%n;
+ while(bags.length<=cycle){
+  const owner=ownerIndex();let order=bags.length===0&&owner>=0?[owner,...shuffle(eligible.filter(i=>i!==owner))]:shuffle(eligible.slice());
+  const previous=bags[bags.length-1];if(previous&&order.length>1&&order[0]===previous[previous.length-1]){
+   const j=1+Math.floor(Math.random()*(order.length-1));[order[0],order[j]]=[order[j],order[0]];
+  }
+  bags.push(order);
+ }
+ return bags[cycle][offset];
+}
+const openingDuration=()=>ownerDuration||firstCycle();
+function elapsedRotation(){const epoch=ownerIndex()>=0?ownerEpoch:fallbackEpoch;return epoch?Math.max(0,(staticAt||performance.now())-epoch):0}
+function slotAt(){const elapsed=elapsedRotation();if(ownerIndex()>=0){const opening=openingDuration();return elapsed<opening?0:1+Math.floor((elapsed-opening)/CYCLE)}return Math.floor(elapsed/CYCLE)}
+function indexAt(){const pin=scenes.findIndex(s=>s.id===selected());return pin>=0?pin:sequenceIndex(slotAt())}
+function remainingTime(){const elapsed=elapsedRotation();if(ownerIndex()>=0){const opening=openingDuration();return elapsed<opening?opening-elapsed:CYCLE-(elapsed-opening)%CYCLE}return CYCLE-elapsed%CYCLE}
 function descriptor(s){const mobile=narrow()&&!!s.mobile;return {id:s.id,src:mobile?s.mobile:s.desktop,position:positionValue(s,mobile),scene:s}}
 function load(d,preload=false){const img=new Image();img.alt='';img.className='es-scene-img';img.setAttribute('aria-hidden','true');img.draggable=false;img.decoding='async';img.fetchPriority=preload?'low':'high';img.style.objectPosition=d.position;return new Promise((res,rej)=>{let done=false;const timer=setTimeout(()=>finish(false),18000);const finish=ok=>{if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;if(ok&&img.naturalWidth>0)res({...d,el:img});else rej(Error('Sports image unavailable'))};img.onload=()=>{if(typeof img.decode==='function')img.decode().then(()=>finish(true),()=>finish(img.naturalWidth>0));else finish(true)};img.onerror=()=>finish(false);img.src=d.src;if(img.complete&&img.naturalWidth>0)img.onload()})}
 function preload(index){if(document.hidden||!scenes.length||single())return;const d=descriptor(scenes[index]);if(current?.src===d.src||prepared?.src===d.src)return;const promise=load(d,true);prepared={src:d.src,promise};promise.catch(()=>{if(prepared?.promise===promise)prepared=null})}
@@ -45,29 +67,34 @@ function removeOld(except){for(const child of Array.from(deck.children))if(child
 async function show(index){if(!scenes.length||document.hidden)return;const d=descriptor(scenes[index]);if(current?.src===d.src){current.el.style.objectPosition=d.position;syncFounderVideo();return true}
 const token=++request;let item;try{const p=prepared?.src===d.src?prepared.promise:null;if(p)prepared=null;item=await(p||load(d,false));}catch{return}
 if(token!==request||document.hidden)return;
-const old=current?.el,leavingOpening=current?.id===firstSceneId&&ownerEpoch&&ownerElapsed()>=firstCycle()&&ownerElapsed()<firstCycle()+CYCLE;clearTimeout(fadeTimer);if(old)removeOld(old);else removeOld(null);
+const old=current?.el,leavingOpening=current?.id===firstSceneId&&ownerEpoch&&ownerElapsed()>=openingDuration()&&ownerElapsed()<openingDuration()+CYCLE;clearTimeout(fadeTimer);if(old)removeOld(old);else removeOld(null);
 current=item;ensureFounderDesktop(item);item.el.style.zIndex='2';if(old)old.style.zIndex='1';
 if(!old||!canMove()||leavingOpening){item.el.classList.add('es-instant','es-visible');deck.append(item.el);document.body.classList.add('es-live-scenes');removeOld(item.el);requestAnimationFrame(()=>item.el.classList.remove('es-instant'))}
 else{deck.append(item.el);requestAnimationFrame(()=>requestAnimationFrame(()=>{if(current?.el===item.el)item.el.classList.add('es-visible')}));fadeTimer=setTimeout(()=>{if(current?.el===item.el)removeOld(item.el)},CROSSFADE+120)}
 deck.dataset.scene=item.id;deck.dataset.count=String(scenes.length);syncFounderVideo();return true;
 }
 function plan(){clearTimers();if(document.hidden||!scenes.length)return;
-rotationDisabled=single();document.body.classList.toggle('es-scenes-static',!canMove());const i=indexAt(),owner=ownerIndex(),pinned=scenes.some(s=>s.id===selected());
+rotationDisabled=single();document.body.classList.toggle('es-scenes-static',!canMove());const owner=ownerIndex(),pinned=scenes.some(s=>s.id===selected());
+if(!pinned&&owner<0&&!fallbackEpoch)fallbackEpoch=performance.now()||.001;
+// Pause the carousel clock while a static view is requested, not just its timers.
+if(!pinned&&rotationDisabled&&!staticAt)staticAt=performance.now()||.001;
+if(!rotationDisabled&&staticAt){const paused=Math.max(0,performance.now()-staticAt);if(ownerEpoch)ownerEpoch+=paused;if(fallbackEpoch)fallbackEpoch+=paused;staticAt=0;}
+const i=indexAt();
 // Each fresh document starts with the founder's actual photo. Start the full
 // opening cycle only once the image has decoded and become visible; the desktop video is muted;
 // phones and reduced-motion/data-saving users keep the existing still.
 // each subsequent scene keeps the established 54-second cadence.
 if(!pinned&&owner>=0&&!ownerEpoch){
   if(ownerStarting)return;ownerStarting=true;
-  void show(owner).then(ok=>{ownerStarting=false;if(document.hidden)return;if(ok&&current?.id===firstSceneId){ownerEpoch=performance.now()||.001;ownerAttempts=0;plan();return}
-  if(++ownerAttempts<2){advanceTimer=setTimeout(plan,2500);return}ownerUnavailable=true;plan()});
+  void show(owner).then(ok=>{ownerStarting=false;if(document.hidden)return;if(ok&&current?.id===firstSceneId){ownerEpoch=performance.now()||.001;ownerDuration=firstCycle();if(staticAt)staticAt=ownerEpoch;ownerAttempts=0;plan();return}
+  if(++ownerAttempts<2){advanceTimer=setTimeout(plan,2500);return}ownerUnavailable=true;resetBags();if(!eligibleIndices().length)return;plan()});
   return;
 }
 if(!rotationDisabled||!current)void show(i);
 else if(current){const keep=scenes.findIndex(s=>s.id===current.id);if(keep>=0)void show(keep)}
-if(rotationDisabled)return;const remaining=remainingTime(),next=(i+1)%scenes.length;preloadTimer=setTimeout(()=>preload(next),Math.max(0,remaining-10000));advanceTimer=setTimeout(plan,remaining+(ownerEpoch&&ownerElapsed()<firstCycle()?0:80))}
+if(rotationDisabled)return;const remaining=remainingTime(),next=sequenceIndex(slotAt()+1);preloadTimer=setTimeout(()=>preload(next),Math.max(0,remaining-10000));advanceTimer=setTimeout(plan,remaining+(ownerEpoch&&ownerElapsed()<openingDuration()?0:80))}
 function refreshDevice(){prepared=null;clearTimers();if(current&&!scenes.length)return;plan()}
-document.addEventListener('visibilitychange',()=>{if(document.hidden){hiddenAt=performance.now();syncFounderVideo();clearTimers();request++;prepared=null;if(current){current.el.classList.add('es-instant','es-visible');removeOld(current.el)}}else{if(ownerEpoch&&hiddenAt)ownerEpoch+=Math.max(0,performance.now()-hiddenAt);hiddenAt=0;plan()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){hiddenAt=performance.now();syncFounderVideo();clearTimers();request++;prepared=null;if(current){current.el.classList.add('es-instant','es-visible');removeOld(current.el)}}else{if(hiddenAt&&!staticAt){const hidden=Math.max(0,performance.now()-hiddenAt);if(ownerEpoch)ownerEpoch+=hidden;if(fallbackEpoch)fallbackEpoch+=hidden;}hiddenAt=0;plan()}});
 founderWide.addEventListener?.('change',refreshDevice);portrait.addEventListener?.('change',refreshDevice);reduce.addEventListener?.('change',refreshDevice);conn?.addEventListener?.('change',refreshDevice);
 const creditsLabels={en:'Photo credits',ru:'Авторы фотографий',uk:'Автори фотографій',pl:'Autorzy zdjęć',ro:'Credite foto',de:'Bildnachweise',fr:'Crédits photo',es:'Créditos fotográficos',it:'Crediti fotografici',pt:'Créditos das fotos',nl:'Fotocredits',sv:'Fotokrediter',no:'Fotokrediter',da:'Fotokrediter',fi:'Kuvatiedot',el:'Φωτογραφικές πιστώσεις',cs:'Autoři fotografií',sk:'Autori fotografií',hu:'Fotók forrásai',bg:'Автори на снимките',sr:'Аутори фотографија',hr:'Autori fotografija',tr:'Fotoğraf kaynakları',ar:'اعتمادات الصور',he:'קרדיטים לתמונות',fa:'اعتبار تصاویر',hy:'Լուսանկարների հեղինակներ',ka:'ფოტოების ავტორები',az:'Foto müəllifləri',zh:'照片来源',ja:'写真クレジット',ko:'사진 출처',hi:'फ़ोटो श्रेय',bn:'ছবির স্বীকৃতি',vi:'Nguồn ảnh',th:'เครดิตภาพ',id:'Kredit foto',ms:'Kredit foto',fil:'Mga kredito sa larawan',sw:'Chanzo cha picha'};
 const closeLabels={en:'Close',ru:'Закрыть',uk:'Закрити',pl:'Zamknij',ro:'Închide',de:'Schließen',fr:'Fermer',es:'Cerrar',it:'Chiudi',pt:'Fechar',nl:'Sluiten',sv:'Stäng',no:'Lukk',da:'Luk',fi:'Sulje',el:'Κλείσιμο',cs:'Zavřít',sk:'Zavrieť',hu:'Bezárás',bg:'Затвори',sr:'Затвори',hr:'Zatvori',tr:'Kapat',ar:'إغلاق',he:'סגור',fa:'بستن',hy:'Փակել',ka:'დახურვა',az:'Bağla',zh:'关闭',ja:'閉じる',ko:'닫기',hi:'बंद करें',bn:'বন্ধ করুন',vi:'Đóng',th:'ปิด',id:'Tutup',ms:'Tutup',fil:'Isara',sw:'Funga'};
@@ -78,6 +105,6 @@ let observedTicker=null,tickerResize=null;
 function reserveTicker(){if(!desktopFit.matches)return;const t=document.getElementById('sl-project-knowledge-ticker');if(!t)return;const h=Math.ceil(t.getBoundingClientRect().height);if(h>0)document.documentElement.style.setProperty('--es-ticker-height',h+'px');if(t!==observedTicker&&typeof ResizeObserver!=='undefined'){tickerResize?.disconnect();tickerResize=new ResizeObserver(reserveTicker);tickerResize.observe(t);observedTicker=t}}
 reserveTicker();if(typeof MutationObserver!=='undefined'){new MutationObserver(()=>{if(!observedTicker||!observedTicker.isConnected)reserveTicker()}).observe(document.body,{childList:true})}
 desktopFit.addEventListener?.('change',reserveTicker);window.addEventListener('resize',reserveTicker,{passive:true});
-window.ESSportScenes={version:3,getState:()=>({count:scenes.length,scene:current?.id||null,src:current?.src||null,rotationDisabled,cycleMs:CYCLE,firstCycleMs:FIRST_CYCLE,ownerFirst:ownerIndex()>=0,remainingMs:ownerEpoch?Math.round(remainingTime()):null})};
+window.ESSportScenes={version:4,getState:()=>({count:scenes.length,scene:current?.id||null,src:current?.src||null,rotationDisabled,cycleMs:CYCLE,firstCycleMs:openingDuration(),ownerFirst:ownerIndex()>=0,remainingMs:(ownerEpoch||fallbackEpoch)?Math.round(remainingTime()):null})};
 (async()=>{try{const r=await fetch('./sport-scenes.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;const data=await r.json();const seen=new Set();scenes=(Array.isArray(data.scenes)?data.scenes:[]).map(clean).filter(s=>{if(!s||seen.has(s.id))return false;seen.add(s.id);return true}).slice(0,100);if(!scenes.length)return;credits();plan()}catch{ /* Original banner stays available on network or offline failure. */ }})();
 })();
