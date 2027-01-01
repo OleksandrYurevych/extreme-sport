@@ -24,12 +24,19 @@ function descriptor(s){const mobile=narrow()&&!!s.mobile;return {id:s.id,src:mob
 function load(d,preload=false){const img=new Image();img.alt='';img.className='es-scene-img';img.setAttribute('aria-hidden','true');img.draggable=false;img.decoding='async';img.fetchPriority=preload?'low':'high';img.style.objectPosition=d.position;return new Promise((res,rej)=>{let done=false;const timer=setTimeout(()=>finish(false),18000);const finish=ok=>{if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;if(ok&&img.naturalWidth>0)res({...d,el:img});else rej(Error('Sports image unavailable'))};img.onload=()=>{if(typeof img.decode==='function')img.decode().then(()=>finish(true),()=>finish(img.naturalWidth>0));else finish(true)};img.onerror=()=>finish(false);img.src=d.src;if(img.complete&&img.naturalWidth>0)img.onload()})}
 function preload(index){if(document.hidden||!scenes.length||single())return;const d=descriptor(scenes[index]);if(current?.src===d.src||prepared?.src===d.src)return;const promise=load(d,true);prepared={src:d.src,promise};promise.catch(()=>{if(prepared?.promise===promise)prepared=null})}
 function clearTimers(){clearTimeout(advanceTimer);clearTimeout(preloadTimer);advanceTimer=preloadTimer=0}
-function removeOld(except){for(const child of Array.from(deck.children))if(child!==except)child.remove()}
+let founderDesktop=null;
+function ensureFounderDesktop(item){
+ if(founderDesktop||item.id!==firstSceneId||!item.src.endsWith('/alek-rope-jump.webp'))return;
+ founderDesktop=document.createElement('div');founderDesktop.className='es-founder-desktop';founderDesktop.setAttribute('aria-hidden','true');
+ founderDesktop.innerHTML='<div class="es-founder-desktop-stage"><div class="es-founder-photo es-founder-photo--first"></div><div class="es-founder-photo es-founder-photo--second"></div><div class="es-founder-caption"><strong>OLEKSANDR YUREVYCH</strong><span>ROPE JUMPING</span></div></div>';
+ deck.append(founderDesktop);
+}
+function removeOld(except){for(const child of Array.from(deck.children))if(child!==except&&child!==founderDesktop)child.remove()}
 async function show(index){if(!scenes.length||document.hidden)return;const d=descriptor(scenes[index]);if(current?.src===d.src){current.el.style.objectPosition=d.position;return true}
 const token=++request;let item;try{const p=prepared?.src===d.src?prepared.promise:null;if(p)prepared=null;item=await(p||load(d,false));}catch{return}
 if(token!==request||document.hidden)return;
 const old=current?.el,leavingOpening=current?.id===firstSceneId&&ownerEpoch&&ownerElapsed()>=FIRST_CYCLE&&ownerElapsed()<FIRST_CYCLE+CYCLE;clearTimeout(fadeTimer);if(old)removeOld(old);else removeOld(null);
-current=item;item.el.style.zIndex='2';if(old)old.style.zIndex='1';
+current=item;ensureFounderDesktop(item);item.el.style.zIndex='2';if(old)old.style.zIndex='1';
 if(!old||!canMove()||leavingOpening){item.el.classList.add('es-instant','es-visible');deck.append(item.el);document.body.classList.add('es-live-scenes');removeOld(item.el);requestAnimationFrame(()=>item.el.classList.remove('es-instant'))}
 else{deck.append(item.el);requestAnimationFrame(()=>requestAnimationFrame(()=>{if(current?.el===item.el)item.el.classList.add('es-visible')}));fadeTimer=setTimeout(()=>{if(current?.el===item.el)removeOld(item.el)},CROSSFADE+120)}
 deck.dataset.scene=item.id;deck.dataset.count=String(scenes.length);return true;

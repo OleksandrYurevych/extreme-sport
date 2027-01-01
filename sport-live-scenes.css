@@ -352,16 +352,54 @@ html body>main>.account-bar :is(button,a[href],select):focus-visible{outline-off
   html body>main .sport-cover-frame>.hero>.hero-hotspot>svg{width:18px!important;height:18px!important}
 }
 
-/* Room for the founder's name panel when the larger desktop menu would cover it.
-   Keep the original complete photo composition; only reserve the necessary space
-   on the left. The surrounding blurred scene remains edge-to-edge. */
+/* Desktop founder opening: the two original photograph rectangles are
+   rendered from their exact source pixels, without the baked left name plaque.
+   The source WebP and existing mobile artwork are unchanged. */
+.es-founder-desktop{display:none}
 @media screen and (min-width:1101px) and (min-height:520px) and (pointer:fine) and (hover:hover){
-  #es-live-scenery>.es-scene-img[src$="/alek-rope-jump.webp"]{
-    --es-menu-art-right:calc(clamp(230px,16vw,270px) + clamp(12px,1.35vw,26px) + 14px);
-    --es-founder-art-clearance:clamp(0px,min(calc((var(--es-menu-art-right) - 14.1vw) / .859),calc(var(--es-menu-art-right) * 2 - 100vw + 127.6vh)),160px);
-    --es-founder-art-inset:max(var(--es-founder-left,0px),var(--es-founder-art-clearance));
-    left:var(--es-founder-art-inset)!important;
-    right:auto!important;
-    width:calc(100% - var(--es-founder-art-inset))!important;
+  /* The desktop photo layout replaces only this one composite scene. */
+  #es-live-scenery>.es-scene-img[src$="/alek-rope-jump.webp"]{visibility:hidden!important;opacity:0!important}
+  #es-live-scenery[data-scene="alek-rope-jump"]::before{display:none!important}
+  #es-live-scenery:has(>.es-scene-img[src$="/alek-rope-jump.webp"].es-visible)>.es-founder-desktop{
+    display:block;position:absolute;inset:0;overflow:hidden;z-index:1;pointer-events:none;direction:ltr
   }
+  #es-live-scenery[data-scene="alek-rope-jump"]>.es-founder-desktop{z-index:2}
+  /* Sample the clean foliage at x=0..650, y=0..435 of the original 1920×1080 image.
+     No baked caption or photo frame is in this sample. */
+  .es-founder-desktop::before{
+    content:"";position:absolute;inset:-1%;background-image:linear-gradient(180deg,#09171a20,#07101b60),url("assets/sport-scenes/alek-rope-jump.webp");
+    background-size:100% 100%,295.384615% 248.275862%;background-position:center,left top;background-repeat:no-repeat;filter:blur(8px);pointer-events:none
+  }
+  .es-founder-desktop-stage{
+    position:absolute;left:50%;top:50%;width:min(100vw,177.777778vh);height:min(100vh,56.25vw);
+    transform:translate(-50%,-50%);pointer-events:none
+  }
+  .es-founder-photo{position:absolute;background-image:url("assets/sport-scenes/alek-rope-jump.webp");background-repeat:no-repeat;pointer-events:none}
+  /* Photo one source bounds: 700,200 to 1174,1038. */
+  .es-founder-photo--first{
+    left:36.458333%;top:18.518519%;width:24.6875%;height:77.592593%;
+    background-size:405.063291% 128.878282%;background-position:48.409406% 82.644628%
+  }
+  /* Photo two source bounds: 1204,274 to 1606,984. */
+  .es-founder-photo--second{
+    left:62.708333%;top:25.370370%;width:20.9375%;height:65.740741%;
+    background-size:477.611940% 152.112676%;background-position:79.314888% 74.054054%
+  }
+  .es-founder-caption{
+    position:absolute;left:62.708333%;width:20.9375%;bottom:calc(74.629630% + clamp(8px,.9vw,14px));
+    display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;color:#ffe6a6;
+    text-shadow:0 2px 5px #000,0 0 16px #09101a;direction:ltr;pointer-events:none
+  }
+  .es-founder-caption strong{
+    font:850 clamp(16px,1.6vw,30px)/1.05 system-ui,sans-serif;letter-spacing:.025em;text-wrap:balance
+  }
+  .es-founder-caption span{font:650 clamp(10px,1vw,17px)/1.2 system-ui,sans-serif;letter-spacing:.12em;color:#fff3d3}
+  .es-founder-caption::after{content:"";display:block;width:55%;height:1px;background:linear-gradient(90deg,transparent,#f6ce77,transparent);margin-top:2px}
+  /* Keep the main project branding separated from the new right-hand caption. */
+  html body.es-live-scenes:has(#es-live-scenery[data-scene="alek-rope-jump"])>main .es-live-brand{left:49%;width:min(65%,950px)}
+}
+@media screen and (min-width:1101px) and (min-height:520px) and (max-height:640px) and (pointer:fine) and (hover:hover){
+  .es-founder-caption strong{font-size:clamp(13px,1.35vw,19px)}
+  .es-founder-caption span{font-size:clamp(9px,.8vw,12px)}
+  .es-founder-caption{gap:2px;bottom:calc(74.629630% + 5px)}
 }
