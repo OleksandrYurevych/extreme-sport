@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sports nutrition">
+  <rect width="64" height="64" rx="13" fill="#091827"/>
+  <rect x="2" y="2" width="60" height="60" rx="11" fill="none" stroke="#dcb568" stroke-width="2"/>
+  <path d="M20 15h24l4 7v26a6 6 0 0 1-6 6H22a6 6 0 0 1-6-6V22z" fill="#f4d58e" stroke="#ffe9b4" stroke-width="2"/>
+  <rect x="19" y="8" width="26" height="10" rx="3" fill="#d39d40" stroke="#ffe2a0" stroke-width="2"/>
+  <path d="M24 10v6m8-6v6m8-6v6" stroke="#6e4b20" stroke-width="2"/>
+  <rect x="16" y="24" width="32" height="23" rx="3" fill="#102c3d"/>
+  <path d="m35 26-12 13h8l-2 7 12-13h-8z" fill="#ffe29a"/>
+  <path d="M20 50h24" stroke="#b88737" stroke-width="2" stroke-linecap="round"/>
+</svg>
